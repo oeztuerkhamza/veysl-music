@@ -232,12 +232,30 @@ export const allCityEntries: City[] = [
         },
       },
       {
-        name: 'Kursaal Bad Cannstatt',
+        name: 'Arslan Event Stuttgart',
         kind: 'saal',
         note: {
-          de: 'Historischer Kuppelsaal in Bad Cannstatt, seit Jahrzehnten Bühne für Bälle und große Feiern.',
-          en: 'A historic domed hall in Bad Cannstatt that has hosted balls and large celebrations for decades.',
-          tr: 'Bad Cannstatt’ta tarihi kubbeli bir salon; on yıllardır balo ve büyük kutlamalara ev sahipliği yapıyor.',
+          de: 'Eventlocation in Stuttgart-Wangen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in Stuttgart-Wangen. Not a partnership, just a well-known address for orientation.',
+          tr: 'Stuttgart-Wangen’da bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Ehrenwert',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation in Stuttgart-Ost. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in Stuttgart-Ost. Not a partnership, just a well-known address for orientation.',
+          tr: 'Stuttgart-Ost’ta bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Mahrem Eventlocation',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation in Stuttgart-Ost. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in Stuttgart-Ost. Not a partnership, just a well-known address for orientation.',
+          tr: 'Stuttgart-Ost’ta bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
         },
       },
     ],
@@ -328,6 +346,24 @@ export const allCityEntries: City[] = [
           tr: 'Monrepos Gölü kıyısında bir rokoko saray; bugün göl manzaralı terasıyla kutlamalar için kiralanabilen bir otel.',
         },
       },
+      {
+        name: 'Kral Düğün Salonu',
+        kind: 'saal',
+        note: {
+          de: 'Düğün Salonu (Hochzeitssaal) im nahen Remseck am Neckar. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A Düğün Salonu (wedding hall) in nearby Remseck am Neckar. Not a partnership, just a well-known address for orientation.',
+          tr: 'Yakındaki Remseck am Neckar’da bir düğün salonu. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Star Düğün Salonu',
+        kind: 'saal',
+        note: {
+          de: 'Düğün Salonu (Hochzeitssaal) in Steinheim an der Murr (Landkreis Ludwigsburg). Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A Düğün Salonu (wedding hall) in Steinheim an der Murr (Ludwigsburg district). Not a partnership, just a well-known address for orientation.',
+          tr: 'Steinheim an der Murr’da (Ludwigsburg bölgesi) bir düğün salonu. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
     ],
     intro: {
       de: 'Ludwigsburg ist die Barockstadt vor den Toren Stuttgarts – gebaut, um zu beeindrucken, und genau deshalb bei Hochzeitspaaren so beliebt. Zwischen Residenzschloss, Blühendem Barock und den Rokoko-Mauern von Schloss Monrepos gibt es hier mehr wirklich fotogene Kulissen als in fast jeder anderen Stadt im Umkreis – drinnen wie im Freien.',
@@ -401,21 +437,21 @@ export const allCityEntries: City[] = [
         },
       },
       {
-        name: 'Zehntscheune Dagersheim',
-        kind: 'location',
-        note: {
-          de: 'Historisches Gebäude in Böblingen-Dagersheim, auch Trauort des Standesamts. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'A historic building in Böblingen-Dagersheim, also a registry-office wedding venue. Not a partnership, just a well-known address for orientation.',
-          tr: 'Böblingen-Dagersheim’da, aynı zamanda resmî nikâh yeri olan tarihi bir bina. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
-        },
-      },
-      {
         name: 'Kovas Balkan',
         kind: 'saal',
         note: {
           de: 'Restaurant und Eventlocation mit Festsaal und Garten. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
           en: 'A restaurant and event venue with a banquet hall and garden. Not a partnership, just a well-known address for orientation.',
           tr: 'Ziyafet salonu ve bahçesi olan bir restoran ve etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Melodi Events Böblingen',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation in Böblingen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in Böblingen. Not a partnership, just a well-known address for orientation.',
+          tr: 'Böblingen’da bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
         },
       },
     ],
@@ -474,6 +510,15 @@ export const allCityEntries: City[] = [
           de: 'Mittelalterliche Burg über der Altstadt – Zeremonien hier bieten Ausblick über die Weinberge und die Dächer der Stadt.',
           en: 'A medieval castle above the old town — ceremonies here look out over the vineyards and the rooftops of the city.',
           tr: 'Eski şehrin üzerinde ortaçağdan kalma bir kale — burada yapılan törenler bağlar ve çatıların üzerinden manzara sunuyor.',
+        },
+      },
+      {
+        name: 'Masaal Eventlocation',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation im nahen Filderstadt. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in nearby Filderstadt. Not a partnership, just a well-known address for orientation.',
+          tr: 'Yakındaki Filderstadt’ta bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
         },
       },
     ],
@@ -620,12 +665,12 @@ export const allCityEntries: City[] = [
         },
       },
       {
-        name: 'Ratskeller Heilbronn',
-        kind: 'location',
+        name: 'Can Düğün Salonu',
+        kind: 'saal',
         note: {
-          de: 'Restaurant in der Innenstadt am Marktplatz. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'A restaurant in the city centre on the market square. Not a partnership, just a well-known address for orientation.',
-          tr: 'Şehir merkezinde, pazar meydanında bir restoran. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+          de: 'Düğün Salonu (Hochzeitssaal) in Ilsfeld bei Heilbronn. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A Düğün Salonu (wedding hall) in Ilsfeld near Heilbronn. Not a partnership, just a well-known address for orientation.',
+          tr: 'Heilbronn yakınındaki Ilsfeld’de bir düğün salonu. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
         },
       },
     ],
@@ -1067,7 +1112,35 @@ export const allCityEntries: City[] = [
     travel: { included: true },
     // TODO(kunde): keine Hochzeitslocation im Recherche-Pass verifiziert —
     // siehe docs/SEO-CITY-STRATEGY.md. Lieber leer als erfunden.
-    venues: [],
+    venues: [
+      {
+        name: 'Melodi Events Göppingen',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation in Göppingen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in Göppingen. Not a partnership, just a well-known address for orientation.',
+          tr: 'Göppingen’de bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Saray Eventcenter',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation im nahen Uhingen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in nearby Uhingen. Not a partnership, just a well-known address for orientation.',
+          tr: 'Yakındaki Uhingen’de bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'White Event Palast',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation in Kirchheim unter Teck. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue in Kirchheim unter Teck. Not a partnership, just a well-known address for orientation.',
+          tr: 'Kirchheim unter Teck’te bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+    ],
     intro: {
       de: 'Göppingen liegt im Filstal, rund 35 Kilometer von Stuttgart entfernt – eine Stadt an der Fils, hinter der unmittelbar die Vorberge der Schwäbischen Alb ansteigen. Mit knapp 59.000 Einwohnern ist Göppingen groß genug für Feiern mitten in der Stadt und klein genug, dass die freie Landschaft in wenigen Minuten erreicht ist. Genau diese Nachbarschaft von Talsohle und Albrand prägt, wie hier geheiratet wird: oft an zwei Orten an einem Tag.',
       en: 'Göppingen sits in the Fils valley, around 35 kilometres from Stuttgart — a town on the river Fils, with the foothills of the Swabian Alb rising immediately behind it. With just under 59,000 inhabitants, Göppingen is big enough for celebrations in the middle of town and small enough that open countryside is a few minutes away. That closeness between valley floor and Alb rim shapes how couples marry here: often in two places on one day.',
