@@ -232,30 +232,12 @@ export const allCityEntries: City[] = [
         },
       },
       {
-        name: 'Arslan Event Stuttgart',
+        name: 'Kursaal Bad Cannstatt',
         kind: 'saal',
         note: {
-          de: 'Eventlocation in Stuttgart-Wangen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'An event venue in Stuttgart-Wangen. Not a partnership, just a well-known address for orientation.',
-          tr: 'Stuttgart-Wangen’da bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
-        },
-      },
-      {
-        name: 'Ehrenwert',
-        kind: 'saal',
-        note: {
-          de: 'Eventlocation in Stuttgart-Ost. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'An event venue in Stuttgart-Ost. Not a partnership, just a well-known address for orientation.',
-          tr: 'Stuttgart-Ost’ta bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
-        },
-      },
-      {
-        name: 'Mahrem Eventlocation',
-        kind: 'saal',
-        note: {
-          de: 'Eventlocation in Stuttgart-Ost. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'An event venue in Stuttgart-Ost. Not a partnership, just a well-known address for orientation.',
-          tr: 'Stuttgart-Ost’ta bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+          de: 'Historischer Kuppelsaal in Bad Cannstatt, seit Jahrzehnten Bühne für Bälle und große Feiern.',
+          en: 'A historic domed hall in Bad Cannstatt that has hosted balls and large celebrations for decades.',
+          tr: 'Bad Cannstatt’ta tarihi kubbeli bir salon; on yıllardır balo ve büyük kutlamalara ev sahipliği yapıyor.',
         },
       },
     ],
@@ -510,15 +492,6 @@ export const allCityEntries: City[] = [
           de: 'Mittelalterliche Burg über der Altstadt – Zeremonien hier bieten Ausblick über die Weinberge und die Dächer der Stadt.',
           en: 'A medieval castle above the old town — ceremonies here look out over the vineyards and the rooftops of the city.',
           tr: 'Eski şehrin üzerinde ortaçağdan kalma bir kale — burada yapılan törenler bağlar ve çatıların üzerinden manzara sunuyor.',
-        },
-      },
-      {
-        name: 'Masaal Eventlocation',
-        kind: 'saal',
-        note: {
-          de: 'Eventlocation im nahen Filderstadt. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'An event venue in nearby Filderstadt. Not a partnership, just a well-known address for orientation.',
-          tr: 'Yakındaki Filderstadt’ta bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
         },
       },
     ],
@@ -1112,35 +1085,7 @@ export const allCityEntries: City[] = [
     travel: { included: true },
     // TODO(kunde): keine Hochzeitslocation im Recherche-Pass verifiziert —
     // siehe docs/SEO-CITY-STRATEGY.md. Lieber leer als erfunden.
-    venues: [
-      {
-        name: 'Melodi Events Göppingen',
-        kind: 'saal',
-        note: {
-          de: 'Eventlocation in Göppingen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'An event venue in Göppingen. Not a partnership, just a well-known address for orientation.',
-          tr: 'Göppingen’de bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
-        },
-      },
-      {
-        name: 'Saray Eventcenter',
-        kind: 'saal',
-        note: {
-          de: 'Eventlocation im nahen Uhingen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'An event venue in nearby Uhingen. Not a partnership, just a well-known address for orientation.',
-          tr: 'Yakındaki Uhingen’de bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
-        },
-      },
-      {
-        name: 'White Event Palast',
-        kind: 'saal',
-        note: {
-          de: 'Eventlocation in Kirchheim unter Teck. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
-          en: 'An event venue in Kirchheim unter Teck. Not a partnership, just a well-known address for orientation.',
-          tr: 'Kirchheim unter Teck’te bir etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
-        },
-      },
-    ],
+    venues: [],
     intro: {
       de: 'Göppingen liegt im Filstal, rund 35 Kilometer von Stuttgart entfernt – eine Stadt an der Fils, hinter der unmittelbar die Vorberge der Schwäbischen Alb ansteigen. Mit knapp 59.000 Einwohnern ist Göppingen groß genug für Feiern mitten in der Stadt und klein genug, dass die freie Landschaft in wenigen Minuten erreicht ist. Genau diese Nachbarschaft von Talsohle und Albrand prägt, wie hier geheiratet wird: oft an zwei Orten an einem Tag.',
       en: 'Göppingen sits in the Fils valley, around 35 kilometres from Stuttgart — a town on the river Fils, with the foothills of the Swabian Alb rising immediately behind it. With just under 59,000 inhabitants, Göppingen is big enough for celebrations in the middle of town and small enough that open countryside is a few minutes away. That closeness between valley floor and Alb rim shapes how couples marry here: often in two places on one day.',

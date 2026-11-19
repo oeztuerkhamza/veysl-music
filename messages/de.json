@@ -1091,6 +1091,12 @@
         }
       }
     },
+    "venues": {
+      "eyebrow": "Säle & Locations",
+      "title": "Säle und Eventlocations in Stuttgart und Umgebung",
+      "lead": "Wer eine türkische Hochzeit plant, sucht zuerst den Saal. Diese Adressen in Stuttgart und der Region sind bekannt und dienen zur Orientierung.",
+      "note": "Keiner dieser Betriebe ist ein offizieller Partner. Die Liste ist keine Empfehlung und erhebt keinen Anspruch auf Vollständigkeit; Verfügbarkeit, Kapazität und Preise klären Sie direkt mit dem Haus."
+    },
     "cities": {
       "eyebrow": "Einsatzgebiet",
       "title": "Türkischer DJ für Stuttgart und die Region",

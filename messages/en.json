@@ -1091,6 +1091,12 @@
         }
       }
     },
+    "venues": {
+      "eyebrow": "Halls & venues",
+      "title": "Halls and event venues in and around Stuttgart",
+      "lead": "Couples planning a Turkish wedding usually look for the hall first. These addresses in Stuttgart and the region are well known and listed for orientation.",
+      "note": "None of these businesses is an official partner. The list is not a recommendation and makes no claim to completeness; confirm availability, capacity and prices directly with the venue."
+    },
     "cities": {
       "eyebrow": "Service area",
       "title": "Turkish DJ for Stuttgart and the region",

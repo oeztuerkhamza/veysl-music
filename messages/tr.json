@@ -1091,6 +1091,12 @@
         }
       }
     },
+    "venues": {
+      "eyebrow": "Salonlar & mekânlar",
+      "title": "Stuttgart ve çevresindeki salonlar ve etkinlik mekânları",
+      "lead": "Türk düğünü planlayanlar önce salonu arar. Stuttgart ve çevresindeki bu adresler bilinen yerlerdir ve yönlendirme amacıyla listelenmiştir.",
+      "note": "Bu işletmelerin hiçbiri resmî ortağımız değildir. Liste bir tavsiye değildir ve eksiksiz olduğu iddia edilmez; uygunluk, kapasite ve fiyatları doğrudan mekânla netleştirin."
+    },
     "cities": {
       "eyebrow": "Hizmet bölgesi",
       "title": "Stuttgart ve bölgesi için Türk DJ",

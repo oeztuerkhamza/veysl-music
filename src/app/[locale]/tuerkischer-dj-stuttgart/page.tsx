@@ -9,6 +9,7 @@ import {
   TURKISH_DJ_SUPPORTED_LOCALES,
   isTurkishDjLocale,
   turkishDjPillars,
+  turkishDjVenues,
   type TurkishDjPillarIcon,
 } from '@/content/turkish-dj';
 import { getAllCities, hasCityProse } from '@/content/cities';
@@ -208,6 +209,23 @@ export default async function TurkishDjPage({ params }: PageProps) {
               {t('cities.germanTurkishLink')}
             </Link>
           </p>
+        </Container>
+      </Section>
+
+      <Section>
+        <Container>
+          <Reveal>
+            <SectionHeading eyebrow={t('venues.eyebrow')} title={t('venues.title')} lead={t('venues.lead')} />
+          </Reveal>
+          <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {turkishDjVenues.map((venue) => (
+              <li key={venue.name} className="rounded-md border border-line bg-surface px-4 py-3">
+                <span className="block font-display text-lg text-ink">{venue.name}</span>
+                <span className="text-xs text-ink-faint">{venue.place}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 max-w-2xl text-sm text-ink-faint">{t('venues.note')}</p>
         </Container>
       </Section>
 
