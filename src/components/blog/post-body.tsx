@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import { cn } from '@/lib/utils';
 import { parseMarkdownBlocks, parseInline, slugifyHeading, type MarkdownBlock } from './markdown';
 
@@ -100,6 +100,12 @@ export interface PostBodyProps {
   /** Plain markdown string — one post's `translations[locale].body` (see `src/content/blog/types.ts`). */
   body: string;
   className?: string;
+  /**
+   * Optionaler Block, der vor der mittleren Überschrift eingefügt wird.
+   * Nur bei Artikeln mit mindestens sechs H2, damit kurze Texte nicht
+   * unterbrochen werden.
+   */
+  midCta?: ReactNode;
 }
 
 /**
@@ -110,8 +116,21 @@ export interface PostBodyProps {
  * the site's editorial typography (Cormorant headings, ~65–75ch measure via
  * the caller's `<Container size="narrow">`, gold list markers/rules).
  */
-export function PostBody({ body, className }: PostBodyProps) {
+export function PostBody({ body, className, midCta }: PostBodyProps) {
   const blocks = parseMarkdownBlocks(body);
+  const h2Indexes = blocks.flatMap((block, index) => (block.type === 'h2' ? [index] : []));
+  const ctaBlockIndex = midCta && h2Indexes.length >= 6 ? h2Indexes[Math.floor(h2Indexes.length / 2)] : -1;
 
-  return <div className={cn('max-w-none', className)}>{blocks.map((block, index) => renderBlock(block, index))}</div>;
+  return (
+    <div className={cn('max-w-none', className)}>
+      {blocks.map((block, index) => {
+        return (
+          <Fragment key={index}>
+            {index === ctaBlockIndex ? midCta : null}
+            {renderBlock(block, index)}
+          </Fragment>
+        );
+      })}
+    </div>
+  );
 }

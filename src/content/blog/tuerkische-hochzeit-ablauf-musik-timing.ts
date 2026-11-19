@@ -653,9 +653,9 @@ export const tuerkischeHochzeitPost: BlogPost = {
         'Eine türkische oder deutsch-türkische Hochzeit in Deutschland folgt selten dem deutschen Standardablauf: dichtere Zeremonie, längeres Tanzprogramm, eigene Rituale wie Kına Gecesi und Ringzeremonie. Dieser Guide zeigt den typischen Rahmen und eine Beispiel-Timeline.',
       body: tuerkischeHochzeitDe,
       seo: {
-        metaTitle: 'Türkische Hochzeit in Deutschland: Ablauf & Musik | DJ Veys',
+        metaTitle: 'Türkische Hochzeit: Ablauf, Musik & Zeitplan | DJ Veys',
         metaDescription:
-          'Wie läuft eine türkische Hochzeit in Deutschland ab? Nişan, Kına Gecesi, Zeremonie, Musik und Timing im Überblick, mit Beispiel-Zeitplan.',
+          'Türkische Hochzeit in Deutschland: Ablauf von Nişan und Kına Gecesi bis zum Tanzabend, Musik-Timing und ein Beispiel-Zeitplan für den Hochzeitstag.',
       },
     },
     tr: {

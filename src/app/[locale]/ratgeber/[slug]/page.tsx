@@ -24,6 +24,7 @@ import { PostMeta } from '@/components/blog/post-meta';
 import { PostBody } from '@/components/blog/post-body';
 import { RelatedPosts } from '@/components/blog/related-posts';
 import { BlogCta } from '@/components/blog/blog-cta';
+import { BlogCtaInline } from '@/components/blog/blog-cta-inline';
 import { FurtherReadingLinks, RelatedAnswerLinks, RelatedCityLinks } from '@/components/blog/internal-links';
 
 interface PageProps {
@@ -137,7 +138,7 @@ export default async function RatgeberPostPage({ params }: PageProps) {
 
       <Section className="pt-0">
         <Container size="narrow">
-          <PostBody body={content.body} />
+          <PostBody body={content.body} midCta={<BlogCtaInline />} />
 
           <FurtherReadingLinks links={post.links} locale={locale} title={t('post.furtherReadingTitle')} />
           <RelatedAnswerLinks ids={post.relatedAnswers} locale={locale} title={t('post.relatedAnswersTitle')} />
