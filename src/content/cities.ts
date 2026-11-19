@@ -381,7 +381,44 @@ export const allCityEntries: City[] = [
     travel: { included: true },
     // TODO(kunde): Konkrete Hochzeitslocation in Böblingen/Sindelfingen
     // im Recherche-Pass nicht verifiziert — siehe SEO-CITY-STRATEGY.md.
-    venues: [],
+    venues: [
+      {
+        name: 'CongressCenter Böblingen Sindelfingen',
+        kind: 'location',
+        note: {
+          de: 'Kongresshalle Böblingen und Stadthalle Sindelfingen, für große Feiern mit Bühne und Tanzfläche. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'Kongresshalle Böblingen and Stadthalle Sindelfingen, for large celebrations with a stage and dance floor. Not a partnership, just a well-known address for orientation.',
+          tr: 'Sahnesi ve dans pisti olan, büyük kutlamalar için Kongresshalle Böblingen ve Stadthalle Sindelfingen. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Der Schönaicher Fürst',
+        kind: 'saal',
+        note: {
+          de: 'Veranstaltungssaal im benachbarten Schönaich, mit Tanzfläche und Bühne. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event hall in neighbouring Schönaich, with a dance floor and stage. Not a partnership, just a well-known address for orientation.',
+          tr: 'Komşu Schönaich’te, dans pisti ve sahnesi olan bir etkinlik salonu. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Zehntscheune Dagersheim',
+        kind: 'location',
+        note: {
+          de: 'Historisches Gebäude in Böblingen-Dagersheim, auch Trauort des Standesamts. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A historic building in Böblingen-Dagersheim, also a registry-office wedding venue. Not a partnership, just a well-known address for orientation.',
+          tr: 'Böblingen-Dagersheim’da, aynı zamanda resmî nikâh yeri olan tarihi bir bina. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Kovas Balkan',
+        kind: 'saal',
+        note: {
+          de: 'Restaurant und Eventlocation mit Festsaal und Garten. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A restaurant and event venue with a banquet hall and garden. Not a partnership, just a well-known address for orientation.',
+          tr: 'Ziyafet salonu ve bahçesi olan bir restoran ve etkinlik mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+    ],
     intro: {
       de: 'Böblingen und das direkt benachbarte Sindelfingen sind durch Mercedes-Benz, IBM und Jahrzehnte Technikindustrie geprägt – das bringt viele internationale und binationale Paare in die Region, oft mit Familie und Kolleginnen aus mehreren Ländern auf einer Feier. Direkt vor der Tür liegt der Schönbuch, einer der größten zusammenhängenden Wälder Baden-Württembergs, beliebt für Trauungen im Grünen.',
       en: "Böblingen and neighbouring Sindelfingen have been shaped by Mercedes-Benz, IBM and decades of tech industry — which brings many international and bicultural couples to the area, often with family and colleagues from several countries at one celebration. Right on the doorstep lies the Schönbuch, one of Baden-Württemberg's largest contiguous forests, popular for outdoor ceremonies.",
@@ -554,7 +591,44 @@ export const allCityEntries: City[] = [
     // location verifiziert — deshalb hier bewusst KEIN venues-Eintrag,
     // nur als Stimmungsbild in `intro` erwähnt. TODO(kunde): echte
     // buchbare Location für Heilbronn bestätigen.
-    venues: [],
+    venues: [
+      {
+        name: 'Gaststätte Züchterheim',
+        kind: 'saal',
+        note: {
+          de: 'Gaststätte mit Festsaal in Heilbronn-Widmannstal. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A restaurant with a banquet hall in Heilbronn-Widmannstal. Not a partnership, just a well-known address for orientation.',
+          tr: 'Heilbronn-Widmannstal’da ziyafet salonu olan bir lokanta. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Genossenschaftskellerei Heilbronn',
+        kind: 'location',
+        note: {
+          de: 'Weinkeller-Location mit Saal für Feiern. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A wine-cellar venue with a hall for celebrations. Not a partnership, just a well-known address for orientation.',
+          tr: 'Kutlamalar için salonu olan bir şarap mahzeni mekânı. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Restaurant Trappensee',
+        kind: 'location',
+        note: {
+          de: 'Restaurant am Trappensee mit Festsaal. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A restaurant at the Trappensee lake with a banquet hall. Not a partnership, just a well-known address for orientation.',
+          tr: 'Trappensee gölü kenarında, ziyafet salonu olan bir restoran. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Ratskeller Heilbronn',
+        kind: 'location',
+        note: {
+          de: 'Restaurant in der Innenstadt am Marktplatz. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A restaurant in the city centre on the market square. Not a partnership, just a well-known address for orientation.',
+          tr: 'Şehir merkezinde, pazar meydanında bir restoran. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+    ],
     intro: {
       de: 'Heilbronn ist Weinstadt und Neckarstadt zugleich – umgeben von Rebhängen, mit einer nach dem Wiederaufbau großzügig angelegten Innenstadt, die viel Platz für große Feiern bietet. Bis heute trägt die Stadt den Beinamen „Käthchenstadt“, nach der Sage der schönen Käthchen von Heilbronn. Wenige Kilometer entfernt, im benachbarten Weinsberg, thront zudem die sagenumwobene Burgruine Weibertreu über den Weinbergen – ein vertrautes Motiv für viele Familien aus der Region.',
       en: "Heilbronn is a wine town and a river town at once — surrounded by vineyards, with a spaciously rebuilt city centre that offers plenty of room for large celebrations. The city still carries the nickname 'Käthchenstadt', after the legend of the beautiful Käthchen of Heilbronn. A few kilometres away, in neighbouring Weinsberg, the legendary Weibertreu castle ruin also rises above the vines — a familiar sight for many families from the region.",
@@ -655,7 +729,44 @@ export const allCityEntries: City[] = [
     },
     // TODO(kunde): Konkrete Hochzeitslocation in Pforzheim im
     // Recherche-Pass nicht verifiziert — siehe SEO-CITY-STRATEGY.md.
-    venues: [],
+    venues: [
+      {
+        name: 'Parkhotel Pforzheim',
+        kind: 'hotel',
+        note: {
+          de: 'Hotel mit Festsaal und Dachgarten für freie Trauungen. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A hotel with a banquet hall and a roof garden for ceremonies. Not a partnership, just a well-known address for orientation.',
+          tr: 'Ziyafet salonu ve tören için çatı bahçesi olan bir otel. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Hotel Gala',
+        kind: 'hotel',
+        note: {
+          de: 'Hotel mit großem und kleinem Festsaal. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A hotel with a large and a small banquet hall. Not a partnership, just a well-known address for orientation.',
+          tr: 'Büyük ve küçük ziyafet salonu olan bir otel. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Altes Kurhotel Pforzheim',
+        kind: 'hotel',
+        note: {
+          de: 'Historisches Haus mit Gewölbekeller und Festsaal, als Ganzes buchbar. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A historic house with a vaulted cellar and banquet hall, bookable as a whole. Not a partnership, just a well-known address for orientation.',
+          tr: 'Tonozlu mahzeni ve ziyafet salonu olan, bütün olarak kiralanabilen tarihi bir bina. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'CongressCentrum Pforzheim',
+        kind: 'location',
+        note: {
+          de: 'Kongresszentrum für große Feiern. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A congress centre for large celebrations. Not a partnership, just a well-known address for orientation.',
+          tr: 'Büyük kutlamalar için kongre merkezi. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+    ],
     intro: {
       de: 'Pforzheim heißt nicht umsonst Goldstadt – jahrhundertelange Schmuck- und Uhrenindustrie hat die Stadt geprägt und viele Familien aus der Türkei angezogen, die hier gearbeitet und Wurzeln geschlagen haben. Gleichzeitig liegt Pforzheim im Nagoldtal, am Eingang zum Nordschwarzwald: Wer die Trauung im Wald oder in einem Schwarzwald-Gasthof feiert und die Party anschließend in der Stadt weiterlaufen lässt, ist hier goldrichtig.',
       en: "Pforzheim isn't called the 'Gold City' for nothing — centuries of jewellery and watchmaking shaped the town and drew many families from Turkey who worked here and put down roots. Pforzheim also sits in the Nagold valley, right at the entrance to the northern Black Forest: for couples marrying in the forest or a Black Forest inn and continuing the party in town, this is exactly the right base.",
@@ -816,12 +927,30 @@ export const allCityEntries: City[] = [
     },
     venues: [
       {
-        name: 'Dügün Salonu Mannheim',
+        name: 'Rüya Düğün Salonu',
         kind: 'saal',
         note: {
-          de: 'Eigener türkischer Hochzeitssaal in Mannheim – ein Beleg für die aktive türkische Community der Stadt. Keine Partnerschaft, sondern eine bekannte lokale Adresse zur Orientierung.',
-          en: "A dedicated Turkish wedding hall in Mannheim — evidence of the city's active Turkish community. Not a partnership, just a well-known local address for orientation.",
-          tr: 'Mannheim’da kendine ait bir Türk düğün salonu — şehrin aktif Türk topluluğunun bir kanıtı. Bir ortaklık değil, yönlendirme amaçlı bilinen bir yerel adres.',
+          de: 'Düğün Salonu (Hochzeitssaal) in der Mannheimer Eisenbahnstraße, laut Eigenangabe mit Halal-Catering. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A Düğün Salonu (wedding hall) on Eisenbahnstraße in Mannheim, with halal catering according to its own listing. Not a partnership, just a well-known address for orientation.',
+          tr: 'Mannheim Eisenbahnstraße’de bir düğün salonu; kendi bilgisine göre helal catering sunuyor. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Eventcenter Mannheim',
+        kind: 'saal',
+        note: {
+          de: 'Eventlocation in der Industriestraße, deren Hauptsaal sich für Hochzeitsfeiern einrichten lässt. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'An event venue on Industriestraße whose main hall can be set up for wedding celebrations. Not a partnership, just a well-known address for orientation.',
+          tr: 'Industriestraße’deki etkinlik mekânı; ana salon düğün için düzenlenebiliyor. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
+        },
+      },
+      {
+        name: 'Congress Center Rosengarten (m:con)',
+        kind: 'location',
+        note: {
+          de: 'Großes Kongresszentrum mit mehreren Sälen, eher für sehr große Feiern. Keine Partnerschaft, sondern eine bekannte Adresse zur Orientierung.',
+          en: 'A large congress centre with several halls, better suited to very large celebrations. Not a partnership, just a well-known address for orientation.',
+          tr: 'Birden fazla salonu olan büyük bir kongre merkezi; çok büyük kutlamalar için uygun. Ortaklık değil, yönlendirme amaçlı bilinen bir adres.',
         },
       },
     ],
