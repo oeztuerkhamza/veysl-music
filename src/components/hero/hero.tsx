@@ -5,6 +5,7 @@ import { Reveal } from '@/components/motion/reveal';
 import { site } from '@/content/site';
 import { HeroAftermovie } from './hero-aftermovie';
 import { HeroBackdrop } from './hero-backdrop';
+import { HeroPortrait } from './hero-portrait';
 import { ScrollCue } from './scroll-cue';
 
 /**
@@ -12,11 +13,9 @@ import { ScrollCue } from './scroll-cue';
  * painted straight from the server; every layer beneath it (candle glow,
  * optional video) is decorative and never blocks or shifts it.
  *
- * No photography by design: the only existing photos are an empty-room DJ-booth
- * shot and an unlicensed stock image, neither usable for a wedding hero. What
- * carries the page instead is the thing an empty hero usually lacks — a second
- * column of *verified* facts (`site.stats`), set as editorial marginalia. It
- * gives the composition asymmetry and density, and it is all provable.
+ * The right column is a portrait of Veysel at the DJ booth (`home.hero.portrait`,
+ * fixed 4:5 so it is never cropped). The *verified* facts (`site.stats`) sit as
+ * an editorial rail under the CTAs.
  *
  * The WebGL particle drift that used to live here has moved to <MusicBand>:
  * it renders with additive blending, which is invisible on an ivory ground, so
@@ -60,9 +59,9 @@ export async function Hero() {
       {/* TODO(kunde): pass `src`/`poster` once the real aftermovie file exists — no refactor needed here. */}
       <HeroAftermovie />
 
-      <Container size="wide" className="relative z-10 pb-24 pt-40 sm:pb-32">
-        <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-8">
+      <Container size="wide" className="relative z-10 pb-24 pt-28 sm:pb-32 lg:pt-40">
+        <div className="grid gap-14 lg:grid-cols-12 lg:items-center lg:gap-12">
+          <div className="lg:col-span-7">
             <Reveal y={16}>
               <p className="text-label text-clay">{t('eyebrow')}</p>
             </Reveal>
@@ -102,30 +101,35 @@ export async function Hero() {
                 {t('availability', { year: site.season.year })}
               </p>
             </Reveal>
+            {/* Editorial marginalia, as a horizontal rail under the CTAs. It
+                used to hang off the right of the headline; that column now
+                holds the portrait. */}
+            <Reveal delay={0.4} y={24}>
+              <dl className="mt-12 flex gap-8 border-t border-line pt-6 sm:gap-12">
+                {/* `dt` before `dd` in the DOM, reversed visually with
+                    flex-col-reverse. HTML requires the term to precede its
+                    definition; emitting the number first would have screen
+                    readers announce the definition before the term it belongs
+                    to. The visual order — figure large, label beneath — is a
+                    layout concern and belongs in CSS, not in the markup. */}
+                {facts.map((fact) => (
+                  <div key={fact.label} className="flex flex-col-reverse">
+                    <dt className="text-label mt-2.5 max-w-[18ch] leading-[1.5] text-ink-faint">
+                      {fact.label}
+                    </dt>
+                    <dd className="font-display text-3xl font-medium leading-none text-gold sm:text-4xl">
+                      {fact.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </Reveal>
           </div>
 
-          {/* Editorial marginalia. On large screens it hangs off the right of
-              the headline block and gives the hero its asymmetry; below `lg`
-              it becomes a horizontal rail rather than disappearing. */}
-          <Reveal delay={0.4} y={24} className="lg:col-span-4 lg:self-end">
-            <dl className="flex gap-8 border-t border-line pt-6 sm:gap-12 lg:flex-col lg:gap-7 lg:border-s lg:border-t-0 lg:ps-8 lg:pt-0">
-              {/* `dt` before `dd` in the DOM, reversed visually with
-                  flex-col-reverse. HTML requires the term to precede its
-                  definition; emitting the number first would have screen
-                  readers announce the definition before the term it belongs
-                  to. The visual order — figure large, label beneath — is a
-                  layout concern and belongs in CSS, not in the markup. */}
-              {facts.map((fact) => (
-                <div key={fact.label} className="flex flex-col-reverse">
-                  <dt className="text-label mt-2.5 max-w-[18ch] leading-[1.5] text-ink-faint">
-                    {fact.label}
-                  </dt>
-                  <dd className="font-display text-3xl font-medium leading-none text-gold sm:text-4xl">
-                    {fact.value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+          {/* Photo first on phones (the client asked for the picture to open
+              the page, headline beneath it); beside the headline from `lg`. */}
+          <Reveal delay={0.2} y={24} className="order-first lg:order-none lg:col-span-5">
+            <HeroPortrait />
           </Reveal>
         </div>
       </Container>

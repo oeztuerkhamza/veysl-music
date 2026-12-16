@@ -72,8 +72,9 @@ export async function GoogleReviews({ locale }: { locale: Locale }) {
         jede Bewertung doppelt vor.
 
         Wie viele Bewertungen hier ankommen, entscheidet nicht dieser Code:
-        Die Places API liefert höchstens fünf pro Ort, unabhängig davon, wie
-        viele das Profil insgesamt hat. Der Link „alle … auf Google lesen"
+        Die Places API liefert höchstens fünf pro Ort und Sprache;
+        google-places.ts fragt deshalb mehrere Sprachen ab und führt sie
+        zusammen (ca. 15 verschiedene). Der Link „alle … auf Google lesen"
         oben ist deshalb kein Zierrat, sondern der einzige Weg zum Rest.
       */}
       <div
@@ -96,7 +97,13 @@ export async function GoogleReviews({ locale }: { locale: Locale }) {
         aria-label={t('title')}
         tabIndex={0}
       >
-        <ul className="reviews-marquee-track flex w-max gap-6">
+        <ul
+          className="reviews-marquee-track flex w-max gap-6"
+          // Constant speed whatever the count: globals.css tuned 42 s for five
+          // cards; the list now merges several languages' reviews (see
+          // google-places.ts), so the duration grows with it.
+          style={{ animationDuration: `${summary.reviews.length * 8.4}s` }}
+        >
           {[0, 1].flatMap((copy) =>
             summary.reviews.map((review, index) => (
               <li

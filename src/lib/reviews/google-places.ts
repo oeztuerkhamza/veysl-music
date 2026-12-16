@@ -108,20 +108,22 @@ function toReview(raw: RawReview): GoogleReview | null {
 }
 
 /**
- * @param locale drives Google's `languageCode`, which decides the language of
- *   `relativePublishTimeDescription` ("vor 2 Monaten" vs "2 ay önce").
+ * Languages fetched *in addition to* the page locale, only to widen the pool.
+ *
+ * The Places API returns at most five reviews per call, but which five depends
+ * on `languageCode` — checked against the live profile: `de`, `tr` and `en`
+ * each return a different five. One call per language and five cards made the
+ * homepage marquee show the same review twice on a wide screen (the track is
+ * rendered twice for the seamless loop). Three languages give ~15 distinct
+ * reviews. Each URL is cached separately for 24 h, so this is a few calls a
+ * day in total, still inside the free allowance.
  */
-export async function fetchGoogleReviews(locale: Locale): Promise<GoogleReviewSummary | null> {
-  const apiKey = process.env.GOOGLE_PLACES_API_KEY?.trim();
-  const placeId = site.reviews.googlePlaceId?.trim();
+const EXTRA_REVIEW_LANGUAGES = ['de', 'tr', 'en'] as const;
 
-  // Not an error state: the site is designed to run without this, and does so
-  // today. Silence rather than a warning, so logs stay readable.
-  if (!apiKey || !placeId) return null;
-
+async function fetchPlace(apiKey: string, placeId: string, languageCode: string): Promise<RawPlaceResponse | null> {
   try {
     const response = await fetch(
-      `${PLACES_ENDPOINT}/${encodeURIComponent(placeId)}?languageCode=${encodeURIComponent(locale)}`,
+      `${PLACES_ENDPOINT}/${encodeURIComponent(placeId)}?languageCode=${encodeURIComponent(languageCode)}`,
       {
         headers: {
           'X-Goog-Api-Key': apiKey,
@@ -144,25 +146,76 @@ export async function fetchGoogleReviews(locale: Locale): Promise<GoogleReviewSu
       console.warn(`[reviews] Places API error: ${body.error.status ?? 'unknown'}`);
       return null;
     }
-    if (typeof body.rating !== 'number' || typeof body.userRatingCount !== 'number') {
-      return null;
-    }
-
-    const reviews = (body.reviews ?? [])
-      .map(toReview)
-      .filter((review): review is GoogleReview => review !== null);
-
-    return {
-      rating: body.rating,
-      totalCount: body.userRatingCount,
-      reviews,
-      profileUrl: body.googleMapsUri ?? site.reviews.profileUrl,
-      writeReviewUrl: writeReviewUrl(placeId),
-    };
+    return body;
   } catch (error) {
     console.warn(
       `[reviews] Places API unreachable: ${error instanceof Error ? error.message : 'unknown'}`,
     );
     return null;
   }
+}
+
+/**
+ * "vor 3 Monaten" in the page locale, from the review's timestamp. Needed for
+ * reviews that came from another language's response, whose
+ * `relativePublishTimeDescription` is in that other language.
+ */
+function relativeTimeIn(locale: Locale, iso: string): string | null {
+  const then = Date.parse(iso);
+  if (Number.isNaN(then)) return null;
+  const days = Math.round((then - Date.now()) / 86_400_000);
+  const format = new Intl.RelativeTimeFormat(locale, { numeric: 'auto' });
+  if (Math.abs(days) < 7) return format.format(days, 'day');
+  if (Math.abs(days) < 30) return format.format(Math.round(days / 7), 'week');
+  if (Math.abs(days) < 365) return format.format(Math.round(days / 30), 'month');
+  return format.format(Math.round(days / 365), 'year');
+}
+
+/**
+ * @param locale drives Google's `languageCode`, which decides the language of
+ *   `relativePublishTimeDescription` ("vor 2 Monaten" vs "2 ay önce").
+ */
+export async function fetchGoogleReviews(locale: Locale): Promise<GoogleReviewSummary | null> {
+  const apiKey = process.env.GOOGLE_PLACES_API_KEY?.trim();
+  const placeId = site.reviews.googlePlaceId?.trim();
+
+  // Not an error state: the site is designed to run without this, and does so
+  // today. Silence rather than a warning, so logs stay readable.
+  if (!apiKey || !placeId) return null;
+
+  const languages = [locale, ...EXTRA_REVIEW_LANGUAGES.filter((language) => language !== locale)];
+  const [body, ...extras] = await Promise.all(
+    languages.map((language) => fetchPlace(apiKey, placeId, language)),
+  );
+
+  // Rating, count and URL come from the page-locale response; the extras only
+  // add reviews, so one of them failing just means a shorter marquee.
+  if (!body) return null;
+  if (typeof body.rating !== 'number' || typeof body.userRatingCount !== 'number') {
+    return null;
+  }
+
+  const seen = new Set<string>();
+  const reviews: GoogleReview[] = [];
+  [body, ...extras].forEach((response, index) => {
+    for (const raw of response?.reviews ?? []) {
+      const review = toReview(raw);
+      if (!review) continue;
+      const key = raw.name ?? `${review.authorName}|${review.publishedAt ?? ''}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      if (index > 0) {
+        review.relativeTime = (review.publishedAt && relativeTimeIn(locale, review.publishedAt)) || '';
+      }
+      reviews.push(review);
+    }
+  });
+
+  return {
+    rating: body.rating,
+    totalCount: body.userRatingCount,
+    reviews,
+    profileUrl: body.googleMapsUri ?? site.reviews.profileUrl,
+    writeReviewUrl: writeReviewUrl(placeId),
+  };
 }
