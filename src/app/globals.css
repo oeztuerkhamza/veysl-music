@@ -539,47 +539,28 @@
  */
 
 /**
- * Bewertungs-Laufband (src/components/home/google-reviews.tsx).
+ * Bewertungs-Leiste (src/components/home/google-reviews.tsx).
  *
- * Die Spur enthaelt die Kartenliste zweimal. Die Animation schiebt um genau
- * -50% — also um die Breite einer Kopie — und springt dann auf 0 zurueck. Weil
- * dort die zweite Kopie exakt an der Stelle der ersten steht, ist der Sprung
- * unsichtbar und das Band laeuft endlos.
- *
- * Nur `transform` wird animiert: das laeuft im Compositor, ohne Layout oder
- * Paint pro Frame, und kostet damit praktisch nichts — anders als ein
- * JavaScript-Karussell, das pro Frame Positionen rechnet.
- *
- * Die Dauer haengt an der Kartenzahl, nicht an einer festen Sekundenzahl:
- * `--reviews-count` setzt die Komponente nicht, deshalb greift der Default —
- * ein Wert, der bei fuenf Karten (Maximum der Places API) eine ruhige,
- * lesbare Geschwindigkeit ergibt.
- */
-/**
- * Das Band laeuft von selbst UND laesst sich von Hand schieben.
- *
- * Vorher war das ein Widerspruch: `overflow: hidden` liess zwar anhalten, aber
- * nicht weiterblaettern. Auf dem Touchscreen ist das die schlechteste aller
- * Varianten — die Beruehrung stoppt das Band (Mobile-Browser feuern `:hover`
- * beim Tippen), und danach passiert nichts mehr. Genau der Moment, in dem
- * jemand eine Bewertung zu Ende lesen will, ist der Moment, in dem die
- * Bewegung aufhoert und keine Alternative da ist.
- *
- * `overflow-x: auto` macht daraus einen echten Scroll-Container: wischen,
- * Shift+Rad, Trackpad, Pfeiltasten (die Spur ist per `tabindex` fokussierbar).
- * Die Animation bleibt, sie pausiert nur waehrend der Bedienung — dann steht
- * auch die `transform`-Verschiebung still, und die Scrollbreite bleibt
- * stabil, waehrend gewischt wird.
+ * Frueher ein selbstlaufendes Endlos-Band: Die Liste stand dafuer zweimal im
+ * DOM, und dieselbe Bewertung lief immer wieder vorbei — genau das, was der
+ * Kunde nicht sehen wollte. Jetzt steht jede Bewertung genau einmal da und
+ * die Leiste wird von Hand gescrollt: wischen, Trackpad, Scrollleiste,
+ * Pfeiltasten (die Leiste ist per `tabindex` fokussierbar). `scroll-snap`
+ * laesst sie an einer Kartenkante einrasten statt mitten in einem Text.
  */
 .reviews-marquee {
   overflow-x: auto;
   overflow-y: hidden;
-  /* Die Leiste selbst waere hier nur Optik-Schaden; gescrollt wird per Wisch,
-     Rad oder Tastatur. */
-  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  /* Ohne Animation ist die Leiste der einzige Hinweis fuer Mausnutzer, dass
+     es nach rechts weitergeht — deshalb sichtbar, aber schmal. */
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
   /* Verhindert, dass ein Wisch am Bandende die ganze Seite mitzieht bzw. die
      Zurueck-Geste des Browsers ausloest. */
   overscroll-behavior-x: contain;
+  /* Die erste Karte rastet am Innenabstand ein, nicht unter der Maske. */
+  scroll-padding-inline: clamp(2rem, 6vw, 6rem);
   /*
    * Weiche Kanten als Maske statt als zwei absolut positionierte Verlaeufe.
    * In einem Scroll-Container waeren die naemlich mitgescrollt und haetten die
@@ -589,47 +570,4 @@
    */
   -webkit-mask-image: linear-gradient(to right, transparent, #000 clamp(2rem, 6vw, 6rem), #000 calc(100% - clamp(2rem, 6vw, 6rem)), transparent);
   mask-image: linear-gradient(to right, transparent, #000 clamp(2rem, 6vw, 6rem), #000 calc(100% - clamp(2rem, 6vw, 6rem)), transparent);
-}
-
-.reviews-marquee::-webkit-scrollbar {
-  width: 0;
-  height: 0;
-}
-
-.reviews-marquee-track {
-  animation: reviews-marquee 42s linear infinite;
-}
-
-/* Anhalten bei Maus, bei Tastaturfokus UND waehrend eines Wischs. Nur `:hover`
-   waere fuer alle unbrauchbar, die nicht mit der Maus navigieren. */
-.reviews-marquee:hover .reviews-marquee-track,
-.reviews-marquee:active .reviews-marquee-track,
-.reviews-marquee:focus-within .reviews-marquee-track {
-  animation-play-state: paused;
-}
-
-@keyframes reviews-marquee {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
-/**
- * Ohne diesen Block waere das Laufband unter `prefers-reduced-motion` KAPUTT,
- * nicht ruhig: Die globale Regel weiter oben setzt `animation-duration` auf
- * 0.01ms, und eine Endlosanimation springt damit sofort an ihr Ende — das Band
- * stuende dauerhaft um -50% verschoben, also halb aus dem Bild.
- *
- * Deshalb hier die Animation ganz abschalten. Scrollbar ist das Band seit der
- * Regel weiter oben ohnehin immer — wer Bewegung reduziert hat, bekommt
- * dieselben Bewertungen, nur ohne den selbstlaufenden Teil.
- */
-@media (prefers-reduced-motion: reduce) {
-  .reviews-marquee-track {
-    animation: none !important;
-    transform: none !important;
-  }
 }

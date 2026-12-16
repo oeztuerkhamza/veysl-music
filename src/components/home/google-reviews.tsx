@@ -59,17 +59,15 @@ export async function GoogleReviews({ locale }: { locale: Locale }) {
       </Container>
 
       {/*
-        Laufband statt Raster.
+        Leiste statt Raster, von Hand gescrollt — kein Endlos-Band mehr.
 
-        Bewusst außerhalb von `<Container>`: Das Band läuft randlos durch das
-        Fenster, sonst bricht die Illusion an der Containerkante ab.
+        Bewusst außerhalb von `<Container>`: Die Leiste läuft randlos durch das
+        Fenster; der Innenabstand (`px-…`) setzt die erste Karte trotzdem auf
+        die Kante der Überschrift.
 
-        Die Liste wird **zweimal** gerendert. Das ist der ganze Trick an einem
-        nahtlosen Laufband: Die Animation schiebt genau um die Breite einer
-        Hälfte (-50 %) und springt dann zurück auf 0 — weil an dieser Stelle die
-        zweite Kopie exakt dort steht, wo die erste stand, ist der Sprung
-        unsichtbar. Die Kopie ist `aria-hidden`, sonst läse ein Screenreader
-        jede Bewertung doppelt vor.
+        Jede Bewertung steht genau **einmal** im DOM. Das frühere Laufband
+        brauchte die Liste zweimal für den nahtlosen Sprung, und damit lief
+        dieselbe Bewertung immer wieder vorbei.
 
         Wie viele Bewertungen hier ankommen, entscheidet nicht dieser Code:
         Die Places API liefert höchstens fünf pro Ort und Sprache;
@@ -78,95 +76,77 @@ export async function GoogleReviews({ locale }: { locale: Locale }) {
         oben ist deshalb kein Zierrat, sondern der einzige Weg zum Rest.
       */}
       <div
-        className="reviews-marquee group relative mt-10"
-        // Pausiert bei Maus *und* bei Tastaturfokus. Nur Hover wäre für alle
-        // unbenutzbar, die nicht mit der Maus navigieren — und WCAG 2.2.2
-        // verlangt für Bewegung, die länger als fünf Sekunden läuft, eine
-        // Möglichkeit zum Anhalten, nicht nur eine für Mausnutzer.
-        //
-        // `tabIndex={0}`, weil das hier seit globals.css ein echter
-        // Scroll-Container ist: ein scrollbarer Bereich, den man nicht per
-        // Tastatur erreichen kann, ist Inhalt hinter einer Mauer (WCAG 2.1.1).
-        // Fokussierbar heißt außerdem, dass die Pfeiltasten das Band bewegen —
-        // und dass `:focus-within` es dabei anhält.
+        className="reviews-marquee relative mt-10"
+        // `tabIndex={0}`: ein scrollbarer Bereich, den man nicht per Tastatur
+        // erreichen kann, ist Inhalt hinter einer Mauer (WCAG 2.1.1).
+        // Fokussierbar heißt, dass die Pfeiltasten die Leiste bewegen.
         //
         // Die weichen Kanten sitzen als `mask-image` an derselben CSS-Klasse.
-        // Als absolut positionierte Verläufe wären sie hier mitgescrollt und
-        // hätten die Karten mitten im Band überdeckt.
         role="region"
         aria-label={t('title')}
         tabIndex={0}
       >
-        <ul
-          className="reviews-marquee-track flex w-max gap-6"
-          // Constant speed whatever the count: globals.css tuned 42 s for five
-          // cards; the list now merges several languages' reviews (see
-          // google-places.ts), so the duration grows with it.
-          style={{ animationDuration: `${summary.reviews.length * 8.4}s` }}
-        >
-          {[0, 1].flatMap((copy) =>
-            summary.reviews.map((review, index) => (
-              <li
-                key={`${copy}-${review.authorName}-${index}`}
-                className="w-[19rem] shrink-0 sm:w-[22rem]"
-                aria-hidden={copy === 1 ? true : undefined}
+        <ul className="flex w-max gap-6 px-[clamp(2rem,6vw,6rem)] pb-4">
+          {summary.reviews.map((review, index) => (
+            <li
+              key={`${review.authorName}-${index}`}
+              className="w-[19rem] shrink-0 snap-start sm:w-[22rem]"
+            >
+              <Card className="flex h-full flex-col gap-4 p-6">
+              <div
+                className="flex items-center gap-1"
+                role="img"
+                aria-label={t('ratingAria', { rating: review.rating })}
               >
-                <Card className="flex h-full flex-col gap-4 p-6">
-                <div
-                  className="flex items-center gap-1"
-                  role="img"
-                  aria-label={t('ratingAria', { rating: review.rating })}
-                >
-                  {Array.from({ length: 5 }, (_, i) => (
-                    <Star
-                      key={i}
-                      className={i < review.rating ? 'size-4 text-gold' : 'size-4 text-line'}
-                      fill="currentColor"
-                      aria-hidden="true"
-                    />
-                  ))}
+                {Array.from({ length: 5 }, (_, i) => (
+                  <Star
+                    key={i}
+                    className={i < review.rating ? 'size-4 text-gold' : 'size-4 text-line'}
+                    fill="currentColor"
+                    aria-hidden="true"
+                  />
+                ))}
+              </div>
+
+              {/* A star-only review carries no text — valid on Google, so the
+                  card has to survive it rather than render an empty quote. */}
+              {review.text ? (
+                <blockquote className="flex-1 text-sm leading-relaxed text-ink-muted">{review.text}</blockquote>
+              ) : (
+                <p className="flex-1 text-sm italic leading-relaxed text-ink-faint">{t('ratingOnly')}</p>
+              )}
+
+              <footer className="flex items-center gap-3 border-t border-line pt-4">
+                {/* Attribution is a Places API terms requirement, not decoration:
+                    the reviewer's name and photo must be shown as Google returns
+                    them. `lh3.googleusercontent.com` is allowlisted in
+                    next.config.ts for exactly this. */}
+                {review.authorPhotoUrl ? (
+                  <Image
+                    src={review.authorPhotoUrl}
+                    alt=""
+                    width={36}
+                    height={36}
+                    className="size-9 shrink-0 rounded-full object-cover"
+                    unoptimized
+                  />
+                ) : null}
+                <div className="min-w-0">
+                  <p className="truncate text-sm text-ink">{review.authorName}</p>
+                  <p className="text-xs text-ink-faint">
+                    {review.publishedAt ? (
+                      <time dateTime={review.publishedAt}>{review.relativeTime}</time>
+                    ) : (
+                      review.relativeTime
+                    )}
+                    {' · '}
+                    {t('sourceGoogle')}
+                  </p>
                 </div>
-
-                {/* A star-only review carries no text — valid on Google, so the
-                    card has to survive it rather than render an empty quote. */}
-                {review.text ? (
-                  <blockquote className="flex-1 text-sm leading-relaxed text-ink-muted">{review.text}</blockquote>
-                ) : (
-                  <p className="flex-1 text-sm italic leading-relaxed text-ink-faint">{t('ratingOnly')}</p>
-                )}
-
-                <footer className="flex items-center gap-3 border-t border-line pt-4">
-                  {/* Attribution is a Places API terms requirement, not decoration:
-                      the reviewer's name and photo must be shown as Google returns
-                      them. `lh3.googleusercontent.com` is allowlisted in
-                      next.config.ts for exactly this. */}
-                  {review.authorPhotoUrl ? (
-                    <Image
-                      src={review.authorPhotoUrl}
-                      alt=""
-                      width={36}
-                      height={36}
-                      className="size-9 shrink-0 rounded-full object-cover"
-                      unoptimized
-                    />
-                  ) : null}
-                  <div className="min-w-0">
-                    <p className="truncate text-sm text-ink">{review.authorName}</p>
-                    <p className="text-xs text-ink-faint">
-                      {review.publishedAt ? (
-                        <time dateTime={review.publishedAt}>{review.relativeTime}</time>
-                      ) : (
-                        review.relativeTime
-                      )}
-                      {' · '}
-                      {t('sourceGoogle')}
-                    </p>
-                  </div>
-                  </footer>
-                </Card>
-              </li>
-            ))
-          )}
+                </footer>
+              </Card>
+            </li>
+            ))}
         </ul>
       </div>
 
