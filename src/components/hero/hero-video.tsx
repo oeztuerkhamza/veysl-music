@@ -1,0 +1,80 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
+import { Pause, Play } from 'lucide-react';
+
+interface HeroVideoProps {
+  src: string;
+  poster: string;
+  playLabel: string;
+  pauseLabel: string;
+}
+
+/**
+ * Silent looping wedding clip in the hero's portrait frame.
+ *
+ * - Muted + `playsInline`, the only combination mobile browsers autoplay.
+ * - The loop runs longer than five seconds, so WCAG 2.2.2 wants a way to stop
+ *   it: the small button in the corner. Under `prefers-reduced-motion` it
+ *   starts paused and shows the poster.
+ * - The poster is the clip's own first frame, so there is no visible jump when
+ *   playback begins. The box has a fixed 4:5 ratio from the parent: CLS 0.
+ */
+export function HeroVideo({ src, poster, playLabel, pauseLabel }: HeroVideoProps) {
+  const ref = useRef<HTMLVideoElement>(null);
+  // Starts false: `onPlay` flips it once autoplay actually starts, so a blocked
+  // autoplay leaves a Play button rather than a lying Pause button.
+  const [playing, setPlaying] = useState(false);
+
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      // `onPause` below brings the button state along.
+      video.pause();
+      return;
+    }
+    // Autoplay usually starts before hydration, so React never saw the `play`
+    // event. `play()` on a playing video resolves at once — that syncs the
+    // button; if autoplay was blocked it starts it or rejects harmlessly.
+    video
+      .play()
+      .then(() => setPlaying(true))
+      .catch(() => {});
+  }, []);
+
+  const toggle = () => {
+    const video = ref.current;
+    if (!video) return;
+    if (video.paused) void video.play();
+    else video.pause();
+  };
+
+  return (
+    <>
+      <video
+        ref={ref}
+        className="absolute inset-0 h-full w-full object-cover"
+        poster={poster}
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="auto"
+        aria-hidden="true"
+        onPlay={() => setPlaying(true)}
+        onPause={() => setPlaying(false)}
+      >
+        <source src={src} type="video/mp4" />
+      </video>
+      <button
+        type="button"
+        onClick={toggle}
+        aria-label={playing ? pauseLabel : playLabel}
+        className="absolute bottom-3 end-3 flex size-9 items-center justify-center rounded-full bg-black/45 text-white backdrop-blur-sm transition-colors hover:bg-black/65 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+      >
+        {playing ? <Pause className="size-4" aria-hidden="true" /> : <Play className="size-4" aria-hidden="true" />}
+      </button>
+    </>
+  );
+}

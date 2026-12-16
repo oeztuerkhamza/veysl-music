@@ -49,7 +49,6 @@ const STATIC_SLOTS: StaticSlotEntry[] = [
   { key: 'city.header.background', label: 'Stadt-Header-Hintergrund', dynamic: true },
   { key: 'blog.cover', label: 'Artikel-Titelbild', dynamic: true },
   { key: 'region.header.background', label: 'Länder-Header-Hintergrund', dynamic: true },
-  { key: 'home.hero.portrait', label: 'Hero-Porträt (Startseite)' },
 ];
 
 /**

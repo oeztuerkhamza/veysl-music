@@ -13,8 +13,8 @@ import { ScrollCue } from './scroll-cue';
  * painted straight from the server; every layer beneath it (candle glow,
  * optional video) is decorative and never blocks or shifts it.
  *
- * The right column is a portrait of Veysel at the DJ booth (`home.hero.portrait`,
- * fixed 4:5 so it is never cropped). The *verified* facts (`site.stats`) sit as
+ * The right column is a silent looping wedding clip (`HeroPortrait`, fixed 4:5
+ * so it is never cropped). The *verified* facts (`site.stats`) sit as
  * an editorial rail under the CTAs.
  *
  * The WebGL particle drift that used to live here has moved to <MusicBand>:
@@ -126,8 +126,8 @@ export async function Hero() {
             </Reveal>
           </div>
 
-          {/* Photo first on phones (the client asked for the picture to open
-              the page, headline beneath it); beside the headline from `lg`. */}
+          {/* Clip first on phones (the client asked for it to open the page,
+              headline beneath it); beside the headline from `lg`. */}
           <Reveal delay={0.2} y={24} className="order-first lg:order-none lg:col-span-5">
             <HeroPortrait />
           </Reveal>

@@ -103,18 +103,6 @@ export const imageSlots: ImageSlot[] = [
       'Sachlich, ohne Namen einzelner Gäste, z. B. „Tanzfläche bei einer Hochzeitsfeier, Gäste tanzen im warmen Bühnenlicht, DJ-Pult im Hintergrund.“ Keine Keyword-Häufung.',
   },
   {
-    key: 'home.hero.portrait',
-    page: 'Startseite — Hero',
-    label: 'Hero-Porträt (Startseite, rechte Spalte)',
-    purpose:
-      'Veysel am DJ-Pult im Hochformat, Blick in die Kamera, Location und Licht im Hintergrund erkennbar. Anders als `home.hero.background` liegt kein Text darüber und das Bild wird nicht abgedunkelt — es steht als eigenes Motiv neben der Überschrift, in fester 4:5-Geometrie. Ein Foto mit Person ist hier also ausdrücklich richtig.',
-    aspect: '4/5',
-    priority: 1,
-    fallbackSrc: '/images/veys/dj-pult-love-4x5.jpg',
-    fallbackAlt: 'DJ Veys im Smoking am DJ-Pult, dahinter beleuchtete LOVE-Buchstaben in einer Eventhalle',
-    altHint: 'Beschreibt das Motiv sachlich, z. B. „DJ Veys am DJ-Pult bei einer Hochzeitsfeier.“ Keine Keyword-Häufung.',
-  },
-  {
     key: 'home.stage.image',
     page: 'Startseite — Bildband unter dem Hero',
     label: 'Bildband (Startseite, unter dem Hero)',

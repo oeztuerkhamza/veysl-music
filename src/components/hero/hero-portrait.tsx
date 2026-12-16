@@ -1,34 +1,24 @@
-import Image from 'next/image';
-import { getSlotFallback, resolveSlot } from '@/content/site-images';
+import { getTranslations } from 'next-intl/server';
+import { HeroVideo } from './hero-video';
 
 /**
- * Portrait beside the hero headline.
+ * Portrait frame beside the hero headline (first on phones): a silent looping
+ * clip from a real wedding — DJ booth, hall, bride and groom, dance floor.
  *
- * A photo with a person in it cannot be the full-bleed backdrop (see the note
- * on `home.hero.background`): the box follows the viewport and `object-cover`
- * would crop the subject from an unpredictable direction. Here the geometry is
- * fixed at 4:5, matching the file, so nothing is ever cut — and no scrim sits
- * on top, so the photo reads as itself rather than as atmosphere.
- *
- * `priority`: on every breakpoint this is inside the first screen, so it is a
- * real LCP candidate and worth preloading.
+ * Fixed 4:5 geometry, matching the encoded file (cropped from the 9:16 phone
+ * original), so nothing is cut by `object-cover` and no scrim sits on top.
+ * H.264, no audio track, faststart: ~1.8 MB for 8.5 s at 720×900.
  */
 export async function HeroPortrait() {
-  const image = (await resolveSlot('home.hero.portrait')) ?? getSlotFallback('home.hero.portrait');
-  if (!image?.src) return null;
+  const t = await getTranslations('music.player');
 
   return (
-    <div
-      data-cms-slot="home.hero.portrait"
-      className="relative aspect-[4/5] w-full overflow-hidden rounded-sm shadow-2xl shadow-ink/20"
-    >
-      <Image
-        src={image.src}
-        alt={image.alt}
-        fill
-        priority
-        sizes="(min-width: 1024px) 40vw, 100vw"
-        className="object-cover"
+    <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm shadow-2xl shadow-ink/20">
+      <HeroVideo
+        src="/video/hero-hochzeit-4x5.mp4"
+        poster="/video/hero-hochzeit-4x5-poster.jpg"
+        playLabel={t('play')}
+        pauseLabel={t('pause')}
       />
     </div>
   );
