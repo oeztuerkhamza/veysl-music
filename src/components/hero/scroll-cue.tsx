@@ -1,11 +1,13 @@
 interface ScrollCueProps {
   label: string;
+  /** Text colour; defaults to the muted ink used on the paper background. */
+  className?: string;
 }
 
 /** Purely decorative scroll hint — pure CSS animation, no client JS required. */
-export function ScrollCue({ label }: ScrollCueProps) {
+export function ScrollCue({ label, className = 'text-ink-muted' }: ScrollCueProps) {
   return (
-    <div className="absolute inset-x-0 bottom-8 z-10 flex flex-col items-center gap-2 text-ink-muted">
+    <div className={`absolute inset-x-0 bottom-8 z-10 flex flex-col items-center gap-2 ${className}`}>
       <span className="text-xs uppercase tracking-[0.2em]">{label}</span>
       <span
         aria-hidden="true"
