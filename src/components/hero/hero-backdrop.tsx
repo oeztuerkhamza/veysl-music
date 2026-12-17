@@ -71,7 +71,9 @@ export async function HeroBackdrop() {
             fill
             priority
             sizes="100vw"
-            className="object-cover"
+            // Portrait photo with Veysel on the right: on wide windows the crop
+            // keeps him and the LOVE letters in frame instead of the ceiling.
+            className="object-cover object-[70%_55%]"
           />
           {/* Scrim. The slot brief asks for a photo that "must also work heavily
               darkened and overlaid with a gradient" precisely so this can exist:
@@ -81,8 +83,12 @@ export async function HeroBackdrop() {
               stays legible while the bottom melts into the page background.
 
               Only alongside a photo: on its own it would lay a dark wash over
-              the hero's own background for no reason. */}
-          <div className="absolute inset-0 bg-gradient-to-b from-bg/85 via-bg/60 to-bg" />
+              the hero's own background for no reason.
+
+              The hero section is `.band-night`, so `bg` is the night tone here:
+              a dark shade that keeps the photo sharp instead of the former ivory
+              wash, which made it look blurred. */}
+          <div className="absolute inset-0 bg-gradient-to-b from-bg/70 via-bg/45 to-bg" />
         </>
       ) : null}
     </div>

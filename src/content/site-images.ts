@@ -96,9 +96,12 @@ export const imageSlots: ImageSlot[] = [
     //
     // Statt ihn kleinzurechnen, steht er jetzt eine Etage tiefer in
     // `home.stage.image`, in einem Band mit fester 21:9-Geometrie, das genau
-    // seinem Zuschnitt entspricht. Hier bleibt so lange nichts, bis ein Foto
-    // vorliegt, das einen unvorhersehbaren Beschnitt aushält.
-    fallbackSrc: null,
+    // seinem Zuschnitt entspricht.
+    //
+    // Seit 12/2026 auf Kundenwunsch: Veysel im Smoking am Pult vor den
+    // LOVE-Buchstaben (Hochformat 1909×2545). Hochformat passt zum Handy-Hero;
+    // auf breiten Fenstern hält `object-position` in HeroBackdrop ihn im Bild.
+    fallbackSrc: '/images/veys/hero-dj-love.jpg',
     altHint:
       'Sachlich, ohne Namen einzelner Gäste, z. B. „Tanzfläche bei einer Hochzeitsfeier, Gäste tanzen im warmen Bühnenlicht, DJ-Pult im Hintergrund.“ Keine Keyword-Häufung.',
   },
@@ -708,9 +711,9 @@ export async function resolveSlot(key: string): Promise<ResolvedImage | null> {
  * Two things that delivery did NOT contain, and that no `fallbackSrc` may be
  * invented for:
  *
- * 1. **A full dance floor at night.** `home.hero.background` therefore stays
- *    `null`, and `HeroBackdrop` keeps rendering nothing. It is still the
- *    single highest-value missing photograph on the site.
+ * 1. **A full dance floor at night.** It is still the single highest-value
+ *    missing photograph on the site. `home.hero.background` now carries a
+ *    DJ-booth portrait the client supplied directly (12/2026) in its place.
  * 2. **A publishable couple.** The one bride-and-groom frame in the delivery
  *    shows both faces clearly and carries no written consent, so it is not in
  *    `/images/veys/` and must not be added without one (DSGVO / Recht am

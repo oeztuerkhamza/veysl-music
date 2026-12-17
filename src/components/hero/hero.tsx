@@ -39,8 +39,11 @@ export async function Hero() {
   return (
     <>
     <HeroVideoBand />
-    <section className="relative isolate flex overflow-hidden bg-bg">
-      {/* Nothing until a photo is assigned to `home.hero.background` — see HeroBackdrop. */}
+    {/* `band-night`: the hero sits on a dark photo, so its tokens switch to the
+        night palette and every text-ink / text-clay / border-line child turns
+        light without per-element overrides. */}
+    <section className="band-night relative isolate flex overflow-hidden bg-bg">
+      {/* Photo from `home.hero.background` — see HeroBackdrop. */}
       <HeroBackdrop />
       {/* Candle glow — warm light pooling in from the upper right, so the
           composition has a light source instead of a flat gradient wash. */}
