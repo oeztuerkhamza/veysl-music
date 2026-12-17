@@ -256,7 +256,7 @@ export function EditOverlay() {
       <button
         type="button"
         onClick={() => setListOpen(true)}
-        className="fixed bottom-4 start-4 z-[190] inline-flex items-center gap-2 rounded-full border border-gold/60 bg-black/80 px-4 py-2 text-xs font-medium text-gold shadow-lg backdrop-blur-sm transition-colors hover:bg-black"
+        className="fixed bottom-[calc(var(--mobile-cta-height,4rem)+0.75rem)] start-4 z-[190] lg:bottom-4 inline-flex items-center gap-2 rounded-full border border-gold/60 bg-black/80 px-4 py-2 text-xs font-medium text-gold shadow-lg backdrop-blur-sm transition-colors hover:bg-black"
       >
         <Camera className="size-3.5" />
         Bilder ({targets.length}/{slots.length})
