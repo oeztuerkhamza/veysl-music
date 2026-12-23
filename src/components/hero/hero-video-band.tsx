@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { HeroVideo } from './hero-video';
+import { NewYearGreeting } from './new-year-greeting';
 import { ScrollCue } from './scroll-cue';
 
 /**
@@ -26,7 +27,9 @@ export async function HeroVideoBand() {
   const poster = '/video/hero-hochzeit-9x16-poster.jpg';
 
   return (
-    <section className="relative mt-20 h-[calc(100svh-5rem)] overflow-hidden bg-black">
+    <div className="mt-20 flex h-[calc(100svh-5rem)] flex-col">
+    <NewYearGreeting />
+    <section className="relative min-h-0 flex-1 overflow-hidden bg-black">
       <div
         aria-hidden="true"
         className="absolute inset-0 hidden scale-110 bg-cover bg-center opacity-60 blur-2xl lg:block"
@@ -41,5 +44,6 @@ export async function HeroVideoBand() {
       />
       <ScrollCue label={tCommon('scroll')} className="text-white/85" />
     </section>
+    </div>
   );
 }
