@@ -37,10 +37,9 @@ function nonEmptyStrings(values: Array<string | undefined | null>): string[] {
 }
 
 /**
- * `sameAs` for the business/act entities: BOTH Instagram accounts (the current
- * `@dj_veys` — 63K followers, the actual recognition anchor — and the legacy
- * `@veystunesofficial`, which still carries the Google review history) +
- * YouTube + the Google Maps profile.
+ * `sameAs` for the business/act entities: Instagram (`@dj_veys` — 65K
+ * followers, the actual recognition anchor) + YouTube + the Google Maps
+ * profile.
  *
  * The old *domain* used to lead this list and deliberately no longer does.
  * `veystunesofficial.de` has been cancelled as a registration (July 2026), and
@@ -51,9 +50,10 @@ function nonEmptyStrings(values: Array<string | undefined | null>): string[] {
  * site, that their domain is this business. A dead link would merely be
  * useless; this would be worse than useless.
  *
- * The two `veystunesofficial` entries that remain are the YouTube and Instagram
- * *accounts*. They are unaffected — the owner still controls them, and the
- * Instagram one is the review-history anchor. Only the domain is gone.
+ * The same reasoning removed the legacy Instagram account
+ * `@veystunesofficial`: Instagram no longer knows the page (checked
+ * 2026-12-31), and a released handle can be taken by anyone.
+ * `site.social.instagramLegacy` is empty, so nothing is emitted for it.
  *
  * ── Why this list is hand-written instead of "every `site.social.*` value" ──
  *

@@ -14,7 +14,7 @@ import { SocialPostGrid } from './social-post-grid';
 const STRIP_LIMIT = 6;
 
 /**
- * Compact homepage/footer-adjacent strip. 63,000 followers is @dj_veys's
+ * Compact homepage/footer-adjacent strip. 65,700 followers is @dj_veys's
  * single strongest trust signal (see .claude/BRAND-FACTS.md) — the number is
  * rendered as a headline stat, not a footnote, next to a small live-feed
  * preview and a strong follow CTA.

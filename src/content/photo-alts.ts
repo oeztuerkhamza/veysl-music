@@ -368,6 +368,17 @@ const uploadedPhotos: Record<string, PhotoAlt> = {
     ku: 'Wêneya çapkirî ya ji quncikê wêneyan ê dawetê: Veysel Durmuş bi smokînê',
     ar: 'صورة مطبوعة من ركن التصوير في الحفل: فيسيل دورموش ببدلة رسمية',
   },
+  IMG_7505: {
+    de: 'Veysel Durmuş am DJ-Pult, Gäste stehen unter Lichterketten im Saal',
+    tr: 'Veysel Durmuş DJ kabininde, salonda ışık zincirleri altında misafirler',
+    en: 'Veysel Durmuş at the DJ booth, guests standing under string lights in the hall',
+    nl: 'Veysel Durmuş achter de dj-booth, gasten staan in de zaal onder lichtslingers',
+    fr: 'Veysel Durmuş derrière la cabine DJ, des invités sous les guirlandes lumineuses de la salle',
+    es: 'Veysel Durmuş en la cabina de DJ, con invitados bajo guirnaldas de luces en el salón',
+    ku: 'Veysel Durmuş li ber maseya DJ, mêvan di salonê de di bin ronahiyên rêzkirî de',
+    ar: 'فيسيل دورموش خلف منصة الدي جي، والضيوف في القاعة تحت سلاسل الأضواء',
+  },
+  IMG_6813: COUPLE_DANCING,
   'IMG_6813-1': COUPLE_DANCING,
   'IMG_6813-2': COUPLE_DANCING,
   IMG_6790: {

@@ -31,7 +31,7 @@ const PLATFORM_ICON = { instagram: InstagramIcon, youtube: YouTubeIcon } as cons
 export function SocialPostCard({ post, labels, className }: SocialPostCardProps) {
   const PlatformIcon = PLATFORM_ICON[post.platform];
   const isMotion = post.type === 'video' || post.type === 'reel';
-  const alt = post.caption?.trim() || labels.altFallback[post.platform];
+  const alt = post.thumbnailAlt || post.caption?.trim() || labels.altFallback[post.platform];
   const ariaLabel = `${labels.openOn[post.platform]} — ${labels.typeLabel[post.type]}`;
 
   return (

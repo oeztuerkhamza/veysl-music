@@ -22,6 +22,9 @@ import 'server-only';
  * `platform` in sync automatically (see docs/SOCIAL-FEED.md §9).
  */
 import type { Where } from 'payload';
+import { photoAlt } from '@/content/photo-alts';
+import type { Locale } from '@/i18n/routing';
+import { toSameOriginMediaPath } from '@/lib/media-url';
 import { readFromCms } from '@/lib/payload';
 import { cacheRemoteImage } from './media-cache';
 import { parseSocialPermalink } from './permalink';
@@ -37,7 +40,7 @@ interface CuratedPostDoc {
   permalink?: string | null;
   platform?: string | null;
   captionOverride?: string | null;
-  thumbnail?: { url?: string | null } | string | null;
+  thumbnail?: { url?: string | null; alt?: string | null } | string | null;
   featured?: boolean | null;
   sortOrder?: number | null;
   status?: string | null;
@@ -58,6 +61,7 @@ export class CmsProvider implements SocialProvider {
     // blockierendes Payload (nicht migrierte/gesperrte DB) würde sonst die
     // ganze Seite aufhalten statt nur den Feed. Leeres Ergebnis => nächster
     // Provider in der Kette, siehe provider.ts.
+    const locale = options?.locale ?? DEFAULT_LOCALE;
     return readFromCms(
       async (payload) => {
         const result = await payload.find({
@@ -65,12 +69,12 @@ export class CmsProvider implements SocialProvider {
           where,
           limit,
           depth: 1, // resolve the `thumbnail` upload relation to its URL
-          locale: options?.locale ?? DEFAULT_LOCALE,
+          locale,
           sort: ['-featured', 'sortOrder', '-createdAt'],
         });
 
         const docs = (result?.docs ?? []) as unknown as CuratedPostDoc[];
-        const posts = await Promise.all(docs.map(toSocialPost));
+        const posts = await Promise.all(docs.map((doc) => toSocialPost(doc, locale)));
         return posts.filter((post): post is SocialPost => post !== null);
       },
       [] as SocialPost[],
@@ -79,7 +83,7 @@ export class CmsProvider implements SocialProvider {
   }
 }
 
-async function toSocialPost(doc: CuratedPostDoc): Promise<SocialPost | null> {
+async function toSocialPost(doc: CuratedPostDoc, locale: Locale): Promise<SocialPost | null> {
   const parsed = parseSocialPermalink(doc.permalink);
   if (!parsed) {
     // A malformed permalink shouldn't be possible past `validateSocialPermalink`
@@ -91,7 +95,10 @@ async function toSocialPost(doc: CuratedPostDoc): Promise<SocialPost | null> {
     console.warn(`[social] curated post ${String(doc.id)} platform field ("${doc.platform}") disagrees with its permalink — using the permalink`);
   }
 
-  const uploadedUrl = typeof doc.thumbnail === 'object' && doc.thumbnail ? (doc.thumbnail.url ?? null) : null;
+  const upload = typeof doc.thumbnail === 'object' ? doc.thumbnail : null;
+  // Payload returns an absolute URL here. The image optimizer rejects those with
+  // a 400 ("url" parameter is not allowed), so the card would show no picture.
+  const uploadedUrl = upload?.url ? toSameOriginMediaPath(upload.url) : null;
   // Only YouTube has a thumbnail that's reliably derivable from just the id
   // (see embed.ts) — Instagram without an uploaded image gets no thumbnail
   // at all, by design. See docs/SOCIAL-FEED.md §9.
@@ -105,6 +112,7 @@ async function toSocialPost(doc: CuratedPostDoc): Promise<SocialPost | null> {
     type: parsed.type,
     caption: doc.captionOverride?.trim() || null,
     thumbnailUrl,
+    thumbnailAlt: uploadedUrl ? upload?.alt?.trim() || photoAlt(uploadedUrl, locale) : undefined,
     postedAt: doc.createdAt ?? new Date().toISOString(),
     featured: Boolean(doc.featured),
     sortOrder: doc.sortOrder ?? undefined,

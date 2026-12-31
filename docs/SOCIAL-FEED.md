@@ -7,7 +7,7 @@ Owner: social-feed agent. Paths: `src/components/social/**`, `src/content/social
 
 ## 1. Why this exists, and the constraint that shaped it
 
-@dj_veys (Instagram, 63,000 followers) and @VeysTunesOfficial (YouTube) are the strongest,
+@dj_veys (Instagram, 65,700 followers) and @Dj-Veys (YouTube) are the strongest,
 most current proof of work this brand has — stronger than the (currently unpublishable)
 Google review count. The old site loads Meta's/Google's own embed widgets directly, which
 means: third-party cookies get set and data leaves the visitor's browser for Meta/Google
@@ -138,10 +138,11 @@ the primary path anymore.
 `https://www.youtube.com/feeds/videos.xml?channel_id=<UC…>` is a public Atom feed YouTube
 serves for every channel, with **no API key, no OAuth, no quota**. `YouTubeRssProvider`:
 
-1. Uses the channel's internal `UC…` id, fixed in the provider for `@djveysofficial` and
-   overridable with `YOUTUBE_CHANNEL_ID`. (Until December 2026 it was scraped from the public
-   `@handle` page. YouTube does not answer server requests for that page reliably: a consent
-   redirect, then a 404. The home page then showed an empty section.)
+1. Uses the channel's internal `UC…` id, fixed in the provider and overridable with
+   `YOUTUBE_CHANNEL_ID`. (Until December 2026 it was scraped from the public `@handle` page.
+   The channel was renamed from `@djveysofficial` to `@Dj-Veys`, the old page answered 404, and
+   the home page showed an empty section. The id survives a rename, which is also why
+   `site.social.youtube` holds the `/channel/UC…` address.)
 2. Fetches the feed XML and parses it with a small regex-based parser (deliberately not a
    new dependency — the feed shape is small and stable; see CONTRACT.md's "no heavy deps
    without asking").
@@ -263,7 +264,7 @@ access: { read: isAdmin, create: isAdmin, update: isAdmin, delete: isAdmin } // 
 | `permalink` | `text` | yes, `unique: true` | The pasted Instagram or YouTube URL. `validate: validateSocialPermalink` (import from `@/lib/social/permalink`) — rejects anything that isn't a recognizable `instagram.com/p\|reel/…` or `youtube.com/watch\|shorts/…`/`youtu.be/…` link, with a German error message, instead of silently saving a dead card. |
 | `platform` | `select`, options `instagram` \| `youtube` | yes | **Not hand-picked** — set automatically by a `beforeValidate` (or `beforeChange`) collection hook: `data.platform = parseSocialPermalink(data.permalink)?.platform`. Field should be `admin: { readOnly: true }` so the client only ever touches `permalink`. Stored (not purely derived) so this can be queried/filtered/sorted at the DB level and shown as an admin list column. `CmsProvider` re-derives platform from `permalink` at read time regardless and trusts that over this column if they ever disagree (logs a warning) — `permalink` is the real source of truth. |
 | `captionOverride` | `text` or `textarea`, `localized: true` | no | Shown instead of the original caption; `null`/empty means no caption (the card renders without one, not a fallback string) — see the note below on why this can't be auto-filled from Instagram/YouTube today. |
-| `thumbnail` | `upload`, `relationTo: 'media'` | no | See §9.1 below — the one field whose necessity differs sharply by platform. |
+| `thumbnail` | `upload`, `relationTo: 'media'` | no | See §9.1 below — the one field whose necessity differs sharply by platform. The upload's alt text describes the card's picture (`thumbnailAlt`); without one the caption does. |
 | `featured` | `checkbox`, default `false` | no | Pins the post first, across both platforms, in `<SocialGrid>`'s combined feed and within its own platform's strip. |
 | `sortOrder` | `number` | no | Manual ordering, ascending (lower = earlier), applied after `featured`. Leave empty to sort by `postedAt` (= the row's `createdAt`, see below) instead. |
 | `status` | `select`, options `draft` \| `published`, default `draft` | yes | Only `status: 'published'` rows are ever read by `CmsProvider`. Lets the client stage a pick before it goes live. |

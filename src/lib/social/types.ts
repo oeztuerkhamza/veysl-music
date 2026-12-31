@@ -42,6 +42,8 @@ export interface SocialPost {
    * designed placeholder, not an error or a broken `<img>`.
    */
   thumbnailUrl: string | null;
+  /** What the thumbnail shows. Set for CMS uploads only; consumers fall back to the caption. */
+  thumbnailAlt?: string;
   /**
    * ISO 8601. For CMS-curated posts this is when the entry was added to the
    * curation list, not necessarily the original post's real publish date —

@@ -87,8 +87,8 @@ Turkish locale a revenue channel, not a nice-to-have.
 
 ## 🔥 Instagram @dj_veys — the strongest asset in the whole project
 
-Verified from the live profile (July 2026): **63,000 followers**, 165 posts, actively
-posting wedding content through July 2026.
+Verified from the live profile (31 December 2026): **65,700 followers** (July 2026: 63,000), 155 posts, actively
+posting wedding content through December 2026.
 
 His own bio, verbatim:
 > 🎧 DJ & Orkestra | 🇩🇪🇹🇷 0711 S-Software 👨‍💻
@@ -172,10 +172,13 @@ rather than generic DJ boilerplate.
   (docs/MAIL-SELFHOSTED.md). Automated sends use `no-reply@dj-veys.de` instead, on
   purpose: a send-only address whose reputation cannot damage the personal mailbox.
   The old private Gmail is no longer referenced anywhere in the app.
-- Instagram: `@dj_veys` (main, 63k) · `@veystunesofficial` (legacy second account)
-- YouTube: **`@djveysofficial`** — corrected by the client on 2026-08-01. The
-  earlier `@veystunesofficial` was wrong everywhere it appeared
-  (`site.social.youtube`, `public/llms.txt`, this file). It matters more than a
+- Instagram: `@dj_veys` (main, 65.7k). The legacy second account
+  `@veystunesofficial` no longer exists (checked 2026-12-31) — do not link it.
+- YouTube: **`@Dj-Veys`** (checked 2026-12-31, linked from the client's own admin
+  settings). Earlier handles of the same channel: `@veystunesofficial`,
+  `@djveysofficial`; both are dead. `site.social.youtube` and `public/llms.txt`
+  use the permanent address `/channel/UCTQ2T7c-TQEZe9Dp1Se96oQ`, which a rename
+  does not break. It matters more than a
   broken link: `site.social.youtube` feeds `sameAs` in `src/lib/schema.ts`, and
   `sameAs` asserts identity rather than linking — a channel that does not exist
   at the claimed address invites a search engine to doubt the whole entity

@@ -183,7 +183,8 @@ büyük. Ama varlığı açıkça ayrıştırman lazım:
   ayrıştırmayı birlikte-geçme (co-occurrence) ile yapar.
 - `sameAs` sadece **senin** profillerini göstersin — kod bunu zaten doğru yapıyor, ve
   YouTube handle'ının 2026-08-01'de düzeltilmesi (`@djveysofficial`) tam olarak bu yüzden
-  önemliydi.
+  önemliydi. (Kanal sonradan `@Dj-Veys` adını aldı; site bu yüzden artık kalıcı kanal
+  adresini kullanıyor, bkz. `site.social.youtube`.)
 - Sitenin canlı ve indekslenmiş olması burada kritik: Google'a "DJ Veys = Stuttgart'ta bir
   düğün DJ'i" diyen en güçlü tek belge kendi siten.
 

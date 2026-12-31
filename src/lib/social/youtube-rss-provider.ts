@@ -5,11 +5,11 @@
  * in this module that is genuinely automatic and free.
  *
  * The feed needs the channel's internal `UC…` ID; the public `@handle` doesn't
- * work as a query param. It is fixed here for `@djveysofficial` and can be
- * overridden with `YOUTUBE_CHANNEL_ID`. This provider used to read it from the
- * public `@handle` page. YouTube does not answer server requests for that page
- * reliably (consent redirect, then 404, checked 2026-12-31), and the home page
- * then showed an empty section without any error in the log. The feed answers.
+ * work as a query param. It is fixed here and can be overridden with
+ * `YOUTUBE_CHANNEL_ID`. This provider used to read it from the public `@handle`
+ * page. The channel was then renamed from `@djveysofficial` to `@Dj-Veys`, the
+ * old page answered 404, and the home page showed an empty section without any
+ * error in the log. The ID survives a rename.
  * See docs/SOCIAL-FEED.md for operational detail.
  */
 import { youTubeThumbnailUrl } from './embed';

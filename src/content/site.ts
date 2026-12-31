@@ -59,8 +59,9 @@ export const site = {
    * in docs/ und in der Migrationsplanung auf, und "warum fehlt das?" ist sonst
    * eine Frage, die sich nur über die Git-History beantworten lässt.
    *
-   * Die Marke selbst bleibt bestehen — `previousNames` unten sowie die
-   * YouTube-/Instagram-Konten `@veystunesofficial` sind davon nicht berührt.
+   * Die Marke selbst bleibt bestehen — siehe `previousNames` unten. Die
+   * YouTube-/Instagram-Adressen `@veystunesofficial` gibt es inzwischen
+   * ebenfalls nicht mehr, siehe `social`.
    */
 
   /** Alle acht Locales — siehe routing.ts. Kein Fallback nötig. */
@@ -217,11 +218,17 @@ export const site = {
     /** Hauptkanal — mit Abstand stärkster Social Proof des Projekts. */
     instagram: 'https://www.instagram.com/dj_veys/',
     instagramHandle: '@dj_veys',
-    /** Zweitkonto unter der alten Marke. */
-    instagramLegacy: 'https://www.instagram.com/veystunesofficial/',
     /**
-     * Vom Kunden am 2026-08-01 korrigiert: Der Kanal läuft unter
-     * `@djveysofficial`, nicht mehr unter `@veystunesofficial`.
+     * Zweitkonto unter der alten Marke (`@veystunesofficial`). Leer, weil
+     * Instagram die Seite nicht mehr kennt (geprüft am 31.12.2026): `sameAs`
+     * darf kein Profil nennen, dessen Name neu vergeben werden kann.
+     */
+    instagramLegacy: '',
+    /**
+     * Feste Kanaladresse statt `@handle`. Der Kanal hieß
+     * `@veystunesofficial`, dann `@djveysofficial` und heißt inzwischen
+     * `@Dj-Veys` (geprüft am 31.12.2026). Nach einer Umbenennung antwortet die
+     * alte Adresse mit 404, die Adresse mit der Kanal-ID bleibt gültig.
      *
      * Das ist mehr als ein Linkwechsel. Dieser Wert speist `sameAs` in
      * `src/lib/schema.ts` — und `sameAs` ist keine Verlinkung, sondern eine
@@ -230,7 +237,7 @@ export const site = {
      * schlechter als gar keine Angabe: Er lädt Suchmaschinen dazu ein, die
      * Entitätszuordnung anzuzweifeln, statt sie zu bestätigen.
      */
-    youtube: 'https://www.youtube.com/@djveysofficial',
+    youtube: 'https://www.youtube.com/channel/UCTQ2T7c-TQEZe9Dp1Se96oQ',
     googleMaps: 'https://maps.app.goo.gl/YCLDDHtrZfQEbhd48',
     tiktok: '', // TODO(kunde)
     spotify: '', // TODO(kunde)
@@ -240,7 +247,7 @@ export const site = {
 
   /**
    * Belegbare Eckdaten. Quellen: Impressum + Über-uns auf veystunesofficial.de
-   * und das Instagram-Profil @dj_veys (Stand Juli 2026).
+   * und das Instagram-Profil @dj_veys (Stand Juli 2026, Follower 31.12.2026).
    */
   stats: {
     yearsExperience: 12,
@@ -252,7 +259,7 @@ export const site = {
     eventsCompleted: 200,
     hostingLanguages: ['de', 'tr', 'en'] as const,
     /** Instagram-Follower — verifiziert, öffentlich sichtbar, stärkstes Trust-Signal. */
-    instagramFollowers: 63000,
+    instagramFollowers: 65700,
     /** YouTube-Kanal @VeysTunesOfficial, Stand Juli 2026. */
     youtubeSubscribers: 800,
     youtubeVideos: 265,
