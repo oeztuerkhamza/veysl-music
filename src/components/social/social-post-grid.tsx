@@ -8,7 +8,6 @@ import { SocialPostCard, type SocialCardLabels } from './social-post-card';
 interface SocialPostGridProps {
   posts: SocialPost[];
   labels: SocialCardLabels;
-  locale: string;
   columns?: 3 | 4 | 6;
   emptyIcon: ComponentType<SocialIconProps>;
   emptyTitle: string;
@@ -32,7 +31,6 @@ const COLUMN_CLASS: Record<NonNullable<SocialPostGridProps['columns']>, string> 
 export function SocialPostGrid({
   posts,
   labels,
-  locale,
   columns = 4,
   emptyIcon,
   emptyTitle,
@@ -50,7 +48,7 @@ export function SocialPostGrid({
     <div className={`grid gap-4 ${COLUMN_CLASS[columns]}`}>
       {posts.map((post) => (
         <Reveal key={post.id}>
-          <SocialPostCard post={post} labels={labels} locale={locale} />
+          <SocialPostCard post={post} labels={labels} />
         </Reveal>
       ))}
     </div>

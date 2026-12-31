@@ -3,12 +3,15 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/seo';
 import { packages } from '@/content/packages';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
 import { PackageCard } from '@/components/pages/package-card';
+import { ProseSections } from '@/components/pages/prose-sections';
+import { HeroProof } from '@/components/cro/hero-proof';
 import { FinalCta } from '@/components/pages/final-cta';
 import { buildPackagesJsonLd } from '@/components/pages/page-json-ld';
 import { JsonLd } from '@/lib/json-ld';
@@ -53,7 +56,9 @@ export default async function PaketePage({ params }: PageProps) {
         })}
       />
 
-      <PageHero eyebrow={t('hero.eyebrow')} title={t('hero.title')} subtitle={t('hero.subtitle')} />
+      <PageHero eyebrow={t('hero.eyebrow')} title={t('hero.title')} subtitle={t('hero.subtitle')}>
+        <HeroProof locale={locale} />
+      </PageHero>
 
       <Section>
         <Container>
@@ -64,6 +69,8 @@ export default async function PaketePage({ params }: PageProps) {
           </div>
         </Container>
       </Section>
+
+      <ProseSections namespace="packages" locale={locale} />
 
       <Section>
         <Container>
@@ -82,6 +89,7 @@ export default async function PaketePage({ params }: PageProps) {
 
       <GuideLinks ids={GUIDE_LINKS_BY_PAGE.packages} locale={locale} />
       <FinalCta compact />
+      <PageLanguages locale={locale} pathname="/pakete" />
     </>
   );
 }

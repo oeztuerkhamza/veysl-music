@@ -36,7 +36,7 @@ export async function PackageCard({ pkg }: PackageCardProps) {
               {tCommon('mostBooked')}
             </p>
           ) : null}
-          <h3 className="font-display text-3xl text-ink">{t(`items.${pkg.id}.name`)}</h3>
+          <h2 className="font-display text-3xl text-ink">{t(`items.${pkg.id}.name`)}</h2>
           <p className="mt-1 text-sm uppercase tracking-[0.15em] text-gold">{t(`items.${pkg.id}.tagline`)}</p>
           <p className="mt-4 leading-relaxed text-ink-muted">{t(`items.${pkg.id}.description`)}</p>
         </div>

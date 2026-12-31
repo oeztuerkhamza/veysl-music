@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import { getLocale } from 'next-intl/server';
+import type { Locale } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { getImageSlot, getSlotFallback, resolveSlot, type ImageSlotKey } from '@/content/site-images';
 import { ImagePlaceholder } from './image-placeholder';
@@ -41,12 +43,13 @@ export interface SiteImageProps {
 export async function SiteImage({ slot, sizes = '100vw', className, priority = false, alt, decorative = false, shape = 'panel' }: SiteImageProps) {
   const definition = getImageSlot(slot);
   const aspect = definition?.aspect ?? '4/5';
-  const resolved = await resolveSlot(slot);
+  const locale = (await getLocale()) as Locale;
+  const resolved = await resolveSlot(slot, locale);
 
   // `getSlotFallback` rather than `definition.fallbackSrc`: for a dynamic slot
   // the definition is the shared *base* entry, whose fallback would answer for
   // every city/article at once. See `src/content/site-images.ts`.
-  const fallback = getSlotFallback(slot);
+  const fallback = getSlotFallback(slot, locale);
 
   const src = resolved?.src ?? fallback?.src ?? null;
   const resolvedAlt = decorative ? '' : (alt ?? resolved?.alt ?? fallback?.alt ?? '');

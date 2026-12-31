@@ -18,12 +18,13 @@
     "guide": "Rehber",
     "europe": "Avrupa'da DJ",
     "gallery": "Galeri",
-    "epk": "EPK",
+    "epk": "Veysel kimdir",
     "contact": "İletişim",
     "booking": "Tarih sorgulayın",
     "menu": "Menü",
     "close": "Kapat",
-    "language": "Dil"
+    "language": "Dil",
+    "alsoIn": "Bu sayfa başka dillerde"
   },
   "cta": {
     "primary": "Müsaitliği sorgulayın, teklif alın",
@@ -33,13 +34,13 @@
     "gallery": "Galeriyi görün",
     "packages": "Paketleri inceleyin",
     "weddings": "Gerçek düğünleri görün",
-    "stickyLabel": "Tarihim hâlâ boş mu?",
-    "finalTitle": "Tarihiniz için hazır mısınız?",
-    "finalSubtitle": "Tarihinizin müsaitliğini bağlayıcı olmadan sorgulayın — 24 saat içinde yanıt.",
+    "stickyLabel": "Tarihim müsait mi?",
+    "finalTitle": "Düğün tarihiniz belli mi?",
+    "finalSubtitle": "Müsait olup olmadığımızı sorun — 24 saat içinde yanıt, sizi bağlamaz.",
     "whatsappFab": "WhatsApp'tan yazın"
   },
   "common": {
-    "onRequest": "Fiyat talep üzerine",
+    "onRequest": "Fiyat için teklif alın",
     "from": "başlangıç",
     "mostBooked": "En çok tercih edilen",
     "readMore": "Daha fazla bilgi",
@@ -53,44 +54,44 @@
   },
   "meta": {
     "home": {
-      "title": "Düğün DJ'i {city} – DJ, müzisyen & sunucu | DJ Veys",
-      "description": "{city} ve çevresinde Türk-Alman düğünleri için düğün DJ'i — Almanya genelinde rezervasyon. Canlı saz, üç dilde sunum. Tarihinizi hemen sorgulayın."
+      "title": "{city} Düğün DJ'i – Canlı Müzik & Sunucu | DJ Veys",
+      "description": "{city} düğün DJ'i: Türk ve Alman-Türk düğünleri için halay, canlı saz ve gitar, üç dilde sunuculuk. Almanya'nın her yerine geliyoruz. Tarihinizi sorun."
     },
     "services": {
-      "title": "Etkinlik DJ'i Stuttgart: Kurumsal & Canlı Müzik | DJ Veys",
-      "description": "Stuttgart'ta şirket partisi, gala, yaz şenliği ve after-party için etkinlik DJ'i – isteğe bağlı saz, gitar veya canlı orkestra. Üç dilde sunum."
+      "title": "Stuttgart Etkinlik DJ'i: Kurumsal & Canlı Müzik | DJ Veys",
+      "description": "Stuttgart'ta şirket partisi, gala, yaz şenliği ve after-party için etkinlik DJ'i – isterseniz saz, gitar veya canlı orkestrayla. Üç dilde sunuculuk."
     },
     "packages": {
-      "title": "Düğün DJ Fiyatları & Paketler Stuttgart | DJ Veys",
-      "description": "Stuttgart'ta bir düğün DJ'i ne kadar tutar? Üç paket; kapsam, saat ve teknik donanım tek bakışta. Size özel teklif 24 saat içinde."
+      "title": "Stuttgart Düğün DJ Fiyatları & Paketler | DJ Veys",
+      "description": "Stuttgart düğün DJ paketleri: çalma süresi, davetli sayısı ve ses-ışık bakımından üç paket. Teklif planlama görüşmesinden sonra gelir."
     },
     "weddings": {
       "title": "Gerçek Düğünler — Referanslar & Mekânlar | DJ Veys",
-      "description": "Gerçek düğünler, gerçek pistler: referans klipleri, çiftlerin ve organizatörlerin yorumları ve partner mekânlarımız."
+      "description": "DJ Veys’in çaldığı gerçek düğünler: tarih, salon, davetli sayısı, videolar ve fotoğraflar. 40 ile 350 davetli arasında kutlamalar."
     },
     "music": {
       "title": "Müzik & Setler — Düğün DJ Mixleri | DJ Veys",
-      "description": "Dinlemeye açık düğün ve etkinlik setleri: kokteylden yemeğe, yemekten peaktime'a. Türkçe, Almanca ve uluslararası."
+      "description": "Dinlemeye açık düğün ve etkinlik setleri: kokteyl, yemek ve gecenin en hareketli saatleri. Türkçe, Almanca ve uluslararası."
     },
     "process": {
       "title": "Süreç & Sık Sorulan Sorular — Düğün DJ'i | DJ Veys",
       "description": "İlk mesajdan son şarkıya: dört adımda süreç ve DJ rezervasyonu hakkında en sık sorulan soruların yanıtları."
     },
     "booking": {
-      "title": "Tarih Sorgulayın & Teklif Alın | DJ Veys",
-      "description": "Tarihinizi girin, müsaitliği görün, bağlayıcı olmayan teklifinizi alın — 24 saat içinde yanıt."
+      "title": "Düğün DJ'i Tut: Tarih Sor, Teklif Al | DJ Veys",
+      "description": "Düğün DJ’i mi arıyorsunuz? Tarihinizi seçip yazın. Boş olup olmadığını 24 saat içinde öğrenirsiniz. Sormak sizi bağlamaz."
     },
     "gallery": {
-      "title": "Galeri & Videolar — Düğün DJ'i | DJ Veys",
-      "description": "DJ Veys'le düğün ve etkinliklerden fotoğraflar, aftermovie'ler ve reels'ler – iş başında DJ setleri, sazda ve gitarda canlı müzik ve sunum."
+      "title": "Galeri: Düğün DJ’inden fotoğraflar | DJ Veys",
+      "description": "Stuttgart’tan DJ Veys’in düğün ve etkinliklerinden fotoğraflar: salonda DJ kabini, canlı müzisyenler, saz, sunuculuk, ses ve ışık ekipmanı."
     },
     "epk": {
-      "title": "EPK & Partnerler — Press Kit | DJ Veys",
-      "description": "Biyografi, basın fotoğrafları, technical rider ve partner mekânlar — indirmeye hazır."
+      "title": "Veysel Durmuş – Stuttgart'ta DJ ve müzisyen | DJ Veys",
+      "description": "DJ Veys'in arkasındaki isim: Stuttgart'tan Veysel Durmuş. DJ, sazda ve gitarda canlı müzisyen; Almanca, Türkçe ve İngilizce sunuculuk."
     },
     "contact": {
       "title": "İletişim — Stuttgart düğün DJ'i | DJ Veys",
-      "description": "Stuttgart düğün DJ'i ile WhatsApp, telefon veya e-posta üzerinden doğrudan iletişime geçin. Tarihiniz için 24 saat içinde size dönüyoruz."
+      "description": "Stuttgart düğün DJ’ine WhatsApp, telefon ya da e-postayla doğrudan ulaşın. Tarihinizin boş olup olmadığını 24 saat içinde öğrenirsiniz."
     },
     "imprint": {
       "title": "Impressum | DJ Veys",
@@ -107,10 +108,10 @@
       "eyebrow": "Düğün DJ'i · Canlı müzik · Sunuculuk",
       "title": "Stuttgart Düğün DJ'i —",
       "titleAccent": "herkesin yıllarca hatırlayacağı ses.",
-      "subtitle": "Kokteyldeki ilk notadan sabahın dördündeki son şarkıya kadar — kurgusu düşünülmüş bir gece ve hiç boşalmayan bir pist.",
-      "availability": "{year} tarihleri hızla doluyor — müsaitliği hemen sorgulayın."
+      "subtitle": "Müzik, canlı saz ve Türkçe, Almanca, İngilizce sunuculuk: Türk, Alman ve Alman-Türk düğünleri için, karşılamadan son şarkıya kadar.",
+      "availability": "{year} tarihinizi şimdi sorun — 24 saat içinde yanıt verelim."
     },
-    "intro": "{name}, {years} yılı aşkın süredir düğün DJ'i, sazda ve gitarda canlı müzisyen ve sunucu olarak {city} şehrinden çalışıyor. Baden-Württemberg genelinde, Almanya'nın her yerinde ve Avrupa'da düğün ve etkinliklere eşlik ediyor — Almanca, Türkçe ve İngilizce canlı sunum yapıyor ve Alman-Türk ile çok kültürlü düğünlerde uzmanlaştı.",
+    "intro": "<person>{name}</person>, {years} yılı aşkın süredir {city} merkezli düğün DJ'i, saz ve gitar çalan canlı müzisyen ve sunucu. Baden-Württemberg'de, Almanya'nın her yerinde ve Avrupa'da düğün ve etkinliklere gidiyor; sunuculuğu Türkçe, Almanca ve İngilizce yapıyor. Alman-Türk ve çok kültürlü düğünlerde uzman.",
     "trust": {
       "title": "Düğün gününde neye güvenebilirsiniz",
       "items": {
@@ -127,15 +128,15 @@
           "text": "Hizmetler, saatler ve fiyat yazılı olarak sabit. Düğün günü sürpriz yok."
         },
         "multilingual": {
-          "title": "Üç dilde canlı sunum",
+          "title": "Üç dilde sunuculuk",
           "text": "Türkçe, Almanca ve İngilizce — iki kültürü bir araya getiren aileler için."
         }
       }
     },
     "stats": {
       "years": "Yıllık deneyim",
-      "events": "Eşlik edilen düğün & etkinlik",
-      "languagesLabel": "Dilde canlı sunum"
+      "events": "Çaldığımız düğün & etkinlik",
+      "languagesLabel": "Dilde sunuculuk"
     },
     "services": {
       "eyebrow": "Hizmetler",
@@ -145,31 +146,32 @@
     },
     "showreel": {
       "eyebrow": "Aftermovie",
-      "title": "Dolu bir pist böyle ses verir",
+      "title": "İşte dolu bir pistin sesi",
       "subtitle": "Gerçek düğün ve etkinliklerden kesitler.",
-      "play": "Showreel'i oynat"
+      "play": "Videoyu oynat"
     },
     "gallery": {
       "eyebrow": "Kareler",
       "title": "Gerçek gecelerden fotoğraflar",
-      "subtitle": "Kurulum, ekipman, canlı ekip ve sunum — stüdyoda değil, gerçek kutlamalarda çekildi.",
+      "subtitle": "Kurulum, ekipman, canlı ekip ve sunuculuk — stüdyoda değil, gerçek düğün ve etkinliklerde çekildi.",
       "cta": "Galeriye git"
     },
     "packages": {
       "eyebrow": "Paketler",
       "title": "Şeffaf fiyatlandırma",
       "subtitle": "Başlangıç noktası olarak üç net paket — nihai kapsam her zaman size özel belirlenir.",
-      "cta": "Detaylar & fiyatlar"
+      "cta": "Detaylar & fiyatlar",
+      "details": "{name} paketini inceleyin"
     },
     "music": {
       "eyebrow": "Müzik",
       "title": "Tahmin etmeyin, dinleyin",
-      "subtitle": "Kokteyl, yemek ve peaktime'dan seçme setler.",
+      "subtitle": "Kokteyl, yemek ve gecenin en hareketli saatlerinden seçme setler.",
       "cta": "Tüm setleri dinleyin",
       "moments": {
         "reception": "Kokteyl",
         "dinner": "Yemek",
-        "peaktime": "Peaktime"
+        "peaktime": "En hareketli saatler"
       }
     },
     "testimonials": {
@@ -186,7 +188,7 @@
       "ratingAria": "5 üzerinden {rating} yıldız",
       "ratingOnly": "Metinsiz değerlendirme.",
       "sourceGoogle": "Google üzerinden",
-      "writeOwnPrompt": "Bizimle kutladınız mı?",
+      "writeOwnPrompt": "Düğününüzde biz mi çaldık?",
       "writeOwnCta": "Google’da yorum yazın"
     },
     "process": {
@@ -197,7 +199,7 @@
     "serviceAreas": {
       "eyebrow": "Hizmet bölgesi",
       "title": "Stuttgart ve çevresi için düğün DJ’i",
-      "subtitle": "Stuttgart çevresindeki bu şehirlerde düzenli olarak çalıyoruz — ve kutlama olan her yerde.",
+      "subtitle": "Stuttgart çevresinde bu şehirlere geliyoruz. Düğününüz başka yerdeyse oraya da geliriz.",
       "coreTitle": "Ana bölge — Stuttgart & Baden-Württemberg",
       "bwLink": "Baden-Württemberg düğün DJ'i: tüm şehirler tek bakışta",
       "germanyTitle": "Almanya genelinde düğün DJ’i",
@@ -205,41 +207,64 @@
       "europeText": "Yurt dışındaki düğün ve kutlamalar için yola çıkıyoruz. Ulaşım, konaklama ve yerinde gereken teknik ekipman teklifte açıkça belirtilir — AB dışı ülkeler dahil."
     },
     "stuttgart": {
-      "eyebrow": "Stuttgart'ta evinde",
+      "eyebrow": "Evimiz Stuttgart",
       "title": "Yerel bilgi bir ekstra değil, farkın kendisi"
     },
     "finalCta": {
       "eyebrow": "Sonraki adım",
-      "title": "Tarihiniz hâlâ boş mu?",
-      "subtitle": "İki dakikadan kısa sürede müsaitliği öğrenin ve bağlayıcı olmayan teklifinizi alın — 24 saat içinde yanıt.",
-      "reassurance": "Bağlayıcı değil · Gizli maliyet yok · 24 saatte yanıt"
+      "title": "Düğün tarihinizde müsait miyiz?",
+      "subtitle": "Tarihi ve yeri yazmak iki dakika bile sürmez. O günün boş olup olmadığını 24 saat içinde öğrenirsiniz. Teklif, planlama görüşmesinden sonra gelir.",
+      "reassurance": "Sizi bağlamaz · Gizli masraf yok · 24 saatte yanıt"
+    },
+    "cultures": {
+      "eyebrow": "Türk, Kürt, karma, dini",
+      "title": "Nasıl bir düğün yapıyorsunuz?",
+      "lead": "Âdetler, müzik ve sunuculuk her düğünde farklı. Veysel’in geceyi nasıl planladığını bu sayfalarda okuyabilirsiniz.",
+      "items": {
+        "turkish": {
+          "title": "Türk düğünü",
+          "text": "Gelin alma, salona giriş, takı ve bol halay. İsterseniz canlı saz ya da davul zurna ile."
+        },
+        "germanTurkish": {
+          "title": "Alman-Türk düğünü",
+          "text": "Anonslar iki dilde, müzik iki aile için: önce halay, ardından Almanca hitler ve güncel parçalar."
+        },
+        "kurdish": {
+          "title": "Kürt düğünü",
+          "text": "Kürtçe repertuvar ve uzun govend halkaları. Sunuculuk Türkçe, Almanca ve İngilizce yapılır."
+        },
+        "islamic": {
+          "title": "İslami düğün",
+          "text": "Kur’an tilaveti, dua ve ilahiyi Veysel kendisi okur. Ardından eğlence olup olmayacağına siz karar verirsiniz."
+        }
+      }
     }
   },
   "services": {
     "hero": {
       "eyebrow": "Düğün & Etkinlik",
       "title": "Düğün & etkinlik DJ'i — dört organizasyon, tek standart",
-      "subtitle": "İster bağ evinde bir nikâh töreni, ister balo salonunda kurumsal gala — hazırlık her zaman aynı: titiz."
+      "subtitle": "Düğün, nişan, after-party ve şirket kutlamaları için Stuttgart’tan düğün ve etkinlik DJ’i."
     },
     "items": {
       "wedding": {
         "title": "Düğün",
         "tagline": "Tüm gün tek elden",
-        "text": "Nikâh töreni, kokteyl, yemek fonu, ilk dans ve parti — gün boyunca kurgusu düşünülmüş tek bir akış; sizinle ve organizatörünüzle birlikte planlanır.",
+        "text": "Nikâh töreni, kokteyl, yemek, ilk dans ve eğlence: Her bölümün müziğini önceden sizinle, isterseniz organizatörünüzle birlikte belirliyoruz.",
         "features": [
           "Nikâh töreni müziği ve telsiz mikrofon",
-          "Kokteyl ve yemek fonu müziği",
-          "İlk dans için koreografi desteği",
+          "Kokteyl ve yemek müziği",
+          "İlk dans müziğinin birlikte hazırlanması",
           "Fotoğrafçı, catering ve mekânla koordinasyon"
         ]
       },
       "engagement": {
         "title": "Nişan & Kına",
         "tagline": "İki kültür, tek gece",
-        "text": "Nişan, kına gecesi ve söz törenlerinde geleneği ve zamanlamayı bilen bir kulak — Türkçe, Kürtçe, Arapça ve uluslararası repertuvarlar ustaca harmanlanır.",
+        "text": "Nişan, kına gecesi ve söz için Türkçe, Kürtçe ve uluslararası müzik. Giriş ve törenler önceden konuşulur.",
         "features": [
           "Halay, Roman havası & uluslararası setler",
-          "Türkçe ve Almanca canlı sunum",
+          "Türkçe ve Almanca sunuculuk",
           "Canlı saz, müzisyenler ve davul-zurna ile koordinasyon",
           "Gelin-damat girişi ve törenler için akış planı"
         ]
@@ -247,10 +272,10 @@
       "afterparty": {
         "title": "After-party",
         "tagline": "Asıl gecenin başladığı an",
-        "text": "Yemekten sonra gecenin karakteri değişir. Tam bu yüzden ayrı bir kurgusu var: ışık atmosferi, ses seviyesi ve son saatlerin yükselen eğrisi.",
+        "text": "Yemekten sonra sıra pistte. Işık ve ses seviyesi değişir, müziğin temposu adım adım yükselir.",
         "features": [
-          "Kendi dramaturjisi olan peaktime seti",
-          "Pist değişimi için ışık tasarımı",
+          "Gecenin en hareketli saatleri için ayrı DJ seti",
+          "Yemekten eğlenceye geçiş için ışık tasarımı",
           "Saatlik uzatma imkânı",
           "Mekânın gürültü sınırlarına uyum"
         ]
@@ -258,11 +283,11 @@
       "corporate": {
         "title": "Kurumsal etkinlik",
         "tagline": "Profesyonel, sade, dakik",
-        "text": "Yaz partisi, yılbaşı yemeği, gala ya da ürün lansmanı: net anlaşmalar, temiz teknik kurulum, güvenilir zamanlama — ve rastgele değil, markaya uyan müzik.",
+        "text": "Yaz partisi, yılbaşı yemeği, gala ya da ürün lansmanı: Saatler ve ses-ışık önceden netleşir. Müzik şirketinize göre seçilir.",
         "features": [
           "Konuşma, ödül töreni ve paneller için ses sistemi",
           "Prestijli mekânlarda göze batmayan kurulum",
-          "KDV'si ayrıca gösterilen fatura",
+          "Muhasebeniz için usulüne uygun fatura",
           "Etkinlik bitene kadar tek muhatap"
         ]
       }
@@ -272,16 +297,16 @@
       "items": [
         "Bağlayıcı olmayan ilk görüşme",
         "Etkinlikten önce kişisel planlama görüşmesi",
-        "Size özel şarkı listesi ve istemediğiniz şarkılar listesi",
+        "Size özel istek listesi ve çalınmayacak şarkılar listesi",
         "Çalma saatleri dışında kurulum ve toplama",
-        "Mekânda yedek ekipman",
+        "Salonda yedek cihazlar",
         "Sorumluluk sigortası & yazılı sözleşme"
       ]
     },
     "capabilitiesStrip": {
       "eyebrow": "DJ'likten fazlası",
-      "title": "Müzik, sunum ve teknik için tek muhatap",
-      "subtitle": "Tek kişide DJ, müzisyen ve sunucu — farklı yerlerden toplanmış değil, baştan uyumlu.",
+      "title": "Müzik, sunuculuk ve ses-ışık için tek muhatap",
+      "subtitle": "DJ, müzisyen ve sunucu tek kişi; her şeyi onunla konuşursunuz.",
       "items": {
         "wedding-dj": {
           "label": "Düğün DJ'i",
@@ -293,32 +318,70 @@
         },
         "host": {
           "label": "Sunuculuk",
-          "text": "Almanca, Türkçe ve İngilizce canlı sunum."
+          "text": "Türkçe, Almanca ve İngilizce sunuculuk."
         },
         "live-music": {
           "label": "Canlı müzik",
-          "text": "Saz ve gitar canlı çalınır — çocukluğundan beri onun enstrümanları."
+          "text": "Saz ve gitarı canlı çalıyor — ikisi de çocukluğundan beri elinde."
         },
         "orchestra": {
           "label": "DJ & Orkestra",
-          "text": "Büyük giriş için nefesli sazlarıyla canlı orkestra — hepsi tek elden."
+          "text": "İsterseniz DJ setine nefesli çalgılı canlı orkestra eklenir."
         },
         "traditional-turkish": {
           "label": "Türk gelenekleri",
-          "text": "Gelin çıkarma, bando ve davul-zurna — Türk düğününün geleneksel anları, doğru zamanlamayla."
+          "text": "Gelin alma (gelin çıkarma), bando ve isteğe göre davul zurna, gününüzün akışına göre ayarlanır."
         },
         "av-rental": {
           "label": "Ses, ışık & sahne tekniği",
-          "text": "Kendi ekipmanı; profesyonelce kurulur, ayrıca kiralanabilir."
+          "text": "Kendi ekipmanımızla profesyonel kurulum; ekipmanı ayrıca kiralayabilirsiniz."
         }
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Düğün orkestrası ve canlı müzik",
+        "paragraphs": [
+          "DJ Veys sazı ve gitarı kendisi çalıyor. Sazla Türk Sanat Müziği de canlı çalınabiliyor, örneğin yemek sırasında.",
+          "İsterseniz nefesli çalgılı canlı orkestra da eklenir. Kadro düğününüze göre konuşulur, bunun sabit bir paketi yoktur.",
+          "Karar verirken <guideBand>DJ mi, canlı müzik mi</guideBand> yazısı yardımcı olur. Repertuvar için <turkishDj>Stuttgart Türk DJ</turkishDj> sayfasına bakın. Dini düğünler için <islamicWedding>Kur’an, dua ve ilahili program</islamicWedding> var."
+        ]
+      },
+      {
+        "title": "Kına, nişan ve söz için DJ",
+        "paragraphs": [
+          "Nişanda genellikle önce giriş, yüzükler ve takı olur, ardından oyun havaları gelir. Kına gecesinde kına yakılırken duygusal türküler çalar, sonra çoğu zaman eğlence başlar.",
+          "Anonslar ve müzik önceden konuşulur, isterseniz Türkçe ve Almanca. Plan yaparken <guideKina>kına gecesi</guideKina> ve <guideNisan>nişan</guideNisan> yazılarına bakın. Kürtçe müzik repertuvarda var, ayrıntısı <kurdishWedding>Kürt düğünü</kurdishWedding> sayfasında. Sunuculuk Kürtçe yapılmıyor."
+        ]
+      },
+      {
+        "title": "Doğum günü, yıl dönümü ve özel parti için DJ",
+        "paragraphs": [
+          "Yuvarlak bir yaş günü ya da yıl dönümü de her kuşağa hitap eden müzik ister. Neyin çalmasını istediğinizi ve neyin asla çalmayacağını önceden söylersiniz. Anonsların dili de önceden konuşulur.",
+          "Ses sistemi mekâna ve davetli sayısına göre seçilir. İkisini de tarih, yer ve bitiş saatiyle birlikte <booking>talep formuna</booking> yazın. DJ Veys’i pultta ve sazın başında <gallery>galeride</gallery> görebilirsiniz."
+        ]
+      },
+      {
+        "title": "Şirket partisi için DJ",
+        "paragraphs": [
+          "Şirket kutlamasında konuşmaların ve ödüllerin net duyulması gerekir. Bunun için telsiz mikrofon ve ses sistemi var. Sunuculuk Türkçe, Almanca ve İngilizce yapılabiliyor.",
+          "Mekâna ses sınırını ve bitiş saatini erkenden sorun. <guideNoise>Gürültü kuralları ve kapanış saatleri</guideNoise> yazısı Baden-Württemberg’deki çerçeveyi anlatıyor. Tarihi ve programı <booking>talep formunda</booking> belirtin. Resmi kısımdan sonra dans olup olmayacağını da yazın."
+        ]
+      },
+      {
+        "title": "Stuttgart’ta ses ve ışık kiralama",
+        "paragraphs": [
+          "DJ Veys ses, ışık ve sahne ekipmanını DJ rezervasyonu olmadan da kiraya veriyor. Ekipman kendisine ait ve profesyonelce kuruluyor.",
+          "Tarihi, yeri, davetli sayısını ve mekânın nasıl olduğunu yazın. Konuşmalar için mikrofon ya da pist için ışık gerekiyorsa belirtin. Kapsam ve koşullar <booking>talep formu</booking> üzerinden netleşir. Teknik arıza gibi konular <questions>sık sorulan sorularda</questions>."
+        ]
+      }
+    ]
   },
   "packages": {
     "hero": {
       "eyebrow": "Paketler & Fiyatlar",
       "title": "Düğün DJ'iniz için paketler & fiyatlar",
-      "subtitle": "Bu üç paket düğünlerin çoğunu karşılıyor. Fazlası size özel hesaplanır — danışmanlık için ek ücret alınmaz."
+      "subtitle": "Üç paket: 6 saat ve 80 davetliye kadar, 10 saat ve 150 davetliye kadar ya da üst sınır olmadan. Stuttgart çevresinde 50 km’ye kadar yol dahildir."
     },
     "hours": "Çalma süresi",
     "hoursValue": "{hours} saat",
@@ -329,9 +392,9 @@
     "includes": "Dahil olanlar",
     "cta": "Bu paket için teklif alın",
     "customTitle": "Hiçbiri tam oturmuyor mu?",
-    "customText": "Yurt dışında düğün, birkaç güne yayılan kutlama, ikinci bir pist ya da canlı müzisyenler — gününüzü anlatın, size özel hesaplayalım.",
+    "customText": "Yurt dışında düğün, birkaç gün süren kutlama, ikinci bir pist ya da canlı müzisyenler: Gününüzü anlatın, size ayrı bir teklif hazırlayalım.",
     "customCta": "Size özel teklif isteyin",
-    "note": "Tüm fiyatlara 50 km'ye kadar ulaşım dahildir. Nihai koşullar yazılı teklifte belirtilir.",
+    "note": "Stuttgart çevresinde 50 km’ye kadar yol dahildir. Bağlayıcı koşullar yazılı teklifte yer alır.",
     "items": {
       "essential": {
         "name": "Essential",
@@ -353,7 +416,7 @@
           "10 saate kadar çalma süresi",
           "Nikâh töreni & kokteyl müziği",
           "150 davetliye kadar ses sistemi",
-          "Uplight'lar dahil genişletilmiş ışık tasarımı",
+          "Yer spotları dahil genişletilmiş ışık",
           "Yan salon için ikinci hoparlör seti",
           "İlk dans eşliği",
           "İki planlama görüşmesi"
@@ -361,19 +424,76 @@
       },
       "prestige": {
         "name": "Prestige",
-        "tagline": "Ödünsüz",
-        "description": "Büyük kutlamalar, özel mekânlar ve kimsenin unutmaması gereken geceler için.",
+        "tagline": "Büyük düğünler için",
+        "description": "150 ve üzeri davetli, birkaç bölümlü salonlar ve uzun geceler için.",
         "features": [
           "Üst sınırı olmayan çalma süresi",
           "150+ davetli için çok bölgeli ses sistemi",
-          "Moving head, haze & size özel ışık konsepti",
+          "Hareketli ışıklar, sahne sisi ve size özel ışık planı",
           "Kutlama boyunca mekânda teknisyen",
-          "Özel giriş & önemli anlar için sound design",
+          "Giriş ve özel anlar için seçilmiş müzik ve ses efektleri",
           "Önceden mekân keşfi",
           "Sınırsız planlama görüşmesi"
         ]
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Düğününüze hangi paket uyar?",
+        "paragraphs": [
+          "Belirleyici olan davetli sayısı, çalma süresi ve salonun kaç bölüm olduğudur. Aşağıdaki üç düğün yalnızca fikir vermek için örnektir.",
+          "Süreyi ilk müzikten son şarkıya kadar hesaplayın. <guideTimeline>Saat saat örnek akış</guideTimeline> işinizi kolaylaştırır. <turkishWedding>Türk düğünlerinde</turkishWedding> gelin damat girişi ve takı merasimi de bu süreye girer."
+        ],
+        "points": [
+          "70 davetli, yemek ve eğlence: Essential",
+          "Nikâh töreni, kokteyl ve eğlence, 130 davetli: Signature",
+          "250 davetli, birkaç bölümlü salon ve gösterişli giriş: Prestige"
+        ]
+      },
+      {
+        "title": "Her pakette neler var?",
+        "paragraphs": [
+          "Paketler en çok süre, davetli sayısı ve ışıkta ayrışıyor. Düğünden önce DJ Veys ile görüntülü ya da telefonla akışı ve müziği konuşursunuz. Hazırlığın nasıl ilerlediğini <process>dört adımda süreç</process> sayfasında okuyabilirsiniz. Diğer yanıtlar <questions>sık sorulan sorularda</questions>."
+        ],
+        "points": [
+          "Düğün öncesi planlama görüşmesi",
+          "İstek listesi ve çalınmayacak şarkılar listesi",
+          "Konuşmalar için telsiz mikrofon",
+          "Çalma süresi dışında kurulum ve toplama",
+          "Salonda yedek cihazlar",
+          "Yazılı sözleşme"
+        ]
+      },
+      {
+        "title": "Neler ayrıca ücretlendirilir?",
+        "paragraphs": [
+          "Bazı istekler paketin dışında kalır. Bunlar teklifte ayrı kalem olarak yazılır, siz de rezervasyondan önce karar verirsiniz.",
+          "<guideBand>DJ mi, canlı orkestra mı, ikisi birden mi</guideBand> istediğinizi erkenden düşünün. Davul için <guideDavulZurna>davul zurna ve halay</guideDavulZurna> yazısına bakabilirsiniz."
+        ],
+        "points": [
+          "Saat başı ek çalma süresi",
+          "50 km’nin ötesinde yol, gerekirse konaklama",
+          "Nefesli çalgılı canlı orkestra",
+          "İsteğe bağlı davul zurna",
+          "İkinci bir dans pisti"
+        ]
+      },
+      {
+        "title": "Kına, nişan ve düğünü birlikte planlamak",
+        "paragraphs": [
+          "Birçok aile birkaç gece kutlama yapıyor. Her gecenin davetlisi, salonu ve akışı farklıdır. Bu yüzden her gece için ihtiyaç da farklı olabilir.",
+          "Bütün tarihleri tek bir <booking>talepte</booking> yazın. Böylece müziği, dili ve ses-ışığı birlikte konuşabilirsiniz. Hazırlık için <guideKina>kına gecesi</guideKina> ve <guideNisan>nişan</guideNisan> yazıları yardımcı olur. Davul zurnayı hangi gece istediğinizi de yazın."
+        ]
+      },
+      {
+        "title": "Fiyatlar: Teklifinizi nasıl alırsınız?",
+        "paragraphs": [
+          "Fiyat çalma süresine, davetli sayısına, ses-ışık ihtiyacına ve yola göre değişir. Bu yüzden burada rakam yok.",
+          "Tarihi ve yeri yazarsınız. Tarihin boş olup olmadığını 24 saat içinde öğrenirsiniz. Ayrıntıları planlama görüşmesinde konuşursunuz. Yazılı teklif bu görüşmeden sonra gelir.",
+          "Almanya’daki piyasa için <guideCost>düğün DJ’i maliyeti</guideCost> yazısına bakın. Sonraki adımlar <process>süreç sayfasında</process>."
+        ]
+      }
+    ]
   },
   "upload":   {
     "metaTitle": "Fotoğraf yükleme — DJ Veys",
@@ -445,16 +565,39 @@
     "hero": {
       "eyebrow": "Referanslar",
       "title": "Gerçek düğünler",
-      "subtitle": "Stok fotoğraf yok, ödünç klip yok — gerçekten yaşanmış gecelerden anlar."
+      "subtitle": "DJ Veys’in çaldığı kutlamalar: tarih, yer, davetli sayısı, videolar ve fotoğraflar."
     },
-    "venuesTitle": "Mekânlar & partnerler",
-    "venuesSubtitle": "Tekniğini, yollarını ve akustiğini önceden bildiğimiz, sık çalıştığımız mekânlar.",
-    "empty": "Referans galerisi şu anda hazırlanıyor. Kendi mekânınıza ait örnekleri bize sorabilirsiniz.",
+    "venuesTitle": "DJ Veys’in çaldığı salonlar",
+    "venuesSubtitle": "Bu salonlar adlarının yazılmasına izin verdi.",
+    "empty": "Burada henüz yayımlanmış düğün yok. Fotoğraf ve video için bize yazabilirsiniz.",
     "guests": "davetli",
     "venue": "Mekân",
     "story": "Bu düğün hakkında",
     "photos": "Fotoğraflar",
-    "videos": "Videolar"
+    "videos": "Videolar",
+    "sections": [
+      {
+        "title": "{minGuests} ile {maxGuests} davetli arasında düğünler",
+        "paragraphs": [
+          "Buradaki en küçük düğünde {minGuests} davetli vardı ({minCity}), en büyüğünde {maxGuests} ({maxCity}).",
+          "Davetli arttıkça alan, ses sistemi ve kurulum süresi büyür. Akış da değişir: Tebrikler ve takı merasimi uzar. Bu süreyi ilk uzun halaydan önce hesaba katın. Hangi pakette ne kadarlık sistem olduğunu <packages>üç pakette</packages> görebilirsiniz. Saat planı için <guideSchedule>Türk düğünü akışı</guideSchedule> yazısına bakın."
+        ]
+      },
+      {
+        "title": "Bu düğünlerde neler oynandı?",
+        "paragraphs": [
+          "Yayımlanan paylaşımlarda halay, zeybek ve çiftetelli geçiyor. Davul zurna ve after-party de var. Aalen’de bütün aile birlikte zeybek oynadı. Repertuvarda Roman havası da var.",
+          "Ailelerinizin hangi yöreden olduğunu ve hangi oyunların önemli olduğunu önceden söyleyin. Ayrıntı için <guideDavulZurna>davul zurna ve halay</guideDavulZurna> yazısı, <turkishWedding>Türk düğünü</turkishWedding> ve <germanTurkishWedding>Alman-Türk düğünü</germanTurkishWedding> sayfaları var."
+        ]
+      },
+      {
+        "title": "Sizin düğününüz nasıl olacak?",
+        "paragraphs": [
+          "Düğününüz bu örneklerden hiçbirine benzemek zorunda değil. Giriş ve ilk dans şarkılarını, iki ailenin oyunlarını ve istemediğiniz parçaları not alın.",
+          "Fikir için <guideSongs>düğün şarkıları</guideSongs> yazısına bakın. Hazırlık <process>dört adımda</process> ilerliyor. Tarihinizi <booking>talep formuyla</booking> sorabilirsiniz. Sunuculuk dilini de orada belirtin."
+        ]
+      }
+    ]
   },
   "music": {
     "hero": {
@@ -469,7 +612,7 @@
       "reception": "Kokteyl",
       "dinner": "Yemek",
       "firstdance": "İlk dans",
-      "peaktime": "Peaktime",
+      "peaktime": "En hareketli saatler",
       "afterhours": "After Hours"
     },
     "genres": {
@@ -508,8 +651,8 @@
   "process": {
     "hero": {
       "eyebrow": "Süreç",
-      "title": "Birlikte nasıl çalışıyoruz",
-      "subtitle": "İlk mesajdan toplamaya kadar her adım şeffaf — düğün gününüzde hiçbir şeyi düşünmek zorunda kalmayın."
+      "title": "DJ’li düğün akışı: dört adım",
+      "subtitle": "İlk mesajdan toplamaya kadar DJ Veys ile rezervasyon ve hazırlık. Düğün gününün saat planını aşağıdaki rehber yazılarında bulursunuz."
     },
     "steps": {
       "one": {
@@ -518,15 +661,15 @@
       },
       "two": {
         "title": "Tanışma & teklif",
-        "text": "Görüntülü ya da yüz yüze bir görüşmede akışı, müzik zevkinizi ve teknik ihtiyaçları netleştiriyoruz. Ardından yazılı teklif geliyor."
+        "text": "Görüntülü ya da telefonla akışı, müzik zevkinizi ve ses-ışık ihtiyacını konuşuyoruz. Ardından yazılı teklif geliyor."
       },
       "three": {
         "title": "Rezervasyon & ince planlama",
-        "text": "Sözleşmeden sonra zamanlamayı, şarkı listesini, istemediğiniz parçaları ve önemli anları ayrıntısıyla geçiyoruz — mekân ve organizatörle uyumlu şekilde."
+        "text": "Sözleşmeden sonra saatleri, istek listesini, çalınmayacak şarkıları ve önemli anları salon ve organizatörle uyumlu şekilde netleştiriyoruz."
       },
       "four": {
         "title": "Günün kendisi",
-        "text": "Erken kurulum, davetliler gelmeden ses kontrolü, göze batmayan bir varlık ve dolu bir pist. Toplama son şarkının ardından."
+        "text": "Kurulum ve ses kontrolü davetliler gelmeden biter. Müzik ve anonslar planınıza göre ilerler. Toplama son şarkıdan sonra yapılır."
       }
     },
     "faqTitle": "Sık sorulan sorular",
@@ -538,11 +681,11 @@
       },
       {
         "q": "Düğün DJ'i ne kadar tutar?",
-        "a": "Fiyat; çalma süresi, davetli sayısı, teknik ihtiyaç ve ulaşıma göre belirlenir. Bu sayfadaki üç paket alışılmış aralığı gösterir; bağlayıcı teklifi planlama görüşmesinden sonra alırsınız."
+        "a": "Fiyat; çalma süresi, davetli sayısı, ses-ışık ihtiyacı ve yola göre belirlenir. Paketler sayfasındaki üç paket nelerin dahil olduğunu gösterir. Bağlayıcı teklifi planlama görüşmesinden sonra alırsınız."
       },
       {
         "q": "Şarkı seçimine biz karar verebilir miyiz?",
-        "a": "Evet. Mutlaka çalınmasını istediğiniz şarkılar, olursa iyi olur dedikleriniz ve kesinlikle istemedikleriniz için düzenli bir liste alırsınız. Gece gelen davetli istekleri yalnızca sizin çizginize uyuyorsa çalınır."
+        "a": "Evet. Mutlaka çalınacaklar, olursa iyi olur dedikleriniz ve istemedikleriniz için bir liste alırsınız. Gece gelen davetli istekleri yalnızca sizin çizginize uyuyorsa çalınır."
       },
       {
         "q": "Nikâh töreninin müziğini de üstleniyor musunuz?",
@@ -550,15 +693,15 @@
       },
       {
         "q": "Türk düğünlerinde de çalıyor musunuz?",
-        "a": "Evet. Halay, Roman havası, arabesk ve güncel Türkçe listeler sabit repertuvarın parçası — Almanca ve uluslararası setlerle birlikte. Türkçe, Almanca ve İngilizce canlı sunum mümkün."
+        "a": "Evet. Halay, Roman havası, arabesk ve güncel Türkçe parçalar repertuvarın sabit parçası — Almanca ve uluslararası müzikle birlikte. Sunuculuk Türkçe, Almanca ve İngilizce yapılır."
       },
       {
         "q": "Teknik bir arıza olursa ne olur?",
-        "a": "Mekânda her zaman yedek ekipman bulunur: ikinci laptop, yedek controller ve yedek amfi. Tek bir cihazın arızalanması geceyi durdurmaz."
+        "a": "Salonda her zaman yedek cihaz bulunur: ikinci laptop, yedek controller ve yedek amfi. Bir cihaz arızalanırsa gece devam eder."
       },
       {
         "q": "Kurulum ve toplama ne kadar sürer?",
-        "a": "Kurulum genellikle davetliler gelmeden iki-üç saat önce yapılır ve rezerve edilen çalma süresine dahil değildir. Toplama son şarkıdan sonra başlar."
+        "a": "Kurulum genellikle davetliler gelmeden iki-üç saat önce yapılır ve anlaşılan çalma süresine dahil değildir. Toplama son şarkıdan sonra başlar."
       },
       {
         "q": "Sigortanız var mı?",
@@ -570,28 +713,28 @@
       },
       {
         "q": "Ödeme nasıl işliyor?",
-        "a": "Genellikle sözleşmeyle birlikte tarihi bloke eden bir peşinat, kalan tutar ise etkinlikten önce veya etkinlik günü ödenir. Tüm koşullar sözleşmede yer alır."
+        "a": "Genellikle sözleşmeyle birlikte kapora ödenir ve tarih sizin için ayrılır; kalan tutar düğünden önce ya da düğün günü ödenir. Tüm koşullar sözleşmede yazar."
       }
     ]
   },
   "islamic": {
     "meta": {
-      "title": "DJ’li İslami düğün — dua, ilahi ve kutlama | DJ Veys",
-      "description": "Kur’an tilaveti, dua ve canlı ilahi — ardından dolu bir pist. Tek akış planı, tek ses sistemi, tek muhatap. Stuttgart ve Almanya geneli."
+      "title": "İslami Düğün: Kur’an, Dua, Canlı İlahi ve DJ | DJ Veys",
+      "description": "İslami düğün için Kur’an tilaveti, dua, canlı ilahi ve DJ tek elden; dini bölümden eğlenceye geçiş önceden planlanır. Stuttgart ve Almanya geneli."
     },
     "hero": {
       "eyebrow": "İslami ve dinî düğünler",
-      "title": "Dua da aynı akşamda, pist de",
-      "subtitle": "Kur’an tilaveti, dua ve ilahi burada ayrı bir organizasyona değil, akış planının içine yazılır. Ardından kutlama başlar — ikisi de tek elden, Almanca, Türkçe ve İngilizce sunumla."
+      "title": "İslami düğün: dua da pist de aynı akşamda",
+      "subtitle": "Veysel Kur’an’ı kendisi okuyor, duayı yapıyor ve isterseniz ardından DJ olarak çalıyor. Stuttgart’tan geliyor ve programı Türkçe, Almanca ve İngilizce sunuyor."
     },
     "intro": {
       "eyebrow": "Asıl soru",
-      "title": "Bu ikisi gerçekten bir arada olur mu?",
-      "body": "Çiftlerin çoğu bu noktada iki ayrı teklif alıyor — biri dinî bölüm, diğeri kutlama için — ve geçişleri kendileri ayarlamak zorunda kalıyor. Akşam tam orada bozuluyor: Müzik şarkının ortasında kesiliyor, misafirlerin ne zaman oturacağını kimse bilmiyor ve duadan sonra salon donup kalıyor. Burada ikisi tek bir akış planı; üstelik o planı akşam sahnede uygulayan kişi yazıyor."
+      "title": "Bu ikisi bir arada olur mu?",
+      "body": "Evet, geçiş planlandıysa olur. Müzik şarkının ortasında kesilirse, kimse ne zaman oturacağını bilmezse ya da duadan sonra salon sessiz kalırsa akşam zorlaşır. Bu yüzden tilavet, dua, ilahi ve eğlence tek bir akış planındadır. Planı, akşam onu uygulayacak kişi yazar."
     },
     "verse": {
       "eyebrow": "Bu akşamın dayandığı yer",
-      "title": "Bu geceye ait bir ayet ve bir dua",
+      "title": "Düğün için bir ayet ve bir dua",
       "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
       "source": "Kur’ân-ı Kerîm, Rûm sûresi, 30:21",
       "duaLead": "Ve geleneksel olarak yeni evlilere okunan dua:",
@@ -603,37 +746,37 @@
     },
     "recitation": {
       "eyebrow": "Farkı yaratan şey",
-      "title": "Tilaveti kendim okuyorum",
-      "body": "Kur’an tilaveti ne kayıttan çalınıyor ne de iki program arasına sıkıştırılmış dışarıdan bir misafire bırakılıyor: Veysel Durmuş tilaveti kendisi okuyor. Pratikte bunun anlamı şu — tilavet, dua, ilahi, sunum ve DJ seti tek elde. Son kelimeden ilk anonsa geçiş artık bir risk değil, planın parçası."
+      "title": "Tilaveti Veysel kendisi okuyor",
+      "body": "Tilavet ne kayıttan çalınır ne de ayrıca çağrılan bir misafire bırakılır: Veysel Durmuş kendisi okur. Dua, ilahi, sunuculuk ve DJ de ondadır. Her şeyi tek kişiyle konuşursunuz ve ilk anonsa geçiş baştan planlanır."
     },
     "program": {
       "eyebrow": "Bileşenler",
       "title": "Akşam nelerden oluşuyor",
-      "lead": "Hepsi serbestçe birleştirilebilir. Planlama görüşmesinde hangisinin sizin düğününüze gireceğine — ve hangisinin kesinlikle girmeyeceğine — birlikte karar veriyoruz.",
+      "lead": "Hepsi serbestçe birleştirilebilir. Planlama görüşmesinde düğününüzde neyin olacağına, neyin olmayacağına siz karar verirsiniz.",
       "optionalLabel": "İsteğe bağlı",
       "items": {
         "tilawet": {
           "title": "Kur’an Tilaveti",
-          "text": "Canlı okunur; kendi ayrı mikrofonuyla, reverb ve efekt olmadan, dans setinden belirgin şekilde düşük seviyede. Buradaki tek amaç salonun her yerinde anlaşılırlık."
+          "text": "Canlı okunur; ayrı bir mikrofonla, yankı ve efekt olmadan, dans müziğinden belirgin şekilde kısık seste. Tek amaç, salonun her yerinde anlaşılması."
         },
         "dua": {
           "title": "Dua",
-          "text": "Akışta sabit bir zamana yerleşir; genellikle yemekten ya da açılış dansından önce. Öncesinde iki dilde anons yapılır, böylece her misafir birazdan ne olacağını bilir."
+          "text": "Akışta sabit bir yeri vardır; genellikle yemekten ya da ilk danstan önce. Öncesinde iki dilde anons yapılır, böylece her misafir birazdan ne olacağını bilir."
         },
         "ilahi": {
           "title": "İlahi — canlı",
-          "text": "Canlı icra edilir, istenirse saz eşliğinde. Playback yok, playlist yok."
+          "text": "Canlı okunur, isterseniz saz eşliğinde. Kayıttan ya da hazır listeden değil."
         },
         "tsm": {
           "title": "Türk Sanat Müziği",
           "text": "Genellikle yemek sırasında ya da iki dans turu arasında sakin bir bölüm olarak — bu da yalnızca bilgisayardan değil, saz eşliğinde canlı olabilir."
         },
         "djset": {
-          "title": "DJ seti & sunum",
-          "text": "Türkçe, Almanca ve uluslararası müzik ayrı bloklar hâlinde değil, harmanlanarak çalınır. Sunum canlı olarak Almanca, Türkçe ve İngilizce."
+          "title": "DJ seti & sunuculuk",
+          "text": "Halay, Türkçe, Almanca ve uluslararası parçalar; bölümler davetlilerinize göre ayarlanır. Sunuculuk Türkçe, Almanca ve İngilizce."
         },
         "afterparty": {
-          "title": "After Wedding Party",
+          "title": "After-party",
           "text": "Resmî program bittikten sonraki daha serbest bölüm — ya da öncesinde veya sonrasında, daha dar bir çevreyle ayrı bir organizasyon."
         }
       }
@@ -641,12 +784,12 @@
     "timeline": {
       "eyebrow": "Örnek akış",
       "title": "Böyle bir akşam gerçekte nasıl ilerliyor",
-      "lead": "Sahadan bir örnek. Saatler, sıralama ve her bölümün uzunluğu mekânınıza ve misafir sayınıza göre kayar.",
-      "note": "Bu akış bir örnektir, teklif değildir. Sizin gerçek akış planınız planlama görüşmesinde çıkar ve ardından yazılı olarak sözleşmeye girer.",
+      "lead": "Bir örnek. Saatler, sıra ve her bölümün süresi salonunuza ve misafir sayınıza göre değişir.",
+      "note": "Bu akış bir örnektir, teklif değildir. Sizin akış planınız planlama görüşmesinde hazırlanır.",
       "steps": {
         "welcome": {
           "title": "Karşılama",
-          "text": "Sakin fon müziği, misafirler geliyor. Teknik, ses kontrolünden beri hazır."
+          "text": "Misafirler gelirken sakin fon müziği. Ses sistemi önceden kurulmuş ve denenmiştir."
         },
         "tilawet": {
           "title": "Kur’an Tilaveti",
@@ -670,7 +813,7 @@
         },
         "dance": {
           "title": "Pist",
-          "text": "Halay, Roman havası, güncel Türkçe ve uluslararası setler — bloklar hâlinde değil, harmanlanarak."
+          "text": "Halay, Roman havası, güncel Türkçe ve uluslararası parçalar, dönüşümlü bölümler hâlinde. Dans müziği istemezseniz bu bölüm olmaz."
         },
         "close": {
           "title": "Kapanış",
@@ -685,139 +828,214 @@
     },
     "cta": {
       "eyebrow": "Tarih",
-      "title": "Tarihiniz hâlâ boş mu?",
-      "subtitle": "Bize tarihi, yeri ve yaklaşık misafir sayısını yazın. Uygunluk yanıtı genellikle 24 saat içinde geliyor.",
+      "title": "Düğün tarihinizde müsait miyiz?",
+      "subtitle": "Tarihi, yeri, yaklaşık misafir sayısını ve dans müziği isteyip istemediğinizi yazın. Uygun olup olmadığımız 24 saat içinde bildirilir.",
       "button": "Teklif al"
-    }
+    },
+    "sections": [
+      {
+        "title": "Kur’an tilaveti, dua ve ilahiyle akış",
+        "paragraphs": [
+          "Dinî bölüm çoğu zaman akşamın başında, yemekten önce olur. Misafirler gelmiş ve dikkatlidir, ses de henüz kısıktır. Başlamadan önce iki dilde kısa bir anonsla ne olacağı söylenir.",
+          "Tilavet için ayrı bir mikrofon kullanılır, yankı ve efekt yoktur. Müzik birden kesilmez, yavaşça kapanır. Ardından canlı ilahi eğlenceye geçişi yumuşatır. Hazırlık için <guideIslamic>İslami düğün rehberine</guideIslamic> göz atabilirsiniz.",
+          "Ailede Kur’an okuyacak biri varsa mikrofonu ve sırasını önceden konuşalım. Ne kadar süreceğini de yazın, plan ona göre kurulsun. Duanın yemekten önce mi, sonra mı olacağını da belirtin."
+        ],
+        "points": [
+          "Kur’an’ı <about>Veysel Durmuş</about> mi okusun, ailenizden biri de okuyacak mı?",
+          "Dua hangi anda yapılsın?",
+          "Misafirler o sırada otursun mu?"
+        ]
+      },
+      {
+        "title": "Oyunlu ya da oyunsuz: kararı siz verirsiniz",
+        "paragraphs": [
+          "Bazı çiftler dinî bölümden sonra dolu bir pist ister. Bazıları oyun havası olmayan sakin bir gece ister. İkisi de mümkün. Planlama ona göre yapılsın diye bunu talebinizde hemen yazın.",
+          "Oyunsuz düğünde akşamı ilahiler, sazla Türk Sanat Müziği ve sakin enstrümantal parçalar taşır. Oyunlu düğünde halay, Roman havası ve yabancı parçalar gelir. Daha dar bir çevreyle After Wedding Party de mümkün. İki ailenin de ne istediğini konuşun."
+        ],
+        "points": [
+          "Yemekte enstrümantal müzik olsun mu?",
+          "Oyun müziği: hiç mi, belli bir saatten sonra mı, duadan sonra bütün gece mi?",
+          "Hangi şarkılar ve sözler çalınmasın?"
+        ]
+      },
+      {
+        "title": "Nikâh ve düğün aynı gün",
+        "paragraphs": [
+          "Bazı aileler dinî nikâhla düğünü aynı güne koyar. Nikâhı kimin kıyacağına ve nerede yapılacağına aileleriniz karar verir. Planlama için saat, oda ve salona ulaşım süresi önemlidir.",
+          "Nikâh salonda yapılacaksa sessizlik ve herkesin duyacağı bir mikrofon gerekir. Öncesinde başka bir yerde yapılacaksa karşılamaya kadar zaman payı bırakırız. Resmî nikâh bundan ayrıdır. Süre ve teknik için <packages>paketleri</packages> karşılaştırın. Rezervasyonun adımları <process>akış sayfasında</process> yazıyor.",
+          "Nikâhtan sonra misafirleri yemeğe ya da eğlenceye kimin davet edeceğini de baştan belirleyin. Mehir gibi konular ailelerin işidir, akışta yalnızca ne kadar zaman gerektiği yazılır. Fotoğraf çekimine de pay bırakın."
+        ]
+      }
+    ]
   },
   "bw": {
     "meta": {
-      "title": "Baden-Württemberg & Almanya genelinde düğün DJ’i | DJ Veys",
-      "description": "Baden-Württemberg genelinde düğün DJ’i: Stuttgart, Ludwigsburg, Karlsruhe, Mannheim ve daha fazlası. Almanca, Türkçe, İngilizce sunum, ulaşım şeffaf hesaplanır."
+      "title": "Baden-Württemberg düğün DJ’i: Yol, fiyat, şehirler | DJ Veys",
+      "description": "Baden-Württemberg’de düğün DJ’i: kendi ses ve ışık sistemi, Türkçe, Almanca ve İngilizce sunuculuk. Stuttgart’tan 50 km’ye kadar yol pakete dahil."
     },
     "hero": {
       "eyebrow": "Baden-Württemberg",
       "title": "Baden-Württemberg genelinde düğün DJ’i",
-      "subtitle": "Mannheim’dan Reutlingen’e, Karlsruhe’den Heilbronn’a — kendi ses ve ışık ekipmanıyla, Almanca, Türkçe ve İngilizce sunumla ve sonradan faturada değil, önceden teklifte duran bir ulaşım kalemiyle."
+      "subtitle": "DJ Veys, kendi ses ve ışık sistemiyle Stuttgart’tan salonunuza gelir; Mannheim’a da, Bodensee’ye de. 50 km’ye kadar yol pakete dahildir."
     },
     "intro": {
-      "eyebrow": "Bu neden ayrı bir soru",
-      "title": "Tek eyalet, çok farklı düğünler",
-      "body": "Stuttgart şehir merkezindeki bir düğünle Kraichgau’daki bir düğünün eyalet dışında pek ortak yanı yoktur: farklı mekânlar, farklı gürültü saatleri, farklı ulaşım, çoğu zaman bambaşka bir misafir karışımı. Aynı kalması gereken şey standarttır — aynı ses sistemi, aynı hazırlık, aynı muhatap. Bu sayfanın konusu tam olarak bu: her yerde iddia etmek değil, mesafeyle birlikte neyin aynı kaldığını ve neyin değiştiğini somut olarak anlatmak."
+      "eyebrow": "Kimler için uygun",
+      "title": "Küçük kutlama, büyük salon, iki aile",
+      "body": "Altmış kişilik bir yemek mi, bahçede nikâh ve ardından parti mi, yoksa üç yüz kişilik bir salon mu? Üç paket bunlara göre hazırlandı. DJ Veys Türkçe, Almanca ve yabancı şarkılar çalar, isterseniz saz ya da gitarı canlı çalar. Aileler farklı ülkelerden geliyorsa anonsları Türkçe, Almanca ve İngilizce yapar."
     },
     "pillars": {
-      "eyebrow": "Mesafe söz konusu olunca",
-      "title": "Kilometreyle ne değişir, ne değişmez",
+      "eyebrow": "Kısaca",
+      "title": "Yol, ses-ışık ve muhatap",
       "items": {
         "travel": {
-          "title": "Ulaşım sonradan değil, önceden",
-          "text": "Stuttgart çevresinde 50 km içinde ulaşım paketlere dahildir. Ötesinde, imzadan önce teklifte ayrı bir kalem olarak görünür. Olmayan şey şu: sonradan “bir de şu var” diye büyüyen bir götürü ücret."
+          "title": "Yol ücretini imzadan önce görürsünüz",
+          "text": "Salonunuz Stuttgart’a 50 km’den uzaksa yol, teklifte ayrı bir satırda yazar. Daha yakınsa bunun için ek ücret ödemezsiniz."
         },
         "equipment": {
-          "title": "Nerede olursa olsun aynı teknik",
-          "text": "Ekipman bizimle gelir; yerinde kiralanarak toplanmaz. Bu, düğün gününde kara kutu yerine tanıdık cihazlar ve bilinen zayıf noktalar demek — ve Mannheim’daki bir düğünün teknik olarak Esslingen’dekiyle aynı işlemesinin sebebi bu."
+          "title": "Ses ve ışık pakette",
+          "text": "Hoparlör, telsiz mikrofon ve ışık her pakette vardır. Salonda ayrıca bir şey kiralamanız gerekmez. Yedek cihazlar da hep yanındadır."
         },
         "oneContact": {
-          "title": "Tek muhatap, taşeron değil",
-          "text": "Ön görüşmeyi yapan kişi akşam kabinde duran kişidir. Bölge üstü çalışan ajanslarda çoğu zaman böyle olmaz: bir marka rezerve edilir, karşınıza hiç konuşmadığınız serbest bir çalışan çıkar."
+          "title": "Baştan sona aynı kişi",
+          "text": "Planlama görüşmesini kiminle yaptıysanız düğünde kabinde o durur. İsteklerinizi bir kez anlatırsınız."
         }
       }
     },
     "cities": {
       "eyebrow": "Şehirler",
-      "title": "Çekirdek bölge için ayrıntılı sayfalar",
-      "lead": "Bu şehirler için mekânları, ulaşımı ve orada somut olarak çıkan soruları anlatan ayrı birer sayfa var — şehir adı değiştirilmiş hazır kalıplar değil.",
-      "note": "Şehriniz listede yok mu? Bu, çok uzak olduğu anlamına gelmez; sadece henüz o şehir için ayrı bir sayfa yok demektir. Tarihi doğrudan sorabilirsiniz.",
-      "turkishLink": "Baden-Württemberg genelinde Türk DJ — ayrı sayfaya git"
+      "title": "Şehrinizde düğün DJ’i",
+      "lead": "Bu şehirlerin her birinin mekânlar, yol ve oraya özgü cevaplarla kendi sayfası var. Kilometreler Stuttgart’tan kuş uçuşu mesafedir.",
+      "note": "Şehriniz listede yok mu? Yine de tarihinizi sorun, DJ Veys eyaletin her yerine gelebilir.",
+      "turkishLink": "Türk düğünü mü planlıyorsunuz? “Baden-Württemberg genelinde Türk DJ” sayfasına gidin"
     },
     "faq": {
       "eyebrow": "Sık sorulanlar",
       "title": "Stuttgart dışındaki çiftlerin sorduğu şeyler",
       "items": [
         {
-          "q": "Uzak bir düğün otomatik olarak daha mı pahalı?",
-          "a": "Otomatik olarak değil. Stuttgart çevresinde 50 km içinde ulaşım paketlere dahildir; ötesinde önceden görünen ayrı bir kalem olarak eklenir. DJ hizmetinin kendisi — çalma süresi, teknik, sunum — mesafeyle değişmez."
+          "q": "Salonumuz 50 km’den uzaksa yol ne kadar tutar?",
+          "a": "Mesafeye göre değişir. Tutarı, onay vermeden önce teklifte ayrı bir satırda görürsünüz. Çalma süresi, ses-ışık ve sunuculuk uzaklık yüzünden pahalanmaz."
         },
         {
-          "q": "Bizim bölgedeki mekânları tanıyor musunuz?",
-          "a": "Hepsini değil ve öyle bir iddia da edilmiyor. Bunun yerine olan şu: düğünden önce mekân teknik olarak netleştirilir — elektrik, giriş, salon düzeni, gürültü saatleri. Büyük düğünlerde Prestige paketinde önceden keşif de vardır."
+          "q": "DJ Veys salonumuzu tanıyor mu?",
+          "a": "Her salonu tanımaz. Düğünden önce elektrik, araç girişi, salon düzeni ve ses saatleri salonla konuşulur. Prestige paketinde salonu önceden gezmek de vardır."
         },
         {
-          "q": "Uzak mesafede konaklama gerekir mi?",
-          "a": "Gece geç saate kadar süren ve mesafesi uzak olan düğünlerde bu, sabahın dördünde dönüş yolundan daha dürüst bir çözümdür. Gerekip gerekmediği ve maliyeti teklifte yazar — sonradan sürpriz olarak değil."
+          "q": "Planlama için Stuttgart’a gelmemiz gerekiyor mu?",
+          "a": "Hayır. Görüşme telefonla ya da görüntülü yapılır. İlk soru için tarih, yer ve yaklaşık misafir sayısı yeter."
         },
         {
-          "q": "Çok dilli sunum her yerde geçerli mi?",
-          "a": "Evet. Almanca, Türkçe ve İngilizce ek paket değil, hizmetin parçasıdır — Mannheim’da da Stuttgart’taki gibi."
+          "q": "DJ için konaklama gerekir mi?",
+          "a": "Yol uzunsa ve düğün geç bitiyorsa gerekebilir. Gerekip gerekmediği ve tutarı baştan teklifte yazar."
+        },
+        {
+          "q": "Üç dilde sunuculuk her şehirde geçerli mi?",
+          "a": "Evet. Türkçe, Almanca ve İngilizce hizmetin içindedir. DJ Veys Kürtçe şarkılar da çalar, ama Kürtçe sunuculuk yapmaz."
         }
       ]
     },
     "cta": {
       "eyebrow": "Tarih",
-      "title": "Tarihiniz hâlâ boş mu?",
-      "subtitle": "Tarih, yer ve yaklaşık misafir sayısı yeterli. Uygunluk yanıtı genellikle 24 saat içinde gelir.",
+      "title": "Düğün tarihinizde müsait miyiz?",
+      "subtitle": "Tarih, yer ve yaklaşık misafir sayısı yeterli. DJ Veys’in o gün müsait olup olmadığını 24 saat içinde öğrenirsiniz.",
       "button": "Teklif al"
-    }
+    },
+    "sections": [
+      {
+        "title": "Baden-Württemberg’de düğün DJ’i ne kadar?",
+        "paragraphs": [
+          "Yalnızca Baden-Württemberg için güvenilir bir rakam yok. Almanya genelinde yayımlanan fiyatların çoğu, ses ve ışık dahil sekiz saat için 1.000 ile 2.000 € arasında. Bunlar piyasa değerleri, DJ Veys’in fiyatları değil. Kaynaklar ve örnek hesap <guideCost>düğün DJ’i fiyatları</guideCost> rehberinde.",
+          "Size verilecek teklif çalma süresine, misafir sayısına, ekipmana ve mesafeye göre hazırlanır. Planlama görüşmesinden sonra yazılı olarak gelir. Üç paketin içeriğini <packages>paketler</packages> sayfasında görebilirsiniz."
+        ]
+      },
+      {
+        "title": "DJ ayırtmadan önce salona sorulacak beş soru",
+        "paragraphs": [
+          "Bu cevaplarla bir DJ, daha önce hiç gitmediği salonu da değerlendirebilir. Daha uzun bir liste <guideVenues>düğün salonu gezme rehberinde</guideVenues> var."
+        ],
+        "points": [
+          "Müzik saat kaçta bitmeli, cumartesi günü de aynı mı?",
+          "Ses sınırlayıcı var mı? Salonun kendi ses sistemini kullanmak zorunlu mu?",
+          "Kurulum saat kaçta başlayabilir? Genellikle davetliler gelmeden iki-üç saat önce kurulur.",
+          "Ekipman aracı kapıya kadar gelebiliyor mu, salona kaç basamak var?",
+          "Saat 22.00’den sonra pencere ve kapılar kapalı mı kalmalı? Kuralları <guideNoise>kapanış saati ve gürültü rehberi</guideNoise> anlatıyor."
+        ]
+      },
+      {
+        "title": "Nikâh, kokteyl ve parti farklı yerlerdeyse",
+        "paragraphs": [
+          "Nikâh bahçede, parti salondaysa ekipmanın sökülmesi, taşınması ve yeniden kurulması zaman alır. Arada fotoğraf ve kokteyl için bir boşluk bırakın.",
+          "Signature paketi nikâh ve kokteyl müziğini kapsar. Yan salon için ikinci bir hoparlör seti vardır. Dışarıda nelere dikkat edileceğini <guideCeremony>açık havada nikâh için ses ve mikrofon</guideCeremony> rehberi anlatıyor. Saatler için <guideTimeline>örnek düğün akışını</guideTimeline> kullanabilirsiniz."
+        ]
+      },
+      {
+        "title": "Şirket etkinliği, doğum günü ve diğer kutlamalar için DJ",
+        "paragraphs": [
+          "Baden-Württemberg’de şirket partisi, doğum günü ya da yıl dönümü için DJ mi arıyorsunuz? DJ Veys bu geceler için de gelir. Konuşmalar için telsiz mikrofon vardır, isterseniz sunuculuğu da yapar.",
+          "Nelerin dahil olduğu <services>hizmetler</services> sayfasında yazıyor. <booking>Teklif formuna</booking> tarihi, yeri, misafir sayısını ve planlanan bitiş saatini yazın."
+        ]
+      }
+    ]
   },
   "weddingCulture": {
     "germanTurkish": {
       "meta": {
         "title": "Alman-Türk düğün DJ'i Stuttgart | DJ Veys",
-        "description": "Alman-Türk düğünleri için DJ: Türk ve Alman müziği, iki dilli sunum, gelin çıkarma ve halay. Tarihinizi sorgulayın, teklif isteyin."
+        "description": "Alman-Türk düğünleri için DJ: Türk ve Alman müziği, iki dilde sunuculuk, gelin alma ve halay. Tarihinizi sorun, 24 saatte yanıt alın."
       },
-      "serviceType": "Alman-Türk düğünleri için düğün DJ'i",
+      "serviceType": "Alman-Türk düğünleri için DJ",
       "hero": {
         "eyebrow": "Alman-Türk düğünü · Stuttgart ve Almanya geneli",
-        "title": "Alman-Türk düğünleri için düğün DJ'i",
-        "subtitle": "İki aile, iki dil, iki müzik dünyası — ve herkesin kendini bulduğu tek bir pist. {years} yılı aşkın süredir sahnede; toplam {events}'den fazla düğün ve etkinlikte."
+        "title": "Alman-Türk düğünü için DJ: iki aile, tek pist",
+        "subtitle": "Alman-Türk düğününde Türkçe ve Almanca müzik sırayla çalar, sunuculuk iki dilde yapılır. DJ Veys Stuttgart’tan Almanya’nın her yerindeki düğünlere geliyor."
       },
       "intro": {
-        "eyebrow": "İki dünya, tek bir akşam",
-        "title": "Alman-Türk düğününü ne farklı kılar",
-        "body": "Alman-Türk bir düğünde aynı masada farklı kutlama gelenekleri bir araya gelir: Kimi klasik bir açılış dansı ve hit şarkılar bekler, kimi halay, davul zurna ve gelin çıkarmalı bir giriş. İkisini birden karşılamak bir ödün değil, dramaturjidir. Veysel Stuttgart'ta yaşıyor, iki dünyada da evinde ve {years} yılı aşkın süredir iki tarafın buluştuğu kutlamalarda sahne alıyor — DJ olarak, saz ve gitarda canlı müzisyen olarak ve isteğe bağlı olarak üflemelilerle canlı orkestra eşliğinde."
+        "eyebrow": "İki aile, tek salon",
+        "title": "Alman-Türk düğününde neler bir araya gelir",
+        "body": "Bir taraf ilk dansı bekler, diğeri ilk halayı. Kimi takı merasimini bilir, kimi yanındakine ne olduğunu sorar. Veysel bu yüzden ikisini de önceden planlıyor: hangi müzik ne zaman çalacak ve ne anons edilecek. Programı Türkçe ve Almanca sunuyor, isterseniz İngilizce de ekliyor."
       },
       "pillars": {
         "eyebrow": "Fark yaratan ne",
-        "title": "İki tarafı da gözeten bir akşam",
+        "title": "İki aile, iki dil, tek program",
         "items": [
           {
-            "title": "İki müzik dünyası, tek pist",
-            "text": "Türkçe pop ve halay, Almanca ve uluslararası hit şarkılarla eşit ağırlıkta yer alır. Pist iki yönde de okunur; hiçbir aile “kendi” müziği için beklemek zorunda kalmaz."
+            "title": "Bölüm bölüm geçiş",
+            "text": "Önce halay, sonra Almanca parçalar, sonra yine halay. Her iki taraf da kendi müziğinin döneceğini bilir."
           },
           {
-            "title": "İki aileyi bir araya getirmek",
-            "text": "Büyükanne ve büyükbabalar, anne babalar, arkadaşlar: Kimin ne zaman dans ettiği müziğe bağlı. Ön görüşmede hangi anın hangi aile için önemli olduğunu belirliyor ve akşamı kimse kendini ikinci sınıf misafir hissetmeyecek şekilde kuruyoruz."
+            "title": "Köprü kuran şarkılar",
+            "text": "Tarkan gibi Türkçe pop çoğu zaman iki ailede de tutar. Geçişleri bu parçalar taşır."
           },
           {
-            "title": "Almanca ve Türkçe sunum",
-            "text": "Sunum Almanca ile Türkçe arasında akıcı biçimde geçer, isteğe bağlı İngilizce de olur — her iki aile de her program maddesini anlasın diye."
+            "title": "Mikrofonda iki dil",
+            "text": "Her âdetten önce Almanca ve Türkçe kısa bir cümle. Bilmeyen de katılabilir."
           }
         ]
       },
       "customs": {
         "eyebrow": "Tipik akış",
-        "title": "Alman-Türk düğünlerinde sık görülenler",
-        "lead": "Her kutlama farklıdır. Ancak bu maddeler sık karşımıza çıkar ve önceden netleştirilmelidir — sıra ve ağırlığı siz belirlersiniz.",
+        "title": "Âdeti yalnızca bir taraf biliyorsa",
+        "lead": "Bu anlar için kısa bir açıklama ya da katılım daveti planlıyoruz.",
         "items": [
           {
-            "title": "Kına gecesi",
-            "text": "Çoğunlukla düğünden önce ayrı bir akşamdır; kına töreni ve duygusal müzik içerir. Ne kadar ağırlık taşıdığı aileden aileye değişir."
+            "title": "Gelin alma",
+            "text": "Alman aile belki ilk kez katılıyor. Nerede duracaklarını ve saat kaçta geleceklerini önceden söyleyin."
           },
           {
-            "title": "Nişan",
-            "text": "Yüzük takma ve aile kutlamasıyla nişan, resmi veya serbest nikâhın yanında kendi başına bir şölen olabilir."
+            "title": "İlk dans",
+            "text": "Birçok Alman misafir için pist bununla açılır. Hemen ardından halaya geçilebilir."
           },
           {
-            "title": "Gelin çıkarma",
-            "text": "Gelinin ana baba evinden alınması; isteğe bağlı müzik ve davul zurna eşliğinde yapılır. Çiftin salona girişiyle birleştirilebilir."
+            "title": "Takı merasimi",
+            "text": "Almanca bir cümle, takının ne zaman ve nasıl yapıldığını anlatır. Kimse sırada şaşkın kalmaz."
           },
           {
-            "title": "Açılış dansı",
-            "text": "Alman geleneğine uygun açılış dansı, Türkçe bir parça veya halayla başlayan bir girişle birleştirilebilir."
+            "title": "Halay",
+            "text": "Anons herkesi açıkça davet eder. Adımları bilmeyen sona eklenir."
           },
           {
-            "title": "Halay ve hit şarkılar sırayla",
-            "text": "Halay turları birkaç kuşağı piste çıkarır; ardından müzik yeniden değişir, böylece halaya aşina olmayan misafirler de eğlenceye katılır."
+            "title": "Pasta ve gelin buketi",
+            "text": "Bazı Türk misafirler buket atma âdetini bu haliyle bilmez. Kısa bir anonsla kimin öne geleceği söylenir."
           }
         ]
       },
@@ -826,100 +1044,147 @@
         "title": "Çiftlerin rezervasyondan önce bilmek istedikleri",
         "items": [
           {
-            "q": "Alman-Türk düğünlerinde iki müzik türünü de çalıyor musunuz?",
-            "a": "Evet — Alman-Türk bir düğünün özü tam olarak bu. Repertuvar, Türkçe pop, halay ve Roman havasını Alman ve uluslararası hit şarkılar kadar kapsar. Karışımın ağırlığını ön görüşmede birlikte belirleriz."
+            "q": "DJ Veys aynı akşamda hem Türkçe hem Almanca müzik çalıyor mu?",
+            "a": "Evet. Halay, Roman havası ve Türkçe pop, Almanca ve yabancı parçalarla sırayla çalar. Hangi tarafa ne kadar yer verileceğini ön görüşmede siz belirlersiniz."
           },
           {
-            "q": "Sunum iki dilli mi yapılıyor?",
-            "a": "Evet. Sunum Almanca ve Türkçe arasında geçer, isteğe bağlı İngilizce de olur; böylece her iki aile de her program maddesini anlar."
+            "q": "Her anons iki kez mi yapılıyor?",
+            "a": "Hayır, uzun tekrarlar yorar. Önemli bilgiler iki dilde kısaca söylenir. Konuşmalarda çoğu zaman diğer dilde kısa bir özet yeter."
           },
           {
-            "q": "Kına gecesi, nişan ve düğün birlikte rezerve edilebilir mi?",
-            "a": "Evet. Kına gecesi, nişan ve düğünün her birinin kendine özgü bir dramaturjisi vardır ve hizmetin sabit parçasıdır — tek tek veya birlikte."
+            "q": "Alman misafirlerimiz halay bilmiyor. Sorun olur mu?",
+            "a": "Olmaz. İlk halaydan önce anonsla nasıl katılacakları anlatılır. Herkes sıranın sonuna eklenebilir."
           },
           {
-            "q": "Alman-Türk düğünü için düğün DJ'i ne kadar tutar?",
-            "a": "Her düğün için geçerli aynı üç paket geçerlidir; çalma süresi, teknik ve ekstralar paket sayfasında. Stuttgart çevresinde 50 km içinde ulaşım dahildir; size özel teklif 24 saat içinde gelir."
+            "q": "Nikâh ve eğlence aynı gündeyse hangi paket uyar?",
+            "a": "Signature 10 saate ve 150 misafire kadardır, nikâh ve karşılama müziği de içindedir. Daha kalabalık düğüne Prestige uyar. Essential 6 saate ve 80 misafire kadardır."
           },
           {
-            "q": "Planlama nasıl ilerliyor?",
-            "a": "Ön görüşmede diller, gelenekler, akış, müzik istekleri ve olası bir “çalınmasın” listesini netleştiriyoruz. Böylece akşam başlamadan şekillenir ve iki aile de onları nelerin beklediğini bilir."
+            "q": "İki ailenin şarkı isteklerini nasıl birleştireceğiz?",
+            "a": "Her aile kısa bir liste hazırlasın, çalınmayacakları ise ortak yazın. Veysel bölümleri buna göre kurar. Son sözü çift olarak siz söylersiniz."
           }
         ]
       },
       "related": {
         "eyebrow": "Diğer sayfalar",
-        "title": "Bunlar da ilginizi çekebilir"
+        "title": "Diğer düğün türleri"
       },
       "cta": {
         "eyebrow": "Tarih",
-        "title": "Tarihiniz hâlâ boş mu?",
-        "subtitle": "İlk adım için tarih, mekân ve tahmini misafir sayısı yeterli. Ön görüşmede diller, gelenekler ve akış netleşir.",
-        "button": "Tarih sorgula"
-      }
+        "title": "Düğün tarihinizde müsait miyiz?",
+        "subtitle": "Tarihi, yeri, misafir sayısını ve hangi dilin ne kadar konuşulduğunu yazın. Uygun olup olmadığımız 24 saat içinde bildirilir.",
+        "button": "Teklif alın"
+      },
+      "sections": [
+        {
+          "title": "Hangi müzik ne zaman çalar",
+          "paragraphs": [
+            "Karışım bölümler halinde yapılır, böylece pist tek bir şarkıyla boşalmaz. Gecenin başı genellikle daha sakin ve programlı geçer: nikâh, karşılama, yemek. Oyun başlayınca halay bölümleri uzar.",
+            "Aşağıdaki sıra bir örnektir. Yemek her şeyi kaydırır, çok çeşitli bir menü daha da fazla. Saatleri uyarlamak için <guideTimeline>örnek zaman çizelgesine</guideTimeline> bakabilirsiniz.",
+            "Bir halay bölümünden sonra herkesin bildiği bir parça gelirse Alman misafirler de piste daha kolay döner. Geçiş şarkılarını önceden birlikte seçmek iyi olur."
+          ],
+          "points": [
+            "Karşılama: iki dilden sakin müzik",
+            "Yemek: kısık ses, sohbet önde",
+            "İlk dans, ardından ilk halay",
+            "Akşam: halay, Alman hitleri ve güncel parçalar bölüm bölüm",
+            "Geç saat: çiftin arkadaşlarının istedikleri"
+          ]
+        },
+        {
+          "title": "İki dilde sunuculuk, her şeyi iki kez söylemeden",
+          "paragraphs": [
+            "Yalnız tek dilde konuşulursa davetlilerin yarısı bekler. Her cümleyi çevirmek ise zaman alır. <about>Veysel Durmuş</about> gerekeni iki dilde kısaca söylüyor: şimdi ne oluyor ve kim çağrılıyor.",
+            "Konuşmaları kimin, hangi dilde yapacağını düşünün. Çiftin bir arkadaşı birkaç cümleyi çevirebilir. İlk halaydan önce şu yeter: Hiç oynamamış olan da dahil herkes halaya. Başka sorularınız için <questions>sık sorulan sorulara</questions> bakın.",
+            "İsimlerin nasıl söylendiğini de bize bildirin. Doğru söylenen bir isim iki aile için de değerlidir. Nikâh konuşması ya da büyüklerin dileği varsa, hangi dilde olacağı ve kimin çevireceği önceden belli olsun. Fotoğrafçı ve salon ekibi de akış planını bilsin."
+          ]
+        },
+        {
+          "title": "Alman tarafının önceden bilmesi gerekenler",
+          "paragraphs": [
+            "Davetiyeye eklenen birkaç satır ya da kısa bir sohbet tedirginliği alır. Kimsenin âdetleri ezbere bilmesi gerekmez. Yine de nikâh şahitleri ve anne babalar neyle karşılaşacaklarını bilsin. Onlara <guideGuest>Türk düğününe misafir olma rehberini</guideGuest> gönderebilirsiniz.",
+            "Nikâh şahitleri ilk halaya katılırsa diğerleri de daha çabuk cesaret eder. Masalarda iki tarafı karışık oturtmak da sohbeti başlatır. Böylece herkes kendini davetli gibi hisseder. Davetiyede saati de açıkça yazın."
+          ],
+          "points": [
+            "Düğün alıştıklarından daha sesli ve uzun olabilir.",
+            "Oyun çoğu zaman gece olmadan başlar.",
+            "Takıda altın ya da para verilir.",
+            "Halaya herkes katılabilir.",
+            "Davetli listesi çoğu zaman daha kalabalıktır."
+          ]
+        },
+        {
+          "title": "Türk tarafı ne bekler",
+          "paragraphs": [
+            "Anne babaların, dedelerin ve ninelerin beklentisi genellikle nettir: girişte kim nerede duracak, takı ne zaman olacak, hangi şarkılar mutlaka çalacak. Bunları akış planı yazılmadan sorun.",
+            "Alman tarafı çoğu zaman vaktinde başlayan, programı belli bir gece bekler. Her maddenin saati ayrılırsa ikisi aynı akşama sığar. Beklentilerin nerede ayrıştığını <guideTwoFamilies>iki aile rehberinde</guideTwoFamilies> anlattık. Öncesinde nişan veya kına olacaksa <turkishWedding>Türk düğünü</turkishWedding> sayfasına bakın.",
+            "İki tarafın anne babasıyla kısa bir konuşma, neyin mutlaka olması gerektiğini, neyin esneyebileceğini ortaya çıkarır. Bir taraf geleneğe daha çok önem veriyorsa bu açıkça söylenebilir. Böylece kimse düğün günü gücenmez."
+          ]
+        }
+      ]
     },
     "turkish": {
       "meta": {
         "title": "Türk düğünü DJ'i: halay, davul zurna | DJ Veys",
-        "description": "Stuttgart ve Almanya genelinde Türk düğünü DJ'i: halay, davul zurna, gelin çıkarma, kına ve Türkçe sunum. Tarihinizi sorgulayın."
+        "description": "Stuttgart ve Almanya genelinde Türk düğünü DJ'i: halay, davul zurna, gelin alma, kına ve Türkçe sunuculuk. Tarihinizi sorun, 24 saatte yanıt."
       },
-      "serviceType": "Türk düğünleri için düğün DJ'i",
+      "serviceType": "Türk düğünleri için DJ",
       "hero": {
         "eyebrow": "Türk düğünü · Stuttgart ve Almanya geneli",
-        "title": "Türk düğünleri için düğün DJ'i",
-        "subtitle": "Gelin çıkarma, davul zurna, halay ve Türkçe sunulan bir akşam — teknik, canlı müzik ve tek bir muhatapla. {years} yılı aşkın süredir sahnede; toplam {events}'den fazla düğün ve etkinlikte."
+        "title": "Türk düğünü DJ'i: halay, davul zurna, gelin alma",
+        "subtitle": "Kına, nişan ve düğün için DJ, canlı müzik ve Türkçe sunuculuk: Stuttgart’tan Almanya’nın her yerine. Veysel saz ve gitarı kendisi çalıyor, isterseniz davul zurna da programa giriyor."
       },
       "intro": {
-        "eyebrow": "Dramaturjisi olan bir düğün",
-        "title": "Türk düğünü DJ'den ne bekler",
-        "body": "Türk düğünü nadiren tek bir akşamdan ibarettir: Kına gecesi, nişan ve asıl düğünün her birinin kendi akışı vardır; davetli listesi de kalabalık olabilir. Buna zamanlama ve mikrofon isteyen anlar eklenir — giriş, gelin çıkarma, takı töreni. Veysel {years} yılı aşkın süredir Türk ve Alman-Türk kutlamalarında çalıyor, saz ve gitarı canlı çalıyor ve Türkçe, Almanca ve İngilizce sunum yapıyor."
+        "eyebrow": "Nişandan son halaya",
+        "title": "Türk düğününde DJ ne yapar",
+        "body": "DJ, müziği ve mikrofonuyla misafirleri bir âdetten diğerine götürür. Türk düğününde bunlar çoğu zaman gelin alma, salona giriş, takı merasimi ve uzun halaylardır. Kına gecesiyle nişan genellikle ayrı bir akşamda yapılır. Veysel programı Türkçe sunuyor, karışık salonda Almanca veya İngilizce de konuşuyor. Saz ve gitarı canlı çalıyor, isterseniz üflemeli sazlarla canlı orkestra da eşlik ediyor."
       },
       "pillars": {
         "eyebrow": "Fark yaratan ne",
-        "title": "Türk düğünü, tek muhatap",
+        "title": "Müzik, sunuculuk ve ses ışık tek elden",
         "items": [
           {
-            "title": "Türkçe popdan halaya",
-            "text": "Türkçe pop, halay klasikleri ve Roman havası; isteğe bağlı olarak sazla canlı Türk Sanat Müziği. Türk kökenli olmayan misafirler de eşlik etsin diye uluslararası parçalar da çalınır."
+            "title": "Halay, Roman havası, arabesk",
+            "text": "Yanında Türkçe pop ve isterseniz sazla canlı Türk Sanat Müziği. İstek şarkılarınız ve çalınmayacaklar düğünden önce bellidir."
           },
           {
-            "title": "Gelin çıkarma, bando ve davul zurna",
-            "text": "Gelenekler zamanlama ister: gelin çıkarma, davul zurna anları, bando ve çiftin girişi ön görüşmede planlanır — isteğe bağlı olarak üflemelilerle canlı orkestra eşliğinde."
+            "title": "Davul zurna ve bando",
+            "text": "İsterseniz davul zurna veya bando programa girer. Saati, yeri ve DJ’e geçişi önceden konuşulur."
           },
           {
-            "title": "Türkçe sunum",
-            "text": "Anonslar, program maddeleri ve geçişler Türkçe; karışık misafirlerde ayrıca Almanca veya İngilizce. Böylece salon bir arada kalır."
+            "title": "Anonslar Türkçe",
+            "text": "Salona giriş, takı ve pasta net bir anonsla başlar. Arka masalar da ne olduğunu bilir."
           }
         ]
       },
       "customs": {
         "eyebrow": "Tipik akış",
-        "title": "Bir Türk düğününün yapı taşları",
-        "lead": "Sıra ve ağırlık bölgeye ve aileye göre değişir. Bu yapı taşları sık görülür ve ön görüşmede birlikte ayarlanır.",
+        "title": "Türk düğününün âdetleri",
+        "lead": "Neyin yapılacağını yöre ve aile belirler. Sizde âdet olmayanı listeden çıkarın.",
         "items": [
           {
             "title": "Nişan",
-            "text": "Yüzük takma ve aile kutlamasıyla nişan çoğu zaman kendi müziği ve programı olan ayrı bir şölendir."
+            "text": "İki aile resmen bir araya gelir, çoğu zaman yüzükler takılır. Müzik genellikle düğünden biraz daha sakindir."
           },
           {
             "title": "Kına gecesi",
-            "text": "Duygusal müzik eşliğindeki kına töreni, genellikle ailelerin ve arkadaşların çevresinde yapılır. Düğün şölenine göre bambaşka bir atmosferi vardır."
+            "text": "Gelin çoğu zaman kırmızı duvakla girer ve avucuna kına yakılır. Duygulu şarkıların ardından oyun başlar."
           },
           {
-            "title": "Gelin çıkarma",
-            "text": "Gelin ana baba evinden alınır; isteğe bağlı olarak davul zurna veya bando eşliğinde. Müzik ve zamanlamayla etkisini kazanan bir andır."
+            "title": "Gelin alma",
+            "text": "Damat tarafı gelini baba evinden alır. Çoğu ailede gelinin beline kırmızı kuşak bağlanır."
           },
           {
-            "title": "Giriş ve açılış",
-            "text": "Çiftin girişi ve ilk dans akşamın tonunu belirler. Parça, ışık atmosferi ve sunum birbirine uyarlanır."
+            "title": "Salona giriş ve ilk dans",
+            "text": "Çift kendi şarkısıyla salona girer. Ardından ya baş başa dans eder ya da doğrudan halayla açar."
           },
           {
-            "title": "Takı töreni",
-            "text": "Misafirler çifte hediyelerini takdim eder. Bu anın vakur kalması için sakinlik, bir mikrofon ve net bir anons gerekir."
+            "title": "Takı merasimi",
+            "text": "Misafirler çifte altın ve para takar. Çoğu düğünde sıra mikrofondan anons edilir."
           },
           {
-            "title": "Halay ve dans programı",
-            "text": "Halay turları birkaç kuşağı birleştirir. Dans programı Türkçe ve uluslararası müzik arasında geçiş yapar; böylece tüm misafirler pistte yerini bulur."
+            "title": "Halay ve oyun havaları",
+            "text": "Halay sıra ya da halka halinde oynanır. Bilmeyen de sona eklenebilir."
           }
         ]
       },
@@ -928,96 +1193,163 @@
         "title": "Çiftlerin rezervasyondan önce bilmek istedikleri",
         "items": [
           {
-            "q": "Gelin çıkarma ve davul zurnayı üstleniyor musunuz?",
-            "a": "Evet. Gelin çıkarma, bando ve davul zurna hizmetin parçasıdır ve ön görüşmede zamanlaması planlanır — isteğe bağlı olarak üflemelilerle canlı orkestra eşliğinde."
+            "q": "Kına ve düğün için birlikte rezervasyon yapabilir miyiz?",
+            "a": "Evet. İki akşam için birlikte de ayrı ayrı da rezervasyon yapabilirsiniz. Talebinizde iki tarihi de yazın, Veysel ikisine de baksın."
           },
           {
-            "q": "Sunum Türkçe mi yapılıyor?",
-            "a": "Evet. Sunum Türkçe yapılır; karışık misafirlerde Almanca ile dönüşümlü, isteğe bağlı İngilizce de olur."
+            "q": "Gelin almaya davul zurna geliyor mu?",
+            "a": "İsterseniz gelin alma davul zurnayla planlanır. Adresi ve saati bize yazın. Kapı önünde neyin mümkün olduğunu önceden Ordnungsamt’a sorun."
           },
           {
-            "q": "Kına gecesi ve nişanı da yapıyor musunuz?",
-            "a": "Evet. Kına gecesi, nişan ve düğünün her birinin kendine özgü bir dramaturjisi vardır ve tek tek veya birlikte üstlenilir."
+            "q": "Takıyı kim sunuyor?",
+            "a": "Veysel takı merasimini mikrofonla yürütebilir, Türkçe ve gerekirse Almanca. İsimlerin ve takıların okunup okunmayacağına aileleriniz karar verir."
           },
           {
-            "q": "Türk düğünü için DJ ne kadar tutar?",
-            "a": "Her düğün için geçerli aynı üç paket geçerlidir; çalma süresi, teknik ve ekstralar paket sayfasında. Stuttgart çevresinde 50 km içinde ulaşım dahildir; size özel teklif 24 saat içinde gelir."
+            "q": "Veysel Türk Sanat Müziği’ni canlı çalıyor mu?",
+            "a": "Evet. Türk Sanat Müziği’ne sazla canlı eşlik ediyor, örneğin yemek sırasında. Büyüklerinizin duymak istediği eserleri önceden konuşuyoruz."
           },
           {
-            "q": "Sadece Stuttgart'ta mı, başka şehirlerde de rezerve edilebilir misiniz?",
-            "a": "Tüm Baden-Württemberg'de ve ötesinde Almanya genelinde rezervasyon yapılır. Bölgedeki birçok şehir için mekân ve ulaşım bilgisi içeren ayrı sayfalar var."
+            "q": "Düğün için DJ ne kadar tutar?",
+            "a": "Fiyat pakete, süreye, misafir sayısına ve yere göre değişir. Stuttgart çevresinde 50 km’ye kadar ulaşım dahildir. Tarihin uygun olup olmadığı 24 saat içinde bildirilir. Teklif ön görüşmeden sonra gelir."
           }
         ]
       },
       "related": {
         "eyebrow": "Diğer sayfalar",
-        "title": "Bunlar da ilginizi çekebilir"
+        "title": "Diğer düğün türleri"
       },
       "cta": {
         "eyebrow": "Tarih",
-        "title": "Tarihiniz hâlâ boş mu?",
-        "subtitle": "İlk adım için tarih, mekân ve tahmini misafir sayısı yeterli. Ön görüşmede diller, gelenekler ve akış netleşir.",
-        "button": "Tarih sorgula"
-      }
+        "title": "Düğün tarihinizde müsait miyiz?",
+        "subtitle": "Tarihi, yeri ve misafir sayısını yazın; kına yapacaksanız onun tarihini de ekleyin. Uygun olup olmadığımız 24 saat içinde bildirilir.",
+        "button": "Teklif alın"
+      },
+      "sections": [
+        {
+          "title": "DJ her anda ne yapar",
+          "paragraphs": [
+            "<guideGelinAlma>Gelin almada</guideGelinAlma> en hassas an, gelinin baba evinden çıkışıdır. Hangi şarkının çalacağı ve işareti kimin vereceği önceden bellidir. Salonda ise her âdet DJ’den başka bir şey ister: kimi yerde ses kısılır, kimi yerde halay hiç kesilmez.",
+            "Günün saat saat akışını <guideSchedule>Türk düğünü akış rehberinde</guideSchedule> görebilirsiniz."
+          ],
+          "points": [
+            "Misafirler gelirken: kısık müzik, herkes rahat selamlaşır.",
+            "Salona giriş: önce anons, sonra çiftin seçtiği şarkı.",
+            "Yemek: sakin parçalar, Türk Sanat Müziği de olabilir.",
+            "Takı: müzik geri çekilir, anons öne çıkar.",
+            "Halay: parçalar arasında boşluk bırakmadan uzun bölümler.",
+            "Son halay: herkes bir daha kalksın diye vaktinde haber verilir."
+          ]
+        },
+        {
+          "title": "Kına ve düğün: iki akşam, tek muhatap",
+          "paragraphs": [
+            "Kına gecesinin ayrı bir şarkı listesi olmalı. Gece sakin başlar: karşılama, gelinin girişi ve kına yakma. Birçok aile bu sırada “Yüksek Yüksek Tepelere” ister. Ardından eğlence başlar ve bu geçişin anons edilmesi gerekir.",
+            "Bugün birçok ailede kadınlar ve erkekler birlikte eğleniyor. Sizde nasıl olacağını iki tarafla erkenden konuşun. Gecenin adımlarını <guideKina>kına gecesi rehberi</guideKina>, söz ve yüzük akşamını <guideNisan>nişan rehberi</guideNisan> anlatıyor. Nişan, kına ve düğün için aynı kişiyle görüşürsünüz.",
+            "Ritüelle eğlence arasında uzun boşluk bırakmayın. Yoksa kimse oyunun başlayıp başlamadığını anlamaz. Kına müziği düğün listesinin kopyası olmasın, gecenin kendi havası kalsın. Misafirler kırmızı bir şey giysin istiyorsanız davetiyede belirtin."
+          ]
+        },
+        {
+          "title": "Takı merasimi: sakinlik, mikrofon, sıra",
+          "paragraphs": [
+            "Takı sırasında salon, o an kimin sırada olduğunu bilmeli. Bunun için müzik kısılır ya da durur. Aileden bir kişinin mikrofonun yanında durup isimleri söylemesi işi kolaylaştırır.",
+            "Kalabalık düğünlerde takı uzun sürer. Kimse aç beklemesin ve ilk büyük halay geceye kalmasın diye zamanını baştan ayarlayın.",
+            "İki ailenin sırayla mı, karışık mı çağrılacağını da önceden bildirin. Böylece o akşam mikrofon başında tartışma çıkmaz. Takının ilk danstan önce mi, yemekten sonra mı yapılacağı da akış planına yazılsın. Fotoğrafçı da buna göre yerini alır."
+          ],
+          "points": [
+            "İlk kim çağrılacak?",
+            "İsimler ve takılar sesli okunacak mı?",
+            "Altını ve zarfları kim toplayacak?",
+            "Arkada hangi müzik çalacak?"
+          ]
+        },
+        {
+          "title": "Müzik: halaydan Türk Sanat Müziği’ne",
+          "paragraphs": [
+            "Halay bir oyun, Roman havası bir müzik tarzı, davul zurna ise bir saz ikilisidir. Farklarını <guideDavulZurna>halay ve davul zurna rehberinde</guideDavulZurna> anlattık. Bunlara “Erik Dalı” ve “Misket” gibi oyun havaları, arabesk ve Türkçe pop eklenir.",
+            "Karadenizli, İç Anadolulu ya da Güneydoğulu aileler farklı oynar. Bu yüzden anne babanızın memleketini bize söyleyin. İşaretleyebileceğiniz klasikler <guideSongs>düğün şarkıları listesinde</guideSongs> duruyor. Sakin bölümlerde <about>Veysel Durmuş</about> sazı canlı çalıyor.",
+            "Tek ve çok uzun bir halay yerine akşama yayılmış birkaç bölüm daha iyidir. Büyükler de arada oturup dinlenebilir. İstek listenizi iki aileden ayrı ayrı toplamak da işe yarar."
+          ]
+        },
+        {
+          "title": "Önceden netleştirmeniz gerekenler",
+          "paragraphs": [
+            "Bu maddeler ne kadar erken belli olursa düğün günü o kadar rahat geçer. İki tarafın anne babasına da sorun. Giriş, takı ve şarkılar konusunda çoğu zaman kendi beklentileri olur.",
+            "Süreyi ve kapsamı <packages>üç pakette</packages> karşılaştırabilirsiniz.",
+            "Bitiş saatini salon sahibine sorun, çünkü onun sözleşmesi belirleyicidir. Davul zurna geç saatte çalacaksa bu daha da önemlidir. Hepsini tek bir listede toplayıp bize gönderin."
+          ],
+          "points": [
+            "Nişan, kına ve düğün tarihleri",
+            "Salonun yeri ve yaklaşık misafir sayısı",
+            "Davul zurna olacak mı, hangi anda çalacak",
+            "Giriş ve ayrılış şarkısı",
+            "Kesinlikle çalınmayacak şarkılar",
+            "Salonda müziğin saat kaça kadar açık kalabileceği"
+          ]
+        }
+      ]
     },
     "kurdish": {
       "meta": {
-        "title": "Kürt düğünü DJ'i: govend ve repertuvar | DJ Veys",
-        "description": "Kürt düğünleri için düğün DJ'i: Kürtçe repertuvar, govend, nişan ve kına. Almanca, Türkçe ve İngilizce sunum. Tarih sorgulayın."
+        "title": "Kürt düğünü DJ Stuttgart: govend ve repertuvar | DJ Veys",
+        "description": "Kürt düğünü için DJ: Kürtçe şarkılar, govend ve halay, nişan ve kına. Türkçe, Almanca ve İngilizce sunuculuk. Tarihinizi sorun, 24 saatte yanıt."
       },
-      "serviceType": "Kürt düğünleri için düğün DJ'i",
+      "serviceType": "Kürt düğünleri için DJ",
       "hero": {
         "eyebrow": "Kürt düğünü · Stuttgart ve Almanya geneli",
-        "title": "Kürt düğünleri için düğün DJ'i",
-        "subtitle": "Kürtçe repertuvar, govend turları ve ailenizi ciddiye alan bir akşam — teknik, canlı müzik ve tek bir muhatapla. {years} yılı aşkın süredir sahnede; toplam {events}'den fazla düğün ve etkinlikte."
+        "title": "Kürt düğünü DJ'i: govend, halay ve kına",
+        "subtitle": "Nişan, kına ve düğün için Kürtçe repertuvar ve govend. Sunuculuk Almanca, Türkçe ve İngilizce yapılır, Kürtçe yapılmaz."
       },
       "intro": {
-        "eyebrow": "Sizin kutlamanız, sizin müziğiniz",
-        "title": "Kürt düğününde neler önemli",
-        "body": "Kürt düğünleri canlı, gürültülü ve dans dolu olur — ve bölgeye ve aileye göre çok farklıdır. Bu yüzden Veysel hiçbir şeyi varsaymaz, sorar. Kürtçe repertuvar nişan, kına gecesi ve düğün hizmetinin açıkça bir parçasıdır; ailenizde hangi şarkıların, danslarının ve akışın önemli olduğunu ön görüşmede netleştiririz. Veysel {years} yılı aşkın süredir Stuttgart'ta birden çok müzik dünyasının buluştuğu kutlamalarda sahne alıyor."
+        "eyebrow": "Stuttgart’tan Almanya geneline",
+        "title": "Kürt düğünü DJ’i: önce yöreniz sorulur",
+        "body": "Amed’in govendi Serhat’ınkine, Behdinan’ınkine benzemez. Bu yüzden Veysel önce ailelerinizin nereli olduğunu ve hangi şarkıların mutlaka çalması gerektiğini soruyor. Nişan, kına veya düğün listesi buna göre hazırlanıyor. Saz ve gitarı canlı çalıyor, isterseniz üflemeli sazlarla canlı orkestra da eşlik ediyor."
       },
       "pillars": {
         "eyebrow": "Fark yaratan ne",
-        "title": "Varsayım yerine görüşme",
+        "title": "Govend ve repertuvar aileyle birlikte",
         "items": [
           {
             "title": "Kürtçe repertuvar",
-            "text": "Kürtçe müzik repertuvarın parçasıdır — karışık misafir listeleri için Türkçe, Almanca ve uluslararası parçaların yanında. İstek şarkılarınızı ve çalınmasını istemedikleri baştan not alırız."
+            "text": "Türkçe, Almanca ve yabancı parçaların yanında. İstek şarkılarını ve çalınmayacakları önceden not alıyoruz."
           },
           {
-            "title": "Govend ve pist",
-            "text": "Govend, yani hep birlikte oynanan halka dansı, birçok Kürt kutlamasının merkezindedir. Yeterli alanı ve uygun müziği planlar, pistin boşalmasına izin vermeyiz."
+            "title": "Uzun govendler",
+            "text": "Govend yer ister ve müziğin kesilmemesini ister. Parçalar ara vermeden birbirine bağlanır."
           },
           {
-            "title": "Almanca, Türkçe ve İngilizce sunum",
-            "text": "Sunum Almanca, Türkçe ve İngilizce yapılır. Anonslarda sizin için neyin önemli olduğunu önceden konuşur, nelerin uygulanabileceğini netleştiririz."
+            "title": "Canlı saz",
+            "text": "Sakin anlar ve isterseniz yemek için. Veysel’in canlı çalmasını istediğiniz eserleri önceden sorun."
           }
         ]
       },
       "customs": {
         "eyebrow": "Tipik akış",
-        "title": "Bir Kürt düğününün yapı taşları",
-        "lead": "Gelenekler bölgeye ve aileye göre değişir. Bu yapı taşları sık görülür — bunlardan hangisinin kutlamanıza ait olduğuna siz karar verirsiniz.",
+        "title": "Kürt düğününün bölümleri",
+        "lead": "Her ailenin âdeti başkadır. Sizde neyin olduğunu siz söylersiniz.",
         "items": [
           {
-            "title": "Nişan ve kına gecesi",
-            "text": "Nişan ve kına gecesi çoğu zaman kendi müziği ve atmosferi olan ayrı kutlamalardır. İkisi de hizmetin sabit parçasıdır, tek tek veya düğünle birlikte."
+            "title": "Nişan",
+            "text": "Çoğu zaman iki aile için ayrı bir eğlencedir. Başta sohbete izin veren ses, sonra govend."
           },
           {
-            "title": "Çiftin karşılanması",
-            "text": "Gelinin alınması ve çiftin girişi birçok ailede müzikle karşılanır — isteğe bağlı olarak davul zurna eşliğinde."
+            "title": "Kına gecesi",
+            "text": "Gece çoğu zaman kına yakmayla sakin başlar. Ardından oyun gelir."
           },
           {
-            "title": "Govend",
-            "text": "Halka veya sıra halinde birlikte oynanan dans kuşakları birleştirir. Bunun için müziğe ve alana yeterli pay bırakılmalıdır."
+            "title": "Gelin alma",
+            "text": "Birçok ailede kapı önünde müzikle yapılır, isterseniz davul zurnayla."
           },
           {
-            "title": "Karışık misafirler",
-            "text": "Farklı dillerden ve müzik zevklerinden misafirler birlikte kutladığında program Kürtçe, Türkçe ve uluslararası müzik arasında geçiş yapar."
+            "title": "Salona giriş",
+            "text": "Sizin seçtiğiniz bir şarkı, örneğin bir Kürtçe düğün türküsü. Anons Almanca ve Türkçe yapılır."
           },
           {
-            "title": "Ailenin istek şarkıları",
-            "text": "Ailelere özel anlamı olan şarkılar önceden toplanır ve akşamın uygun yerlerine yerleştirilir."
+            "title": "İlk govend",
+            "text": "Pisti o açar. Govend başını kimin çekeceğini bize söyleyin."
+          },
+          {
+            "title": "Takı",
+            "text": "Sizde altın ve para herkesin önünde takılıyorsa buna ayrı bir zaman ayrılır."
           }
         ]
       },
@@ -1026,82 +1358,129 @@
         "title": "Çiftlerin rezervasyondan önce bilmek istedikleri",
         "items": [
           {
-            "q": "Kürtçe müzik çalıyor musunuz?",
-            "a": "Evet. Kürtçe repertuvar nişan, kına gecesi ve düğün hizmetinin açıkça bir parçasıdır. Hangi müzik türlerinin öne çıkacağı, genel bir varsayım yerine ayrıca konuşulur."
+            "q": "Düğünümüzde Kürtçe müzik çalıyor musunuz?",
+            "a": "Evet. Kürtçe repertuvar nişan, kına ve düğün programında var. En önemli şarkılarınızı önceden gönderin."
           },
           {
-            "q": "Sunum Kürtçe yapılıyor mu?",
-            "a": "Sunum Almanca, Türkçe ve İngilizce yapılır. Kürtçe anonslar sizin için önemliyse, neyin uygulanabileceğini ön görüşmede açıkça konuşuruz."
+            "q": "Sunuculuk Kürtçe yapılıyor mu?",
+            "a": "Hayır. Veysel programı Almanca, Türkçe ve İngilizce sunuyor. Kürtçe hoş geldiniz veya konuşmaları ailenizden biri mikrofonda yapabilir."
           },
           {
-            "q": "Davul zurna ve govend turları var mı?",
-            "a": "Davul zurna isteğe bağlı olarak planlanabilir. Govend turları uygun müzik ve yeterli pist alanıyla planlanır; düzenlemeyi sizinle birlikte belirleriz."
+            "q": "İki ailemiz farklı yörelerden. Nasıl planlıyorsunuz?",
+            "a": "Her aile yöresini ve şarkılarını söyler. Buna göre sırayla çalan ayrı govend bölümleri hazırlanır. Kimsenin payı eksik kalmaz."
           },
           {
-            "q": "Nişan ve kına gecesini de üstleniyor musunuz?",
-            "a": "Evet. Nişan, kına gecesi ve düğün hizmetin parçasıdır — tek tek veya birlikte."
+            "q": "Davetlimiz çok kalabalık. Ses sistemi yeter mi?",
+            "a": "150 ve üzeri misafir için Prestige paketi var: teknisyen salonda olur, mekân önceden görülür. Talebinizde salonu ve misafir sayısını yazın."
           },
           {
-            "q": "Düğün DJ'i ne kadar tutar, nerelerde rezerve edilebilirsiniz?",
-            "a": "Her düğün için geçerli aynı üç paket geçerlidir, paket sayfasında görülebilir. Stuttgart çevresinde 50 km içinde ulaşım dahildir; tüm Baden-Württemberg'de ve Almanya genelinde rezervasyon yapılır; size özel teklif 24 saat içinde gelir."
+            "q": "Stuttgart dışındaki düğünlere de geliyor musunuz?",
+            "a": "Evet, Veysel Almanya genelinde çalışıyor. Stuttgart çevresinde 50 km’ye kadar ulaşım dahildir. Daha uzakta yol ve konaklama teklifte ayrı yazılır."
           }
         ]
       },
       "related": {
         "eyebrow": "Diğer sayfalar",
-        "title": "Bunlar da ilginizi çekebilir"
+        "title": "Diğer düğün türleri"
       },
       "cta": {
         "eyebrow": "Tarih",
-        "title": "Tarihiniz hâlâ boş mu?",
-        "subtitle": "İlk adım için tarih, mekân ve tahmini misafir sayısı yeterli. Ön görüşmede diller, gelenekler ve akış netleşir.",
-        "button": "Tarih sorgula"
-      }
+        "title": "Düğün tarihinizde müsait miyiz?",
+        "subtitle": "Tarihi, yeri, misafir sayısını ve ailelerinizin yöresini yazın. Uygun olup olmadığımız 24 saat içinde bildirilir.",
+        "button": "Teklif alın"
+      },
+      "sections": [
+        {
+          "title": "Govend ve repertuvar",
+          "paragraphs": [
+            "Kürt düğününün ortasında govend vardır. Sıra ya da halka halinde, torundan nineye herkes oynar. DJ tempoyu korur ve parçaları boşluk bırakmadan bağlar. Müzik kesilirse govend dağılır.",
+            "<guideSongs>Kürt klasiklerinin de yer aldığı şarkı listesinde</guideSongs> bu düğünlerde sık çalınan sekiz parça var. Size uyanları işaretleyin, eksikleri ekleyin.",
+            "Listeyi iki aileden ayrı ayrı alın, sonra birleştirin. Bir büyüğün “bu çalmazsa olmaz” dediği parçayı ayrıca işaretleyin."
+          ],
+          "points": [
+            "“Delilo” çoğu zaman ilk govendi açar.",
+            "“Şemame” hızlı govend parçasıdır.",
+            "Rojda’nın “Le Buke” şarkısı girişte ya da govendde çalınabilir.",
+            "Agire Jiyan’ın “Zer Mircan” parçası da sevilen bir govenddir."
+          ]
+        },
+        {
+          "title": "Önce yörenizi soruyoruz",
+          "paragraphs": [
+            "Amed, Serhat ve Behdinan farklı çalar, farklı oynar. Genel bir şarkı listesi bu yüzden iki aileye de uzak kalabilir. Düğünden önce şu soruları, mümkünse büyüklerle birlikte cevaplayın.",
+            "Eski aile düğünlerinden bir kayıt, uzun tariften daha çok işe yarar. Bir bağlantı ya da kısa bir video yeter.",
+            "Cevapları düğünden birkaç hafta önce gönderin. Eksik parçaları bulmak için zaman kalsın. Aynı şarkının birkaç yorumu varsa hangisini istediğinizi de yazın. Emin değilseniz büyüklerinize sorun."
+          ],
+          "points": [
+            "İki aile hangi yöreden?",
+            "Büyükler hangi sanatçıları dinliyor?",
+            "Hangi oyun mutlaka olmalı?",
+            "Hangi şarkılar kesinlikle çalınmamalı?",
+            "İlk govendin başını kim çekecek?"
+          ]
+        },
+        {
+          "title": "Sunuculuk dili",
+          "paragraphs": [
+            "<about>Veysel Durmuş</about> programı Almanca, Türkçe ve İngilizce sunuyor. Kürtçe sunuculuk yapmıyor. Yaşlı akrabalarınız daha çok Kürtçe konuşuyorsa bunu rezervasyondan önce bilmeniz gerekir.",
+            "İyi bir çözüm, aileden birinin bazı cümleleri Kürtçe söylemesidir: hoş geldiniz, konuşmalar, takıya çağrı. Mikrofonu ve sırasını DJ’den alır. Böylece akış tek elde kalır. Rezervasyonun adım adım nasıl ilerlediği <process>akış sayfasında</process> yazıyor.",
+            "Bu kişiyi önceden belirleyin ve akış planını ona da verin. Kısa cümleler yeterlidir, uzun konuşmalar pisti soğutur. Metni önceden kâğıda yazmak da yardımcı olur. Hangi anda sözün ona geçeceğini akış planında işaretleriz, böylece kimse beklemez. Büyüklerinize de haber verin."
+          ]
+        },
+        {
+          "title": "Karışık davetliler",
+          "paragraphs": [
+            "Birçok düğünde Kürt, Türk ve Alman misafirler bir arada olur. O zaman bölümler sırayla gelir: govend, Türkçe parçalarla halay, ardından pop ve güncel şarkılar. Hangisine ne kadar yer verileceği davetli listenize bağlıdır.",
+            "Bir tarafı rahatsız edebilecek şarkı ya da anons varsa önceden söyleyin. Kısa bir liste yeter. Türk tarafı için <turkishWedding>Türk düğünü âdetlerine</turkishWedding> bakabilirsiniz. Davul zurna konusunda <guideDavulZurna>davul zurna ve halay rehberi</guideDavulZurna> bilgi veriyor.",
+            "İstek şarkıları için her aileden bir sorumlu kişi belirleyin ve adlarını bize yazın. Böylece düğün sırasında kimse DJ masasında pazarlık etmek zorunda kalmaz. Listeyi düğünden önce gönderin."
+          ]
+        }
+      ]
     }
   },
   "turkishDj": {
     "meta": {
       "title": "Stuttgart Türk DJ: Düğün, Kına & Nişan | DJ Veys",
-      "description": "Stuttgart'ta Türk düğün DJ'i: halay, davul zurna ve güncel hitler, Türkçe-Almanca sunum. Tarihinizi sorgulayın, teklif isteyin."
+      "description": "Stuttgart’ta Türk düğün DJ’i: halay, davul zurna ve güncel hitler, Türkçe ve Almanca sunuculuk. Tarihinizin boş olup olmadığını sorun."
     },
     "hero": {
       "eyebrow": "Türk DJ · Stuttgart & Baden-Württemberg",
       "title": "Stuttgart'ta Türk DJ – Türk ve Alman-Türk düğünleri için",
-      "subtitle": "Güncel chart'ların yanında halay, ilk danstan önce gelin çıkarma ve salonun iki yarısını da kaybetmeden Türkçe ile Almanca arasında geçen bir sunum. {years} yılı aşkın deneyim, toplamda {events}'den fazla düğün ve etkinlik."
+      "subtitle": "DJ Veys, Stuttgart-Obertürkheim’da yaşayan bir Türk DJ’dir. Türkçe ve Almanca sunuculuk yapıyor, sazı ve gitarı canlı çalıyor. 50 km’ye kadar yol ücreti fiyata dahil."
     },
     "intro": {
       "eyebrow": "İki kültür, tek gece",
-      "title": "Türk düğünü neden kendine özgü bir DJ yaklaşımı ister",
-      "body": "Türk ya da Alman-Türk bir düğünün kendine özgü bir kurgusu vardır: büyük giriş, üç kuşağın aynı anda oynadığı halay halkaları, tüyleri diken diken eden kına anları — ve arada Almanca ve uluslararası müzik bekleyen davetliler. Veysel Stuttgart'ta yaşıyor, tam da bu karışımın içinde kendini evinde hissediyor ve {years} yılı aşkın süredir iki müzik dünyasının buluştuğu kutlamalarda çalıyor — DJ olarak, sazda ve gitarda canlı müzisyen olarak ve nefesli çalgılı canlı orkestrasıyla."
+      "title": "Stuttgart Türk DJ: müzik, mikrofon ve ses sistemi",
+      "body": "Veysel {years} yılı aşkın süredir sahnede. Bugüne kadar {events}’den fazla düğün ve etkinlikte bulundu. Halayı, takı merasimini, ilk dansı ve Alman misafirleriniz için şarkıları tek kişiyle konuşursunuz."
     },
     "pillars": {
       "eyebrow": "Farkı yaratan",
-      "title": "İki müzik dünyası, tek standart",
+      "title": "Repertuvar, canlı müzik ve sunuculuk",
       "items": {
         "repertoire": {
-          "title": "Halaydan chart'lara",
-          "text": "Türk pop, halay klasikleri ve roman havası; Almanca ve uluslararası chart'larla eşit ağırlıkta. Pisti iki tarafa göre birden okuyoruz — salonun hiçbir yarısı kendi müziğini beklemek zorunda kalmaz."
+          "title": "Türkçe ve Almanca şarkılar",
+          "text": "Türk pop, halay, roman havası ve arabesk, Almanca ve yabancı hitlerle birlikte çalınır. Kürtçe parçalar da repertuvarda."
         },
         "traditions": {
-          "title": "Gelin çıkarma, davul zurna & kına",
-          "text": "Gelenekler zamanlama ister: gelin-damat girişi, davul-zurna anları, kına töreni. Akış ve geçişler ön görüşmede dakikası dakikasına planlanır — istenirse canlı orkestra ve nefesli çalgılarla."
+          "title": "Canlı saz ve gitar",
+          "text": "İki enstrümanı da Veysel kendisi çalıyor, Türk Sanat Müziği dahil. Daha kalabalık bir sahne isterseniz nefeslilerle canlı orkestra eklenir."
         },
         "hosting": {
-          "title": "Türkçe & Almanca sunum",
-          "text": "İki aile de programın her adımını anlayabilmeli. Sunum Türkçe ile Almanca arasında akıcı geçer — istenirse İngilizce de eklenir — kimse kendini ikinci sınıf davetli hissetmez."
+          "title": "Üç dilde sunuculuk",
+          "text": "Gelin-damat girişini, takıyı ve pastayı Türkçe ve Almanca anons ediyor. Misafirleriniz için gerekirse İngilizce de konuşuyor."
         }
       }
     },
     "venues": {
       "eyebrow": "Salonlar & mekânlar",
-      "title": "Stuttgart ve çevresindeki salonlar ve etkinlik mekânları",
-      "lead": "Türk düğünü planlayanlar önce salonu arar. Stuttgart ve çevresindeki bu adresler bilinen yerlerdir ve yönlendirme amacıyla listelenmiştir.",
-      "note": "Bu işletmelerin hiçbiri resmî ortağımız değildir. Liste bir tavsiye değildir ve eksiksiz olduğu iddia edilmez; uygunluk, kapasite ve fiyatları doğrudan mekânla netleştirin."
+      "title": "Stuttgart ve çevresinde düğün salonları",
+      "lead": "Çoğu aile düğün planına salonla başlar. Aşağıdakiler Stuttgart ve çevresinde bilinen düğün salonları; yalnızca fikir vermesi için listeledik.",
+      "note": "Bu salonların hiçbiri resmî ortağımız değildir. Liste bir tavsiye değildir, eksiksiz de değildir; boş tarihleri, kapasiteyi ve fiyatı doğrudan salona sorun."
     },
     "cities": {
       "eyebrow": "Hizmet bölgesi",
       "title": "Stuttgart ve bölgesi için Türk DJ",
-      "lead": "Stuttgart, Veysel'in yaşadığı ve çalıştığı şehir — buna bölgenin şehirleri ekleniyor; birçoğunun mekânlar ve ulaşım bilgileriyle kendi sayfası var.",
+      "lead": "Veysel Stuttgart’ta yaşıyor ve çalışıyor. Bölgedeki şehirlerin mekân ve ulaşım bilgileriyle kendi sayfaları var. Kilometreler Stuttgart’tan kuş uçuşu mesafedir.",
       "bwLink": "Baden-Württemberg genelinde Türk DJ — eyalet sayfasına git",
       "deLink": "Almanya genelinde Türk düğün DJ'i — Almanya sayfasına",
       "germanTurkishLink": "Alman-Türk düğünleri için DJ — ilgili sayfaya"
@@ -1111,67 +1490,122 @@
       "title": "Çiftler rezervasyondan önce ne soruyor",
       "items": [
         {
-          "q": "Türk DJ Almanca ve uluslararası müzik de çalıyor mu?",
-          "a": "Evet — Alman-Türk düğününün özü tam olarak bu. Repertuvar Türk pop, halay ve roman havasını olduğu kadar Almanca ve uluslararası chart'ları da kapsar. Karışımın dengesini ön görüşmede birlikte belirleriz."
+          "q": "Davul zurna ne zaman uygun olur, nelere dikkat etmeli?",
+          "a": "Gelin almada, salona girişte ve nişan ya da kına törenlerinde güzel durur. Dışarıda komşuları ve çoğu yerde 22.00’den sonra başlayan gece sessizliğini hesaba katın. Salonda ise işletmenin kuralları geçerlidir."
+        },
+        {
+          "q": "Stuttgart’ta Türk DJ fiyatına neler dahil?",
+          "a": "Essential 80 davetliye kadar 6 saati, Signature 150 davetliye kadar 10 saati kapsar. Prestige’de sabit bir süre sınırı yoktur. Üçünde de ses ve ışık vardır, 50 km’ye kadar yol dahildir."
         },
         {
           "q": "Kına gecesi ve nişan da yapıyor musunuz?",
-          "a": "Evet. Kına gecesi, nişan ve düğünün her birinin kendi kurgusu var — kına töreni müziğinden gecenin programına kadar. Üçü de hizmetin sabit parçası; tek başına ya da birlikte."
+          "a": "Evet, tek başına ya da düğünle birlikte. Kına yakılırken çalınacak şarkıları ve sırayı ailelerle önceden konuşursunuz. Nişanda genellikle yüzük, konuşmalar ve oyun öne çıkar."
         },
         {
-          "q": "Stuttgart'ta Türk DJ ne kadar tutar?",
-          "a": "Paketler her düğün için aynı: çalma süresi, teknik donanım ve ekstralarıyla üç net paket — paket sayfasında görülebilir. Stuttgart çevresinde 50 km içinde ulaşım dahildir; size özel teklif 24 saat içinde gelir."
+          "q": "Gelin almaya da geliyor musunuz?",
+          "a": "Gelin alma ve gelin çıkarma isterseniz programa girer, davul zurnayla da olabilir. Talebinizde saati ve iki adresi yazın. Sabah ile akşamın nasıl birleşeceğine birlikte bakılır."
         },
         {
-          "q": "Sadece Stuttgart'ta mı, başka şehirlerde de çalıyor musunuz?",
-          "a": "Baden-Württemberg genelinde — Ludwigsburg ve Esslingen'den Karlsruhe ve Mannheim'a — ve Almanya genelinde rezervasyon yapılabilir. Bölgedeki birçok şehir için mekân ve ulaşım bilgileriyle ayrı sayfalar var."
+          "q": "Tarihimizin boş olduğunu ne zaman öğreniriz?",
+          "a": "Müsaitlik yanıtı 24 saat içinde gelir. Fiyat teklifi planlama görüşmesinden sonra hazırlanır. Tarih, yazılı sözleşmeyle kesinleşir."
         }
       ]
     },
     "cta": {
       "eyebrow": "Tarih",
-      "title": "Düğün, kına ya da nişan — tarihiniz hâlâ boş mu?",
+      "title": "Düğün, kına ya da nişan: Tarihiniz hâlâ boş mu?",
       "subtitle": "İlk adım için tarih, mekân ve yaklaşık davetli sayısı yeterli. Diller, gelenekler ve akış ön görüşmede netleşir.",
       "button": "Teklif al"
-    }
+    },
+    "sections": [
+      {
+        "title": "Stuttgart’ta Türkçe canlı müzik: saz, gitar ve orkestra",
+        "paragraphs": [
+          "<about>Veysel Durmuş</about> çocukluğundan beri saz ve gitar çalıyor. Düğününüzde DJ masasından kalkıp enstrümanın başına geçiyor. Aile masasında başlayan bir türkü, pistte halaya dönebilir.",
+          "Karşılama, yemek ya da kına gecesi gibi sakin anlar canlı müziğe yakışır. Türk Sanat Müziği parçalarını bu sırada sazla seslendiriyor.",
+          "Büyük salonlarda isterseniz nefeslilerle canlı orkestra eklenir. Sahnede yer gerektiği için bunu erken söyleyin. Hangi <services>düğün hizmetlerini</services> birleştireceğinize siz karar verirsiniz. Orkestra mı DJ mi diye düşünüyorsanız <guideBand>DJ, canlı grup ya da ikisi birden</guideBand> yazısına bakın. Sahne ve teknik fotoğrafları <gallery>galeride</gallery>."
+        ]
+      },
+      {
+        "title": "Davul zurna Stuttgart: ne zaman, nerede",
+        "paragraphs": [
+          "Davul zurna güçlü bir sestir, az ve planlı olunca tadı çıkar. En çok gelin almada, salona girişte ve halayın başında istenir. İsterseniz bu anlar akışa yazılır.",
+          "Dışarıda dikkatli olun. Stuttgart şehir merkezindeki yaya bölgesinde davul, sokak müziği olarak kabul edilmiyor. Bunun evin kapısındaki kısa bir gelin alma için geçerli olup olmadığı belli değil. Önceden Ordnungsamt’a sorun. Gece kuralları için <guideNoise>Baden-Württemberg’de kapanış saati</guideNoise> yazısı yardımcı olur.",
+          "Geleneği <guideDavulZurna>davul zurna, halay ve roman havası</guideDavulZurna> rehberinde anlattık. Kız evindeki sabah için <guideGelinAlma>gelin alma müziği</guideGelinAlma> yazısını okuyun. Salonda çalınacaksa süreyi işletmeyle de konuşun. Talep yazarken hangi anlarda istediğinizi belirtmeniz yeterli."
+        ]
+      },
+      {
+        "title": "Halaydan arabeske, poptan Alman klasiklerine",
+        "paragraphs": [
+          "Aynı salonda dedeler, kuzenler ve iş arkadaşları oturur. Bu yüzden müzik bölümler halinde ilerler. Halaya yeterince süre verilir, ardından pop ya da Almanca hitler gelir.",
+          "Düğünden önce istek listenizi ve çalınmasını istemediklerinizi yazarsınız. Ailelerin memleketi de önemlidir. Hangi oyunun herkesi piste kaldıracağı buna bağlı. İki taraf için öneriler <guideSongs>düğün şarkıları listesinde</guideSongs>.",
+          "Aileler karışıksa <germanTurkishWedding>Alman-Türk düğünü</germanTurkishWedding> sayfasına göz atın. Âdetleri ve sırasını <turkishWedding>Türk düğünü</turkishWedding> sayfasında bulursunuz."
+        ]
+      },
+      {
+        "title": "Fiyatı ne belirler, pakette ne var",
+        "paragraphs": [
+          "Fiyat çalma süresine, davetli sayısına ve teknik ihtiyaca göre değişir. Piyasadaki genel aralıklar için <guideCost>düğün DJ’i ne kadar tutar</guideCost> yazısına bakın; oradaki rakamlar DJ Veys’in fiyatı değildir. Size özel teklif planlama görüşmesinden sonra gelir. <packages>Üç paketin</packages> içeriği şöyle:"
+        ],
+        "points": [
+          "Essential: 6 saate kadar, 80 davetliye kadar, temel pist ışığı ve telsiz mikrofon",
+          "Signature: 10 saate kadar, 150 davetliye kadar, zemin spotları, ikinci hoparlör seti, nikâh ve karşılama müziği",
+          "Prestige: süre sınırı yok, 150 ve üzeri davetli, hareketli ışıklar, sahne dumanı, salonda teknisyen ve ön keşif",
+          "Yol: Stuttgart çevresinde 50 km’ye kadar dahil, yedek cihazlar her zaman yanında",
+          "Canlı orkestra ve davul zurna: isteğe bağlı, teklifte ayrıca yazılır"
+        ]
+      },
+      {
+        "title": "Stuttgart ve çevresinde salon ve bitiş saati",
+        "paragraphs": [
+          "Salonu davetli sayınız belirler. Aşağıdaki rakamlar işletmelerin kendi bilgisidir ve yalnızca fikir verir. Hiçbirini tavsiye etmiyoruz.",
+          "Her salona müziğin kaçta biteceğini sorun. Gaststätte sayılan işletmeler için Baden-Württemberg’de kapanış saati vardır, kira sözleşmeniz ise daha erken bitebilir. Ayrıntılar <guideNoise>gürültü kuralları</guideNoise> yazısında. Salonun sesini kendiniz nasıl deneyeceğinizi <guideAcoustics>düğün salonunda akustik</guideAcoustics> yazısı anlatıyor."
+        ],
+        "points": [
+          "Mahrem Eventlocation, Stuttgart-Ost: kendi sitesine göre oturarak 150, ayakta 300 kişi, sahneli ve ses sistemli",
+          "Masaal Eventlocation, Filderstadt: kendi sitesine göre Palace salonu 1.000, Suite salonu 400 kişilik",
+          "White Event Palast, Kirchheim unter Teck: kendi sitesine göre 100 ile 1.000 kişi arası, 165 araçlık otopark"
+        ]
+      }
+    ]
   },
   "turkishDjBw": {
     "meta": {
       "title": "Baden-Württemberg Türk DJ: Düğün & Kına | DJ Veys",
-      "description": "Baden-Württemberg genelinde Türk düğün DJ'i: Stuttgart'tan Mannheim ve Ulm'a düğün, kına ve nişan. Türkçe-Almanca sunum, ulaşım önceden teklifte."
+      "description": "Baden-Württemberg’de Türk düğün DJ’i: Stuttgart’tan Mannheim ve Ulm’a düğün, kına ve nişan. Türkçe ve Almanca sunuculuk, yol ücreti teklifte yazılı."
     },
     "hero": {
       "eyebrow": "Türk DJ · Baden-Württemberg",
       "title": "Baden-Württemberg genelinde Türk DJ",
-      "subtitle": "Karlsruhe'de halay, Heilbronn'da kına gecesi, Bodensee kıyısında Alman-Türk düğünü: hangi şehirde olursa olsun aynı repertuvar, aynı teknik ve Türkçe ile Almanca arasında akıcı geçen bir sunum. {years} yılı aşkın deneyim, {events}'den fazla kutlama."
+      "subtitle": "Stuttgart’tan bütün Baden-Württemberg’e gelen Türk düğün DJ’i. 50 km’ye kadar yol dahil, daha uzağı için ücret teklifte baştan yazar."
     },
     "intro": {
-      "eyebrow": "Eyaletin her yerinde evinde",
-      "title": "Türk düğünü neden şehre göre değişmez",
-      "body": "Baden-Württemberg'de Türk kökenli aileler yalnızca Stuttgart'ta yaşamıyor — Mannheim ve Karlsruhe'de de, Heilbronn, Reutlingen ya da Pforzheim'da da düğün yapılıyor. Şehirle birlikte değişen şey mekân ve ulaşım; aynı kalan şey beklenti: büyük giriş, üç kuşağı aynı anda oynatan halay, tüyleri diken diken eden kına anı ve arada Almanca ve uluslararası müzik bekleyen davetliler. Veysel bunun için Stuttgart'tan yola çıkıp eyaletin tamamına gidiyor — DJ olarak, sazda ve gitarda canlı müzisyen olarak ve nefesli çalgılı orkestrasıyla, {years} yılı aşkın süredir."
+      "eyebrow": "Eyaletin her yerinde",
+      "title": "Stuttgart dışında düğün yapıyorsanız",
+      "body": "Ulm’daki bir düğün için de Heilbronn’daki için de halay, kına ve iki dilde sunuculuk aynı şekilde konuşulur. Değişen üç şey var: yol, salon ve şehrin kuralları. Bunları onay vermeden netleştirin."
     },
     "pillars": {
       "eyebrow": "Eyalet genelinde geçerli",
-      "title": "Hangi şehir olursa olsun aynı Türk programı",
+      "title": "Yol, program ve salon",
       "items": {
         "reach": {
-          "title": "Ulaşım tüm eyalette",
-          "text": "Stuttgart çevresinde 50 km içinde ulaşım paketlere dahil; ötesi imzadan önce teklifte ayrı bir kalem olarak görünür. Rezervasyon Ludwigsburg'dan Bodensee'ye kadar yapılır — söz komşu şehirlerle sınırlı değil, eyaletin tamamı için geçerli."
+          "title": "Yol ücreti baştan yazılı",
+          "text": "Salonunuz 50 km’den uzaksa mesafe ve gerekiyorsa konaklama teklifte ayrı satırlarda görünür."
         },
         "program": {
-          "title": "Gelenekler birlikte yolculuk eder",
-          "text": "Gelin çıkarma, davul-zurna anları, kına töreni: Türk düğününün kurgusu şehre değil, hazırlığa bağlıdır. Akış ön görüşmede dakikası dakikasına planlanır — Mannheim'da da Esslingen'de de, istenirse canlı orkestrayla."
+          "title": "Nişan, kına ve düğün",
+          "text": "İsterseniz tek geceyi, isterseniz birkaçını ayırtırsınız. Her tarih için müziği, törenleri ve anonsları ayrı konuşursunuz."
         },
         "families": {
-          "title": "İki aile, tek gece",
-          "text": "Bir aile Stuttgart bölgesinden, diğeri Karlsruhe'den gelse de akşamın sonunda tek bir salon birlikte oynar. Sunum Türkçe ile Almanca arasında akıcı geçer — istenirse İngilizce de — ve programın her adımında iki tarafı birden taşır."
+          "title": "Salona kendi sistemiyle",
+          "text": "Büyük ses ve ışık sistemi ekipman aracıyla gelir. İkinci laptop, yedek controller ve yedek amfi de yanındadır."
         }
       }
     },
     "cities": {
       "eyebrow": "Şehirler",
       "title": "Şehrinizde Türk DJ",
-      "lead": "Bu şehirlerin her birinin mekânlar, ulaşım ve oraya özgü sorularla kendi düğün sayfası var — Stuttgart içinse Türk DJ hizmetini ayrıntısıyla anlatan ayrı bir sayfa.",
+      "lead": "Bu şehirlerin her birinin mekânlar, ulaşım ve oraya özgü sorularla kendi düğün sayfası var. Stuttgart için Türk DJ hizmetini ayrıntısıyla anlatan ayrı bir sayfa bulunuyor. Kilometreler Stuttgart’tan kuş uçuşu mesafedir.",
       "stuttgartLink": "Stuttgart'ta Türk DJ — ayrıntılı sayfaya git",
       "note": "Şehriniz listede yok mu? Çok uzak olduğundan değil — tarihi doğrudan sorabilirsiniz."
     },
@@ -1205,7 +1639,7 @@
           "towns": "Ravensburg, Singen, Radolfzell, Überlingen, Weingarten"
         }
       ],
-      "note": "Yaşadığınız yer burada geçmiyor mu? Bu liste örnektir, sınır değil — belirleyici olan mesafedir ve o her zaman önceden teklifte yazılıdır.",
+      "note": "Yaşadığınız yer listede yok mu? Liste yalnızca örnek veriyor. Belirleyici olan mesafedir, o da teklifte baştan yazar.",
       "deLink": "Baden-Württemberg dışında mı? — Almanya sayfasına git"
     },
     "faq": {
@@ -1213,67 +1647,115 @@
       "title": "Eyalet genelinde Türk DJ — çiftler ne soruyor",
       "items": [
         {
-          "q": "Türk DJ'i farklı kılan ne — normal bir düğün DJ'i yetmez mi?",
-          "a": "Fark repertuvarda ve kurguda: halay halkaları, gelin çıkarma ve kına anları kendi müzik bilgisini ve kendi zamanlamasını ister; sunumun da Türkçe ile Almanca arasında geçebilmesi gerekir. İkisini birden getiren bir DJ'in akşam doğaçlama yapmasına gerek kalmaz — bu hizmetin klasik düğün DJ'liğinin yanında ayrı bir sayfa olmasının nedeni bu."
+          "q": "Salonumuzu önceden görmeye gelir misiniz?",
+          "a": "Prestige paketinde salon keşfi vardır. Diğer paketlerde fotoğraf, salon planı ve görevlinin telefonu işimizi görür. Salona elektrik girişlerini ve yükleme yolunu da sorun."
         },
         {
-          "q": "Kına gecesi ve düğün farklı şehirlerde — olur mu?",
-          "a": "Olur. Kına gecesi bir şehirde, düğün başka bir şehirde — planlama için bunlar iki ayrı tarih ve iki ayrı yol demektir; ikisi de önceden teklifte yazılıdır. Müzik, teknik ve sunum iki gecede de aynı elde kalır ve aynı ön görüşmede planlanır."
+          "q": "Salondan ayrıca ses sistemi kiralamamız gerekir mi?",
+          "a": "Hayır, ses ve ışık paketlerin içindedir. Salonun kendi sabit sistemini kullanma şartı varsa bunu talebinizde yazın. Bağlantı önceden kontrol edilir."
         },
         {
-          "q": "Şehrimizin bu sitede kendi sayfası yok — hizmet bölgesinin dışında mı kalıyor?",
-          "a": "Hayır. Ayrı sayfalar en büyük şehirler için var; rezervasyon eyaletin tamamı için yapılıyor. Kendi sayfası olmayan yerlerde yalnızca yerel ayrıntı bilgisi eksik — akış ve teklif aynı şekilde işliyor: yeri söylersiniz, kesin mesafe yazılı teklifte yer alır."
+          "q": "300 kişilik ya da daha kalabalık düğüne yeter mi?",
+          "a": "150’den fazla davetli için Prestige paketi düşünülmüştür. Salonun farklı bölümlerine ses verir ve gece boyunca bir teknisyen başında durur. Davetli sayısını ve salonu yazın."
         },
         {
-          "q": "Baden-Württemberg'de Türk DJ için ne kadar erken rezervasyon yapmalı?",
-          "a": "Yazın gözde cumartesileri erken dolar — tarih ne kadar erken netleşirse o kadar iyi. Talep için tarih, şehir ve yaklaşık davetli sayısı yeterli; müsaitlik yanıtı genellikle 24 saat içinde gelir."
+          "q": "Baden-Württemberg’deki düğünümüz için ne zaman yazmalıyız?",
+          "a": "Tarih ve salon belli olur olmaz yazın, yaz cumartesileri için bir yıl önceden sormak iyi olur. İlk adımda tarih, yer ve yaklaşık davetli sayısı yeter."
         }
       ]
     },
     "cta": {
       "eyebrow": "Tarih",
-      "title": "Stuttgart'tan Bodensee'ye — tarihiniz hâlâ boş mu?",
+      "title": "Stuttgart'tan Bodensee'ye — tarihinizde müsait miyiz?",
       "subtitle": "İlk adım için tarih, şehir ve yaklaşık davetli sayısı yeterli. Diller, gelenekler ve akış ön görüşmede netleşir.",
       "button": "Teklif al"
-    }
+    },
+    "sections": [
+      {
+        "title": "Yol ücreti: 50 km’ye kadar ve sonrası",
+        "paragraphs": [
+          "Başlangıç noktası Stuttgart-Obertürkheim. 50 km’ye kadar yol <packages>paket fiyatına</packages> dahildir. Daha uzakta mesafe, siz onay vermeden teklifte yazılır. Aşağıdaki rakamlar şehir merkezine kara yolu mesafesidir ve trafik hesaba katılmamıştır. Salonunuz daha yakın ya da uzak olabilir. Kendi salonunuz için kesin mesafe teklifte yer alır."
+        ],
+        "points": [
+          "Esslingen: yaklaşık 5 km, dahil olan mesafenin içinde",
+          "Ludwigsburg: yaklaşık 20 km, o da dahil",
+          "Reutlingen: yaklaşık 46 km, sınırın altında",
+          "Karlsruhe: yaklaşık 90 km, yol ücreti teklifte görünür",
+          "Mannheim: yaklaşık 138 km, konaklama gerekirse o da baştan konuşulur. Adımlar için <process>rezervasyon nasıl ilerler</process> sayfasına bakın"
+        ]
+      },
+      {
+        "title": "Baden-Württemberg’de kapanış saati ve gece sessizliği",
+        "paragraphs": [
+          "Lokanta ve eğlence mekânlarında hafta içi kapanış saati 03.00’te başlar. Cumartesiye ve pazara bağlanan gecelerde 05.00’te başlar, ikisinde de 06.00’da biter. Bu yalnızca üst çerçevedir, son sözü salon sözleşmesi söyler. Daha uzun kutlama, ancak işletme şehirden ek süre izni (Sperrzeitverkürzung) alırsa mümkündür. Rezervasyonla ilgili yanıtlar <questions>sık sorulan sorularda</questions>.",
+          "Bir de şehirlerin kendi kuralları var. Akşam saatlerinde pencerelerin kapanmasını ya da sesin kısılmasını isteyebilirler:"
+        ],
+        "points": [
+          "Heilbronn: gece sessizliği nisan-eylül arasında 23.00’te, diğer aylarda 22.00’de başlar",
+          "Pforzheim: içerideki müzik dışarıyı rahatsız etmemeli, özellikle 22.00’den sonra, cuma ve cumartesi 23.00’ten sonra",
+          "Karlsruhe: konut bölgelerinde müzik dışarı taşıyorsa kapı ve pencereler 22.00’den sonra kapalı tutulur",
+          "Geniş anlatım: <guideNoise>kapanış saati ve gürültü kuralları</guideNoise>"
+        ]
+      },
+      {
+        "title": "Stuttgart dışındaki büyük düğün salonları",
+        "paragraphs": [
+          "Türk düğünlerinde davetli listesi çoğu zaman uzundur. Aşağıdaki mekânlar kaç kişi aldıklarını kendileri belirtiyor. Liste yalnızca fikir verir, tavsiye değildir. Salonu tutmadan önce müziğin bitiş saatini ve sabit ses sistemi olup olmadığını sorun."
+        ],
+        "points": [
+          "Harmonie Heilbronn, Theodor-Heuss-Saal: kendi sitesine göre yemekli düzende 1.000 kişi, bölünmüş salon 500",
+          "Osterfeldhalle, Esslingen-Berkheim: kendi sitesine göre yemekli düzende 500, ek bölümle 669 kişi",
+          "Achalm Hof, Reutlingen: kendi sitesine göre masa düzeninde yaklaşık 280 kişi, bitiş 03.00, konfeti yasak",
+          "150’den kalabalık düğünler için <packages>salon keşfi içeren Prestige</packages> var. Sorularınızı <booking>talep formuyla</booking> iletin"
+        ]
+      },
+      {
+        "title": "Kına bir şehirde, düğün başka şehirde",
+        "paragraphs": [
+          "Örneğin gelin Karlsruhe’de oturuyor, düğün ise Stuttgart’ta. Böyle bir plan rahatça yapılır. Rezervasyonda iki ayrı tarih ve iki ayrı yol olarak geçer. Her birinin yol ücreti teklifte görünür.",
+          "Her gece için kimin organize ettiğini ve hangi şarkıların şart olduğunu yazın. Kınada çoğu zaman kına yakma töreni ve iki tarafın kadınları için oyun havaları olur. Hazırlık için <guideKina>kına gecesi rehberini</guideKina> okuyun.",
+          "Ailelerden biri Almansa âdetler mikrofonda kısaca anlatılır. Fikirler <guideTwoFamilies>iki aile, tek düğün</guideTwoFamilies> yazısında. Yalnızca Stuttgart’ta kutluyorsanız <turkishDj>Stuttgart Türk DJ</turkishDj> sayfası salonları ve hizmeti anlatıyor."
+        ]
+      }
+    ]
   },
   "turkishDjDe": {
     "meta": {
-      "title": "Almanya Türk Düğün DJ'i – Kına & Nişan | DJ Veys",
-      "description": "Almanya genelinde rezerve edilebilen Türk ve Alman-Türk düğün DJ'i: düğün, kına ve nişan, Türkçe-Almanca sunum. Tarihinizi hemen sorgulayın."
+      "title": "Almanya Türk DJ: Düğün, Kına & Nişan | DJ Veys",
+      "description": "Almanya genelinde Türk düğün DJ’i: kına, nişan ve düğün, halay, davul zurna, Türkçe ve Almanca sunuculuk. Stuttgart’tan ulaşım. Hemen yazın."
     },
     "hero": {
       "eyebrow": "Türk DJ · Almanya geneli",
-      "title": "Almanya genelinde Türk DJ",
-      "subtitle": "Münih ya da Berlin, Frankfurt ya da Hamburg: halay, gelin çıkarma ve Türkçe-Almanca sunum Stuttgart'tan eksiksiz yola çıkar — {years} yılı aşkın deneyim ve {events}'den fazla kutlamayla."
+      "title": "Almanya genelinde Türk DJ: düğün, kına ve nişan",
+      "subtitle": "DJ Veys Almanya’nın her yerine geliyor. Yol ve gerekiyorsa konaklama, siz onay vermeden teklifte yazılı olur."
     },
     "intro": {
-      "eyebrow": "Bir niş, koca bir ülke",
-      "title": "Türk DJ için neden şehir dışından rezervasyon yapılır",
-      "body": "Türk ve Alman-Türk düğünleri Almanya'nın her yerinde yapılıyor — Berlin'den Köln ve Ruhr bölgesine, Frankfurt'tan Münih'e. Bunun için DJ arayan, nadiren \"şehirden herhangi biri\"ni arar; halay halkasını okuyabilen, kına kurgusunu bilen ve Türkçe ile Almanca arasında geçen bir sunum yapabilen birini arar. Tam da bu yüzden şehir sınırlarının ötesinden rezervasyon yapılır: Veysel Stuttgart'ta yaşıyor ve Almanya genelinde rezerve edilebiliyor — DJ olarak, sazda ve gitarda canlı müzisyen olarak ve canlı orkestrasıyla, {years} yılı aşkın süredir."
+      "eyebrow": "Almanya'nın her yerinde",
+      "title": "Stuttgart’tan uzakta da Türk düğün DJ’i",
+      "body": "Almanya’da düğün DJ’i arıyorsunuz ama salonunuz Bavyera’da, Ren boyunda ya da kuzeyde. Veysel Stuttgart’tan gelip çalıyor, saz ve gitarla eşlik ediyor, Türkçe ve Almanca sunuculuk yapıyor. Hangi cihazların geleceğini, hangilerinin orada kiralanacağını önceden bilirsiniz."
     },
     "pillars": {
       "eyebrow": "Uzun mesafede",
-      "title": "Şehir dışı rezervasyonu pratik kılan şey",
+      "title": "Teklif, teknik ve tek muhatap",
       "items": {
         "logistics": {
-          "title": "Ulaşım ve konaklama teklifte yazılı",
-          "text": "Münih de olsa Berlin de olsa: yol, yazılı teklifte ayrı bir kalem olarak durur; geceye uzayan kutlamalarda konaklamayla birlikte. Çok uzun mesafelerde kendi sistemini ülkenin bir ucuna taşımak yerine yerinde teknik kiralanabilir — bu da imzadan önce netleşir, sonra değil."
+          "title": "Yol masrafı ayrı satırda",
+          "text": "Mesafe ve konaklama paketten ayrı yazılır. Uzaklığın fiyata etkisini görürsünüz."
         },
         "program": {
-          "title": "Program mesafeyle küçülmez",
-          "text": "Chart'ların yanında halay, ilk danstan önce gelin çıkarma, kendi kurgusuyla kına töreni: akış ön görüşmede dakikası dakikasına planlanır ve Hamburg'da da Stuttgart'takiyle aynıdır — istenirse canlı orkestra ve nefesli çalgılarla."
+          "title": "Kendi sistemi ya da kiralama",
+          "text": "Mesafeye göre cihazlar ekipman aracıyla gelir ya da size yakın bir firmadan kiralanır. Bunu rezervasyondan önce kararlaştırırsınız."
         },
         "oneSupplier": {
-          "title": "Üç ayrı tedarikçi yerine tek muhatap",
-          "text": "DJ, sazda ve gitarda canlı müzik, Almanca-Türkçe-İngilizce sunum ve etkinlik teknolojisi tek elden gelir. Kendi şehrinizden uzaktaki bir kutlama için bunun anlamı şu: tek ön görüşme, tek sözleşme, tek muhatap — üç ayrı tedarikçiyi uzaktan koordine etmek yerine."
+          "title": "Her şey tek sözleşmede",
+          "text": "DJ, canlı saz ve gitar, sunuculuk ve ses-ışık için tek kişiyle anlaşırsınız."
         }
       }
     },
     "metros": {
       "eyebrow": "Şehirler",
       "title": "Münih'te, Berlin'de, Hamburg'da ya da Köln'de Türk DJ",
-      "lead": "Bütün büyük metropol bölgelerinde rezervasyon yapılabilir — örnek şehirlerle bir genel bakış:",
+      "lead": "Almanya'nın bütün büyük şehirlerine geliyoruz — örnek şehirlerle genel bakış:",
       "items": [
         {
           "metro": "Münih & Güney Bavyera",
@@ -1304,7 +1786,7 @@
           "towns": "Strasbourg, Colmar, Basel, Zürih"
         }
       ],
-      "note": "Şehriniz geçmiyor mu? Bu liste örnektir — belirleyici olan posta kodu değil, tarihtir.",
+      "note": "Şehriniz yok mu? Liste yalnızca örnek. Tarih ve yeri yazıp sorun.",
       "bwLink": "Tüm şehir sayfalarıyla Baden-Württemberg — eyalet sayfasına git",
       "stuttgartLink": "Stuttgart'ta Türk DJ — ayrıntılı sayfaya git",
       "germanTurkishLink": "Alman-Türk düğünleri için DJ — ilgili sayfaya"
@@ -1314,25 +1796,85 @@
       "title": "Şehir dışından rezervasyon — çiftler ne soruyor",
       "items": [
         {
-          "q": "DJ Stuttgart'taysa Münih ya da Berlin'deki rezervasyon nasıl işler?",
-          "a": "Stuttgart'taki gibi — yalnızca lojistik eklenir. Ön görüşme zaten görüntülü ya da telefonla yapılır; ulaşım, gerekiyorsa konaklama ve çok uzak mesafelerde yerinde teknik kiralama, siz onay vermeden önce yazılı teklifte ayrı kalemler olarak durur."
+          "q": "DJ Veys ne kadar uzağa geliyor?",
+          "a": "Almanya’nın her yerine ve Avrupa’ya. Fikir vermesi için: Stuttgart’tan Münih’e kara yoluyla yaklaşık 220 km, Köln’e 370 km, Hamburg’a 670 km."
         },
         {
-          "q": "Halayıyla, kınasıyla tam Türk programı Hamburg'da ya da Köln'de de olur mu?",
-          "a": "Olur — şehir dışından rezervasyonun anlamı zaten bu. Halay, gelin çıkarma, kına kurgusu ve Türkçe-Almanca sunum şehre değil, hazırlığa bağlıdır. Nerede neyin çalınacağını ön görüşme belirler; mesafe bunu değiştirmez."
+          "q": "Düğün kaça kadar sürebilir?",
+          "a": "Önce salon sözleşmesi, sonra eyalet yasası ve belediye belirler. Essential’da 6 saate, Signature’da 10 saate kadar çalma süresi vardır. Prestige’de sabit sınır yoktur."
         },
         {
-          "q": "Kendi şehrimizden bir DJ yerine neden Stuttgart'tan?",
-          "a": "İstediğiniz programı karşılayan yerel bir DJ varsa, o da iyi bir seçimdir. Şehir dışından rezervasyon, kombinasyon önemliyse yapılır: Türkçe ve uluslararası repertuvar, sazda ve gitarda canlı müzik, canlı orkestra ve üç dilli sunum tek elden — ve teklifte şeffaf duran bir ulaşım kalemiyle."
+          "q": "Uzak mesafede pakete ne eklenir?",
+          "a": "50 km’yi aşan yol ve gerekiyorsa konaklama. Ses ya da ışık orada kiralanacaksa o da teklifte yazar. Kararınızı bunları gördükten sonra verirsiniz."
+        },
+        {
+          "q": "Önceden Stuttgart’a gelmemiz gerekir mi?",
+          "a": "Hayır, planlama görüntülü ya da telefonla yapılır. Salon fotoğraflarını, saat planını ve istek şarkılarınızı gönderin. Kalan soruları görüşmede çözeriz."
+        },
+        {
+          "q": "Uzakta bir cihaz bozulursa ne olur?",
+          "a": "Yedekler hep yanındadır: ikinci laptop, yedek controller ve yedek amfi. Sistem orada kiralanıyorsa firmada kime ulaşılacağı önceden netleştirilir."
         }
       ]
     },
     "cta": {
       "eyebrow": "Tarih",
-      "title": "Stuttgart'tan sizin şehrinize — tarihiniz hâlâ boş mu?",
+      "title": "Stuttgart'tan sizin şehrinize — tarihinizde müsait miyiz?",
       "subtitle": "İlk adım için tarih, şehir ve yaklaşık davetli sayısı yeterli. Lojistik, diller ve akış ön görüşmede netleşir.",
       "button": "Teklif al"
-    }
+    },
+    "sections": [
+      {
+        "title": "Türk DJ Almanya: şehir dışından rezervasyon nasıl yürür",
+        "paragraphs": [
+          "Tarihi, şehri, salonu ve yaklaşık davetli sayısını <booking>talep formuna</booking> yazarsınız. O günün boş olup olmadığını 24 saat içinde öğrenirsiniz.",
+          "Ardından görüntülü ya da telefonla görüşülür. Akış, müzik, diller ve salon konuşulur. Sonra bütün kalemleri gösteren yazılı teklif gelir. Sözleşme imzalanınca tarih sizindir.",
+          "Dört adımı <process>rezervasyon sayfasında</process> görebilirsiniz. Günün uzunluğuna hangi sürenin yettiğini <packages>paketlerden</packages> seçersiniz. Uzaktan gelen DJ için salonla kurulum saatini konuşun. Kurulum ilk misafirden iki üç saat önce yapılır ve çalma süresinden sayılmaz."
+        ]
+      },
+      {
+        "title": "Eyalete göre kaça kadar eğlenebilirsiniz",
+        "paragraphs": [
+          "Kapanış saati lokanta ve benzeri işletmeler için geçerlidir ve eyaletten eyalete değişir. Belediyeler farklı kural koyabilir. Salonun kaça kadar açık kalacağı kira sözleşmesinde yazar. <guideNoise>Baden-Württemberg</guideNoise> için ayrıca bir rehberimiz var. Düğün tarihiniz yılbaşına denk geliyorsa bunu ayrıca sorun."
+        ],
+        "points": [
+          "Baden-Württemberg: 03.00’ten, cumartesi ve pazara bağlanan gecelerde 05.00’ten 06.00’ya kadar",
+          "Bavyera: 05.00 ile 06.00 arası, yılbaşı gecesinde yok",
+          "Kuzey Ren-Vestfalya: yerel kural yoksa 05.00 ile 06.00 arası",
+          "Hamburg: pazar ile perşembe gecelerinde 05.00 ile 06.00 arası, cuma ve cumartesi gecesi yok",
+          "Diğer eyaletlerde salona ya da Ordnungsamt’a sorun. Başka soruların yanıtı <questions>sık sorulan sorularda</questions>"
+        ]
+      },
+      {
+        "title": "Kendi ses sistemi mi, yerinde kiralama mı",
+        "paragraphs": [
+          "Veysel’in büyük sistemi ekipman aracıyla taşınır. Kara yoluyla gidilen yerlere birlikte gelebilir. Çok uzun yollarda oradan kiralamak daha mantıklı olabilir. Hangisinin geçerli olduğu teklifte yazar.",
+          "Uçakla gelirse en gerekli parçaları yanına alır. Ses ve ışık o zaman yerinde kiralanır. Bu yüzden salonda sabit ne olduğunu erkenden sorun.",
+          "Veysel ses ve ışık cihazı da kiraya veriyor, ayrıntısı <services>hizmetler</services> sayfasında. Sınır dışında kutluyorsanız <europe>Avrupa’da düğün DJ’i</europe> sayfasına bakın. Yol ve konaklama için <guideTravel>uzak düğüne DJ ayarlamak</guideTravel> yazısını okuyun. Salonun elektrik girişlerini ve yükleme kapısını gösteren birkaç fotoğraf işi kolaylaştırır."
+        ]
+      },
+      {
+        "title": "Uzaktan düğün planlamak",
+        "paragraphs": [
+          "Yüz yüze buluşmadan da gece ayrıntısıyla hazırlanır. Mutlaka çalınacaklar, istekler ve istenmeyenler için bir liste alırsınız. Giriş, yemek, takı ve pasta saatleri de buraya eklenir.",
+          "O gün kimin karar vereceğini de yazın. Bu bir abla, bir dayı ya da nikâh şahidi olabilir. Böylece gelin ile damada soru gelmez.",
+          "Saat planı için <guideTimeline>örnek düğün akışına</guideTimeline> bakın. Âdetlerin sırası <guideSchedule>Almanya’da Türk düğünü</guideSchedule> rehberinde. Önünüzde nişan varsa <guideNisan>nişan planlama</guideNisan> rehberi işinize yarar."
+        ]
+      },
+      {
+        "title": "DJ Veys’in yayımlanan düğünleri",
+        "paragraphs": [
+          "Tarihi, yeri ve davetli sayısıyla dört örnek. Fotoğraflar ve ayrıntılar <weddings>gerçek düğünler</weddings> sayfasında. Kendi şehriniz için tarihi ve salonu yazıp sorun."
+        ],
+        "points": [
+          "Aalen, Ostertag: 70 davetli, 12 Aralık 2026",
+          "Stuttgart, Masaal: 200 davetli, 7 Kasım 2026",
+          "Ludwigsburg, Hochberg Location: 350 davetli, 8 Kasım 2025",
+          "Prag yakınında Hostivice: 40 davetli, 25 Ocak 2025",
+          "Daha fazla fotoğraf ve video <gallery>galeride</gallery>, DJ masasındaki kişiyi <about>Veysel Durmuş</about> sayfasında tanıyın"
+        ]
+      }
+    ]
   },
   "answers": {
     "hero": {
@@ -1340,10 +1882,10 @@
       "title": "Stuttgart'ta düğün DJ'i hakkında tüm yanıtlar",
       "subtitle": "Rezervasyon, fiyatlar, süreç, müzik, teknik donanım, hukuk ve Türk düğünleri hakkında {count} ayrıntılı yanıt — tıklamadan, açıp kapatmadan doğrudan okunur."
     },
-    "entity": "DJ Veys, {owner} tarafından {city} merkezli olarak yürütülen düğün DJ'i, canlı müzik ve sunuculuk hizmetidir. {years} yılı aşkın süredir Baden-Württemberg'de, Almanya genelinde ve Avrupa'da düğün ve etkinliklere eşlik ediyor; Almanca, Türkçe ve İngilizce canlı sunum yapıyor ve Alman-Türk, Türk ve çok kültürlü düğünlerde uzmanlaştı. Bugüne kadar {events}+ kutlamaya eşlik etti — DJ olarak, sazda ve gitarda canlı müzisyen olarak ve nefesli sazları da olan canlı bir orkestrayla.",
+    "entity": "DJ Veys, {owner} tarafından {city} merkezli olarak yürütülen düğün DJ'i, canlı müzik ve sunuculuk hizmetidir. {years} yılı aşkın süredir Baden-Württemberg'de, Almanya genelinde ve Avrupa'da düğün ve etkinliklerde çalıyor; Almanca, Türkçe ve İngilizce sunuculuk yapıyor ve Alman-Türk, Türk ve çok kültürlü düğünlerde uzmanlaştı. Bugüne kadar {events}+ düğün ve etkinlikte yer aldı — DJ olarak, sazda ve gitarda canlı müzisyen olarak ve nefesli çalgılı canlı bir orkestrayla.",
     "meta": {
-      "title": "Düğün DJ'i: Fiyat, Akış & Rezervasyon Soruları | DJ Veys",
-      "description": "Düğün DJ'i hakkında {count} yanıt: ne kadar tutar, akşam nasıl ilerler, hangi müzik ve ekipman dahil, Türk düğünleri için de."
+      "title": "Düğün DJ’i Hakkında {count} Soru ve Cevap | DJ Veys",
+      "description": "Düğün DJ’i hakkında {count} kısa cevap: rezervasyon, sözleşme, ses ve ışık, şarkı istekleri, yol, ayrıca Türk ve Kürt düğünleri."
     },
     "updated": "Son güncelleme: {date}",
     "seeAlso": "Süreçle ilgili on kısa soruyu daha şu sayfada yanıtlıyoruz:",
@@ -1371,8 +1913,8 @@
     },
     "keyFacts": {
       "years": "Yıllık deneyim",
-      "events": "Eşlik edilen düğün & etkinlik",
-      "languages": "Dilde canlı sunum",
+      "events": "Çaldığımız düğün & etkinlik",
+      "languages": "Dilde sunuculuk",
       "serviceArea": "Hizmet bölgesi",
       "capabilitiesLabel": "Hizmetler"
     }
@@ -1380,8 +1922,8 @@
   "booking": {
     "hero": {
       "eyebrow": "Talep",
-      "title": "Tarihiniz hâlâ boş mu?",
-      "subtitle": "Üç kısa adım, iki dakikadan az. 24 saat içinde size özel bir yanıt alırsınız — bağlayıcı değil."
+      "title": "Tarihinizde müsait miyiz?",
+      "subtitle": "Üç kısa adım, iki dakika bile sürmez. Tarihinizin boş olup olmadığını 24 saat içinde öğrenirsiniz. Sormak sizi bağlamaz."
     },
     "stepLabel": "Adım {current} / {total}",
     "steps": {
@@ -1390,13 +1932,13 @@
       "contact": "İletişim"
     },
     "fields": {
-      "eventDate": "Kutlamanın tarihi",
+      "eventDate": "Düğün ya da etkinlik tarihi",
       "eventDatePlaceholder": "GG.AA.YYYY",
-      "eventType": "Kutlama türü",
+      "eventType": "Organizasyon türü",
       "city": "Şehir",
       "cityPlaceholder": "örn. Stuttgart",
-      "venue": "Mekân (biliyorsanız)",
-      "venuePlaceholder": "örn. Weingut Schloss …",
+      "venue": "Salon ya da mekân (biliyorsanız)",
+      "venuePlaceholder": "örn. düğün salonunun adı",
       "guests": "Yaklaşık davetli sayısı",
       "startTime": "Başlangıç",
       "endTime": "Bitiş (yaklaşık)",
@@ -1412,7 +1954,7 @@
       "messagePlaceholder": "Bahçede nikâh töreni, yaklaşık 120 davetli, Türk-Alman aile, saat 3'e kadar parti …",
       "source": "Bizi nasıl buldunuz?",
       "services": "Hangi hizmetlerle ilgileniyorsunuz?",
-      "hostingLanguage": "Tercih ettiğiniz sunum dili",
+      "hostingLanguage": "Sunuculuk hangi dilde olsun?",
       "consent": "{privacyLink} metnini okudum; bu talebin işlenmesi amacıyla verilerimin işlenmesini kabul ediyorum.",
       "privacyLinkText": "Gizlilik Politikası"
     },
@@ -1448,7 +1990,7 @@
     },
     "services": {
       "dj": "DJ & müzik",
-      "hosting": "Sunum (Türkçe/Almanca/İngilizce)",
+      "hosting": "Sunuculuk (Türkçe/Almanca/İngilizce)",
       "liveMusic": "Canlı müzik (saz & gitar)",
       "avRental": "Ses, ışık & sahne tekniği"
     },
@@ -1460,11 +2002,11 @@
     },
     "availability": {
       "checking": "Müsaitlik kontrol ediliyor …",
-      "free": "Bu tarih şu an boş.",
-      "freeHint": "Tarih ancak sözleşmeyle bloke edilir — kısa sürede güvence altına alın.",
+      "free": "Bu tarihte şu an müsaitiz.",
+      "freeHint": "Tarih ancak sözleşmeyle sizin için ayrılır — beklemeden yazın.",
       "taken": "Bu tarih için hâlihazırda bir rezervasyon var.",
-      "takenHint": "Yine de yazın — ikinci kutlamalar ve iptaller için bekleme listesi tutuyoruz.",
-      "unknown": "Müsaitlik, talebinizin ardından tarafımızca kişisel olarak kontrol edilecek.",
+      "takenHint": "Yine de yazın — iptal olursa diye bekleme listesi tutuyoruz.",
+      "unknown": "Talebinizden sonra takvime bakıp size kendimiz yazıyoruz.",
       "pastDate": "Lütfen gelecekte bir tarih seçin."
     },
     "calendar": {
@@ -1495,7 +2037,7 @@
     },
     "success": {
       "title": "Talebiniz bize ulaştı.",
-      "text": "Teşekkür ederiz, {name}. Birazdan e-posta ile onay alacaksınız; {date} tarihindeki gününüz için 24 saat içinde size özel bir dönüş yapacağız.",
+      "text": "Teşekkür ederiz, {name}. Talebinizin ulaştığını birazdan e-postayla da bildireceğiz; {date} tarihinde müsait olup olmadığımızı 24 saat içinde size kendimiz yazacağız.",
       "whatsapp": "WhatsApp'tan daha da hızlı ilerler",
       "backHome": "Ana sayfaya dönün"
     },
@@ -1508,40 +2050,93 @@
       "title": "Doğrudan konuşmayı mı tercih edersiniz?",
       "text": "Yakın tarihler ve aklınıza takılan sorular için en hızlı yol WhatsApp.",
       "responseTime": "Yanıt süresi genellikle 24 saatin altında."
-    }
+    },
+    "sections": [
+      {
+        "title": "Düğün DJ’i tutarken hangi bilgiler gerekli?",
+        "paragraphs": [
+          "Bilgiler ne kadar netse sonradan o kadar az soru sorulur. Belli olmayan yeri boş bırakabilirsiniz. Süreyle davetli sayısının hangi pakete uyduğunu <packages>paketler</packages> gösteriyor. Salonu gezerken <guideVenues>salona sorulacak sorular</guideVenues> listesi işinize yarar. Çalınmasını istemediğiniz şarkıları şimdiden not edebilirsiniz."
+        ],
+        "points": [
+          "Düğün tarihi",
+          "Şehir ve biliniyorsa salon",
+          "Yaklaşık davetli sayısı",
+          "Hangi geceler: kına, nişan, düğün",
+          "Sunuculuk dili"
+        ]
+      },
+      {
+        "title": "Talebi gönderince ne oluyor?",
+        "paragraphs": [
+          "E-postanıza bir onay gelir. Tarihinizin boş olup olmadığını 24 saat içinde öğrenirsiniz.",
+          "Ardından görüntülü ya da telefonla planlama görüşmesi yapılır. Akış, müzik ve salon konuşulur. Yazılı teklif bu görüşmeden sonra gelir. Tarih ancak sözleşmeyle sizin olur.",
+          "Düğün gününe kadarki adımlar <process>süreç sayfasında</process>. Diğer yanıtlar <questions>sık sorulan sorularda</questions>."
+        ]
+      },
+      {
+        "title": "Tarih belli değil mi, ya da iki gece mi var?",
+        "paragraphs": [
+          "Formda tarih seçmek zorunlu. Tarihiniz henüz kesinleşmediyse düşündüğünüz günleri WhatsApp’tan yazın.",
+          "İki gece kutlayacaksanız formda ilk tarihi seçin. İkincisini yer ve davetli sayısıyla mesaj alanına yazın. Böylece iki geceyi birlikte konuşabiliriz. Hazırlık için <guideKina>kına gecesi</guideKina> yazısı yardımcı olur. Başka sorular <questions>sık sorulan sorularda</questions>."
+        ]
+      }
+    ]
   },
   "gallery": {
     "hero": {
       "eyebrow": "Galeri",
-      "title": "Fotoğraf & video",
-      "subtitle": "Düğün ve etkinliklerden aftermovie'ler, reels'ler ve fotoğraflar."
+      "title": "Düğün DJ’inden fotoğraflar",
+      "subtitle": "Düğün ve etkinliklerden fotoğraflar: salonda DJ kabini, canlı müzisyenler, saz, sunuculuk ve ekipman."
     },
     "filterAll": "Tümü",
     "filterPhoto": "Fotoğraflar",
     "filterVideo": "Videolar",
-    "empty": "Galeri şu anda hazırlanıyor."
+    "empty": "Galeri şu anda hazırlanıyor.",
+    "sections": [
+      {
+        "title": "Fotoğraflarda neler var?",
+        "paragraphs": [
+          "Fotoğraflar DJ Veys’i salonda iş başında gösteriyor. Pultun, ışıkların ve hoparlörlerin bir düğünde nasıl durabileceğini görürsünüz.",
+          "Verilen hizmetler <services>düğün ve etkinlik</services> sayfasında anlatılıyor. Onu tanımak için <about>DJ Veys hakkında</about> sayfasına bakabilirsiniz."
+        ],
+        "points": [
+          "Düğün salonlarında DJ pultu",
+          "Canlı çalınan saz",
+          "Mikrofonla sunuculuk ve canlı müzisyenler",
+          "Işık efektleri ve yer sisi",
+          "Kutlamadan önce kurulmuş ekipman"
+        ]
+      },
+      {
+        "title": "Gerçek düğün videoları nerede?",
+        "paragraphs": [
+          "Yapılmış düğünlerin videoları <weddings>gerçek düğünler</weddings> sayfasında. Orada her kutlamanın tarihini, şehrini, salonunu ve davetli sayısını da görürsünüz.",
+          "İzlerken anonslara ve müzik geçişlerine kulak verin. Kendi düğününüzde hangi bölümleri istediğinizi düşünün. Bunları <booking>talebinize</booking> yazarsanız planlama görüşmesinde konuşulur."
+        ]
+      }
+    ]
   },
   "epk": {
     "hero": {
-      "eyebrow": "Press Kit",
-      "title": "EPK & partnerler",
-      "subtitle": "Mekânlar, organizatörler, ajanslar ve basın için materyaller — doğrudan indirilebilir."
+      "eyebrow": "DJ Veys hakkında",
+      "title": "Veysel Durmuş: DJ, müzisyen ve sunucu",
+      "subtitle": "Düğün gecenizde DJ kabininde duran, sazı eline alan ve mikrofonu tutan kişi."
     },
-    "bioShort": "Kısa biyografi",
-    "bioLong": "Uzun versiyon",
+    "bioShort": "Kısaca",
     "bio": {
-      "short": "Veysel Durmuş, 12 yılı aşkın süredir Alman-Türk, Türk ve çok kültürlü düğün ve etkinlikler için DJ, müzisyen ve sunucu olarak çalışıyor. 200'ü aşkın kutlamaya eşlik etti, sazda ve gitarda canlı çaldı ve üç dilde sunum yaptı: Almanca, Türkçe, İngilizce.",
+      "short": "Veysel Durmuş, 12 yılı aşkın süredir Alman-Türk, Türk ve çok kültürlü düğün ve etkinlikler için DJ, müzisyen ve sunucu olarak çalışıyor. 200'ü aşkın düğün ve etkinlikte yer aldı, saz ve gitarı canlı çaldı ve üç dilde sunuculuk yaptı: Almanca, Türkçe, İngilizce.",
       "long": [
         "Veysel Durmuş çocukluğundan beri saz ve gitar çalıyor — müzik onun için hiçbir zaman yalnızca bir hobi olmadı, en başından beri bir ifade biçimiydi. Bugün sese ve zamanlamaya dair bu kulağı DJ, canlı müzisyen ve sunucu olarak Alman-Türk, Türk ve çok kültürlü düğün ve etkinliklere taşıyor; 12 yılı aşkın süredir ve eşlik ettiği 200'den fazla kutlamayla.",
         "Asıl mesleği bilişimci (Informatiker) — bu mesleğin getirdiği titizliği ve planlama disiplinini doğrudan her etkinliğe taşıyor: düşünülmüş bir akış, temiz teknik kurulum, sürpriz yok.",
         "Özel hayatında maraton koşucusu ve triatloncu. Bir düğünün sabahında 10 kilometre koşup akşam piste tam enerjiyle çıktığı çok olur. Düğün sezonu bittiğinde ise enerji toplamak için dağlara, Alpler'de kamp yapmaya gidiyor.",
         "Kendi sözleri bunu en iyi özetliyor: “Amacım sadece müzik çalmak değil. Amacım duygu yaratmak.” Ve: “Ancak kendisi enerji dolu olan, bu enerjiyi başkalarına da geçirebilir.”"
+      ],
+      "headings": [
+        "Çocukluğundan beri müzisyen",
+        "Asıl mesleği bilişim",
+        "Düğün sabahı on kilometre",
+        "Kendi sözleriyle"
       ]
-    },
-    "stats": {
-      "years": "DJ & müzisyen olarak {years}+ yıl deneyim",
-      "events": "Eşlik edilen {events}+ düğün & etkinlik",
-      "languages": "Almanca, Türkçe & İngilizce sunum"
     },
     "downloads": "İndirmeler",
     "downloadPress": "Basın fotoğrafları (ZIP)",
@@ -1550,24 +2145,48 @@
     "downloadPending": "Hazırlanıyor",
     "partnersTitle": "Mekânlar & partnerler",
     "pressTitle": "Basın & medya",
-    "contactTitle": "Booking iletişimi"
+    "contactTitle": "Doğrudan iletişim",
+    "personalStoryAlt": "Veysel Durmuş açık havada bir bankta bağlama çalıyor, arkada üzüm bağları ve bir yerleşim",
+    "roles": {
+      "title": "Düğününüzde neler yapar",
+      "items": [
+        {
+          "title": "DJ",
+          "text": "Halay, Roman havası ve Türkçe pop, Almanca ve uluslararası hitlerin yanında. Hazır bir listeye göre değil, misafirlerinize göre çalar."
+        },
+        {
+          "title": "Canlı müzik",
+          "text": "Sazı ve gitarı kendisi çalar, isterseniz nefeslilerle birlikte canlı orkestra da katılır."
+        },
+        {
+          "title": "Sunuculuk",
+          "text": "Almanca, Türkçe ve İngilizce; böylece iki aile de programın her anını anlar."
+        },
+        {
+          "title": "Dinî bölüm",
+          "text": "İslami düğünlerde Kur'an'ı kendisi okur, ardından eğlence bölümüne geçişi yönetir."
+        }
+      ]
+    },
+    "contactText": "Mekânların, düğün organizatörlerinin ve basının soruları da düğün talepleriyle aynı adrese gelir.",
+    "setupDetailAlt": "Veysel Durmuş ışıklı DJ kabininin başında, salonda yer sisi ve ışık atmosferi"
   },
   "city": {
     "eyebrow": "Yerinde düğün DJ'i",
     "hero": {
       "title": "{city} düğün DJ'i",
-      "ctaNote": "Bağlayıcı olmayan talep – 24 saat içinde yanıt."
+      "ctaNote": "Sormak sizi bağlamaz – 24 saat içinde yanıt."
     },
     "meta": {
-      "title": "{city} DJ – Düğün DJ'i & Sunucu | DJ Veys",
-      "description": "{city} ve çevresinde DJ ve sunucu: düğün, kına ve kutlamalarda Türkçe, Almanca ve İngilizce sunum, DJ ve canlı müzik tek elden."
+      "title": "{city} Düğün DJ'i – Türk DJ & Sunucu | DJ Veys",
+      "description": "{city} ve çevresinde düğün, kına ve nişan için Türk DJ: halay, canlı saz, Türkçe, Almanca ve İngilizce sunuculuk. Tarihinizi sorun, 24 saatte yanıt."
     },
     "travel": {
       "eyebrow": "Ulaşım & şeffaflık",
       "title": "{city} için ulaşım"
     },
     "distance": {
-      "homeBase": "Veysel'in yaşadığı ve çalıştığı yer — ulaşım yok, ulaşım ücreti yok.",
+      "homeBase": "Veysel'in yaşadığı ve çalıştığı şehir — yol masrafı yok.",
       "included": "{city} için ulaşım dahildir (Stuttgart'tan yaklaşık {km} km).",
       "notIncluded": "{city} için ulaşım, fiyata dahil mesafenin dışında kalıyor (yaklaşık {km} km) ve teklifte ayrıca gösterilir.",
       "population": "yaklaşık {count} nüfus"
@@ -1575,30 +2194,31 @@
     "offer": {
       "eyebrow": "Yerinde hizmetler",
       "title": "{city} için neler sunuyoruz",
-      "orchestraLabel": "Nefesli sazlarıyla DJ & canlı orkestra"
+      "orchestraLabel": "DJ ve nefesli çalgılı canlı orkestra"
     },
     "bicultural": {
       "eyebrow": "İki kültür, tek gece",
-      "title": "{city} bölgesinde Türk DJ – Alman-Türk gücü burada da",
-      "languagesTitle": "Sunum dilleri",
+      "title": "{city} için iki kültürü de bilen Türk DJ",
+      "languagesTitle": "Sunuculuk dilleri",
       "stateLink": "Baden-Württemberg genelinde Türk DJ — daha fazla bilgi"
     },
     "localAngle": {
       "eyebrow": "Neden burada",
-      "title": "{city} bölgesinde farkı yaratan"
+      "title": "{city} düğünlerinde neler önemli?"
     },
     "proof": {
       "eyebrow": "Yerinde",
       "weddingsTitle": "{city} şehrinde gerçek düğünler",
       "venuesTitle": "{city} şehrinde DJ Veys'in çaldığı mekânlar",
       "viewWedding": "Düğüne git",
-      "allWeddings": "Tüm gerçek düğünler"
+      "allWeddings": "Tüm gerçek düğünler",
+      "recentTitle": "DJ Veys’in çaldığı gerçek düğünler"
     },
     "venues": {
       "eyebrow": "Mekânlar",
-      "title": "{city} bölgesindeki bilinen düğün mekânları",
+      "title": "{city} düğün salonları ve mekânları",
       "note": "Not: Bu mekânların hiçbiri resmî partnerimiz değildir – bunlar yalnızca fikir vermesi için sıralanmış, şehirde ve çevresinde bilinen yerlerdir. Şehir dışında kalan mekânlarda bu ayrıca belirtilir.",
-      "empty": "Bu listeyi doğrulanmamış isimlerle doldurmak yerine {city} için özenle araştırıyoruz. Tercih ettiğiniz mekânı bize anlatın – kurulum ona göre planlanır."
+      "empty": "{city} için henüz salon adı vermiyoruz, çünkü yalnızca bilgilerini kontrol ettiğimiz mekânları yazıyoruz. Düğünün nerede olacağını bize yazın: Ses, ışık ve kurulum ona göre planlanır."
     },
     "venueKind": {
       "saal": "Salon",
@@ -1618,13 +2238,19 @@
     "nearby": {
       "eyebrow": "Çevrede",
       "title": "{city} çevresinde de çalıyoruz",
-      "servicesTitle": "DJ Veys'de daha fazlası"
+      "servicesTitle": "Diğer hizmetlerimiz"
     },
     "cta": {
       "eyebrow": "Sonraki adım",
-      "title": "{city} için tarihiniz hâlâ boş mu?",
-      "subtitle": "İki dakikadan kısa sürede {city} için müsaitliği öğrenin ve bağlayıcı olmayan teklifinizi alın.",
-      "button": "{city} için tarih sorgulayın"
+      "title": "{city} düğününüz için müsait miyiz?",
+      "subtitle": "İki dakikada {city} için müsait olup olmadığımıza bakın ve teklif isteyin; teklif sizi bağlamaz.",
+      "button": "{city} için teklif alın"
+    },
+    "local": {
+      "eyebrow": "Yerinde",
+      "title": "{city} için bilmeniz gerekenler",
+      "source": "Kaynak: {label}",
+      "note": "Aralık 2026’da kontrol edildi. Saatleri ve kuralları rezervasyondan önce salona ya da belediyeye mutlaka onaylatın. Salonları yön göstermek için yazıyoruz; ortağımız ya da referansımız değiller."
     }
   },
   "contact": {
@@ -1637,12 +2263,39 @@
     "emailText": "Ayrıntılı talepler ve belgeler için",
     "phoneText": "Pzt – Cum, 10 – 18 arası",
     "areaTitle": "Hizmet bölgesi",
-    "areaText": "{areas} çevresinde düzenli olarak çalıyoruz — ve kutlama olan her yerde.",
+    "areaText": "DJ Veys kutlamanız için şu şehirlere ve başka yerlere de geliyor: {areas}. Stuttgart çevresinde 50 km’ye kadar yol dahildir.",
     "formCta": "Talep formuna gidin",
     "formSectionEyebrow": "Mesaj yazın",
     "socialTitle": "Takip edin",
     "instagramCta": "Instagram'da takip edin",
-    "youtubeCta": "YouTube'da abone olun"
+    "youtubeCta": "YouTube'da abone olun",
+    "sections": [
+      {
+        "title": "WhatsApp, telefon mu, e-posta mı?",
+        "paragraphs": [
+          "Tarih sormak için en derli toplusu <booking>talep formu</booking>; tarih, yer ve davetli sayısı baştan yazılmış olur. Birçok yanıt <questions>sık sorulan sorularda</questions> da var. Her mesajda tarih ve yeri baştan yazmanız iyi olur."
+        ],
+        "points": [
+          "WhatsApp: kısa sorular ve yakın tarihler",
+          "Telefon: pazartesiden cumaya, 10 ile 18 arası",
+          "E-posta: uzun talepler, akış planı ve salon planı gibi belgeler"
+        ]
+      },
+      {
+        "title": "Stuttgart-Obertürkheim’den salonunuza",
+        "paragraphs": [
+          "DJ Veys Stuttgart-Obertürkheim’de. Baden-Württemberg’in her yerine, Almanya’ya ve Avrupa’ya gidiyor. 50 km’den uzaksa yol teklifte ayrı kalem olarak yazılır. Bu yüzden salonun yerini talepte belirtin.",
+          "Türkçe, Almanca ya da İngilizce yazıp konuşabilirsiniz. Bölge için <turkishDjBw>Baden-Württemberg Türk DJ</turkishDjBw> sayfasına, yurt dışındaki düğünler için <europe>Avrupa’da düğün DJ’i</europe> sayfasına bakın."
+        ]
+      },
+      {
+        "title": "Salonlar, organizatörler, basın ve kiralama",
+        "paragraphs": [
+          "Bir çift için organizasyon yapıyor, salon işletiyor ya da düğünler üzerine yazıyor musunuz? Bu sayfadaki formu kullanıp uygun konuyu seçin. Sorunuz doğru başlıkla gelsin.",
+          "Kendisiyle ilgili bilgiler <about>DJ Veys hakkında</about> sayfasında. Yalnızca ekipman kiralayacaksanız önce <services>düğün ve etkinlik</services> sayfasındaki bölümü okuyun. Sonra tarihi, yeri ve mekânın büyüklüğünü yazın."
+        ]
+      }
+    ]
   },
   "contactForm": {
     "title": "Başka bir sorunuz mu var?",
@@ -1688,9 +2341,9 @@
     "close": "Kapat",
     "continueToWhatsapp": "WhatsApp'tan devam edin",
     "privacyNote": "Verdiğiniz bilgiler, talebinizin işlenmesi amacıyla saklanır. <privacyLink>Gizlilik Politikası</privacyLink>",
-    "messageIntro": "Merhaba DJ Veys, bir DJ ile ilgileniyorum.",
+    "messageIntro": "Merhaba DJ Veys, DJ hizmetiniz hakkında bilgi almak istiyorum.",
     "messageLabels": {
-      "eventType": "Kutlama",
+      "eventType": "Organizasyon",
       "date": "Tarih",
       "city": "Yer",
       "guests": "Davetli",
@@ -1698,7 +2351,7 @@
     },
     "steps": {
       "eventType": {
-        "question": "Kutlama türü"
+        "question": "Organizasyon türü"
       },
       "date": {
         "question": "Tarih"
@@ -1721,8 +2374,8 @@
         "options": {
           "dj": "DJ",
           "djOrchestra": "DJ & Orkestra",
-          "hosting": "+ Sunum",
-          "technik": "+ Teknik"
+          "hosting": "+ Sunuculuk",
+          "technik": "+ Ses & ışık"
         }
       }
     }
@@ -1947,66 +2600,65 @@
     "youtubeStrip": {
       "eyebrow": "YouTube",
       "title": "En yeni videolar",
-      "cta": "Kanala abone olun",
-      "empty": "Yeni videolar çok yakında. Şimdiden abone olun."
+      "cta": "Kanala abone olun"
     }
   },
   "regions": {
-    "eyebrow": "Avrupa'da Destination Wedding",
+    "eyebrow": "Avrupa'da düğün",
     "hub": {
       "meta": {
-        "title": "Avrupa'da destination wedding için düğün DJ'i | DJ Veys",
-        "description": "Avrupa'da destination wedding için Alman-Türk düğün DJ'i: Avusturya, İsviçre, Hollanda, Belçika, Fransa. Almanca, Türkçe ve İngilizce canlı sunum."
+        "title": "Avrupa'da Türk DJ: Avusturya, İsviçre, Hollanda | DJ Veys",
+        "description": "Avrupa'da Türk düğün DJ'i: Avusturya, İsviçre, Hollanda, Belçika, Fransa ve ötesi. Halay, canlı saz, üç dilde sunuculuk. Yol masrafı baştan belli."
       },
       "hero": {
-        "title": "Avrupa'da destination wedding için düğün DJ'i",
-        "subtitle": "Alman-Türk, çok dilli sunum ve şeffaf hesaplanan ulaşım – Baden-Württemberg'in ötesinde de rezerve edilebilir, Stuttgart standardından ödün vermeden."
+        "title": "Avrupa'da Türk düğün DJ'i",
+        "subtitle": "Düğününüz Avrupa'nın neresinde olursa olsun: halay, saz ve gitarla canlı müzik, Türkçe, Almanca ve İngilizce sunuculuk — yol masrafı baştan teklifte."
       },
       "intent": {
         "eyebrow": "Sık aranan",
-        "title": "Şehir adı olmadan da: doğru yanıtlar",
+        "title": "Yurt dışında düğün: en çok sorulanlar",
         "items": [
           {
             "q": "Almanya genelinde çalışan bir Türk düğün DJ'i var mı?",
-            "a": "Evet. DJ Veys'in merkezi Stuttgart ve Baden-Württemberg'dir; München'den Hamburg'a Almanya genelinde rezerve edilebilir. Ulaşım ve teknik, her yer için teklifte ayrı ayrı hesaplanır; sunum her yerde aynıdır: Almanca, Türkçe, İngilizce."
+            "a": "Evet. DJ Veys'in merkezi Stuttgart; Münih'ten Hamburg'a Almanya'nın her yerine geliyor. Yol ve ses-ışık sistemi teklifte ayrı ayrı yazar; sunuculuk her yerde aynıdır: Türkçe, Almanca, İngilizce."
           },
           {
-            "q": "Yurt dışındaki bir destination wedding için düğün DJ'i rezerve edebilir miyim?",
-            "a": "Evet. Beş ülke ayrıntılı olarak hazırlandı – Avusturya, İsviçre, Hollanda, Belçika, Fransa – her biri kendi ulaşım mantığı ve kendi teknik özellikleriyle. Diğer Avrupa ülkeleri de rezerve edilebilir; ulaşım her seferinde ayrıca hesaplanır."
+            "q": "Yurt dışındaki düğünüm için Almanya'dan DJ getirebilir miyim?",
+            "a": "Evet. Avusturya, İsviçre, Hollanda, Belçika ve Fransa için yolu ve teknik koşulları ayrı sayfalarda anlattık. Diğer Avrupa ülkelerine de geliyoruz; yol masrafı her seferinde ayrıca hesaplanır."
           },
           {
             "q": "Yurt dışındaki bir Türk düğünü için DJ bulunur mu?",
-            "a": "Evet, bu en güçlü yanlardan biri: Almanya dışında Alman-Türk, tamamen Türk ve çok kültürlü düğünler; halay, canlı orkestra unsurları ve üç dilli sunumla – Stuttgart'takiyle aynı standart, yalnızca ulaşım teklifte ayrıca gösterilir."
+            "a": "Evet. Almanya dışındaki Türk, Alman-Türk ve çok kültürlü düğünlere halay, canlı orkestra ve üç dilde sunuculukla geliyoruz; yalnızca yol masrafı teklifte ayrıca yazar."
           },
           {
             "q": "Düğünler için ne kadar uzağa gidiyorsunuz?",
-            "a": "Stuttgart çevresindeki çekirdek yarıçapta ulaşım genellikle dahildir; Almanya genelinde ve Avrupa genelinde düzenli olarak talep alıyoruz ve her iki durumda da rezervasyon yapılabilir. Mesafe; ön hazırlık süresini ve maliyeti belirler, gelme isteğimizi değil."
+            "a": "Stuttgart çevresinde 50 km içinde ulaşım dahildir; Almanya'nın ve Avrupa'nın her yerine geliyoruz. Mesafe hazırlık süresini ve masrafı etkiler, gelme isteğimizi değil."
           }
         ]
       },
       "countries": {
-        "eyebrow": "Beş ülke ayrıntılı olarak",
-        "title": "Ayrıntılı hazırlandı, hazır kalıp değil",
-        "subtitle": "Her ülke kendi ulaşım mantığı, kendi teknik özellikleri ve kendi diaspora bağıyla – bilinçli olarak şehir sayfaları yok, aşağıdaki sorulara bakın."
+        "eyebrow": "Ülke ülke",
+        "title": "Avusturya, İsviçre, Hollanda, Belçika, Fransa",
+        "subtitle": "Her ülkenin yolu, teknik koşulları ve oradaki Türk topluluğu farklı; ayrıntılar ülke sayfalarında."
       },
       "more": {
-        "eyebrow": "Beş ülkenin ötesinde",
-        "title": "Avrupa genelinde diğer ülkeler de rezerve edilebilir",
-        "text": "Aşağıdaki ülkeler için henüz ayrı bir sayfa yok – yine de aynı özenle rezerve edilebilirler. Ulaşım, konaklama ve teknik, size özel teklifte ayrıca gösterilir. AB gümrük birliği dışındaki hedeflerde (örn. Norveç, İsviçre'de olduğu gibi) teknik ekipman için ATA Karnesi ile ek bir gümrük adımı gerekir – bu da teklifte hesaba katılır.",
+        "eyebrow": "Diğer ülkeler",
+        "title": "Diğer Avrupa ülkelerine de geliyoruz",
+        "text": "Aşağıdaki ülkeler için henüz ayrı bir sayfa yok, ama oralara da geliyoruz. Yol, konaklama ve ses-ışık sistemi size özel teklifte ayrı ayrı yazar. AB gümrük birliği dışındaki ülkelerde (örn. Norveç ve İsviçre) ekipman için ATA Karnesi ile ek bir gümrük adımı gerekir; bu da teklifte hesaba katılır.",
         "cta": "{country} için talep gönderin"
       },
       "languages": {
         "eyebrow": "Açıkçası",
-        "title": "Canlı sunum gerçekte hangi dillerde yapılıyor",
-        "text": "Canlı sunum Almanca, Türkçe ve İngilizce yapılır – burada anılan her ülkede, o ülkenin dilinden bağımsız olarak. Bu web sitesi, mümkün olduğunca çok çiftin okuyup talep gönderebilmesi için birden fazla dilde yayında; bu, düğün gecesindeki sunum dilinden farklı bir şeydir."
+        "title": "Sunuculuk hangi dillerde yapılıyor?",
+        "text": "Sunuculuk burada adı geçen her ülkede Türkçe, Almanca ve İngilizce yapılır. Bu site, daha çok çift okuyabilsin diye birden fazla dilde yayında; bu, düğün gecesindeki sunuculuk dilleriyle aynı şey değildir."
       },
       "faq": {
         "eyebrow": "Sık sorulan sorular",
-        "title": "Destination wedding hakkında sorular",
+        "title": "Yurt dışında düğün hakkında sorular",
         "items": [
           {
-            "q": "Neden tek tek Avrupa şehirleri için ayrı sayfalar yok?",
-            "a": "Çünkü yerel Google sonuçları yakınlık ve o bölgede bir Google İşletme Profili gerektirir – Stuttgart merkezli bir sağlayıcının Oslo'da ya da Amsterdam'da ikisi de yoktur. Gerçek ve birbirinden farklı içeriğe sahip ülke sayfaları hem daha dürüst hem de gerçekten işe yarar; birbirinin aynısı onlarca şehir sayfası ise tam olarak Google'ın spam kurallarının doorway sayfa saydığı şeydir."
+            "q": "Avrupa'da hangi şehirlere geliyorsunuz?",
+            "a": "Viyana, Graz, Zürih, Bern, Amsterdam, Rotterdam, Brüksel, Anvers, Paris, Strazburg, Kopenhag, Stockholm, Oslo ve başka şehirlere. Her şehrin kendi sayfasında Stuttgart'a uzaklık ve yol bilgisi yazar. Şehriniz listede yoksa yine de yazın."
           },
           {
             "q": "Yurt dışındaki bir düğün için ne kadar önceden talep göndermeliyim?",
@@ -2014,11 +2666,11 @@
           },
           {
             "q": "Yurt dışına ulaşım nasıl hesaplanır?",
-            "a": "Her zaman size özel teklifte ayrı ayrı ve şeffaf şekilde: yol mesafesi ya da hafif teknik ekipmanla uçuş, konaklama ve AB gümrük birliği dışındaki hedeflerde (örn. İsviçre, Norveç) teknik ekipman için ATA Karnesi ile ek bir gümrük adımı."
+            "a": "Her zaman teklifte ayrı ayrı: yol ya da uçuş, konaklama ve AB gümrük birliği dışındaki yerlerde (örn. İsviçre, Norveç) ekipman için ATA Karnesi ile ek bir gümrük adımı."
           },
           {
             "q": "Burada listelenmeyen ülkelerde de çalıyor musunuz?",
-            "a": "Evet. En ayrıntılı hazırlanan beş ülke bunlar; diğer Avrupa hedefleri de prensip olarak rezerve edilebilir – ulaşım her seferinde ayrıca hesaplanır."
+            "a": "Evet. Ayrıntılı sayfası olan beş ülke bunlar; diğer Avrupa ülkelerine de geliyoruz, yol masrafı her seferinde ayrıca hesaplanır."
           }
         ]
       },
@@ -2026,78 +2678,78 @@
         "eyebrow": "Sonraki adım",
         "title": "Yurt dışındaki düğününüz – gelin konuşalım",
         "subtitle": "İlk, bağlayıcı olmayan bir değerlendirme için ülke, tarih ve yaklaşık davetli sayısı yeterli.",
-        "button": "Destination wedding için talep gönderin"
+        "button": "Yurt dışı düğünü için teklif alın"
       }
     },
     "country": {
       "meta": {
-        "title": "Düğün DJ'i {country} — Destination Wedding | DJ Veys",
-        "description": "{country} için düğün DJ'i rezerve edilebilir: Alman-Türk, Almanca, Türkçe ve İngilizce çok dilli sunum. Ulaşım ve teknik şeffaf şekilde hesaplanır."
+        "title": "{country} Türk Düğün DJ'i – Kına & Nişan | DJ Veys",
+        "description": "{country} düğünleri için Türk DJ: halay, gelin alma, canlı saz, Türkçe, Almanca ve İngilizce sunuculuk. Yol ve ekipman masrafı teklifte açıkça yazar."
       },
-      "eyebrow": "Destination Wedding",
+      "eyebrow": "Yurt dışında düğün",
       "hero": {
-        "title": "{country} için düğün DJ'i",
+        "title": "{inCountry} Türk düğün DJ’i",
         "ctaNote": "Bağlayıcı olmayan talep – 24 saat içinde yanıt."
       },
       "availability": {
         "verifiedTitle": "Daha önce çaldık",
-        "verifiedText": "DJ Veys daha önce {city} şehrinde çaldı – bugüne kadar Almanya dışındaki tek belgelenebilir sahne.",
-        "availableTitle": "{country} için rezerve edilebilir",
-        "availableText": "{country} için henüz kendi referans etkinliğimiz yok – ama her zaman talep edebilirsiniz; diğer her rezervasyonla aynı özenle ele alınır."
+        "verifiedText": "DJ Veys {city} şehrinde daha önce çaldı. Görüntüleri Instagram’da.",
+        "availableTitle": "{country} düğünlerine de geliyoruz",
+        "availableText": "Bu ülkeden henüz gösterebileceğimiz bir düğün yok. Yine de yazın; her düğüne aynı özeni gösteriyoruz."
       },
       "logistics": {
         "eyebrow": "Ulaşım & şeffaflık",
-        "title": "{country} için ulaşım"
+        "title": "{toCountry} ulaşım"
       },
       "distance": {
         "label": "Stuttgart'tan yaklaşık {km} km (kuş uçuşu, {city})"
       },
       "whatChanges": {
         "eyebrow": "Yurt dışında ne değişir",
-        "title": "{country} ülkesinde teknik, elektrik ve resmi koşullar"
+        "title": "{inCountry} teknik, elektrik ve resmî koşullar"
       },
       "diaspora": {
         "eyebrow": "İki kültür, tek gece",
-        "title": "Alman-Türk gücü – {country} ülkesinde de"
+        "title": "{inCountry} Türk düğünleri"
       },
       "languages": {
         "eyebrow": "Açıkçası",
-        "title": "{country} için sunum dilleri"
+        "title": "{inCountry} sunuculuk hangi dillerde?"
       },
       "faq": {
         "eyebrow": "Sık sorulan sorular",
-        "title": "{country} ülkesindeki düğünlerle ilgili sorular"
+        "title": "{inCountry} düğün hakkında sorular"
       },
       "nearby": {
-        "eyebrow": "Avrupa genelinde de rezerve edilebilir",
+        "eyebrow": "Avrupa'nın diğer ülkelerine de geliyoruz",
         "title": "Diğer ülkelere genel bakış",
         "hubCta": "Tüm ülkeler tek bakışta"
       },
       "cta": {
         "eyebrow": "Sonraki adım",
-        "title": "{country} ülkesindeki düğününüz – gelin konuşalım",
-        "subtitle": "{country} için tarihi ve kapsamı bağlayıcı olmadan sorgulayın.",
+        "title": "{inCountry} mi evleniyorsunuz? Gelin, konuşalım",
+        "subtitle": "Tarihinizi ve düğünün kapsamını yazın; bağlayıcı değildir.",
         "button": "{country} için talep gönderin"
       }
     }
   },
   "cro": {
     "responseTimeBadge": "Yanıt genellikle 24 saat içinde.",
-    "seasonScarcity": "{year} yılında {count} cumartesi şimdiden doldu — erken sorgulayın.",
+    "seasonScarcity": "{year} yılında {count} cumartesi şimdiden doldu — tarihinizi erkenden sorun.",
     "trust": {
       "followers": "{count} takipçi",
       "years": "{count}+ yıl deneyim",
-      "events": "{count}+ etkinliğe eşlik edildi",
-      "languages": "{count} dilde canlı sunum"
+      "events": "{count}+ düğün ve etkinlik",
+      "languages": "{count} dilde sunuculuk"
     },
     "saveForLater": {
       "title": "Henüz tam emin değil misiniz?",
-      "text": "Sorun değil — bağlayıcı olmadan yazın, size uygun olduğunda her şeyi konuşuruz.",
+      "text": "Sorun değil — yine de yazın, sizi bağlamaz; uygun olduğunuzda konuşuruz.",
       "whatsappCta": "WhatsApp'tan not bırakın",
       "mailCta": "E-posta ile not bırakın",
-      "whatsappPrefill": "Merhaba, DJ Veys'de bir tarihle ilgileniyorum ama henüz emin değilim. Bunu bağlayıcı olmadan konuşabilir miyiz?",
-      "whatsappPrefillWithDate": "Merhaba, DJ Veys'de {date} tarihiyle ilgileniyorum ama henüz emin değilim. Bunu bağlayıcı olmadan konuşabilir miyiz?",
-      "mailSubject": "Bağlayıcı olmayan talep – tarih ön kaydı"
+      "whatsappPrefill": "Merhaba, düğünümüz için bir tarih düşünüyoruz ama henüz kesin değil. Önce kısaca konuşabilir miyiz?",
+      "whatsappPrefillWithDate": "Merhaba, {date} tarihini düşünüyoruz ama henüz kesin değil. Önce kısaca konuşabilir miyiz?",
+      "mailSubject": "Tarih sorusu – henüz kesin değil"
     }
   },
   "media": {
@@ -2106,13 +2758,13 @@
   },
   "destination": {
     "meta": {
-      "title": "{city} Türk DJ – Düğün & Kına | DJ Veys",
-      "description": "{city} için Türk ve Alman-Türk düğün DJ’i: halay, gelin çıkarma, Türkçe ve Almanca sunum. Ulaşım Stuttgart’tan – hemen talepte bulunun."
+      "title": "{city} Türk DJ & Canlı Müzik – Düğün, Kına | DJ Veys",
+      "description": "{city} düğünleri için Türk DJ: halay, gelin alma, saz ve gitarla canlı müzik, Türkçe-Almanca sunuculuk. Tarihinizi sorun, 24 saatte yanıt alın."
     },
     "hero": {
       "eyebrow": "Türk DJ · {country}",
       "title": "{city} için Türk DJ",
-      "subtitle": "{city} düğün, kına ve nişan: halay, gelin çıkarma ve Türkçe-Almanca sunum – Stuttgart’tan DJ Veys ile, yaklaşık {km} km uzaktan."
+      "subtitle": "Düğün, kına ve nişan için {city} şehrine geliyoruz: halay, gelin alma, saz ve gitarla canlı müzik, Türkçe-Almanca sunuculuk. Stuttgart’a kuş uçuşu yaklaşık {km} km."
     },
     "intro": {
       "eyebrow": "{country}",
@@ -2120,46 +2772,47 @@
     },
     "status": {
       "verifiedTitle": "DJ Veys burada daha önce çaldı",
-      "verifiedText": "{city} gösterisi, Instagram’daki “Viyana” öne çıkanında belgelenmiştir.",
-      "openTitle": "Rezervasyona açık – kendine ait referans etkinlik yok",
-      "openText": "{city} için yayımlanmış bir gösteri yok. DJ Veys yine de burada rezerve edilebilir ve ulaşım teklifte açıkça gösterilir."
+      "verifiedText": "DJ Veys’in {city} sahnesinden görüntüler Instagram’da, “Viyana” adlı öne çıkan hikâyelerde.",
+      "openTitle": "Buraya da geliyoruz – burada henüz referans düğünümüz yok",
+      "openText": "{city} için henüz yayımladığımız bir düğün yok. DJ Veys yine de geliyor; yol masrafı teklifte açıkça yazar."
     },
     "travel": {
       "eyebrow": "Ulaşım",
       "title": "Stuttgart’tan {city} yolculuğu",
-      "near": "Stuttgart’a kuş uçuşu yaklaşık {km} km: etkinlik günü varış gerçekçi. Yol mesafesi ve – geceye uzayan kutlamalarda – konaklama teklifte ayrı kalemler olarak yer alır.",
-      "far": "Stuttgart’a kuş uçuşu yaklaşık {km} km: araçla bir günlük yolculuk. Yol mesafesi ve konaklama, onaydan önce teklifte tek tek gösterilir, fiyata dahil edilmez.",
-      "flight": "Stuttgart’a kuş uçuşu yaklaşık {km} km: bu bir uçuştur. Gerekli olanlar bagajda gelir, ses ve ışık kural olarak yerinde kiralanır. Uçuş, kira ve konaklama teklifte ayrı yer alır."
+      "near": "Stuttgart’a kuş uçuşu yaklaşık {km} km; düğün günü yola çıkıp yetişiyoruz. Yol ve – gece geç biten düğünlerde – konaklama teklifte ayrı ayrı yazar.",
+      "far": "Stuttgart’a kuş uçuşu yaklaşık {km} km; araçla bir günlük yol. Yol ve konaklama masrafı paket fiyatının içinde değildir; siz onaylamadan önce teklifte ayrı ayrı yazar.",
+      "flight": "Stuttgart’a kuş uçuşu yaklaşık {km} km; yani uçakla geliyoruz. Gerekli ekipman bagajla gelir, ses ve ışık sistemi genellikle orada kiralanır. Uçak bileti, kiralama ve konaklama teklifte ayrı ayrı yazar."
     },
     "bring": {
-      "eyebrow": "Neler gelir",
-      "title": "Türk kutlaması için program",
+      "eyebrow": "Program",
+      "title": "Düğününüze neler getiriyoruz",
       "items": [
-        "Halay, davul-zurna anları ve Türk klasiklerini güncel hitlerle karıştıran bir repertuvar",
-        "Gelin çıkarma, kına ve nişan için dramaturji – zorunlu program olarak değil, akşamın bir parçası olarak",
-        "Türkçe, Almanca ve İngilizce sunum, bir akşam içinde karışık da olabilir",
-        "İsteğe bağlı olarak sazla canlı müzik ile dini ağırlıklı kutlamalar için Kur’an tilaveti, dua ve ilahi"
+        "Halay, davul zurna, Türkçe klasikler ve güncel hitler",
+        "Gelin alma (gelin çıkarma), kına ve nişan: müziği ve akışı ailenizle önceden konuşuyoruz",
+        "Türkçe, Almanca ve İngilizce sunuculuk; aynı gecede diller arasında geçiş yapılabilir",
+        "İsterseniz saz ve gitarla canlı müzik; dini düğünlerde Kur’an tilaveti, dua ve ilahi"
       ],
-      "more": "Türk kutlamaları için teklif hakkında daha fazlası"
+      "more": "Almanya’da Türk DJ: tüm şehirler",
+      "packages": "Paketler ve içerikleri"
     },
     "languages": {
-      "title": "Akşamın dilleri",
-      "text": "Canlı sunum Almanca, Türkçe ve İngilizce yapılır – {country} için de Stuttgart’taki gibi. Başka dil sunmuyoruz; bunu siz karar vermeden önce söyleriz."
+      "title": "Sunuculuk dilleri",
+      "text": "Sunuculuk Türkçe, Almanca ve İngilizce yapılır; {city} için de aynısı geçerli. Başka bir dilde sunuculuk yapmıyoruz ve bunu baştan söylüyoruz."
     },
     "faq": {
       "eyebrow": "Sorular",
       "title": "{city} hakkında sık sorulanlar",
-      "availabilityQ": "{city} için tarihin boş olup olmadığını ne kadar çabuk öğrenirim?",
-      "availabilityA": "Talebinizden sonra 24 saat içinde. Tarihi kontrol eder, müsaitlik durumu ve bağlayıcı olmayan bir teklifle size dönüş yaparız.",
-      "costQ": "{city} ulaşımı ne kadar tutar?",
-      "costA": "Bu mesafeye ve emeğe bağlıdır ve teklifte ayrı bir kalem olarak yer alır – şeffaf ve onaydan önce. Burada bilerek götürü bir rakam vermiyoruz, çünkü etkinlik mekânınız olmadan doğru olamaz."
+      "availabilityQ": "{city} düğünümüz için müsait olup olmadığınızı ne kadar çabuk öğreniriz?",
+      "availabilityA": "24 saat içinde. Takvime bakıp müsait olup olmadığımızı size yazıyoruz. Yazılı teklif, planlama görüşmesinden sonra gelir.",
+      "costQ": "{city} için yol masrafı ne kadar?",
+      "costA": "Mesafeye ve konaklama gerekip gerekmediğine göre değişir; siz onaylamadan önce teklifte ayrı bir kalem olarak yazar. Salonunuzu bilmeden burada rakam vermiyoruz, çünkü doğru olmaz."
     },
     "related": {
       "eyebrow": "Devamı",
       "title": "Diğer şehirler ve genel bakış",
       "parentGermany": "Almanya genelinde Türk DJ",
       "parentEurope": "Avrupa’da düğün DJ’i",
-      "country": "{country} hakkında tüm bilgiler",
+      "country": "{inCountry} Türk düğün DJ’i",
       "city": "{city} Türk DJ"
     },
     "list": {
@@ -2168,9 +2821,9 @@
       "link": "{city} Türk DJ"
     },
     "cta": {
-      "title": "{city} kutlamanız mı?",
-      "text": "Tarih ve yeri belirtin, müsaitliği kontrol ettirin, ulaşımı açıkça gösterilen bağlayıcı olmayan bir teklif alın – 24 saat içinde yanıt.",
-      "button": "Tarih sorun"
+      "title": "Düğününüz {city} şehrinde mi?",
+      "text": "Tarihi ve salonu yazın. Müsait olup olmadığımızı 24 saat içinde öğrenirsiniz. Yol masrafı, görüşmeden sonra gelen yazılı teklifte ayrı bir kalem olarak yazar.",
+      "button": "Teklif alın"
     }
   },
   "venue": {
@@ -2206,18 +2859,18 @@
     },
     "cta": {
       "title": "{venue} mekânında düğününüz mü var?",
-      "text": "Tarihi yazın, müsaitliği görün, bağlayıcı olmayan teklif alın — 24 saat içinde yanıt."
+      "text": "Tarihi ve davetli sayısını yazın. O günün boş olup olmadığını 24 saat içinde öğrenirsiniz."
     }
   },
   "blog": {
     "meta": {
-      "title": "Rehber: Düğün DJ'i, müzik & planlama | DJ Veys",
-      "description": "Düğün DJ'i, müzik, teknik, maliyet ve Alman-Türk düğünleri üzerine {count} ayrıntılı rehber — Stuttgart'tan DJ Veys, DJ & Orkestra."
+      "title": "Almanya'da Düğün Rehberi: Müzik, Kına, Nişan | DJ Veys",
+      "description": "Almanya'da Türk düğünü planlayanlar için {count} rehber: düğün akışı, gelin alma, kına, nişan, şarkı listeleri, DJ fiyatları ve salon seçimi."
     },
     "index": {
       "eyebrow": "Rehber",
-      "title": "Düğününüz için rehber",
-      "subtitle": "Planlama, müzik, teknik ve Alman-Türk düğünleri üzerine {count} ayrıntılı rehber — 12 yılı aşkın sahne deneyiminden yazıldı.",
+      "title": "Almanya'da düğün rehberi",
+      "subtitle": "Düğün akışı, gelin alma, kına, nişan, şarkı listeleri ve salon seçimi üzerine {count} ayrıntılı rehber — 12 yılı aşkın sahne deneyiminden yazıldı.",
       "updated": "Son güncelleme: {date}",
       "meta": {
         "emptyDescription": "DJ Veys'in düğün DJ'i, müzik ve planlama rehberi — bu dilde çok yakında."
@@ -2227,7 +2880,11 @@
         "body": "Ayrıntılı rehberlerimiz şu anda Almanca, Türkçe ve İngilizce olarak mevcut. Çeviri hazır olana kadar sorularınızı memnuniyetle doğrudan yanıtlarız.",
         "questionsCta": "Sık sorulan soruları görün",
         "requestCta": "Bağlayıcı olmadan talep gönderin"
-      }
+      },
+      "intro": [
+        "Düğün planlarken müzik kolayca en sona kalır. Oysa akşamın akışı, salonun kapanış saati ve iki ailenin istekleri burada buluşur. Henüz tarihiniz yoksa <guideCost>düğün DJ fiyatları</guideCost> ve ne zaman rezervasyon yapılacağı ile başlayın. Salonunuz belliyse <guideSchedule>saat saat Türk düğünü akışı</guideSchedule> işinizi kolaylaştırır. <guideKina>Kına gecesi</guideKina>, <guideNisan>nişan</guideNisan> ve <guideGelinAlma>gelin alma</guideGelinAlma> için ayrı yazılar var. Şarkı seçerken <guideSongs>düğün şarkıları listesine</guideSongs> bakabilirsiniz.",
+        "Yazıların çoğu Almanya’da yapılan düğünleri anlatıyor. Bu yüzden Standesamt’taki resmî nikâh, <guideNoise>Baden-Württemberg’de gürültü ve kapanış saati kuralları</guideNoise> ve iki dilde anons da konular arasında. Düğününüze Alman konuklar da geliyorsa <guideGuest>hazır Almanca WhatsApp metnini</guideGuest> kopyalayıp gönderebilirsiniz. Kanun veya piyasa fiyatı geçen yazılarda kaynaklar en altta."
+      ]
     },
     "categories": {
       "planung": "Planlama",
@@ -2257,8 +2914,10 @@
       "cta": {
         "eyebrow": "Okumak yetmiyor mu?",
         "title": "Gelin tarihiniz hakkında konuşalım",
-        "subtitle": "İstediğiniz tarihin hâlâ boş olup olmadığını bağlayıcı olmadan sorgulayın — 24 saat içinde yanıt."
-      }
+        "subtitle": "Düğün tarihinizde müsait olup olmadığımızı sorun — 24 saat içinde yanıt, sizi bağlamaz."
+      },
+      "sourcesTitle": "Kaynaklar",
+      "sourceChecked": "kontrol tarihi: {date}"
     }
   }
 }

@@ -3,7 +3,7 @@ import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Reveal } from '@/components/motion/reveal';
-import { resolveLocalized, type PublishedRegion } from '@/content/regions';
+import { countryValues, resolveLocalized, type PublishedRegion } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 
 /**
@@ -15,7 +15,7 @@ import type { Locale } from '@/i18n/routing';
  */
 export function RegionLanguages({ region, locale }: { region: PublishedRegion; locale: Locale }) {
   const t = useTranslations('regions.country');
-  const countryName = resolveLocalized(region.name, locale) ?? region.name.de;
+  const values = countryValues(region, locale);
   const body = resolveLocalized(region.languagesNote, locale) ?? region.languagesNote.de;
 
   return (
@@ -24,7 +24,7 @@ export function RegionLanguages({ region, locale }: { region: PublishedRegion; l
         <Reveal>
           <SectionHeading
             eyebrow={t('languages.eyebrow')}
-            title={t('languages.title', { country: countryName })}
+            title={t('languages.title', values)}
             lead={body}
           />
         </Reveal>

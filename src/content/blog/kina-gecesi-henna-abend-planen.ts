@@ -2,627 +2,654 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "kına gecesi planen" / "henna abend ablauf". */
 export const kinaGecesiDe = `
-## Die Kına Gecesi ist eine eigene Feier, keine Vorstufe der Hochzeit
+Kına Gecesi heißt Henna-Nacht. Die Braut bekommt an diesem Abend Henna in die Handflächen, dazu wird
+gesungen und manchmal geweint. Danach tanzen alle. Das Wörterbuch der türkischen Sprachgesellschaft
+TDK beschreibt sie als Feier, die meist am Abend vor der Hochzeit im Haus der Braut stattfindet. In
+Deutschland wird sie heute oft in einem Saal gefeiert.
 
-Die Kına Gecesi — die Henna-Nacht — wird in der Planung oft unterschätzt: als kleinerer
-Vorabend-Termin, der sich schon irgendwie nebenbei ergibt. Tatsächlich hat sie einen
-eigenen Rhythmus, eine eigene Emotionalität und eigene Anforderungen an Musik und
-Ablauf, die sich deutlich von der Hochzeit selbst unterscheiden. Wer sie separat plant,
-statt sie als kleinere Kopie der Hochzeit zu behandeln, bekommt einen Abend, der genauso
-in Erinnerung bleibt.
+## Was bedeutet das Henna, und welche Bräuche gibt es?
 
-## Der klassische Ablauf einer Kına Gecesi
+Der Abend ist der Abschied der Braut von ihrem Elternhaus. Wie er abläuft, hängt von der Region ab:
 
-Auch wenn Familien den Abend unterschiedlich gestalten, hat sich ein grober,
-wiederkehrender Rahmen etabliert:
+- **Manisa:** Die Braut trägt ein rotes Tuch über dem Kopf. Das Henna kommt in die Handflächen und
+  an die Füße.
+- **Sinop:** Zwei junge Frauen tragen es auf, eine aus jeder Familie. Wer das Henna schneller in die
+  Hand der Braut legt, dessen Seite soll später mehr zu sagen haben, heißt es dort.
+- **Afyonkarahisar:** Auch der Bräutigam und sein Trauzeuge bekommen Henna, an drei Finger der
+  rechten Hand.
 
-1. **Empfang der Gäste**, oft mit ruhigerer Hintergrundmusik.
-2. **Einzug der Braut**, meist unter einem roten Schleier, begleitet von einem
-   bestimmten, oft langsamen und emotionalen Lied.
-3. **Das Henna-Ritual** selbst: Henna wird in die Handfläche der Braut gelegt, häufig
-   mit einer Goldmünze darin, umringt von weiblichen Familienmitgliedern und engen
-   Freundinnen.
-4. **Emotionale Lieder und teils Tränen** — dieser Teil des Abends ist bewusst
-   getragener als der Rest der Feier.
-5. **Übergang in die Party**: Sobald das Ritual abgeschlossen ist, wechselt die
-   Stimmung spürbar — oft mit Live-Musikern, Davul-Zurna und Tanz bis in die Nacht.
+In vielen Familien hält die Braut die Hand zunächst geschlossen. Sie öffnet sie erst, wenn die
+Schwiegermutter eine Goldmünze hineinlegt. Fragen Sie die Ältesten beider Familien, wie es bei ihnen
+gemacht wird.
 
-## Warum die Musikplanung hier besonders sorgfältig sein sollte
+## Ablauf einer Kına Gecesi mit Uhrzeiten
 
-Kaum ein anderer Programmpunkt einer Hochzeitssaison verlangt einen so klaren
-Stimmungswechsel innerhalb weniger Minuten: von einem ruhigen, fast zeremoniellen
-Moment direkt in eine ausgelassene Party. Wird dieser Übergang schlecht getimt, wirkt
-entweder das Ritual gehetzt oder die Party kommt zu spät in Schwung. Deshalb lohnt es
-sich, den genauen Zeitpunkt für das Henna-Lied, die Dauer des Rituals und den
-musikalischen Einstieg in die Party im Vorfeld konkret mit dem DJ oder den Live-Musikern
-abzustimmen.
+Ein Beispiel für einen Abend im Saal:
 
-## Checkliste für die Planung
+| Uhrzeit | Was passiert | Musik |
+|---|---|---|
+| 17:00 | Dekoration, Henna-Tablett, Tonprobe | noch keine |
+| 18:00 | Gäste kommen, Getränke und Gebäck | ruhige türkische Volkslieder |
+| 19:00 | erste Tanzrunde, die Braut ist dabei | Oyun Havası, Halay |
+| 20:00 | die Braut macht sich bereit, das Licht wird gedimmt | kurze Stille |
+| 20:10 | Einzug der Braut, Freundinnen mit Kerzen | ein langsames Lied |
+| 20:20 | Henna | das Kına-Lied, auf Wunsch mit Saz |
+| 20:45 | Umarmungen, Fotos, die Braut zieht sich um | leise im Hintergrund |
+| 21:00 | Tanz | Halay, Oyun Havası, Pop |
+| 23:30 | Abschluss | ein Lied, das alle mitsingen |
 
-| Punkt | Frage, die geklärt sein sollte |
-|---|---|
-| Lied für den Einzug | Welches Stück, welche Version, wie lang? |
-| Henna-Ritual | Wie viele Personen sind direkt beteiligt, wie lange dauert es realistisch? |
-| Live-Musik | Werden Davul-Zurna oder andere Live-Musiker gebucht, und wie ist das Timing mit dem DJ abgestimmt? |
-| Beleuchtung | Passt das Licht zum ruhigeren Ritual-Teil und lässt sich für die Party umschalten? |
-| Dresscode-Hinweis | Rote Elemente sind traditionell, aber nicht überall Pflicht — für Gäste klar kommunizieren |
-| Location | Ist ein separater Raum oder Bereich für das Ritual selbst vorgesehen? |
+Feiern Sie zu Hause, reichen drei Stunden.
 
-## Häufige Stolperfallen
+## Welche Musik läuft beim Henna-Abend?
 
-- **Zu wenig Zeit für das Ritual eingeplant.** In der Praxis dauert der Moment mit
-  Fotos und mehreren beteiligten Familienmitgliedern oft länger als gedacht.
-- **Der Übergang in die Party wird nicht vorbereitet.** Ohne klare Absprache entsteht
-  eine unangenehme Pause zwischen Ritual und Tanzbeginn.
-- **Die Kına-Playlist ist identisch mit der Hochzeits-Playlist.** Der Abend verliert
-  dadurch seinen eigenen Charakter.
-- **Live-Musiker und DJ stimmen sich nicht ab**, sodass Lautstärke oder Tempo beim
-  Übergang nicht zusammenpassen.
+Das bekannteste Lied zum Henna ist Yüksek Yüksek Tepelere. Manche Familien haben ein eigenes aus
+ihrer Region. Später passen Damat Halayı, Erik Dalı, Misket und türkischer Pop. Heben Sie sich ein
+paar Lieblingslieder für die Hochzeit auf.
 
-## Wer moderiert das Ritual?
+Schwierig ist nur der Wechsel. Eben wurde geweint, gleich soll getanzt werden. So geht es ohne
+Bruch:
 
-Anders als bei der Hochzeit selbst braucht die Kına Gecesi meist keine durchgehende
-Moderation, aber einen klaren Impulsgeber für den Übergang vom Ritual zur Party — sei es
-der DJ, ein Familienmitglied oder beide gemeinsam. Wird dieser Übergang niemandem
-konkret zugewiesen, entsteht in der Praxis häufig eine unsichere Pause, in der weder
-klar ist, ob das Ritual schon vorbei ist, noch, wann getanzt werden darf.
+1. Nach dem Henna eine Minute leise Musik. Alle umarmen sich, die Fotos entstehen.
+2. Eine kurze Ansage: Applaus für die Braut, die Tanzfläche ist offen.
+3. Ein Halay in mittlerem Tempo, den jede kennt.
+4. Licht und Lautstärke langsam hochfahren.
 
-## Wie viel Zeit realistisch einplanen?
+Bestimmen Sie vorher, wer das Zeichen gibt: der DJ, eine Schwester oder eine Freundin.
 
-Als grobe Orientierung: Empfang und Ankommen etwa 30 bis 45 Minuten, das eigentliche
-Ritual inklusive Fotos oft 20 bis 40 Minuten, danach der Übergang in die Party, die je
-nach Familie mehrere Stunden dauern kann. Das ist ein Richtwert, kein starres Schema —
-die konkrete Dauer hängt stark davon ab, wie viele Personen aktiv am Ritual beteiligt
-sind.
+## Wer kommt, und was zieht man an?
 
-## Wer heute eingeladen wird: die Kına Gecesi hat sich verändert
+Traditionell feiern die Frauen unter sich. So beschreibt es auch die Kulturdirektion Manisa. In
+Deutschland laden viele Familien heute Frauen und Männer gemeinsam ein. Schreiben Sie es in die
+Einladung, dann muss niemand nachfragen.
 
-Traditionell war die Kına Gecesi ein reines Fest der Frauen — Männer, wenn überhaupt,
-nur zu einem späteren, getrennten Teil des Abends. In vielen Familien in Deutschland hat
-sich das gewandelt: Gemischte Gästelisten, bei denen Männer und Frauen von Anfang an
-gemeinsam feiern, sind heute verbreitet, ohne dass das Ritual selbst seine
-Bedeutung verliert. Wichtig für die Planung ist, dies frühzeitig mit beiden Familien zu
-klären, statt stillschweigend von einem bestimmten Format auszugehen — die Erwartungen
-unterscheiden sich zwischen Generationen und Familien teils erheblich.
+Die Braut trägt meist Rot. Gäste ziehen sich festlich an, Rot ist willkommen, Pflicht ist es nicht.
+Mehr dazu steht im Ratgeber für Gäste einer türkischen Hochzeit.
 
-## Kleidung und rote Elemente: was Gäste wissen sollten
+## Checkliste für Familie und Trauzeugin
 
-Rote Tücher, rote Kleidung oder ein rotes Accessoire gehören traditionell zur Kına
-Gecesi, sind aber längst nicht in jeder Familie verpflichtend. Wird ein bestimmter
-Dresscode gewünscht, lohnt es sich, diesen klar und rechtzeitig auf der Einladung zu
-kommunizieren — inklusive eines kurzen Hinweises für Gäste, die mit der Tradition nicht
-vertraut sind, etwa bei gemischten deutsch-türkischen Gästelisten.
+- Henna, Tablett, Bänder und ein rotes Tuch
+- Kerzen, oder LED-Kerzen, falls der Saal keine Flammen erlaubt
+- Henna-Handschuhe oder Stoff zum Verbinden, dazu Feuchttücher
+- die Goldmünze für die Hand
+- kleine Henna-Säckchen für die Gäste
+- das zweite Kleid und ein Raum zum Umziehen
+- der Link zum Kına-Lied, schon beim DJ
+- ein Funkmikrofon für alle, die singen oder sprechen
 
-## Budget-Gedanken für die Henna-Nacht
+## Was sollten Sie den Saal fragen?
 
-Die Kına Gecesi wird bei der Budgetplanung einer Hochzeit gerne nachrangig behandelt,
-obwohl sie eigene Kosten verursacht: Location oder privater Rahmen, Catering, Deko in
-Rot- und Goldtönen, gegebenenfalls Live-Musiker und eine eigene DJ- oder
-Beschallungslösung. Wer die Henna-Nacht von Anfang an als eigenständiges Budget-Postens
-behandelt, statt sie "mitlaufen zu lassen", vermeidet, dass am Ende für die Hochzeit
-selbst weniger übrig bleibt als geplant.
+- Bis wann darf Musik laufen? Der Abend liegt oft auf einem Freitag oder unter der Woche.
+- Sind offene Flammen erlaubt?
+- Was kosten Henna-Flecken auf Tischdecken und Polstern?
+- Ab wann können wir dekorieren?
+- Ist eine Anlage da, und wo hätte eine eigene Platz?
 
-## Fazit
+Liegt die Hochzeit am selben Wochenende, fragen Sie den DJ gleich nach beiden Terminen. DJ Veys legt
+auch bei der Kına auf und begleitet das Henna-Lied auf Wunsch mit der Saz.
 
-Eine gut geplante Kına Gecesi braucht vor allem eines: einen klaren musikalischen Fahrplan
-für den Übergang vom Ritual zur Party. Wird dieser Moment bewusst gestaltet statt dem
-Zufall überlassen, wird die Henna-Nacht zu einem der emotionalsten und gleichzeitig
-tanzfreudigsten Abende der ganzen Hochzeitssaison. Für die konkrete Abstimmung von
-Musik, Live-Elementen und Timing lohnt sich ein Blick auf die Leistungen für Hochzeit
-und Events sowie eine unverbindliche Anfrage für das eigene Datum.
+## Häufige Fragen
+
+### Wie viele Tage vor der Hochzeit ist die Kına Gecesi?
+
+Traditionell am Abend davor. Viele legen sie heute einige Tage früher, damit die Braut ausgeschlafen
+zur Hochzeit kommt.
+
+### Wie lange dauert das Ritual?
+
+In unserem Beispiel sind es 35 Minuten vom Einzug der Braut bis zu den Umarmungen. Danach beginnt
+der Tanz.
+
+### Kann man Kına Gecesi und Polterabend verbinden?
+
+Ja. Legen Sie das Henna in den ersten Teil des Abends, solange alle ruhig zuschauen, und erklären
+Sie es in beiden Sprachen.
+
+### Brauchen wir Davul und Zurna?
+
+Nein. Zum Tanzen nach dem Henna machen sie viel Freude, in einem kleinen Raum sind sie sehr laut.
+Besprechen Sie das vorher mit den Musikern.
 `.trim();
 
 export const kinaGecesiTr = `
-## Kına gecesi, düğünün küçük bir provası değil, kendi başına bir gecedir
+Kına gecesinde önce misafirler toplanır, sonra gelin girer ve kınası yakılır, en son herkes eğlenir.
+Ağır türküden halaya geçiş iyi hazırlanırsa gece kendiliğinden akar.
 
-Planlamada kına gecesi genellikle hafife alınır: kendiliğinden hallolacak, düğünden bir
-gün önceki küçük bir buluşma gibi görülür. Oysa kendine has bir ritmi, kendine has bir
-duygusu ve müzik ile akış açısından düğünden belirgin şekilde farklı gereksinimleri
-vardır. Onu ayrı bir gece olarak planlayan aileler, düğün kadar akılda kalıcı bir akşam
-yaşar.
+## Kına gecesi akışı: saatli örnek
 
-## Klasik kına gecesi akışı
+Tablo, salonda yapılan bir kına için örnektir. Evde yapıyorsanız ilk ve son bölümü kısaltın.
 
-Aileler geceyi farklı şekillerde kurgulasa da, sık görülen kabaca bir çerçeve var:
+| Saat | Ne olur | Müzik |
+|---|---|---|
+| 17:00 | Süsleme, kına tepsisi, ses denemesi | yok |
+| 18:00 | Misafirler gelir, ikram başlar | sakin türküler |
+| 19:00 | İlk eğlence, gelin de aralarında | oyun havası, halay |
+| 20:00 | Gelin hazırlanır, ışık kısılır | kısa bir sessizlik |
+| 20:10 | Gelin girişi | ağır bir türkü |
+| 20:20 | Kına yakma | kına türküsü, istenirse canlı saz |
+| 20:45 | Fotoğraf, gelin kıyafet değiştirir | hafif fon müziği |
+| 21:00 | Eğlence | halay, oyun havası, pop |
+| 23:30 | Son şarkı | herkesin bildiği bir parça |
 
-1. **Misafirlerin karşılanması**, genellikle daha sakin bir fon müziğiyle.
-2. **Gelinin girişi**, çoğunlukla kırmızı bir örtü altında, belirli, genellikle yavaş ve
-   duygusal bir şarkı eşliğinde.
-3. **Kına ritüelinin kendisi**: genellikle içine bir altın konularak gelinin avucuna kına
-   koyulur, çevresinde kadın aile üyeleri ve yakın arkadaşlar bulunur.
-4. **Duygusal şarkılar ve bazen gözyaşları** — gecenin bu bölümü bilinçli olarak
-   akşamın geri kalanından daha ağırbaşlıdır.
-5. **Partiye geçiş**: ritüel bittiğinde atmosfer belirgin şekilde değişir — genellikle
-   canlı müzisyenler, davul-zurna ve gece geç saatlere kadar süren dansla.
+## Kına nasıl yakılır?
 
-## Neden müzik planlaması burada özellikle dikkatli yapılmalı
+Gelin ortaya oturur, başına al bir örtü örtülür. Genç kızlar ellerinde mumlarla etrafında döner.
+Kına avuç içine konur, elin üstü bağlanır ya da kına eldiveni takılır. Birçok ailede gelin avucunu
+hemen açmaz. Kayınvalidesi altın koyunca açar.
 
-Bir düğün sezonunun neredeyse hiçbir programı, birkaç dakika içinde bu kadar net bir
-atmosfer değişimi gerektirmez: sakin, neredeyse törensel bir andan doğrudan coşkulu bir
-partiye geçiş. Bu geçiş kötü zamanlanırsa, ya ritüel aceleye getirilmiş hissettirir ya da
-parti geç canlanır. Bu yüzden kına şarkısının tam zamanını, ritüelin süresini ve partiye
-müzikal girişi önceden DJ ya da canlı müzisyenlerle somut olarak konuşmakta fayda var.
+Ayrıntılar yöreye göre değişir. Sinop’ta kınayı oğlan evi götürür, biri kız tarafından, biri oğlan
+tarafından iki genç kız yakar. Afyonkarahisar’da damada ve sağdıca da kına yakılır. Sizde nasıl
+yapıldığını en iyi iki ailenin büyükleri bilir. Kınayı kimin yakacağını önceden sorun ki o anda
+kimse kimseye bakmasın.
 
-## Planlama kontrol listesi
+## Kına gecesinde hangi müzikler çalınır?
 
-| Konu | Netleştirilmesi gereken soru |
-|---|---|
-| Giriş şarkısı | Hangi parça, hangi versiyon, ne kadar sürüyor? |
-| Kına ritüeli | Kaç kişi doğrudan katılıyor, gerçekçi olarak ne kadar sürer? |
-| Canlı müzik | Davul-zurna ya da başka canlı müzisyenler var mı, DJ ile zamanlama nasıl koordine ediliyor? |
-| Işıklandırma | Işık, ritüelin sakin bölümüne uyuyor mu ve partiye geçişte değiştirilebiliyor mu? |
-| Kıyafet uyarısı | Kırmızı unsurlar geleneksel ama her yerde zorunlu değil — davetlilere net bildirilmeli |
-| Mekân | Ritüel için ayrı bir alan ya da bölüm var mı? |
+- **Karşılama:** sakin türküler, saz, hafif pop.
+- **Gelin girişi ve kına:** En bilinen türkü Yüksek Yüksek Tepelere’dir. Yöresi farklı olan aileler
+  kendi kına türküsünü ister.
+- **Eğlence:** Damat Halayı, Erik Dalı, Ankara’nın Bağları, Misket, Rakkas.
+- **Kapanış:** Gelinin arkadaşlarının hep birlikte söylediği bir şarkı.
 
-## Sık yapılan hatalar
+Düğünde çalacak parçaların hepsini kınada harcamayın. İki gecenin listesini yan yana yazarsanız
+tekrarları hemen görürsünüz.
 
-- **Ritüel için yeterince zaman ayrılmaması.** Pratikte, fotoğraflar ve birden fazla
-  aile üyesinin katılımıyla an genellikle düşünülenden uzun sürer.
-- **Partiye geçişin hazırlanmamış olması.** Net bir anlaşma olmadan ritüel ile dansın
-  başlaması arasında rahatsız edici bir boşluk oluşur.
-- **Kına listesinin düğün listesiyle aynı olması.** Bu, gecenin kendine has karakterini
-  kaybetmesine yol açar.
-- **Canlı müzisyenler ile DJ'in koordine olmaması**, geçişte ses seviyesi ya da tempo
-  uyuşmaz hâle gelir.
+## Kınadan eğlenceye nasıl geçilir?
 
-## Ne kadar süre gerçekçi olarak ayrılmalı
+Gözler yaşlıyken birden davul başlarsa salon şaşırır. Şu sıra iyi işler:
 
-Kabaca bir yönlendirme: karşılama ve gelişler yaklaşık 30-45 dakika, fotoğraflar dahil
-asıl ritüel genellikle 20-40 dakika, ardından ailenin geleneğine göre saatlerce sürebilen
-partiye geçiş. Bu bir gösterge, katı bir şablon değil — gerçek süre ritüele kaç kişinin
-aktif katıldığına bağlı olarak büyük ölçüde değişir.
+1. Kına bitince bir dakika hafif müzik. Sarılanlar sarılsın, fotoğraflar çekilsin.
+2. Kısa bir anons: gelini alkışlayın, pist açılıyor.
+3. Orta tempolu, herkesin bildiği bir halay.
+4. Işık açılır, ses yükselir.
 
-## Bugün kimler davet ediliyor: kına gecesi değişti
+Bu geçişi başlatacak kişiyi seçin. DJ, abla ya da sağdıç olabilir. İşaret tek kişiden gelsin.
 
-Geleneksel olarak kına gecesi sadece kadınların gecesiydi — erkekler, varsa bile,
-akşamın daha sonraki, ayrı bir bölümüne katılırdı. Almanya'daki birçok ailede bu değişti:
-kadın ve erkeklerin baştan itibaren birlikte kutladığı karma davetli listeleri bugün
-yaygın, bu da ritüelin kendisinin anlamını yitirmesi anlamına gelmiyor. Planlama için
-önemli olan, sessizce belirli bir formatı varsaymak yerine, bunu erkenden her iki aileyle
-netleştirmek — beklentiler kuşaklar ve aileler arasında bazen belirgin şekilde farklılık
-gösteriyor.
+## Kimler çağrılır?
 
-## Kıyafet ve kırmızı unsurlar: davetlilerin bilmesi gerekenler
+Geleneksel olarak kına kadınların gecesidir. Manisa’daki tarif de böyledir. Almanya’da birçok aile
+bugün kadın erkek birlikte kutluyor. Kararı iki aileyle birlikte verin ve davetiyeye yazın.
 
-Kırmızı örtüler, kırmızı kıyafet ya da kırmızı bir aksesuar geleneksel olarak kına
-gecesinin parçasıdır, ama her ailede zorunlu değildir. Belirli bir kıyafet kuralı
-isteniyorsa, bunu davetiyede net ve zamanında iletmekte fayda var — özellikle karma
-Alman-Türk davetli listelerinde, gelenekle tanışık olmayan misafirler için kısa bir
-açıklamayla birlikte.
+Kına yalnız kadınlara açık olacaksa bunu salona, fotoğrafçıya ve DJ’e baştan söyleyin. Müziği ve
+çekimi kimin, nereden yapacağı ona göre ayarlanır.
 
-## Henna gecesi için bütçe düşünceleri
+## Hazırlık listesi
 
-Kına gecesi, düğün bütçesi planlamasında genellikle ikinci plana atılır, oysa kendine
-has maliyetleri vardır: mekân ya da özel bir alan, catering, kırmızı ve altın tonlarında
-dekor, gerekirse canlı müzisyenler ve ayrı bir DJ ya da ses sistemi çözümü. Henna
-gecesini baştan itibaren "kendiliğinden yürüyen" bir şey değil, kendi başına bir bütçe
-kalemi olarak ele alanlar, sonunda düğünün kendisi için planlandığından daha az bütçe
-kalmasını önler.
+- Kına, tepsi, kurdele, al örtü ya da duvak
+- Mumlar. Salon açık ateşe izin vermiyorsa pilli mum
+- Kına eldiveni ya da bağlamak için bez, ıslak mendil
+- Avuca konacak altın
+- Misafirlere küçük kına keseleri
+- Gelinin ikinci kıyafeti ve onu değiştireceği bir oda
+- Kına türküsünün bağlantısı, DJ’e gönderilmiş olarak
+- Konuşacak ya da türkü söyleyecek kişi için mikrofon
 
-## Ritüeli kim yönetir?
+## Almanya’da salon tutarken ne sorulmalı?
 
-Düğünün kendisinden farklı olarak, kına gecesi genellikle sürekli bir sunuma ihtiyaç
-duymaz, ama ritüelden partiye geçiş için net bir yönlendiriciye ihtiyaç duyar — ister DJ,
-ister bir aile üyesi, ister ikisi birlikte olsun. Bu geçiş kimseye somut olarak
-atanmazsa, pratikte genellikle ne ritüelin bitip bitmediğinin ne de dansa ne zaman
-başlanabileceğinin belli olmadığı belirsiz bir duraklama oluşur.
+- Müzik kaçta susmalı? Kına çoğu zaman hafta içine ya da cumaya denk gelir, bitiş saati düğün
+  akşamından farklı olabilir.
+- Mum yakmak serbest mi?
+- Kına lekesi olursa ne ödenir? Beyaz örtü ve kumaş kaplı sandalyelerde bunu mutlaka sorun.
+- Süsleme için kaçta girebilirsiniz?
+- Ses sistemi var mı, kendi sisteminiz için yer ve priz nerede?
 
-## Sonuç
+Düğün de aynı hafta sonundaysa DJ’e iki tarihi birlikte sorun. DJ Veys kına gecelerinde de çalıyor,
+istenirse türküye saz ile eşlik ediyor.
 
-İyi planlanmış bir kına gecesi her şeyden önce şuna ihtiyaç duyar: ritüelden partiye
-geçiş için net bir müzikal plan. Bu an tesadüfe bırakılmayıp bilinçli tasarlandığında,
-kına gecesi tüm düğün sezonunun hem en duygusal hem de en dans dolu akşamlarından biri
-olur. Müzik, canlı unsurlar ve zamanlamanın somut koordinasyonu için düğün ve etkinlik
-hizmetlerine göz atmak ve kendi tarihiniz için ücretsiz bir talep göndermek iyi bir
-adım.
+## Sık sorulanlar
+
+### Kına gecesi düğünden kaç gün önce yapılır?
+
+Çoğu ailede bir gün önce. Gelin düğüne dinlenmiş girsin diye birkaç gün ya da bir hafta öne alanlar
+da var.
+
+### Kına gecesi kaç saat sürer?
+
+Örnekteki salon akşamı beş buçuk saattir. Evde, yakın çevreyle yapılan bir kınaya üç saat yeter.
+
+### Kınada davul zurna olur mu?
+
+Olur, en çok da gelin girişinden sonraki eğlencede. Kapalı ve küçük bir salonda ses çok yükselir,
+bunu ekiple önceden konuşun.
 `.trim();
 
 export const kinaGecesiEn = `
-## Kına gecesi is its own celebration, not a rehearsal for the wedding
+Kına gecesi means henna night. The bride has henna placed in the palms of her hands, there is
+singing and sometimes tears, and then everyone dances. The Turkish Language Association’s dictionary
+describes it as a celebration usually held at the bride’s home the evening before the wedding. In
+Germany it often takes place in a hired hall today.
 
-Planning often underrates the kına gecesi (henna night): treated as a smaller, mostly
-self-organising evening before the wedding. In reality it has its own rhythm, its own
-emotional register, and its own demands on music and running order that differ clearly
-from the wedding itself. Couples who plan it as a standalone event, not a smaller copy
-of the wedding, get a night that's just as memorable.
+## What does the henna mean, and which customs are there?
 
-## The classic kına gecesi running order
+The evening is the bride’s farewell to her parents’ home. How it goes depends on the region:
 
-Families shape the evening differently, but a common rough framework has emerged:
+- **Manisa:** the bride wears a red cloth over her head. The henna goes on her palms and feet.
+- **Sinop:** two young women apply it, one from each family. The saying there is that whichever
+  woman gets the henna into the bride’s hand faster, her side will have more say later.
+- **Afyonkarahisar:** the groom and his best man also receive henna, on three fingers of the right
+  hand.
 
-1. **Welcoming guests**, usually with calmer background music.
-2. **The bride's entrance**, usually under a red veil, accompanied by a specific,
-   often slow and emotional song.
-3. **The henna ritual itself**: henna is placed in the bride's palm, often with a gold
-   coin inside it, surrounded by female family members and close friends.
-4. **Emotional songs and sometimes tears** — this part of the evening is deliberately
-   more restrained than the rest of the celebration.
-5. **The transition into the party**: once the ritual ends, the mood shifts noticeably
-   — often with live musicians, davul-zurna, and dancing late into the night.
+In many families the bride keeps her hand closed at first. She opens it only when her mother-in-law
+places a gold coin in it. Ask the eldest members of both families how they do it.
 
-## Why the music planning needs particular care here
+## What is the running order of a henna night?
 
-Almost no other moment in a wedding season requires such a sharp mood shift within a
-few minutes: from a calm, near-ceremonial moment straight into a lively party. Timed
-badly, the ritual feels rushed or the party takes too long to build. That's why it's
-worth agreeing the exact timing of the henna song, the ritual's length, and the musical
-entry into the party with the DJ or live musicians in advance.
+An example for an evening in a hall:
 
-## Planning checklist
+| Time | What happens | Music |
+|---|---|---|
+| 17:00 | Decoration, henna tray, soundcheck | none yet |
+| 18:00 | Guests arrive, drinks and pastries | quiet Turkish folk songs |
+| 19:00 | First dance round with the bride | oyun havası, halay |
+| 20:00 | The bride gets ready, lights go down | a short silence |
+| 20:10 | The bride enters, friends carry candles | a slow song |
+| 20:20 | Henna | the kına song, with saz on request |
+| 20:45 | Hugs, photos, the bride changes | soft background music |
+| 21:00 | Dancing | halay, oyun havası, pop |
+| 23:30 | Close | a song everyone can sing |
 
-| Item | Question to clarify |
-|---|---|
-| Entrance song | Which track, which version, how long? |
-| Henna ritual | How many people are directly involved, how long does it realistically take? |
-| Live music | Are davul-zurna or other live musicians booked, and how is timing coordinated with the DJ? |
-| Lighting | Does the lighting suit the calmer ritual part and switch cleanly for the party? |
-| Dress-code note | Red elements are traditional but not mandatory everywhere — communicate this clearly to guests |
-| Venue | Is there a separate area or room set aside for the ritual itself? |
+Oyun havası are folk dance tunes, halay is the line dance and the saz a long-necked lute. At home,
+three hours are enough.
 
-## Common pitfalls
+## Which music is played at a henna night?
 
-- **Too little time budgeted for the ritual.** In practice, the moment with photos and
-  several family members involved often runs longer than expected.
-- **The transition into the party isn't prepared.** Without a clear agreement, an
-  awkward gap opens up between the ritual and the start of dancing.
-- **The kına playlist is identical to the wedding playlist.** The evening loses its
-  own distinct character.
-- **Live musicians and the DJ aren't coordinated**, so volume or tempo clash at the
-  transition.
+The best-known henna song is Yüksek Yüksek Tepelere. Some families have one of their own from their
+region. Later, Damat Halayı, Erik Dalı, Misket and Turkish pop fit well. Save a few favourites for
+the wedding.
 
-## How much time to realistically budget
+The tricky part is the change of mood. People have just been crying and are now meant to dance. This
+is how to get from one to the other:
 
-As a rough guide: welcoming guests takes about 30–45 minutes, the ritual itself
-including photos often 20–40 minutes, followed by a transition into the party that can
-run for hours depending on the family. This is a guideline, not a rigid template — the
-actual duration depends heavily on how many people are actively involved in the ritual.
+1. After the henna, one minute of soft music while everyone hugs and photos are taken.
+2. A short announcement: applause for the bride, the floor is open.
+3. A medium-tempo halay that all the guests know.
+4. Bring light and volume up slowly.
 
-## Who's invited today: the kına gecesi has changed
+Agree beforehand who gives the signal: the DJ, a sister or a friend.
 
-Traditionally, the kına gecesi was strictly a women's night — men, if included at all,
-joined only a later, separate part of the evening. In many families in Germany that has
-shifted: mixed guest lists, where men and women celebrate together from the start, are
-common today without the ritual itself losing its meaning. What matters for planning is
-clarifying this with both families early on rather than silently assuming a particular
-format — expectations can differ noticeably between generations and families.
+## Who comes, and what do you wear?
 
-## Dress code and red elements: what guests should know
+By tradition the women celebrate among themselves, as the Manisa culture directorate also describes.
+In Germany many families now invite women and men together. Say which in the invitation, so nobody
+has to ask.
 
-Red scarves, red clothing or a red accessory are traditionally part of the kına gecesi,
-but far from mandatory in every family. If a specific dress code is wanted, it's worth
-communicating it clearly and early on the invitation — including a short note for guests
-unfamiliar with the tradition, especially on mixed German-Turkish guest lists.
+The bride usually wears red. Guests dress festively. Red is welcome but not required. Our guide for
+guests at a Turkish wedding says more.
 
-## Budget thoughts for the henna night
+## Henna night checklist for the family and maid of honour
 
-The kına gecesi often gets treated as an afterthought in wedding budget planning, even
-though it carries its own costs: a venue or private setting, catering, décor in red and
-gold tones, possibly live musicians, and a separate DJ or sound solution. Treating the
-henna night as its own budget line from the start, rather than letting it "run along"
-with the wedding, avoids ending up with less budget than planned for the wedding itself.
+- Henna, tray, ribbons and a red cloth
+- Candles, or LED candles if the hall bans flames
+- Henna gloves or cloth to wrap the hands, plus wet wipes
+- The gold coin for the hand
+- Small henna pouches for the guests
+- The second dress and a room to change in
+- The link to the kına song, already with the DJ
+- A wireless microphone for anyone who sings or speaks
 
-## Who leads the ritual?
+## What should you ask the hall?
 
-Unlike the wedding itself, the kına gecesi usually doesn't need continuous hosting, but
-it does need a clear cue-giver for the transition from ritual to party — whether that's
-the DJ, a family member, or both together. If nobody is concretely assigned to that
-transition, an uncertain pause often forms in practice, where it's unclear both whether
-the ritual has ended and when dancing can begin.
+- How late may music play? The evening often falls on a Friday or another weekday.
+- Are naked flames allowed?
+- What do henna stains on tablecloths and upholstery cost?
+- From when can we decorate?
+- Is there a sound system, and where would our own go?
 
-## Conclusion
+If the wedding is the same weekend, ask the DJ about both dates at once. DJ Veys plays at henna
+nights too and accompanies the henna song on the saz on request.
 
-A well-planned kına gecesi needs, above all, a clear musical plan for the transition
-from ritual to party. Designed deliberately rather than left to chance, the henna night
-becomes one of the most emotional and most dance-filled evenings of the whole wedding
-season. For concrete coordination of music, live elements and timing, the weddings and
-events page and a free enquiry for your date are a good next step.
+## Frequently asked questions
+
+### How many days before the wedding is the kına gecesi?
+
+By tradition the evening before. Many now hold it a few days earlier so the bride arrives rested.
+
+### How long does the ritual take?
+
+In our example, 35 minutes from the bride’s entrance to the hugs. Dancing follows.
+
+### Can you combine a henna night with a Polterabend?
+
+Yes. A Polterabend is the German party on the eve of a wedding, where guests smash crockery for
+luck. Put the henna in the first part of the evening, while everyone is watching quietly, and
+explain it in both languages.
+
+### Do we need davul and zurna?
+
+No. The big drum and reed pipe are great fun for dancing after the henna, but very loud in a small
+room. Talk it through with the musicians first.
 `.trim();
 
 export const kinaGecesiEs = `
-## La kına gecesi es una celebración propia, no un ensayo de la boda
+Kına gecesi significa noche de la henna. A la novia le ponen henna en las palmas, se canta y a veces
+se llora. Después todos bailan. Según el diccionario de la TDK, la Asociación de la Lengua Turca,
+la fiesta suele celebrarse en casa de la novia la víspera de la boda. En Alemania
+hoy es frecuente hacerla en un salón.
 
-En la planificación, la kına gecesi (noche de la henna) suele subestimarse: se trata como una
-velada más pequeña y casi autoorganizada antes de la boda. En realidad tiene su propio ritmo,
-su propio registro emocional y sus propias exigencias de música y programa, claramente
-distintas de las de la boda. Las parejas que la planifican como un evento independiente, y no
-como una copia más pequeña de la boda, consiguen una noche igual de memorable.
+## ¿Qué significa la henna y qué costumbres hay?
 
-## El programa clásico de la kına gecesi
+Es la noche en que la novia se despide de la casa de sus padres. La forma de celebrarlo cambia según
+la región:
 
-Cada familia da forma a la noche a su manera, pero se ha consolidado un marco aproximado
-habitual:
+- **Manisa:** la novia lleva un velo rojo sobre la cabeza. La henna se pone en las palmas y en los
+  pies.
+- **Sinop:** la aplican dos mujeres jóvenes, una de cada familia. Allí se dice que la parte que la
+  ponga antes en la mano de la novia mandará más en el futuro.
+- **Afyonkarahisar:** también el novio y su padrino reciben henna, en tres dedos de la mano derecha.
 
-1. **Recibimiento de los invitados**, normalmente con música de fondo más tranquila.
-2. **La entrada de la novia**, normalmente bajo un velo rojo, acompañada de una canción
-   concreta, a menudo lenta y emotiva.
-3. **El propio ritual de la henna**: se coloca henna en la palma de la mano de la novia, a
-   menudo con una moneda de oro en su interior, rodeada de las mujeres de la familia y de
-   amigas cercanas.
-4. **Canciones emotivas y a veces lágrimas**: esta parte de la noche es deliberadamente más
-   contenida que el resto de la celebración.
-5. **La transición a la fiesta**: cuando termina el ritual, el ambiente cambia de forma
-   notable, a menudo con músicos en directo, davul-zurna y baile hasta bien entrada la noche.
+En muchas familias, la novia mantiene al principio la mano cerrada. Solo la abre cuando su suegra le
+pone una moneda de oro. Pregunten a los mayores de las dos familias cómo lo hacen ellos.
 
-## Por qué la planificación musical requiere aquí un cuidado especial
+## Programa de una kına gecesi con horarios
 
-Casi ningún otro momento de una temporada de bodas exige un cambio de ambiente tan marcado en
-pocos minutos: de un momento tranquilo, casi ceremonial, directamente a una fiesta animada. Si
-el momento está mal elegido, el ritual parece apresurado o la fiesta tarda demasiado en
-arrancar. Por eso conviene acordar de antemano con el DJ o los músicos en directo el momento
-exacto de la canción de la henna, la duración del ritual y la entrada musical en la fiesta.
+Este es un ejemplo para una noche en un salón:
 
-## Lista de comprobación para la planificación
+| Hora | Qué ocurre | Música |
+|---|---|---|
+| 17:00 | Decoración, bandeja de henna, prueba de sonido | todavía ninguna |
+| 18:00 | Llegan los invitados, bebidas y dulces | canciones populares turcas tranquilas |
+| 19:00 | Primera ronda de baile, con la novia | oyun havası (música de baile) y halay (baile en fila) |
+| 20:00 | La novia se prepara y se baja la luz | silencio breve |
+| 20:10 | Entra la novia, acompañada de sus amigas con velas | una canción lenta |
+| 20:20 | Ritual de la henna | la canción de la kına, con saz (laúd turco) si lo desean |
+| 20:45 | Abrazos, fotos y cambio de vestido | suave, de fondo |
+| 21:00 | Baile | halay, oyun havası, pop |
+| 23:30 | Final | una canción que canten todos |
 
-| Punto | Cuestión que aclarar |
-|---|---|
-| Canción de entrada | ¿Qué tema, qué versión, cuánta duración? |
-| Ritual de la henna | ¿Cuántas personas participan directamente y cuánto dura de forma realista? |
-| Música en directo | ¿Hay davul-zurna u otros músicos en directo contratados y cómo se coordina el horario con el DJ? |
-| Iluminación | ¿Se adapta la luz a la parte más tranquila del ritual y cambia limpiamente para la fiesta? |
-| Indicación de vestimenta | Los elementos rojos son tradicionales, pero no obligatorios en todas partes: comuníquelo claramente a los invitados |
-| Lugar | ¿Hay una zona o sala aparte prevista para el propio ritual? |
+Si la celebran en casa, bastan tres horas.
 
-## Escollos frecuentes
+## ¿Qué música se pone en la noche de la henna?
 
-- **Demasiado poco tiempo previsto para el ritual.** En la práctica, el momento con fotos y
-  varios familiares implicados suele durar más de lo esperado.
-- **La transición a la fiesta no está preparada.** Sin un acuerdo claro, se abre un hueco
-  incómodo entre el ritual y el inicio del baile.
-- **La lista de la kına es idéntica a la de la boda.** La noche pierde su carácter propio.
-- **Los músicos en directo y el DJ no están coordinados**, de modo que el volumen o el tempo
-  chocan en la transición.
+La canción más conocida para este momento es Yüksek Yüksek Tepelere. Algunas familias tienen una
+propia de su región. Más tarde encajan Damat Halayı, Erik Dalı, Misket y pop turco. Reserven algunas
+canciones favoritas para la boda.
 
-## Cuánto tiempo prever de forma realista
+Lo difícil es el cambio de ánimo: hace un momento había lágrimas y ahora toca bailar. Se puede hacer
+sin cortes:
 
-Como orientación: el recibimiento de los invitados dura unos 30–45 minutos, el ritual en sí,
-con fotos incluidas, a menudo 20–40 minutos, seguido de una transición a la fiesta que puede
-prolongarse durante horas según la familia. Es una pauta, no una plantilla rígida: la duración
-real depende mucho de cuántas personas participan activamente en el ritual.
+1. Tras la henna, un minuto de música suave para los abrazos y las fotos.
+2. Un anuncio corto: aplauso para la novia y pista abierta.
+3. Un halay de ritmo medio que todas conozcan.
+4. Luz y volumen suben poco a poco.
 
-## Quién está invitado hoy: la kına gecesi ha cambiado
+Decidan antes quién da la señal: el DJ, una hermana o una amiga.
 
-Tradicionalmente, la kına gecesi era estrictamente una noche de mujeres: los hombres, si
-participaban, solo se sumaban a una parte posterior y separada de la velada. En muchas familias
-en Alemania esto ha cambiado: hoy son habituales las listas de invitados mixtas, en las que
-hombres y mujeres celebran juntos desde el principio, sin que el ritual pierda su significado.
-Lo importante para la planificación es aclararlo pronto con ambas familias en lugar de dar por
-supuesto un formato concreto: las expectativas pueden diferir notablemente entre generaciones y
-familias.
+## ¿Quién va y cómo se viste?
 
-## Vestimenta y elementos rojos: lo que deben saber los invitados
+Según la tradición, las mujeres celebran entre ellas. Así lo describe también la Dirección de
+Cultura
+de Manisa. En Alemania, muchas familias invitan hoy juntos a mujeres y hombres. Indíquenlo en la
+invitación y
+nadie tendrá que preguntar.
 
-Los pañuelos rojos, la ropa roja o un accesorio rojo forman parte tradicionalmente de la kına
-gecesi, pero están lejos de ser obligatorios en todas las familias. Si se desea una vestimenta
-concreta, conviene comunicarlo con claridad y pronto en la invitación, incluida una breve nota
-para los invitados que no conocen la tradición, sobre todo en listas de invitados mixtas
-germano-turcas.
+La novia suele vestir de rojo. Los invitados se visten de fiesta; el rojo es bienvenido, pero no
+obligatorio. Encontrarán más detalles en la guía para invitados a una boda turca.
 
-## Reflexiones sobre el presupuesto de la noche de la henna
+## Lista para la familia y la testigo
 
-En la planificación del presupuesto de la boda, la kına gecesi suele tratarse como algo
-secundario, aunque tiene costes propios: un lugar o un espacio privado, catering, decoración en
-tonos rojos y dorados, quizá músicos en directo y un DJ o una solución de sonido aparte. Tratar
-la noche de la henna desde el principio como una partida propia del presupuesto, en lugar de
-dejar que «vaya incluida» con la boda, evita acabar con menos presupuesto del previsto para la
-propia boda.
+- Henna, bandeja, cintas y un velo rojo
+- Velas, o velas LED si el salón no admite llamas
+- Guantes de henna o tela para vendar las manos, y toallitas húmedas
+- La moneda de oro para la mano
+- Saquitos de henna para los invitados
+- El segundo vestido y un cuarto para cambiarse
+- El enlace a la canción de la kına, ya en manos del DJ
+- Un micrófono inalámbrico para quien cante o hable
 
-## ¿Quién dirige el ritual?
+## ¿Qué preguntar al salón?
 
-A diferencia de la boda, la kına gecesi no suele necesitar una presentación continua, pero sí
-una persona clara que dé la señal para la transición del ritual a la fiesta: ya sea el DJ, un
-familiar o ambos juntos. Si nadie tiene asignada concretamente esa transición, en la práctica
-suele formarse una pausa incierta en la que no está claro ni si el ritual ha terminado ni cuándo
-puede empezar el baile.
+- ¿Hasta qué hora puede sonar la música? La fiesta suele caer en viernes o entre semana.
+- ¿Se permiten llamas abiertas?
+- ¿Cuánto cuestan las manchas de henna en manteles y tapizados?
+- ¿Desde qué hora podemos decorar?
+- ¿Hay equipo de sonido y dónde cabría uno propio?
 
-## Conclusión
+Si la boda es el mismo fin de semana, consulten al DJ las dos fechas a la vez. DJ Veys también
+pincha
+en la kına y, si lo desean, acompaña la canción de la henna con el saz.
 
-Una kına gecesi bien planificada necesita, sobre todo, un plan musical claro para la transición
-del ritual a la fiesta. Diseñada de forma deliberada y no dejada al azar, la noche de la henna
-se convierte en una de las veladas más emotivas y con más baile de toda la temporada de bodas.
-Para coordinar en concreto la música, los elementos en directo y los horarios, la página de
-bodas y eventos y una consulta gratuita para su fecha son un buen siguiente paso.
+## Preguntas frecuentes
+
+### ¿Cuántos días antes de la boda se hace?
+
+Tradicionalmente, la noche anterior. Hoy muchos la adelantan unos días para que la novia llegue
+descansada a la boda.
+
+### ¿Cuánto dura el ritual?
+
+En nuestro ejemplo pasan 35 minutos desde la entrada de la novia hasta los abrazos. Luego empieza el
+baile.
+
+### ¿Se puede unir con un Polterabend?
+
+El Polterabend es la fiesta alemana de la víspera, en la que se rompe loza. Se pueden combinar:
+pongan
+la henna al principio, mientras todos miran en calma, y explíquenla en los dos idiomas.
+
+### ¿Necesitamos davul y zurna?
+
+No. El tambor y el oboe tradicionales animan mucho el baile posterior, pero en una sala pequeña
+suenan
+muy fuerte. Háblenlo antes con los músicos.
 `.trim();
 
 export const kinaGecesiFr = `
-## La kına gecesi est une fête à part entière, pas une répétition du mariage
+Kına gecesi signifie « nuit du henné ». Ce soir-là, la mariée reçoit du henné dans les paumes, on
+chante et parfois on pleure, puis tout le monde danse. Le dictionnaire de l’institut de la langue
+turque (TDK) la décrit comme une fête qui a lieu le plus souvent la veille du mariage, chez la
+mariée. En Allemagne, on la célèbre aujourd’hui souvent dans une salle.
 
-Lors de la préparation, la kına gecesi (soirée du henné) est souvent sous-estimée : on la traite
-comme une soirée plus petite, presque autogérée, avant le mariage. En réalité, elle a son propre
-rythme, son propre registre émotionnel et ses propres exigences en matière de musique et de
-programme, nettement différentes de celles du mariage. Les couples qui la planifient comme un
-événement à part entière, et non comme une copie réduite du mariage, obtiennent une soirée tout
-aussi mémorable.
+## Que signifie le henné et quelles sont les coutumes ?
 
-## Le déroulé classique d'une kına gecesi
+La soirée marque les adieux de la mariée à la maison de ses parents. La manière de faire dépend de
+la région :
 
-Chaque famille façonne la soirée à sa manière, mais un cadre approximatif courant s'est imposé :
+- **Manisa :** la mariée porte un voile rouge sur la tête. Le henné est posé dans les paumes et sur
+  les pieds.
+- **Sinop :** deux jeunes femmes l’appliquent, une de chaque famille. On dit là-bas que le côté qui
+  met le henné le plus vite dans la main de la mariée aura davantage son mot à dire.
+- **Afyonkarahisar :** le marié et son témoin reçoivent aussi du henné, sur trois doigts de la main
+  droite.
 
-1. **L'accueil des invités**, généralement avec une musique de fond plus calme.
-2. **L'entrée de la mariée**, le plus souvent sous un voile rouge, accompagnée d'une chanson
-   précise, souvent lente et émouvante.
-3. **Le rituel du henné lui-même** : on dépose du henné dans la paume de la mariée, souvent avec une
-   pièce d'or à l'intérieur, entourée des femmes de la famille et d'amies proches.
-4. **Des chansons émouvantes et parfois des larmes** : cette partie de la soirée est délibérément
-   plus retenue que le reste de la fête.
-5. **Le passage à la fête** : une fois le rituel terminé, l'ambiance change nettement, souvent avec
-   des musiciens live, du davul-zurna et de la danse jusque tard dans la nuit.
+Dans beaucoup de familles, la mariée garde d’abord la main fermée. Elle ne l’ouvre que lorsque sa
+future belle-mère y dépose une pièce d’or. Demandez aux aînés des deux familles comment cela se fait
+chez eux.
 
-## Pourquoi la préparation musicale demande ici un soin particulier
+## Quel est le déroulé d’une soirée du henné ?
 
-Presque aucun autre moment d'une saison de mariage n'exige un changement d'ambiance aussi marqué en
-quelques minutes : d'un moment calme, presque cérémoniel, directement à une fête animée. Mal minuté,
-le rituel paraît précipité ou la fête met trop de temps à démarrer. C'est pourquoi il vaut la peine
-de convenir à l'avance avec le DJ ou les musiciens live du moment exact de la chanson du henné, de la
-durée du rituel et de l'entrée musicale dans la fête.
+Voici un exemple pour une soirée en salle :
 
-## Check-list de préparation
+| Heure | Ce qui se passe | Musique |
+|---|---|---|
+| 17 h 00 | Décoration, plateau du henné, essais du son | pas encore |
+| 18 h 00 | Arrivée des invités, boissons et biscuits | chants populaires turcs calmes |
+| 19 h 00 | Première série de danses avec la mariée | oyun havası (airs à danser), halay (danse en ligne) |
+| 20 h 00 | La mariée se prépare, lumière tamisée | court silence |
+| 20 h 10 | Entrée de la mariée, amies avec des bougies | une chanson lente |
+| 20 h 20 | Pose du henné | la chanson du henné, au saz (luth turc) sur demande |
+| 20 h 45 | Embrassades, photos, la mariée se change | fond discret |
+| 21 h 00 | Danse | halay, oyun havası, pop |
+| 23 h 30 | Fin de soirée | une chanson que tous reprennent |
 
-| Élément | Question à clarifier |
-|---|---|
-| Chanson d'entrée | Quel morceau, quelle version, quelle durée ? |
-| Rituel du henné | Combien de personnes y participent directement, combien de temps cela prend-il réellement ? |
-| Musique live | Du davul-zurna ou d'autres musiciens live sont-ils réservés, et comment l'horaire est-il coordonné avec le DJ ? |
-| Éclairage | La lumière convient-elle à la partie plus calme du rituel et bascule-t-elle proprement pour la fête ? |
-| Indication de tenue | Les éléments rouges sont traditionnels mais pas obligatoires partout : communiquez-le clairement aux invités |
-| Lieu | Un espace ou une salle séparée est-il prévu pour le rituel lui-même ? |
+À la maison, trois heures suffisent.
 
-## Pièges fréquents
+## Quelle musique pour la kına gecesi ?
 
-- **Trop peu de temps prévu pour le rituel.** En pratique, le moment avec les photos et plusieurs
-  membres de la famille impliqués dure souvent plus longtemps que prévu.
-- **Le passage à la fête n'est pas préparé.** Sans accord clair, un blanc gênant s'installe entre le
-  rituel et le début de la danse.
-- **La playlist de la kına est identique à celle du mariage.** La soirée perd son caractère propre.
-- **Les musiciens live et le DJ ne sont pas coordonnés**, si bien que le volume ou le tempo se
-  heurtent au moment de la transition.
+La chanson la plus connue pour le henné est Yüksek Yüksek Tepelere. Certaines familles ont la leur,
+propre à leur région. Plus tard, Damat Halayı, Erik Dalı, Misket et la pop turque conviennent bien.
+Gardez quelques titres préférés pour le mariage.
 
-## Combien de temps prévoir de façon réaliste
+Le seul passage délicat est la transition : on vient de pleurer, on va bientôt danser. Voici comment
+la réussir sans à-coup :
 
-À titre indicatif : l'accueil des invités prend environ 30 à 45 minutes, le rituel lui-même, photos
-comprises, souvent 20 à 40 minutes, suivi d'un passage à la fête qui peut durer des heures selon la
-famille. C'est un repère, pas un modèle rigide : la durée réelle dépend beaucoup du nombre de
-personnes activement impliquées dans le rituel.
+1. Après le henné, une minute de musique douce. On s’embrasse, on prend les photos.
+2. Une courte annonce : applaudissements pour la mariée, la piste est ouverte.
+3. Un halay au tempo moyen, connu de toutes.
+4. Lumière et volume montent progressivement.
 
-## Qui est invité aujourd'hui : la kına gecesi a évolué
+Décidez à l’avance qui donne le signal : le DJ, une sœur ou une amie.
 
-Traditionnellement, la kına gecesi était strictement une soirée de femmes : les hommes, s'ils étaient
-inclus, ne rejoignaient qu'une partie ultérieure et séparée de la soirée. Dans de nombreuses familles
-en Allemagne, cela a changé : les listes d'invités mixtes, où hommes et femmes font la fête ensemble
-dès le début, sont aujourd'hui courantes sans que le rituel perde son sens. Ce qui compte pour la
-préparation, c'est de clarifier cela tôt avec les deux familles plutôt que de supposer tacitement un
-format précis : les attentes peuvent différer sensiblement selon les générations et les familles.
+## Qui vient et comment s’habiller ?
 
-## Tenue et éléments rouges : ce que les invités doivent savoir
+Par tradition, les femmes fêtent entre elles. La direction de la culture de Manisa le décrit ainsi.
+En Allemagne, beaucoup de familles invitent aujourd’hui femmes et hommes ensemble. Écrivez-le sur
+l’invitation, personne n’aura à le demander.
 
-Les foulards rouges, les vêtements rouges ou un accessoire rouge font traditionnellement partie de la
-kına gecesi, mais sont loin d'être obligatoires dans toutes les familles. Si une tenue particulière
-est souhaitée, il vaut la peine de la communiquer clairement et tôt sur l'invitation, avec une courte
-note pour les invités qui ne connaissent pas la tradition, en particulier pour les listes d'invités
-germano-turques mixtes.
+La mariée porte le plus souvent du rouge. Les invités s’habillent pour une fête. Le rouge est
+bienvenu sans être obligatoire. Le guide destiné aux invités d’un mariage turc en dit davantage.
 
-## Réflexions budgétaires pour la soirée du henné
+## Que doivent préparer la famille et la témoin de la mariée ?
 
-Dans la planification du budget du mariage, la kına gecesi est souvent traitée comme accessoire, alors
-qu'elle a ses propres coûts : un lieu ou un cadre privé, un traiteur, une décoration aux tons rouges
-et dorés, éventuellement des musiciens live et un DJ ou une solution de sonorisation distincte.
-Traiter la soirée du henné dès le départ comme une ligne budgétaire à part entière, plutôt que de la
-laisser « suivre » le mariage, évite de se retrouver avec moins de budget que prévu pour le mariage
-lui-même.
+- henné, plateau, rubans et un voile rouge
+- des bougies, ou des bougies LED si la salle interdit les flammes
+- des gants à henné ou du tissu pour bander les mains, et des lingettes
+- la pièce d’or pour la main
+- des petits sachets de henné pour les invités
+- la seconde robe et une pièce pour se changer
+- le lien vers la chanson du henné, déjà envoyé au DJ
+- un micro sans fil pour les personnes qui chantent ou parlent
 
-## Qui mène le rituel ?
+## Que demander à la salle ?
 
-Contrairement au mariage, la kına gecesi n'a généralement pas besoin d'une animation continue, mais
-elle a besoin d'une personne clairement chargée de donner le signal du passage du rituel à la fête :
-le DJ, un membre de la famille, ou les deux ensemble. Si personne n'est concrètement chargé de cette
-transition, il se forme souvent en pratique une pause incertaine où l'on ne sait ni si le rituel est
-terminé ni quand la danse peut commencer.
+- Jusqu’à quelle heure la musique est-elle autorisée ? La soirée tombe souvent un vendredi ou en
+  semaine.
+- Les flammes sont-elles permises ?
+- Que facturez-vous en cas de taches de henné sur les nappes et les sièges ?
+- À partir de quand peut-on décorer ?
+- Y a-t-il une sono, et où installer la vôtre ?
 
-## Conclusion
+Si le mariage a lieu le même week-end, interrogez le DJ tout de suite sur les deux dates. DJ Veys
+mixe aussi pour la kına et accompagne sur demande la chanson du henné au saz.
 
-Une kına gecesi bien préparée a surtout besoin d'un plan musical clair pour le passage du rituel à la
-fête. Conçue délibérément plutôt que laissée au hasard, la soirée du henné devient l'une des soirées
-les plus émouvantes et les plus dansantes de toute la saison du mariage. Pour coordonner concrètement
-la musique, les éléments live et le minutage, la page mariages et événements ainsi qu'une demande
-gratuite pour votre date sont une bonne prochaine étape.
+## Questions fréquentes
+
+### Combien de jours avant le mariage a lieu la kına gecesi ?
+
+La tradition la place la veille. Beaucoup l’avancent de quelques jours pour que la mariée arrive
+reposée.
+
+### Combien de temps dure le rituel ?
+
+Dans notre exemple, 35 minutes entre l’entrée de la mariée et les embrassades. La danse commence
+ensuite.
+
+### Peut-on réunir la kına et le Polterabend ?
+
+Oui. Le Polterabend, la fête allemande à la veille du mariage, se combine avec la kına. Placez le
+henné en début de soirée, tant que tout le monde regarde au calme, et expliquez-le dans les deux
+langues.
+
+### Faut-il un davul et une zurna ?
+
+Non. Ce tambour et ce hautbois mettent beaucoup de joie dans la danse après le henné, mais ils sont
+très bruyants dans une petite salle. Parlez-en d’abord avec les musiciens.
 `.trim();
 
 export const kinaGecesiNl = `
-## De kına gecesi is een eigen feest, geen generale repetitie voor de bruiloft
+Kına gecesi betekent hennanacht. De bruid krijgt die avond henna in haar handpalmen, er wordt
+gezongen en soms gehuild, en daarna danst iedereen. Volgens het woordenboek van het Turkse
+taalinstituut TDK is het feest meestal de avond voor de bruiloft, in het huis van de bruid. In
+Duitsland wordt het nu vaak in een zaal gevierd.
 
-Bij de planning wordt de kına gecesi (hennaavond) vaak onderschat: ze wordt behandeld als een kleinere,
-grotendeels zichzelf organiserende avond vóór de bruiloft. In werkelijkheid heeft ze een eigen ritme, een
-eigen emotionele lading en eigen eisen aan muziek en draaiboek die duidelijk verschillen van de bruiloft
-zelf. Bruidsparen die haar plannen als een zelfstandig evenement, en niet als een kleinere kopie van de
-bruiloft, krijgen een avond die even gedenkwaardig is.
+## Wat betekent de henna en welke gebruiken zijn er?
 
-## Het klassieke verloop van een kına gecesi
+De avond is het afscheid van de bruid van haar ouderlijk huis. Hoe het gaat, verschilt per streek:
 
-Families geven de avond verschillend vorm, maar er is een veelvoorkomend globaal kader ontstaan:
+- **Manisa:** de bruid draagt een rode doek over haar hoofd. De henna komt in de handpalmen en op de
+  voeten.
+- **Sinop:** twee jonge vrouwen brengen de henna aan, één uit elke familie. Het heet daar dat de
+  kant die de henna het eerst in de hand van de bruid legt, later meer te zeggen krijgt.
+- **Afyonkarahisar:** ook de bruidegom en zijn getuige krijgen henna, op drie vingers van de
+  rechterhand.
 
-1. **Ontvangst van de gasten**, meestal met rustigere achtergrondmuziek.
-2. **De binnenkomst van de bruid**, meestal onder een rode sluier, begeleid door een specifiek, vaak
-   langzaam en emotioneel nummer.
-3. **Het hennaritueel zelf**: er wordt henna in de handpalm van de bruid gelegd, vaak met een gouden munt
-   erin, omringd door vrouwelijke familieleden en goede vriendinnen.
-4. **Emotionele nummers en soms tranen**: dit deel van de avond is bewust ingetogener dan de rest van het
-   feest.
-5. **De overgang naar het feest**: zodra het ritueel eindigt, slaat de stemming merkbaar om, vaak met
-   livemuzikanten, davul-zurna en dansen tot diep in de nacht.
+In veel families houdt de bruid haar hand eerst dicht. Ze opent hem pas als haar schoonmoeder er een
+gouden munt in legt. Vraag de oudsten van beide families hoe het bij hen gaat.
 
-## Waarom de muziekplanning hier extra zorg vraagt
+## Verloop van een kına gecesi met tijden
 
-Bijna geen ander moment in een bruiloftsseizoen vraagt om zo'n scherpe stemmingswisseling binnen enkele
-minuten: van een rustig, bijna ceremonieel moment rechtstreeks naar een levendig feest. Slecht getimed
-voelt het ritueel gehaast of komt het feest te langzaam op gang. Daarom loont het om de exacte timing van
-het hennanummer, de duur van het ritueel en de muzikale start van het feest vooraf met de dj of de
-livemuzikanten af te spreken.
+Een voorbeeld voor een avond in een zaal:
 
-## Planningschecklist
+| Tijd | Wat er gebeurt | Muziek |
+|---|---|---|
+| 17:00 | Versiering, hennadienblad, geluidstest | nog geen |
+| 18:00 | Gasten komen, drankjes en gebak | rustige Turkse volksliedjes |
+| 19:00 | Eerste dansronde met de bruid | oyun havası, halay |
+| 20:00 | De bruid maakt zich klaar, licht gedimd | even stilte |
+| 20:10 | Binnenkomst van de bruid, vriendinnen met kaarsen | een langzaam lied |
+| 20:20 | Henna | het kınalied, eventueel met saz |
+| 20:45 | Omhelzingen, foto’s, de bruid kleedt zich om | zacht op de achtergrond |
+| 21:00 | Dansen | halay, oyun havası, pop |
+| 23:30 | Afsluiting | een lied dat iedereen meezingt |
 
-| Onderdeel | Vraag om op te helderen |
-|---|---|
-| Binnenkomstnummer | Welk nummer, welke versie, hoe lang? |
-| Hennaritueel | Hoeveel mensen zijn er direct bij betrokken, hoe lang duurt het realistisch? |
-| Livemuziek | Zijn davul-zurna of andere livemuzikanten geboekt, en hoe wordt de timing met de dj afgestemd? |
-| Licht | Past het licht bij het rustigere ritueel en schakelt het netjes om voor het feest? |
-| Opmerking over kleding | Rode elementen zijn traditioneel maar niet overal verplicht: communiceer dit duidelijk naar de gasten |
-| Locatie | Is er een aparte ruimte of zaal gereserveerd voor het ritueel zelf? |
+Oyun havası zijn vrolijke Turkse dansnummers, halay is de dans in een rij en de saz is een
+snaarinstrument met een lange hals. Viert u thuis, dan is drie uur genoeg.
 
-## Veelvoorkomende valkuilen
+## Welke muziek hoort bij de hennaavond?
 
-- **Te weinig tijd ingepland voor het ritueel.** In de praktijk duurt het moment met foto's en meerdere
-  betrokken familieleden vaak langer dan verwacht.
-- **De overgang naar het feest is niet voorbereid.** Zonder duidelijke afspraak ontstaat er een
-  ongemakkelijk gat tussen het ritueel en het begin van het dansen.
-- **De kına-playlist is identiek aan de bruiloftsplaylist.** De avond verliest zijn eigen karakter.
-- **Livemuzikanten en dj zijn niet op elkaar afgestemd**, waardoor volume of tempo bij de overgang
-  botsen.
+Het bekendste lied bij de henna is Yüksek Yüksek Tepelere. Sommige families hebben een eigen lied
+uit hun streek. Later passen Damat Halayı, Erik Dalı, Misket en Turkse pop. Bewaar een paar
+lievelingsnummers voor de bruiloft.
 
-## Hoeveel tijd u realistisch moet inplannen
+Lastig is alleen de overgang. Net werd er gehuild, zo meteen moet er gedanst worden. Zo verloopt de
+overgang zonder breuk:
 
-Als globale richtlijn: de ontvangst van de gasten duurt ongeveer 30 tot 45 minuten, het ritueel zelf,
-inclusief foto's, vaak 20 tot 40 minuten, gevolgd door een overgang naar het feest die afhankelijk van de
-familie uren kan duren. Dit is een richtlijn, geen star sjabloon: de werkelijke duur hangt sterk af van
-hoeveel mensen actief bij het ritueel betrokken zijn.
+1. Na de henna een minuut zachte muziek. Iedereen omhelst elkaar en de foto’s worden gemaakt.
+2. Een korte aankondiging: applaus voor de bruid, de dansvloer is open.
+3. Een halay in gemiddeld tempo die iedereen kent.
+4. Licht en volume langzaam omhoog.
 
-## Wie er vandaag wordt uitgenodigd: de kına gecesi is veranderd
+Spreek vooraf af wie het teken geeft: de dj, een zus of een vriendin.
 
-Traditioneel was de kına gecesi strikt een vrouwenavond: mannen sloten, als ze al werden uitgenodigd,
-pas aan bij een later, apart deel van de avond. In veel families in Duitsland is dat verschoven:
-gemengde gastenlijsten, waarbij mannen en vrouwen vanaf het begin samen feestvieren, zijn vandaag
-gebruikelijk zonder dat het ritueel zelf zijn betekenis verliest. Belangrijk voor de planning is dit
-vroeg met beide families af te stemmen in plaats van stilzwijgend van een bepaald format uit te gaan:
-verwachtingen kunnen tussen generaties en families merkbaar verschillen.
+## Wie komt er en wat trekt u aan?
 
-## Kledingvoorschrift en rode elementen: wat gasten moeten weten
+Van oudsher vieren de vrouwen onder elkaar. Ook de cultuurdirectie van Manisa vermeldt dat. In
+Duitsland nodigen veel families tegenwoordig vrouwen en mannen samen uit. Zet het in de uitnodiging,
+dan hoeft niemand te vragen.
 
-Rode sjaals, rode kleding of een rood accessoire horen traditioneel bij de kına gecesi, maar zijn lang
-niet in elke familie verplicht. Als een bepaald kledingvoorschrift gewenst is, loont het om dat duidelijk
-en vroeg op de uitnodiging te vermelden, inclusief een korte toelichting voor gasten die de traditie niet
-kennen, vooral bij gemengde Duits-Turkse gastenlijsten.
+De bruid draagt meestal rood. Gasten kleden zich feestelijk. Rood is welkom, maar het hoeft niet.
+Meer daarover leest u in de gids voor gasten op een Turkse bruiloft.
 
-## Budgetoverwegingen voor de hennaavond
+## Checklist voor familie en bruidsmeisje
 
-In de budgetplanning van de bruiloft wordt de kına gecesi vaak als bijzaak behandeld, terwijl ze eigen
-kosten heeft: een locatie of privéomgeving, catering, decoratie in rode en gouden tinten, eventueel
-livemuzikanten en een aparte dj of geluidsoplossing. Wie de hennaavond vanaf het begin als eigen
-budgetpost behandelt, in plaats van haar met de bruiloft te laten «meelopen», voorkomt dat er voor de
-bruiloft zelf minder budget overblijft dan gepland.
+- Henna, dienblad, linten en een rode doek
+- Kaarsen, of ledkaarsen als de zaal geen open vuur toestaat
+- Hennahandschoenen of stof om te verbinden, plus vochtige doekjes
+- De gouden munt voor in de hand
+- Kleine hennazakjes voor de gasten
+- De tweede jurk en een ruimte om te verkleden
+- De link naar het kınalied, al bij de dj
+- Een draadloze microfoon voor wie zingt of spreekt
 
-## Wie leidt het ritueel?
+## Wat moet u aan de zaal vragen?
 
-Anders dan de bruiloft zelf heeft de kına gecesi meestal geen doorlopende presentatie nodig, maar wel
-iemand die duidelijk het startsein geeft voor de overgang van ritueel naar feest: de dj, een familielid
-of beiden samen. Als niemand concreet voor die overgang is aangewezen, ontstaat er in de praktijk vaak een
-onzekere pauze waarin onduidelijk is of het ritueel voorbij is en wanneer het dansen kan beginnen.
+- Tot hoe laat mag er muziek zijn? De avond valt vaak op een vrijdag of een andere doordeweekse dag.
+- Is open vuur toegestaan?
+- Wat kosten hennavlekken op tafelkleden en stoelbekleding?
+- Vanaf wanneer mogen wij versieren?
+- Is er een geluidsinstallatie, en waar kan een eigen installatie staan?
 
-## Conclusie
+Valt de bruiloft in hetzelfde weekend, vraag de dj dan meteen naar beide data. DJ Veys draait ook op
+de kına en begeleidt op verzoek het hennalied op de saz.
 
-Een goed geplande kına gecesi heeft vooral een duidelijk muzikaal plan nodig voor de overgang van ritueel
-naar feest. Bewust vormgegeven in plaats van aan het toeval overgelaten, wordt de hennaavond een van de
-meest emotionele en dansrijkste avonden van het hele bruiloftsseizoen. Voor de concrete afstemming van
-muziek, live-elementen en timing zijn de pagina bruiloften en evenementen en een vrijblijvende aanvraag
-voor uw datum een goede volgende stap.
+## Veelgestelde vragen
+
+### Hoeveel dagen voor de bruiloft is de kına gecesi?
+
+Van oudsher de avond ervoor. Veel paren kiezen nu voor een paar dagen eerder, zodat de bruid
+uitgeslapen trouwt.
+
+### Hoe lang duurt het ritueel?
+
+In ons voorbeeld duurt het 35 minuten, van de binnenkomst van de bruid tot de omhelzingen. Daarna
+begint het dansen.
+
+### Kunt u de kına gecesi met een Polterabend combineren?
+
+Ja. De Polterabend is het Duitse feest aan de vooravond van een bruiloft. Plan de henna in het
+eerste deel, zolang iedereen nog rustig toekijkt, en leg haar uit in beide talen.
+
+### Hebben wij davul en zurna nodig?
+
+Nee. Deze grote trom en schelle blaasfluit maken het dansen na de henna feestelijk, maar in een
+kleine ruimte zijn ze erg luid. Bespreek dat vooraf met de muzikanten.
 `.trim();
 
 export const kinaGecesiPost: BlogPost = {
@@ -634,81 +661,122 @@ export const kinaGecesiPost: BlogPost = {
   publishedAt: '2026-08-11',
   updatedAt: '2026-07-25',
   tags: ['tuerkische-hochzeit', 'kina-gecesi', 'henna', 'planung'],
-  readingTimeMinutes: 6,
-  links: ['/tuerkischer-dj-stuttgart', '/hochzeit-events', '/anfrage'],
+  readingTimeMinutes: 4,
+  links: ['/tuerkische-hochzeit', '/tuerkischer-dj-stuttgart', '/hochzeit-events', '/anfrage'],
   relatedAnswers: ['kina-gecesi', 'davul-zurna'],
   relatedPosts: ['tuerkische-hochzeit-ablauf-musik-timing', 'davul-zurna-halay-roman-havasi'],
   translations: {
     de: {
-      title: 'Kına Gecesi / Henna-Abend planen: der praktische Guide',
+      title: 'Kına Gecesi: Was passiert beim türkischen Henna-Abend?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Die Kına Gecesi hat einen eigenen Rhythmus: ruhiges Ritual, dann abrupter Stimmungswechsel in die Party. Dieser Guide zeigt den klassischen Ablauf, eine Planungs-Checkliste und die häufigsten Timing-Fehler.',
+        'Die Kına Gecesi ist der Abend vor der türkischen Hochzeit, an dem die Braut Henna in die Hände bekommt. Zuerst wird es ruhig, dann tanzen alle. Mit Ablauf, Liedern und Checkliste.',
       body: kinaGecesiDe,
       seo: {
-        metaTitle: 'Kına Gecesi planen: Ablauf & Checkliste | DJ Veys',
+        metaTitle: 'Kına Gecesi: Bedeutung, Ablauf, Checkliste | DJ Veys',
         metaDescription:
-          'Wie plant man eine Kına Gecesi (Henna-Abend)? Klassischer Ablauf, Checkliste für Musik und Timing sowie die häufigsten Planungsfehler.',
+          'Kına Gecesi ist der Henna-Abend vor der türkischen Hochzeit. Ablauf mit Uhrzeiten, Musik, Bräuche und eine Checkliste für Familie und Saal.',
       },
+      sources: [
+        { label: 'TDK, Wörterbuch der türkischen Sprache: kına gecesi (türkisch)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Kulturdirektion Manisa: Bräuche und Traditionen (türkisch)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Kulturdirektion Sinop: Heiraten (türkisch)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+        { label: 'Kulturdirektion Afyonkarahisar: Hochzeitsbräuche (türkisch)', url: 'https://afyon.ktb.gov.tr/TR-63450/evlenme-gelenekleri.html', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'kina-gecesi-planlama',
-      title: 'Kına gecesi planlamak: pratik rehber',
+      title: 'Kına gecesi akışı: gelin girişi, kına yakma ve eğlence',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Kına gecesinin kendine has bir ritmi vardır: sakin bir ritüel, ardından partiye ani bir atmosfer değişimi. Bu rehber klasik akışı, bir planlama kontrol listesini ve en sık yapılan zamanlama hatalarını gösteriyor.',
+        'Kına gecesi üç bölümdür: misafirlerin gelişi, gelin girişi ile kına yakma ve ardından eğlence. En nazik an, ağır türküden halaya geçiştir. Saatli bir örnek ve hazırlık listesi aşağıda.',
       body: kinaGecesiTr,
       seo: {
-        metaTitle: 'Kına Gecesi Planlama: Akış & Kontrol Listesi | DJ Veys',
+        metaTitle: 'Kına Gecesi Akışı ve Hazırlık Listesi | DJ Veys',
         metaDescription:
-          'Bir kına gecesi nasıl planlanır? Klasik akış, müzik ve zamanlama için kontrol listesi ve en sık yapılan planlama hataları.',
+          'Kına gecesi nasıl yapılır? Saatli örnek akış, kınada çalınacak müzikler, malzeme listesi ve Almanya’da salon tutarken sorulacaklar.',
       },
+      sources: [
+        { label: 'Manisa İl Kültür ve Turizm Müdürlüğü: Gelenek ve görenekler', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Sinop İl Kültür ve Turizm Müdürlüğü: Evlenme', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+        { label: 'Afyonkarahisar İl Kültür ve Turizm Müdürlüğü: Evlenme gelenekleri', url: 'https://afyon.ktb.gov.tr/TR-63450/evlenme-gelenekleri.html', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'kina-gecesi-henna-night-guide',
-      title: 'Planning a kına gecesi (henna night): the practical guide',
+      title: 'Kına gecesi: what happens at a Turkish henna night?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'The kına gecesi has its own rhythm: a calm ritual, then an abrupt mood shift into the party. This guide covers the classic running order, a planning checklist, and the most common timing mistakes.',
+        'Kına gecesi is the evening before a Turkish wedding when the bride receives henna on her hands. First it turns quiet, then everyone dances.',
       body: kinaGecesiEn,
       seo: {
-        metaTitle: 'Planning a Kına Gecesi: Order & Checklist | DJ Veys',
+        metaTitle: 'Kına Gecesi: Turkish Henna Night Guide | DJ Veys',
         metaDescription:
-          'How do you plan a kına gecesi (henna night)? Classic running order, a checklist for music and timing, and the most common planning mistakes.',
+          'Kına gecesi is the henna night before a Turkish wedding. Running order with times, music, customs and a checklist for family and hall.',
       },
+      sources: [
+        { label: 'Turkish Language Association dictionary: kına gecesi (Turkish)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Manisa Directorate of Culture: customs and traditions (Turkish)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Sinop Directorate of Culture: marriage (Turkish)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+        { label: 'Afyonkarahisar Directorate of Culture: wedding customs (Turkish)', url: 'https://afyon.ktb.gov.tr/TR-63450/evlenme-gelenekleri.html', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'kina-gecesi-noche-de-la-henna-guia',
-      title: 'Planificar una kına gecesi (noche de la henna): la guía práctica',
+      title: 'Kına gecesi: ¿qué pasa en la noche de la henna turca?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'La kına gecesi tiene su propio ritmo: un ritual tranquilo y después un cambio brusco de ambiente hacia la fiesta. Esta guía repasa el programa clásico, una lista de comprobación para la planificación y los errores de horario más frecuentes.',
+        'La kına gecesi es la noche previa a la boda turca en la que la novia recibe henna en las manos. Primero hay recogimiento y después bailan todos.',
       body: kinaGecesiEs,
       seo: {
-        metaTitle: 'Kına gecesi: guía para la noche de la henna | DJ Veys',
+        metaTitle: 'Kına gecesi: la noche de la henna turca | DJ Veys',
         metaDescription:
-          'Cómo planificar una kına gecesi: programa clásico, ritual de la henna, música, lista de comprobación y errores de horario frecuentes.',
+          'Kına gecesi, la noche de la henna antes de la boda turca: significado, costumbres, programa con horarios, música y lista para la familia y el salón.',
       },
+      sources: [
+        { label: 'TDK, diccionario de la lengua turca: kına gecesi (en turco)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Dirección de Cultura de Manisa: costumbres y tradiciones (en turco)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Dirección de Cultura de Sinop: el matrimonio (en turco)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+        { label: 'Dirección de Cultura de Afyonkarahisar: costumbres de boda (en turco)', url: 'https://afyon.ktb.gov.tr/TR-63450/evlenme-gelenekleri.html', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'kina-gecesi-soiree-du-henne-guide',
-      title: 'Préparer une kına gecesi (soirée du henné) : le guide pratique',
+      title: 'Kına gecesi : que se passe-t-il à la soirée du henné turque ?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'La kına gecesi a son propre rythme : un rituel calme, puis un changement d\'ambiance brusque vers la fête. Ce guide présente le déroulé classique, une check-list de préparation et les erreurs de minutage les plus fréquentes.',
+        'La kına gecesi est la soirée, avant un mariage turc, où la mariée reçoit le henné dans les mains. L’ambiance est d’abord recueillie, puis tout le monde danse.',
       body: kinaGecesiFr,
       seo: {
-        metaTitle: 'Kına gecesi : guide de la soirée du henné | DJ Veys',
+        metaTitle: 'Kına gecesi : la soirée du henné turque | DJ Veys',
         metaDescription:
-          'Préparer une kına gecesi : déroulé classique, rituel du henné, musique, check-list et erreurs de minutage fréquentes.',
+          'La kına gecesi est la soirée du henné avant un mariage turc : déroulé avec horaires, musique, coutumes et liste pour la famille et la salle.',
       },
+      sources: [
+        { label: 'TDK, dictionnaire de la langue turque : kına gecesi (en turc)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Direction de la culture de Manisa : coutumes et traditions (en turc)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Direction de la culture de Sinop : se marier (en turc)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+        { label: 'Direction de la culture d’Afyonkarahisar : coutumes du mariage (en turc)', url: 'https://afyon.ktb.gov.tr/TR-63450/evlenme-gelenekleri.html', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'kina-gecesi-hennaavond-gids',
-      title: 'Een kına gecesi (hennaavond) plannen: de praktische gids',
+      title: 'Kına gecesi: wat gebeurt er op de Turkse hennaavond?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'De kına gecesi heeft een eigen ritme: een rustig ritueel, daarna een abrupte stemmingswisseling naar het feest. Deze gids behandelt het klassieke verloop, een planningschecklist en de meest voorkomende timingfouten.',
+        'Op de kına gecesi, vaak de avond voor de Turkse bruiloft, krijgt de bruid henna in haar handen. Eerst wordt het stil, daarna danst iedereen. Met verloop, muziek en checklist.',
       body: kinaGecesiNl,
       seo: {
-        metaTitle: 'Kına gecesi: gids voor de hennaavond | DJ Veys',
+        metaTitle: 'Kına gecesi: betekenis, verloop, checklist | DJ Veys',
         metaDescription:
-          'Een kına gecesi plannen: klassiek verloop, hennaritueel, muziek, checklist en de meest voorkomende timingfouten bij de hennaavond.',
+          'De kına gecesi is de hennaavond voor de Turkse bruiloft. Verloop met tijden, muziek, gebruiken en een checklist voor familie en zaal.',
       },
+      sources: [
+        { label: 'TDK, woordenboek van het Turks: kına gecesi (Turks)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Cultuurdirectie Manisa: gebruiken en tradities (Turks)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Cultuurdirectie Sinop: trouwen (Turks)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+        { label: 'Cultuurdirectie Afyonkarahisar: trouwgebruiken (Turks)', url: 'https://afyon.ktb.gov.tr/TR-63450/evlenme-gelenekleri.html', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

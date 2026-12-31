@@ -3,7 +3,7 @@ import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Reveal } from '@/components/motion/reveal';
-import { resolveLocalized, type PublishedRegion } from '@/content/regions';
+import { countryValues, resolveLocalized, type PublishedRegion } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 
 const HOSTING_LANGS = ['de', 'tr', 'en'] as const;
@@ -16,7 +16,7 @@ const HOSTING_LANGS = ['de', 'tr', 'en'] as const;
 export function RegionDiaspora({ region, locale }: { region: PublishedRegion; locale: Locale }) {
   const t = useTranslations('regions.country');
   const tLang = useTranslations('booking.hostingLanguages');
-  const countryName = resolveLocalized(region.name, locale) ?? region.name.de;
+  const values = countryValues(region, locale);
   const body = resolveLocalized(region.diaspora, locale);
   if (!body) return null;
 
@@ -26,7 +26,7 @@ export function RegionDiaspora({ region, locale }: { region: PublishedRegion; lo
         <Reveal>
           <SectionHeading
             eyebrow={t('diaspora.eyebrow')}
-            title={t('diaspora.title', { country: countryName })}
+            title={t('diaspora.title', values)}
             lead={body}
           />
           <div className="mt-8">

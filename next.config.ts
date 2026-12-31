@@ -268,6 +268,13 @@ const nextConfig: NextConfig = {
           { key: 'Content-Security-Policy', value: CONTENT_SECURITY_POLICY },
         ],
       },
+      {
+        // Next liefert `public/` mit `max-age=0` aus: Der 9,7-MB-Clip der
+        // Startseite wurde damit bei jedem Besuch neu angefragt. Wer eine
+        // Datei austauscht, muss ihr einen neuen Namen geben.
+        source: '/video/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000' }],
+      },
     ];
   },
 };

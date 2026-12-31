@@ -102,6 +102,7 @@ export function EditOverlay() {
   const [ready, setReady] = useState(false);
   const [slots, setSlots] = useState<SlotInfo[]>([]);
   const [active, setActive] = useState<Target | null>(null);
+  const [alt, setAlt] = useState('');
   const [listOpen, setListOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -174,12 +175,12 @@ export function EditOverlay() {
       setError(null);
       try {
         // 1. Datei in die Medienbibliothek. `alt` ist in `media` Pflicht;
-        //    der Slot-Steckbrief sagt, was drinstehen soll — hier wird ein
-        //    brauchbarer Startwert gesetzt, den man im Panel schärfen kann.
-        const slot = slots.find((s) => s.key === parts.slotKey);
+        //    der Slot-Steckbrief sagt, was drinstehen soll. Früher wurde hier
+        //    die Slot-Bezeichnung als Startwert gesetzt und nie geändert —
+        //    deshalb fragt der Dialog den Text ab, bevor die Datei kommt.
         const form = new FormData();
         form.append('file', file);
-        form.append('_payload', JSON.stringify({ alt: slot?.label ?? active.fullKey }));
+        form.append('_payload', JSON.stringify({ alt: alt.trim() }));
 
         const upload = await fetch('/api/media', { method: 'POST', body: form, credentials: 'include' });
         if (!upload.ok) throw new Error(`Upload fehlgeschlagen (${upload.status})`);
@@ -222,6 +223,7 @@ export function EditOverlay() {
         //    bereits verworfen (src/payload/revalidate.ts). `refresh()` holt
         //    die neu gerenderte Seite, ohne dass die Ansicht springt.
         setActive(null);
+        setAlt('');
         router.refresh();
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Unbekannter Fehler');
@@ -229,7 +231,7 @@ export function EditOverlay() {
         setBusy(false);
       }
     },
-    [active, router, slots]
+    [active, alt, router, slots]
   );
 
   if (!ready) return null;
@@ -242,7 +244,14 @@ export function EditOverlay() {
   return (
     <>
       {targets.map((target) => (
-        <SlotButton key={target.fullKey} target={target} onOpen={() => setActive(target)} />
+        <SlotButton
+          key={target.fullKey}
+          target={target}
+          onOpen={() => {
+            setAlt('');
+            setActive(target);
+          }}
+        />
       ))}
 
       {/*
@@ -289,6 +298,7 @@ export function EditOverlay() {
                       type="button"
                       onClick={() => {
                         setListOpen(false);
+                        setAlt('');
                         setActive({ fullKey: slot.key, element: null });
                       }}
                       className="flex w-full items-center justify-between gap-3 rounded-md px-3 py-2 text-start text-sm text-ink transition-colors hover:bg-surface-2"
@@ -333,6 +343,18 @@ export function EditOverlay() {
               <p className="mt-4 max-h-40 overflow-y-auto text-sm leading-relaxed text-ink-muted">{activeSlot.purpose}</p>
             ) : null}
 
+            <label className="mt-6 block text-sm text-ink">
+              Was ist auf dem Foto zu sehen? (Alt-Text)
+              <input
+                type="text"
+                value={alt}
+                onChange={(event) => setAlt(event.target.value)}
+                disabled={busy}
+                className="mt-2 block w-full rounded-md border border-line bg-bg px-3 py-2 text-sm text-ink"
+              />
+            </label>
+            <p className="mt-2 text-xs text-ink-faint">{activeSlot?.altHint}</p>
+
             <input
               ref={fileRef}
               type="file"
@@ -342,10 +364,9 @@ export function EditOverlay() {
                 const file = event.target.files?.[0];
                 if (file) void upload(file);
               }}
-              disabled={busy}
+              disabled={busy || !alt.trim()}
             />
-
-            <p className="mt-3 text-xs text-ink-faint">{activeSlot?.altHint}</p>
+            <p className="mt-3 text-xs text-ink-faint">Erst den Text eingeben, dann das Foto auswählen.</p>
 
             {busy ? (
               <p className="mt-4 flex items-center gap-2 text-sm text-ink-muted">

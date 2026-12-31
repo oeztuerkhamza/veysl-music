@@ -2,611 +2,617 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "freie trauung beschallung" / "mikrofon freie trauung". */
 export const freieTrauungDe = `
-## Warum eine freie Trauung technisch anspruchsvoller ist als sie aussieht
+Für eine freie Trauung unter freiem Himmel klären Sie vier Fragen: Woher kommt der Strom? Wer
+spricht in welches Mikrofon? Was hilft gegen Wind? Und wohin gehen Sie, wenn es regnet? Der Rest ist
+nicht schwieriger als im Saal.
 
-Eine freie Trauung im Freien wirkt auf den ersten Blick technisch simpel — ein
-Mikrofon, ein bisschen Hintergrundmusik, fertig. In der Praxis ist sie oft der
-anspruchsvollste Programmpunkt des ganzen Tages: keine feste Steckdose, wechselnde
-Windverhältnisse, unvorhersehbares Wetter, und mehrere sprechende Personen — Trauredner,
-Brautpaar, oft auch Trauzeugen —, die alle verständlich sein müssen, ohne dass Technik
-sichtbar den Moment dominiert.
+## Welches Mikrofon passt für wen?
 
-## Die drei Grundprobleme im Freien
+| Wer spricht? | Passt gut | Darauf achten |
+|---|---|---|
+| Traurednerin oder Trauredner | Headset oder Ansteckmikrofon | beide Hände bleiben frei für die Mappe |
+| Brautpaar | Ansteckmikrofon oder Ständer in der Mitte | Spitze und Kette dürfen nicht am Mikrofon reiben |
+| Familie und Trauzeugen | Funkmikrofon für die Hand | nah am Mund halten |
+| Gesang, Saz oder Gitarre | eigenes Mikrofon | Tonprobe, bevor die Gäste kommen |
 
-| Problem | Warum es relevant ist |
+Wandert ein einziges Handmikrofon durch alle Hände, gehen jedes Mal ein paar Worte verloren. Legen
+Sie ein zweites mit frischen Batterien bereit.
+
+## Woher kommt der Strom?
+
+Zählen Sie die Schritte bis zur nächsten Steckdose. Kabel über einem Weg brauchen eine Abdeckung,
+sonst stolpert jemand. Hängen Küche, Licht und Ton an derselben Leitung, kann die Sicherung
+herausspringen. Bitten Sie das Haus um einen eigenen Stromkreis.
+
+Ohne Steckdose genügt für eine kurze Trauung ein Lautsprecher mit Akku. Wird am Abend draußen
+getanzt, reicht das nicht. Ein Stromerzeuger ist laut und gehört weit weg von den Stühlen.
+
+## Wie viele Lautsprecher braucht eine freie Trauung?
+
+Draußen fehlen die Wände, die den Ton zurückwerfen. Er wird mit der Entfernung schnell leiser.
+Wichtiger als die Gästezahl ist deshalb die Form der Sitzreihen:
+
+- Im Halbkreis reicht meist ein Paar vorn.
+- Bei langen, schmalen Reihen hilft ein zweites Paar auf halber Strecke.
+- Lautsprecher stehen vor der sprechenden Person, nie dahinter. Sonst pfeift es.
+
+Gehen Sie beim Test in die letzte Reihe. Verstehen Sie dort jedes Wort, stimmt die Einstellung.
+
+## Wind, Sonne, Regen: Was planen Sie ein?
+
+Schon ein leichter Wind rauscht im Mikrofon. Auf jedes gehört ein Schaumstoffschutz, und wer
+spricht, steht mit dem Rücken zum Wind. Stecken Sie lose Blätter in eine Mappe. An heißen Tagen
+brauchen ältere Gäste Schatten und Wasser.
+
+Für Regen legen Sie vorher fest:
+
+- welcher Raum frei bleibt und ob dort Stühle und Strom sind
+- wer entscheidet, und bis wann, zum Beispiel drei Stunden vorher
+- wie alle davon erfahren, am einfachsten per Nachricht
+
+## Zeitplan für Aufbau und Trauung
+
+| Uhrzeit | Was passiert |
 |---|---|
-| Stromversorgung | Selten eine Steckdose in Reichweite, besonders bei Location-fernen Zeremonieorten |
-| Wind und Wetter | Windgeräusche am Mikrofon, Regengefahr für empfindliche Technik |
-| Mehrere Sprecher | Trauredner, Brautpaar und Trauzeugen brauchen alle verständliche Beschallung, ohne ständiges Mikrofon-Weiterreichen |
+| 11:00 | Entscheidung: draußen oder drinnen |
+| 11:15 | Aufbau von Lautsprechern, Kabeln und Mikrofonen |
+| 13:00 | Tonprobe mit der Traurednerin |
+| 13:30 | leise Musik, die ersten Gäste kommen |
+| 14:00 | Einzug |
+| 14:05 | Trauung mit Reden und Ringtausch |
+| 14:40 | Auszug mit einem fröhlichen Lied |
+| 14:50 | Sekt, Fotos und Musik im Hintergrund |
 
-## Stromversorgung: Lösungen, die tatsächlich funktionieren
+Wird an einem anderen Ort gefeiert, muss die Technik mit umziehen, oder dort steht schon eine zweite
+Anlage. Lassen Sie für den Umzug mindestens anderthalb Stunden frei.
 
-Ist keine feste Steckdose in der Nähe der Zeremonie, gibt es grundsätzlich zwei
-praktikable Wege: ein ausreichend langes, sicher verlegtes Kabel zur nächsten
-verfügbaren Stromquelle, oder eine autarke, akkubetriebene Lösung für die Dauer der
-Zeremonie. Welche Variante sinnvoll ist, hängt von der Entfernung zur nächsten
-Steckdose und der Zeremoniedauer ab — und sollte bereits bei der Location-Besichtigung
-geklärt werden, nicht erst am Tag selbst.
+## Welche Musik passt zur freien Trauung?
 
-## Mikrofontechnik: mehr als ein einzelnes Handmikro
+Vier Stellen genügen: die Ankunft der Gäste, der Einzug, ein ruhiger Moment in der Mitte und der
+Auszug. Geben Sie für Einzug und Auszug die genaue Startstelle an. Bestimmen Sie jemanden, der dem
+DJ winkt, sobald die Braut bereit ist.
 
-Für eine freie Trauung mit mehreren sprechenden Personen ist ein einzelnes
-Handmikrofon selten die beste Lösung — es bedeutet ständiges Weiterreichen und
-Unterbrechungen im Redefluss. Bewährt haben sich stattdessen:
+DJ Veys spielt Saz und Gitarre auch live. Zum Auszug passen Davul und Zurna, die auf Wunsch
+dazukommen.
 
-- **Ansteckmikrofone (Lavalier)** für Traurednerin oder Trauredner sowie das
-  Brautpaar, wenn eigene Worte gesprochen werden.
-- **Ein zusätzliches Handmikrofon** für Gäste, die spontan sprechen, etwa bei einer
-  offenen Segensrunde.
-- **Dezente, aber ausreichend platzierte Lautsprecher**, sodass auch die hinteren
-  Sitzreihen alles verstehen, ohne dass die vorderen Reihen von Lautstärke erschlagen
-  werden.
+## Checkliste zum Kopieren
 
-## Wind: der unterschätzte Störfaktor
+- Entfernung zur Steckdose, eigener Stromkreis
+- Namen aller, die sprechen, mit ihrem Mikrofon
+- Windschutz und Ersatzmikrofon
+- Lieder für Ankunft, Einzug, Mitte und Auszug
+- Ausweichraum und Uhrzeit der Entscheidung
+- Schatten, Wasser, Nachbarn informiert
+- Erlaubnis, falls die Wiese der Stadt gehört
 
-Wind ist bei Außenzeremonien oft das größere Problem als Regen — schon leichter Wind
-erzeugt an einem ungeschützten Mikrofon deutlich hörbare Störgeräusche. Ein
-Windschutz (Windschaumstoff) auf dem Mikrofon ist deshalb Standard, keine Option. Bei
-stärkeren Windverhältnissen hilft zusätzlich eine bewusste Positionierung der Anlage,
-die die Hauptwindrichtung berücksichtigt.
+## Häufige Fragen
 
-## Wie viele Lautsprecher braucht eine freie Trauung wirklich?
+### Brauchen wir bei 30 Gästen ein Mikrofon?
 
-Die Antwort hängt weniger von der Gästezahl allein ab als von der Form des
-Zeremonieortes. Ein langer, schmaler Bereich braucht eine andere Verteilung als ein
-breiter, halbkreisförmiger Aufbau. Als grobe Faustregel gilt: Ab etwa 60 bis 80 Gästen
-im Freien lohnt sich in der Regel bereits ein zweites Lautsprecherpaar, damit auch die
-hinteren Reihen ohne überhöhte Lautstärke vorne alles klar verstehen. Bei sehr kleinen,
-intimen Zeremonien reicht dagegen oft eine einzelne, dezent platzierte Lösung.
+Drinnen oft nicht. Draußen fast immer, weil Wind, Vögel und Verkehr mitreden.
 
-## Regenplan: vorher festlegen, nicht spontan entscheiden
+### Kommt das Standesamt auch in den Garten?
 
-Für jede Freiluft-Zeremonie sollte es einen klaren Plan B geben — eine überdachte
-Alternative in unmittelbarer Nähe, bereits vorab technisch mitgedacht, nicht erst bei
-aufziehenden Wolken improvisiert. Wichtig dabei: Der Plan B sollte akustisch genauso
-durchdacht sein wie der ursprüngliche Ort, nicht nur trocken. Ein überdachter
-Ausweichort, der akustisch schlechter funktioniert als das Freiluft-Original, verlagert
-das Problem nur, statt es zu lösen.
+Das entscheidet Ihre Gemeinde. Manche hat feste Orte im Freien, an denen sie traut. Eine freie
+Trauung ersetzt das Standesamt nicht.
 
-## Backup-Technik: warum ein zweites Mikrofon Pflicht sein sollte
+### Wann sollte der DJ da sein?
 
-Bei einer Innenraum-Veranstaltung lässt sich ein technischer Defekt oft schnell
-beheben. Bei einer freien Trauung im Freien, ohne Werkstatt oder Ersatzteillager in der
-Nähe, ist das anders — ein ausgefallenes Mikrofon mitten in der Zeremonie lässt sich
-nicht eben schnell reparieren. Deshalb gehört ein einsatzbereites zweites Mikrofon zur
-Grundausstattung jeder professionellen Freiluft-Beschallung, nicht zur Kür.
-
-## Checkliste für die Location-Besichtigung
-
-1. Wo ist die nächste Steckdose, und wie weit ist der Weg dorthin?
-2. Gibt es einen überdachten Ausweichort für den Regenfall?
-3. Wie ist die übliche Windrichtung an diesem Ort?
-4. Wie viele Personen werden voraussichtlich sprechen?
-5. Wie weit sitzt die letzte Stuhlreihe von der vorderen Position entfernt?
-
-## Hintergrundmusik vor und nach der Zeremonie
-
-Neben der eigentlichen Beschallung von Reden und Ritual lohnt es sich, auch die
-musikalische Umrahmung der Zeremonie mitzudenken: ein leises Stück beim Eintreffen der
-Gäste, ein bewusst gewählter Einzugssong für das Brautpaar, und ein passendes Stück für
-den Moment direkt nach dem "Ja" — häufig der emotionalste Übergang der gesamten
-Zeremonie. Diese Musik läuft über dieselbe Anlage wie die Sprachbeschallung und sollte
-deshalb technisch mitgeplant werden, nicht als separates Detail behandelt werden. Wird
-an dieser Stelle auch Live-Musik auf Saz oder Gitarre eingesetzt, entfaltet sie im
-Freien, ohne die Akustik eines geschlossenen Raums, oft eine besonders klare, direkte
-Wirkung.
-
-## Wenn die Zeremonie an einem anderen Ort stattfindet als die Feier
-
-Bei vielen Hochzeiten liegt die freie Trauung an einem anderen Ort als der spätere
-Empfang — etwa im Weinberg, während die Feier selbst in einem Saal stattfindet. In
-diesem Fall braucht es entweder zwei getrennte technische Aufbauten oder einen klar
-getakteten Transport der Anlage zwischen beiden Orten. Beides ist möglich, sollte aber
-bereits in der Zeitplanung berücksichtigt werden, damit zwischen Zeremonie und Empfang
-genug Puffer für den Umbau bleibt.
-
-## Praktische Checkliste für den Zeremonietag selbst
-
-- Technik-Check spätestens 30 Minuten vor Beginn der Zeremonie abgeschlossen.
-- Windschutz auf allen Mikrofonen montiert.
-- Regenschutz für die Technik griffbereit, auch bei gutem Wetter am Vortag.
-- Lautstärke einmal probeweise aus der letzten Sitzreihe geprüft.
-- Ansprechperson vor Ort benannt, die im Ernstfall schnell reagieren kann.
-
-## Fazit
-
-Eine freie Trauung im Freien lässt sich in aller Regel technisch sauber lösen — aber nur,
-wenn Stromversorgung, Mikrofonanzahl, Wind und ein Regenplan vorab durchdacht statt am
-Tag selbst improvisiert werden. Genau diese Punkte werden im Planungsgespräch anhand der
-konkreten Location besprochen, damit am Tag selbst nichts überrascht. Mehr zur
-technischen Ausstattung insgesamt gibt es auf der Seite zu Hochzeit und Events.
+Rechnen Sie mit zwei bis drei Stunden, bevor die ersten Gäste kommen. Spielt er abends im Saal
+weiter, gehört beides in einen gemeinsamen Zeitplan.
 `.trim();
 
 export const freieTrauungTr = `
-## Neden açık hava töreni göründüğünden daha zorlu
+Bahçede kına, kır düğünü ya da ağaçların altında bir tören için dört soru önceden cevap ister:
+elektrik nereden gelir, kim hangi mikrofona konuşur, rüzgâr nasıl kesilir ve yağmur yağarsa nereye
+geçilir. Gerisi salondakinden pek farklı değildir.
 
-Açık havada bir tören ilk bakışta teknik olarak basit görünür — bir mikrofon, biraz fon
-müziği, tamam. Pratikte genellikle günün en zorlu program noktasıdır: sabit priz yok,
-değişken rüzgar koşulları, öngörülemeyen hava durumu ve konuşan birden fazla kişi —
-nikah memuru, çift, genellikle sağdıç ve nedimeler — hepsi anlaşılır olmalı, teknoloji
-anı görünür şekilde domine etmeden.
+## Elektrik nereden gelecek?
 
-## Açık havada üç temel sorun
+En yakın prize kadar adımlayın ve metreyi yazın. Kablo yürüyüş yolundan geçiyorsa üstü kapatılmalı,
+yoksa ilk takılan misafir töreni durdurur. Ses, ışık ve mutfak aynı hatta bağlanırsa sigorta
+atabilir. Mekândan ayrı bir hat isteyin.
 
-| Sorun | Neden önemli |
+Priz yoksa kısa bir tören için akülü hoparlör yeter. Akşam boyu dans edilecekse jeneratör gerekir.
+Jeneratörün sesi de duyulur, onu misafirden uzağa koydurun.
+
+## Kim hangi mikrofona konuşur?
+
+| Konuşan | Uygun mikrofon |
 |---|---|
-| Elektrik | Özellikle mekândan uzak tören yerlerinde nadiren erişilebilir bir priz var |
-| Rüzgar ve hava | Mikrofonda rüzgar sesleri, hassas ekipman için yağmur riski |
-| Birden fazla konuşmacı | Nikah memuru, çift ve sağdıçların hepsi, sürekli mikrofon el değiştirmeden anlaşılır olmalı |
+| Töreni yöneten kişi | yaka ya da baş mikrofonu |
+| Gelin ve damat | yaka mikrofonu ya da ortada ayaklı mikrofon |
+| Konuşma yapan yakınlar | telsiz el mikrofonu |
+| Saz ya da gitar | kendi mikrofonu |
 
-## Elektrik: gerçekten işe yarayan çözümler
+Tek bir el mikrofonu elden ele dolaşırsa her seferinde birkaç cümle kaybolur. Yedek bir mikrofon da
+hazır dursun. Pili bitenin yenisi açık havada hemen bulunmaz.
 
-Törenin yakınında sabit bir priz yoksa, temelde iki uygulanabilir yol var: en yakın
-elektrik kaynağına güvenli şekilde döşenmiş, yeterince uzun bir kablo, ya da tören
-süresi için bağımsız, akülü bir çözüm. Hangi seçeneğin mantıklı olduğu, en yakın prize
-olan mesafeye ve tören süresine bağlıdır — bu, gün içinde değil, mekân keşfi sırasında
-netleştirilmelidir.
+## Rüzgâr neden yağmurdan daha çok sorun çıkarır?
 
-## Mikrofon teknolojisi: tek bir el mikrofonundan fazlası
+Hafif bir esinti bile mikrofonda uğultu yapar. Mikrofonlara rüzgâr süngeri takılır, konuşan kişi
+sırtını rüzgâra verir. Kâğıttan okuyan varsa metni kartona yazdırın.
 
-Birden fazla konuşmacının olduğu bir açık hava töreni için tek bir el mikrofonu nadiren
-en iyi çözümdür — sürekli el değiştirme ve konuşma akışında kesintiler demektir. Bunun
-yerine işe yarayan:
+Rüzgâr süslemeyi de etkiler. Hoparlör ayaklarının üstüne kumaş ya da çiçek bağlamayın, devrilebilir.
 
-- Nikah memuru ve gerekirse çift için **yaka mikrofonları (lavalier)**.
-- Anlık konuşan davetliler için **ek bir el mikrofonu**.
-- Arka sıraların da her şeyi duyabileceği ama ön sıraların ses seviyesinden
-  rahatsız olmayacağı **göze batmayan ama yeterli sayıda yerleştirilmiş hoparlörler**.
+## Yağmur planı nasıl yapılır?
 
-## Rüzgar: hafife alınan bir sorun
+- Kapalı yer hangisi ve o gün boş mu?
+- Taşınma kararını kim, en geç saat kaçta verecek? Üç saat öncesi iyi bir sınırdır.
+- İki yerde de priz ve sandalye var mı?
+- Misafirlere haber nasıl gidecek? Tek bir WhatsApp mesajı yeter.
 
-Açık hava törenlerinde rüzgar, genellikle yağmurdan daha büyük bir sorundur — hafif bir
-rüzgar bile korumasız bir mikrofonda belirgin bir şekilde duyulabilen parazit sesler
-oluşturur. Bu yüzden mikrofonda rüzgar koruması (rüzgar süngeri) bir seçenek değil,
-standarttır.
+Çadır da çözümdür, ama elektriği ve zemini ayrıca konuşulmalıdır. Güneş için de plan yapın: Temmuz
+öğleninde gölgesiz bir tören büyükleri yorar.
 
-## Yağmur planı: önceden belirlenmeli, anlık karar verilmemeli
+## Hoparlör sayısı ve yeri
 
-Her açık hava töreni için net bir B planı olmalı — yakın çevrede, önceden teknik olarak
-düşünülmüş, bulutlar toplanınca doğaçlama yapılmayan kapalı bir alternatif.
+Sayıyı misafirden çok alanın şekli belirler. Uzun ve dar bir bahçede arkaya ikinci bir çift gerekir.
+Yarım daire dizilen sandalyelerde öndeki çift çoğu zaman yeter. Hoparlörler konuşan kişinin önünde
+durursa mikrofon ötmez.
 
-## Mekân keşfi için kontrol listesi
+## Kurulum ve tören: örnek saatler
 
-1. En yakın priz nerede, oraya olan mesafe ne kadar?
-2. Yağmur durumu için kapalı bir alternatif var mı?
-3. Bu mekânda genel rüzgar yönü nedir?
-4. Tahminen kaç kişi konuşacak?
-5. En arka sandalye sırası ön konumdan ne kadar uzakta?
+| Saat | Yapılacak |
+|---|---|
+| 13:00 | Yağmur kararı: bahçe mi, kapalı yer mi |
+| 13:15 | Hoparlör, kablo, mikrofon kurulumu |
+| 14:45 | Ses denemesi, konuşacak kişilerle |
+| 15:30 | Misafirler gelir, sakin müzik |
+| 16:00 | Gelin girişi |
+| 16:05 | Tören ve konuşmalar |
+| 16:40 | Tebrikler, neşeli bir parça |
+| 17:00 | Salona ya da bahçedeki masalara geçiş |
 
-## Törenden önce ve sonra fon müziği
+Yemek başka yerdeyse sistem de taşınır ya da ikinci bir sistem kurulur. Arada en az bir buçuk saat
+bırakın.
 
-Konuşmaların ve ritüelin seslendirilmesinin yanı sıra, törenin müzikal çerçevesini de
-düşünmekte fayda var: davetlilerin geldiği sırada sakin bir parça, çift için bilinçle
-seçilmiş bir giriş şarkısı ve "evet" dendikten hemen sonraki an için uygun bir parça —
-genellikle tüm törenin en duygusal geçişi. Bu müzik, konuşma seslendirmesiyle aynı
-sistem üzerinden çalar ve bu yüzden ayrı bir detay olarak değil, teknik olarak birlikte
-planlanmalıdır. Bu noktada saz ya da gitarla canlı müzik de kullanılıyorsa, kapalı bir
-mekânın akustiği olmadan açık havada genellikle özellikle net, doğrudan bir etki yaratır.
+## Bahçede kına ya da düğün yapıyorsanız
 
-## Tören, kutlamadan farklı bir yerde yapılıyorsa
+Evin bahçesinde komşular en önemli konudur. Saatini yazıp birkaç gün önce haber verin. Davul zurna
+uzaktan da duyulur, bunu ayrıca söyleyin. Gece 22’den sonra açık havada müzik çoğu yerde sorun olur,
+o saatten sonrasını içeride planlayın. Belediyenin arazisini ya da bir parkı kullanacaksanız izin
+gerekir.
 
-Birçok düğünde açık hava töreni, sonraki karşılamadan farklı bir yerde yapılır — örneğin
-bağda, kutlamanın kendisi ise bir salonda. Bu durumda ya iki ayrı teknik kurulum, ya da
-iki yer arasında net zamanlanmış bir ekipman taşıması gerekir. İkisi de mümkündür, ama
-zaman planlamasına baştan dahil edilmeli, tören ile karşılama arasında taşıma için
-yeterli pay kalsın diye.
+## Kontrol listesi
 
-## Kaç hoparlöre gerçekten ihtiyaç var?
+- Prize mesafe ve ayrı elektrik hattı
+- Konuşacakların adı ve mikrofonu
+- Rüzgâr süngeri ve yedek mikrofon
+- Giriş, tören ve çıkış şarkısı
+- Kapalı yer ve karar saati
+- Komşulara haber
+- Gölge ve su
 
-Cevap, tek başına davetli sayısından çok tören alanının şekline bağlıdır. Uzun, dar bir
-alan, geniş, yarım daire şeklindeki bir kurulumdan farklı bir dağılım gerektirir. Kaba
-bir kural olarak: açık havada yaklaşık 60-80 davetliden itibaren genellikle ikinci bir
-hoparlör çifti işe yarar, böylece arka sıralar da öndekiler için aşırı yükseltilmiş bir
-ses seviyesi olmadan her şeyi net duyabilir.
+## Sık sorulanlar
 
-## Yedek ekipman: neden ikinci bir mikrofon şart olmalı
+### Standesamt nikâhı bahçede kıyılır mı?
 
-Kapalı bir mekândaki bir etkinlikte teknik bir arıza genellikle hızlıca giderilebilir.
-Yakında atölye ya da yedek parça olmayan açık havadaki bir törende durum farklıdır —
-tören ortasında arızalanan bir mikrofon hemen tamir edilemez. Bu yüzden kullanıma hazır
-ikinci bir mikrofon, her profesyonel açık hava ses sisteminin lüksü değil, temel
-donanımıdır.
+Bazı belediyelerin buna ayrılmış açık hava yerleri vardır. Kendi bahçenizde yapılan tören ise çoğu
+zaman semboliktir. Bunu Standesamt’ınıza sorun.
 
-## Sonuç
+### Gelin girişinde saz ya da davul zurna olabilir mi?
 
-Açık havada bir tören genellikle teknik olarak sorunsuz çözülebilir — ama yalnızca
-elektrik, mikrofon sayısı, rüzgar ve bir yağmur planı önceden düşünülürse, gün içinde
-doğaçlama yapılmazsa. Tam olarak bu noktalar, somut mekâna göre planlama görüşmesinde
-konuşulur.
+İkisi de açık havada güzel duyulur. DJ Veys saz ve gitar çalıyor, davul zurna istek üzerine eklenir.
+
+### Tören için DJ’i kaç saat önce çağırmalı?
+
+Kurulum için iki üç saat hesaplayın. Akşam salonda da çalacaksa bunu tek bir plana yazın.
 `.trim();
 
 export const freieTrauungEn = `
-## Why an outdoor ceremony is more technically demanding than it looks
+For a symbolic or celebrant-led ceremony outdoors, settle four questions. Where does the power come
+from? Who speaks into which microphone? What helps against wind? And where do you go if it rains?
+The rest is no harder than in a hall.
 
-An outdoor ceremony looks technically simple at first glance — a microphone, some
-background music, done. In practice it's often the most demanding programme point of
-the whole day: no fixed power socket, changing wind conditions, unpredictable weather,
-and several speaking people — the officiant, the couple, often witnesses too — who all
-need to be understandable without the equipment visibly dominating the moment.
+## Which microphone suits whom?
 
-## Three core problems outdoors
+| Who speaks? | Works well | Watch out for |
+|---|---|---|
+| Celebrant | headset or lapel microphone | both hands stay free for the folder |
+| Couple | lapel microphone or a stand in the middle | lace and necklaces must not rub against it |
+| Family and witnesses | wireless handheld | hold it close to the mouth |
+| Singing, saz or guitar | a microphone of its own | soundcheck before guests arrive |
 
-| Problem | Why it matters |
+If a single handheld travels from person to person, a few words get lost each time. Have a second
+one ready with fresh batteries.
+
+## Where does the power come from?
+
+Count the steps to the nearest socket. Cables across a path need a cover, or somebody will trip. If
+kitchen, lights and sound share one circuit, the fuse can blow. Ask the venue for a separate
+circuit.
+
+Without a socket, a battery speaker is enough for a short ceremony. It will not do if people dance
+outside in the evening. A generator is noisy and belongs far from the chairs.
+
+## How many speakers does an outdoor ceremony need?
+
+Outdoors there are no walls to throw the sound back, so it fades quickly with distance. The shape of
+the seating therefore matters more than the number of guests:
+
+- For a semicircle, one pair at the front is usually enough.
+- For long, narrow rows, a second pair halfway back helps.
+- Place the speakers in front of the person talking, never behind. Otherwise the microphone will
+  whistle.
+
+During the test, walk to the last row. If you understand every word there, the setting is right.
+
+## What should you plan for wind, sun and rain?
+
+Even a light breeze rustles in a microphone. Each one needs a foam cover, and whoever is speaking
+should stand with their back to the wind. Put loose sheets in a folder. On hot days, older guests
+need shade and water.
+
+For rain, decide beforehand:
+
+- which room stays free, and whether it has chairs and power
+- who decides, and by when, for example three hours ahead
+- how everyone finds out, most simply by message
+
+## What could the set-up schedule look like?
+
+| Time | What happens |
 |---|---|
-| Power supply | Rarely a socket within reach, especially at ceremony spots far from the main venue |
-| Wind and weather | Wind noise on the microphone, rain risk for sensitive equipment |
-| Multiple speakers | The officiant, couple and witnesses all need clear sound without constantly passing a mic around |
+| 11:00 | Decision: outdoors or indoors |
+| 11:15 | Speakers, cables and microphones are set up |
+| 13:00 | Soundcheck with the celebrant |
+| 13:30 | Soft music, first guests arrive |
+| 14:00 | Entrance |
+| 14:05 | Ceremony with speeches and exchange of rings |
+| 14:40 | Walking out to a happy song |
+| 14:50 | Sparkling wine, photos and background music |
 
-## Power supply: solutions that actually work
+If the party is somewhere else, the equipment has to move too, or a second system must already be
+there. Leave at least an hour and a half for the move.
 
-If there's no fixed socket near the ceremony, there are essentially two workable
-routes: a sufficiently long, safely routed cable to the nearest available power source,
-or a self-sufficient, battery-powered solution for the duration of the ceremony. Which
-one makes sense depends on the distance to the nearest socket and the ceremony's length
-— and should be clarified during the venue visit, not on the day itself.
+## Which music suits a symbolic ceremony?
 
-## Microphone setup: more than a single handheld mic
+Four moments are enough: the guests arriving, your entrance, a quiet moment in the middle and the
+walk out. Give the exact starting point for the entrance and exit songs. Choose someone to wave to
+the DJ once the bride is ready.
 
-For an outdoor ceremony with several speaking people, a single handheld microphone is
-rarely the best solution — it means constant hand-offs and interruptions in the flow of
-speech. What works better instead:
+DJ Veys performs live as well, on the saz (a long-necked lute) and on guitar. For walking out, davul
+and zurna, a big drum and reed pipe, fit well and can be added on request.
 
-- **Lavalier microphones** for the officiant and, where relevant, the couple.
-- **An additional handheld mic** for guests who speak spontaneously.
-- **Discreet but sufficiently placed speakers**, so the back rows hear everything
-  without the front rows being overwhelmed by volume.
+## Outdoor ceremony checklist
 
-## Wind: the underrated disruptor
+- Distance to the socket, separate circuit
+- Names of everyone speaking, with their microphone
+- Wind covers and spare microphone
+- Songs for arrival, entrance, middle and exit
+- Indoor room and time of the decision
+- Shade, water, neighbours told
+- Permission, if the meadow belongs to the town
 
-Wind is often a bigger problem at outdoor ceremonies than rain — even light wind
-creates clearly audible noise on an unprotected microphone. A windscreen on the mic is
-therefore standard, not optional.
+## Frequently asked questions
 
-## A rain plan: decided in advance, not improvised
+### Do we need a microphone for 30 guests?
 
-Every outdoor ceremony should have a clear plan B — a covered alternative nearby,
-already thought through technically in advance, not improvised once clouds gather.
+Indoors often not. Outdoors nearly always, because wind, birds and traffic join in.
 
-## How many speakers does an outdoor ceremony really need?
+### Will the German register office marry us in a garden?
 
-The answer depends less on guest count alone than on the shape of the ceremony space. A
-long, narrow area needs a different distribution than a wide, semicircular layout. As a
-rough rule of thumb: from around 60 to 80 guests outdoors, a second pair of speakers
-usually pays off, so the back rows hear everything clearly without the front rows being
-overwhelmed by volume.
+Your local council decides. Some have set outdoor places where the Standesamt (register office)
+holds weddings. A symbolic ceremony does not replace it.
 
-## Backup equipment: why a second microphone should be non-negotiable
+### When should the DJ be there?
 
-At an indoor event, a technical fault can often be fixed quickly. At an outdoor
-ceremony, with no workshop or spare parts nearby, that's different — a microphone that
-fails mid-ceremony can't just be repaired on the spot. That's why a ready-to-go second
-microphone is standard equipment for any professional outdoor sound setup, not an
-optional extra.
-
-## Background music before and after the ceremony
-
-Beyond amplifying speeches and the ritual itself, it's worth thinking through the
-ceremony's musical framing too: a quiet track as guests arrive, a deliberately chosen
-entrance song for the couple, and a fitting piece for the moment right after "I do" —
-often the most emotional transition of the whole ceremony. This music runs through the
-same system as the speech sound and should therefore be planned in technically, not
-treated as a separate detail. If live music on saz or guitar is used at this point, it
-often has a particularly clear, direct impact outdoors, without the acoustics of an
-enclosed room.
-
-## When the ceremony happens somewhere different from the reception
-
-At many weddings, the outdoor ceremony takes place somewhere different from the later
-reception — in a vineyard, say, while the celebration itself happens in a hall. That
-requires either two separate technical set-ups or a clearly timed equipment move
-between the two spots. Both are possible, but should be factored into the schedule from
-the start, so enough buffer remains between ceremony and reception for the changeover.
-
-## A checklist for the venue visit
-
-1. Where's the nearest power socket, and how far is the cable run?
-2. Is there a covered alternative in case of rain?
-3. What's the usual wind direction at this spot?
-4. How many people are expected to speak?
-5. How far is the back row of seating from the front?
-
-## Conclusion
-
-An outdoor ceremony can usually be solved cleanly from a technical standpoint — but
-only if power, microphone count, wind and a rain plan are thought through in advance
-rather than improvised on the day. Exactly these points are discussed during the
-planning call, based on the actual venue.
+Expect the DJ two to three hours before the guests arrive. If the same DJ plays in the hall later,
+put both into one timetable.
 `.trim();
 
 export const freieTrauungEs = `
-## Por qué una ceremonia al aire libre es técnicamente más exigente de lo que parece
+Para una ceremonia simbólica al aire libre hay que resolver cuatro preguntas: ¿de dónde sale la
+electricidad? ¿Quién habla por qué micrófono? ¿Qué se hace contra el viento? ¿Y adónde van si
+llueve?
+Lo demás no es más difícil que en un salón.
 
-A primera vista, una ceremonia al aire libre parece técnicamente sencilla: un micrófono, algo
-de música de fondo y listo. En la práctica suele ser el punto más exigente de todo el día: no
-hay una toma de corriente fija, el viento cambia, el tiempo es impredecible y hablan varias
-personas (el oficiante, la pareja y a menudo también los testigos) que deben entenderse todas
-sin que el equipo domine visiblemente el momento.
+## ¿Qué micrófono para cada persona?
 
-## Tres problemas básicos al aire libre
+| ¿Quién habla? | Conviene | A tener en cuenta |
+|---|---|---|
+| Maestro o maestra de ceremonias | diadema o micrófono de solapa | las dos manos quedan libres para la carpeta |
+| Los novios | micrófono de solapa o con soporte en el centro | el encaje y los collares no deben rozarlo |
+| Familia y testigos | inalámbrico de mano | sostenerlo cerca de la boca |
+| Canto, saz (laúd turco) o guitarra | micrófono propio | probar antes de que lleguen los invitados |
 
-| Problema | Por qué importa |
+Si un solo micrófono de mano pasa por todos, cada vez se pierden algunas palabras. Tengan listo un
+segundo con pilas nuevas.
+
+## ¿De dónde sale la electricidad?
+
+Midan en pasos la distancia al enchufe más cercano. Los cables que cruzan un camino necesitan una
+canaleta para que nadie tropiece. Si cocina, luces y sonido comparten línea, puede saltar el
+fusible.
+Pidan al local un circuito propio.
+
+Sin enchufe, un altavoz con batería basta para una ceremonia corta. Si por la noche se baila fuera,
+no
+alcanza. Un generador hace ruido y debe estar lejos de las sillas.
+
+## ¿Cuántos altavoces hacen falta?
+
+Al aire libre faltan las paredes que devuelven el sonido, y este se debilita pronto con la
+distancia.
+Por eso importa más la forma de las filas que el número de invitados:
+
+- En semicírculo suele bastar una pareja de altavoces delante.
+- Con filas largas y estrechas ayuda una segunda pareja a mitad de camino.
+- Los altavoces van por delante de quien habla, nunca detrás, porque se produce un pitido.
+
+Al probar, pónganse en la última fila. Si allí se entiende cada palabra, el ajuste es bueno.
+
+## Viento, sol y lluvia: ¿qué prever?
+
+Incluso una brisa suave se oye en el micrófono. Cada micrófono necesita una espuma antiviento, y
+quien habla
+se coloca de espaldas al viento. Guarden las hojas sueltas en una carpeta. En días de calor, los
+mayores necesitan sombra y agua.
+
+Para la lluvia decidan de antemano:
+
+- qué sala queda libre y si tiene sillas y electricidad
+- quién decide y hasta cuándo, por ejemplo tres horas antes
+- cómo se enteran todos; lo más sencillo es un mensaje
+
+## Horario de montaje y ceremonia
+
+| Hora | Qué ocurre |
 |---|---|
-| Suministro eléctrico | Rara vez hay una toma al alcance, sobre todo en lugares de ceremonia alejados del recinto principal |
-| Viento y tiempo | Ruido de viento en el micrófono y riesgo de lluvia para el equipo sensible |
-| Varios oradores | El oficiante, la pareja y los testigos necesitan un sonido claro sin pasarse el micrófono continuamente |
+| 11:00 | Decisión: fuera o dentro |
+| 11:15 | Montaje de altavoces, cables y micrófonos |
+| 13:00 | Prueba de sonido con quien oficia |
+| 13:30 | Música suave, llegan los primeros invitados |
+| 14:00 | Entrada |
+| 14:05 | Ceremonia con discursos y anillos |
+| 14:40 | Salida con una canción alegre |
+| 14:50 | Brindis, fotos y música de fondo |
 
-## Suministro eléctrico: soluciones que funcionan de verdad
+Si la fiesta es en otro lugar, el equipo debe trasladarse, o allí debe haber ya un segundo equipo.
+Dejen al
+menos hora y media para el traslado.
 
-Si no hay una toma fija cerca de la ceremonia, existen básicamente dos vías viables: un cable
-suficientemente largo y tendido con seguridad hasta la fuente de corriente disponible más
-cercana, o una solución autónoma alimentada por baterías durante el tiempo de la ceremonia.
-Cuál tiene sentido depende de la distancia hasta la toma más próxima y de la duración de la
-ceremonia, y debe aclararse durante la visita al lugar, no el mismo día.
+## ¿Qué música acompaña la ceremonia?
 
-## El montaje de micrófonos: más que un solo micrófono de mano
+Bastan cuatro momentos: la llegada de los invitados, la entrada, un instante tranquilo a mitad y la
+salida. Indiquen el punto exacto de inicio para la entrada y la salida. Encarguen a alguien que haga
+una seña al DJ cuando la novia esté lista.
 
-En una ceremonia al aire libre con varias personas que hablan, un único micrófono de mano
-rara vez es la mejor solución: obliga a pasarlo constantemente e interrumpe el hilo del
-discurso. Funciona mejor lo siguiente:
+DJ Veys también toca saz y guitarra en directo. Para la salida encajan davul y zurna (tambor y oboe
+tradicionales), que se añaden si los piden.
 
-- **Micrófonos de solapa** para el oficiante y, si procede, para la pareja.
-- **Un micrófono de mano adicional** para los invitados que hablen de forma espontánea.
-- **Altavoces discretos pero bien colocados**, para que las filas de atrás lo oigan todo sin
-  que las de delante se vean abrumadas por el volumen.
+## Lista para copiar
 
-## El viento: el perturbador infravalorado
+- Distancia al enchufe y circuito propio
+- Nombres de quienes hablan y su micrófono
+- Protección contra el viento y micrófono de repuesto
+- Canciones de llegada, entrada, momento central y salida
+- Sala alternativa y hora de la decisión
+- Sombra, agua y vecinos avisados
+- Permiso, si el prado es del municipio
 
-En las ceremonias al aire libre, el viento suele ser un problema mayor que la lluvia: incluso
-un viento ligero produce un ruido claramente audible en un micrófono sin protección. Por eso
-un antiviento en el micrófono es estándar, no opcional.
+## Preguntas frecuentes
 
-## Un plan para la lluvia: decidido de antemano, no improvisado
+### ¿Hace falta micrófono con 30 invitados?
 
-Toda ceremonia al aire libre debería tener un plan B claro: una alternativa cubierta cercana,
-ya pensada técnicamente de antemano y no improvisada cuando se acumulan las nubes.
+Dentro, a menudo no. Fuera, casi siempre, porque el viento, los pájaros y el tráfico compiten.
 
-## ¿Cuántos altavoces necesita realmente una ceremonia al aire libre?
+### ¿El registro civil alemán casa en un jardín?
 
-La respuesta depende menos del número de invitados que de la forma del espacio de la
-ceremonia. Una zona larga y estrecha necesita una distribución distinta de la de una
-disposición ancha en semicírculo. Como regla orientativa: a partir de unos 60 a 80 invitados
-al aire libre, un segundo par de altavoces suele compensar, para que las filas de atrás lo
-oigan todo con claridad sin que las de delante se vean abrumadas por el volumen.
+Lo decide cada municipio. Algunos tienen lugares fijos al aire libre donde celebran bodas. La
+ceremonia
+simbólica no sustituye al Standesamt, el registro civil.
 
-## Equipo de reserva: por qué un segundo micrófono no debería ser negociable
+### ¿Cuándo debe llegar el DJ?
 
-En un evento en interior, un fallo técnico suele poder resolverse rápido. En una ceremonia al
-aire libre, sin taller ni piezas de repuesto cerca, es distinto: un micrófono que falla en
-mitad de la ceremonia no puede repararse en el momento. Por eso un segundo micrófono listo
-para usar es equipamiento estándar en cualquier montaje de sonido profesional al aire libre,
-no un extra opcional.
-
-## Música de fondo antes y después de la ceremonia
-
-Además de amplificar los discursos y el propio ritual, conviene pensar también el marco
-musical de la ceremonia: una pieza tranquila mientras llegan los invitados, una canción de
-entrada elegida a propósito para la pareja y una pieza adecuada para el momento justo después
-del «sí, quiero», a menudo la transición más emotiva de toda la ceremonia. Esta música pasa
-por el mismo sistema que el sonido de los discursos y, por tanto, debe planificarse
-técnicamente y no tratarse como un detalle aparte. Si en ese momento se usa música en directo
-con saz o guitarra, suele tener al aire libre un efecto especialmente claro y directo, sin la
-acústica de una sala cerrada.
-
-## Cuando la ceremonia se celebra en un lugar distinto al del banquete
-
-En muchas bodas, la ceremonia al aire libre tiene lugar en un sitio distinto al del banquete
-posterior (por ejemplo, en un viñedo, mientras que la fiesta se celebra en un salón). Eso
-exige o bien dos montajes técnicos separados o bien un traslado de equipo con horario claro
-entre los dos lugares. Ambas cosas son posibles, pero deben incluirse en el calendario desde
-el principio, de modo que quede margen suficiente entre la ceremonia y el banquete para el
-cambio.
-
-## Una lista de comprobación para la visita al lugar
-
-1. ¿Dónde está la toma de corriente más cercana y qué distancia de cable hay que cubrir?
-2. ¿Hay una alternativa cubierta en caso de lluvia?
-3. ¿Cuál es la dirección habitual del viento en este lugar?
-4. ¿Cuántas personas se espera que hablen?
-5. ¿A qué distancia está la última fila de asientos de la primera?
-
-## Conclusión
-
-Una ceremonia al aire libre suele poder resolverse limpiamente desde el punto de vista
-técnico, pero solo si la electricidad, el número de micrófonos, el viento y un plan para la
-lluvia se piensan de antemano y no se improvisan el mismo día. Estos puntos se tratan
-precisamente en la reunión de planificación, a partir del lugar real.
+Cuenten con que llegue de dos a tres horas antes que los primeros invitados. Si sigue por la noche
+en el salón, todo
+debe figurar en un mismo horario.
 `.trim();
 
 export const freieTrauungFr = `
-## Pourquoi une cérémonie en plein air est plus exigeante techniquement qu'il n'y paraît
+Pour une cérémonie laïque en plein air, réglez quatre questions. D’où vient le courant ? Qui parle
+dans quel micro ? Que faire contre le vent ? Et où aller s’il pleut ? Le reste n’est pas plus
+difficile qu’en salle.
 
-À première vue, une cérémonie en plein air semble techniquement simple : un micro, un peu de
-musique de fond, et c'est tout. En pratique, c'est souvent le moment le plus exigeant de toute la
-journée : pas de prise de courant fixe, un vent changeant, une météo imprévisible et plusieurs
-personnes qui prennent la parole (l'officiant, le couple, souvent aussi les témoins) et qui doivent
-toutes être comprises sans que le matériel domine visiblement le moment.
+## Quel micro pour quelle personne ?
 
-## Trois problèmes de base en extérieur
+| Qui parle ? | Convient bien | À surveiller |
+|---|---|---|
+| Officiant ou officiante | micro-casque ou micro-cravate | les deux mains restent libres pour le dossier |
+| Les mariés | micro-cravate ou pied au centre | la dentelle et le collier ne doivent pas frotter contre le micro |
+| Famille et témoins | micro à main sans fil | le tenir près de la bouche |
+| Chant, saz (luth turc) ou guitare | micro à part | essai avant l’arrivée des invités |
 
-| Problème | Pourquoi c'est important |
+Si un seul micro à main passe de personne en personne, quelques mots se perdent à chaque fois.
+Gardez un second micro prêt avec des piles neuves.
+
+## D’où vient le courant ?
+
+Comptez les pas jusqu’à la prise la plus proche. Les câbles qui traversent un passage ont besoin
+d’une protection, sinon quelqu’un trébuche. Si cuisine, lumière et son sont sur la même ligne, le
+fusible peut sauter. Demandez au lieu un circuit séparé.
+
+Sans prise, une enceinte à batterie suffit pour une cérémonie courte. Elle ne suffit pas si l’on
+danse dehors le soir. Un groupe électrogène est bruyant et doit rester loin des chaises.
+
+## Combien d’enceintes faut-il ?
+
+Dehors, aucun mur ne renvoie le son, qui faiblit vite avec la distance. La forme des rangées compte
+donc plus que le nombre d’invités :
+
+- En demi-cercle, une paire devant suffit le plus souvent.
+- Pour des rangées longues et étroites, une seconde paire à mi-distance aide.
+- Les enceintes se placent devant la personne qui parle, jamais derrière, sinon le micro siffle.
+
+Pendant l’essai, allez au dernier rang. Si vous y comprenez chaque mot, le réglage est bon.
+
+## Vent, soleil, pluie : que prévoir ?
+
+Même un vent léger souffle dans le micro. Chaque micro reçoit une bonnette en mousse, et la personne
+qui parle tourne le dos au vent. Glissez les feuilles volantes dans un dossier. Par forte chaleur,
+les invités âgés ont besoin d’ombre et d’eau.
+
+Pour la pluie, fixez à l’avance :
+
+- quelle salle reste libre, et si elle a chaises et courant
+- qui décide et jusqu’à quand, par exemple trois heures avant
+- comment tout le monde est prévenu, le plus simple étant un message
+
+## Quel planning pour l’installation et la cérémonie ?
+
+| Heure | Ce qui se passe |
 |---|---|
-| Alimentation électrique | Rarement une prise à portée, surtout sur les lieux de cérémonie éloignés du bâtiment principal |
-| Vent et météo | Bruit de vent dans le micro, risque de pluie pour le matériel sensible |
-| Plusieurs intervenants | L'officiant, le couple et les témoins ont besoin d'un son clair sans se passer constamment un micro |
+| 11 h 00 | Décision : dehors ou dedans |
+| 11 h 15 | Installation des enceintes, câbles et micros |
+| 13 h 00 | Essai du son avec l’officiante |
+| 13 h 30 | Musique douce, premiers invités |
+| 14 h 00 | Entrée |
+| 14 h 05 | Cérémonie avec discours et échange des alliances |
+| 14 h 40 | Sortie sur une chanson joyeuse |
+| 14 h 50 | Verre, photos et musique en fond |
 
-## Alimentation électrique : des solutions qui fonctionnent vraiment
+Si la fête a lieu ailleurs, le matériel doit suivre, ou une seconde sono y est déjà installée.
+Laissez au moins une heure et demie pour le transfert.
 
-S'il n'y a pas de prise fixe à proximité de la cérémonie, il existe pour l'essentiel deux options
-viables : un câble suffisamment long et posé en toute sécurité jusqu'à la source de courant la plus
-proche, ou une solution autonome sur batterie pour la durée de la cérémonie. Laquelle est pertinente
-dépend de la distance jusqu'à la prise la plus proche et de la durée de la cérémonie, et doit être
-clarifié lors de la visite du lieu, pas le jour même.
+## Quelle musique pour la cérémonie ?
 
-## L'installation des micros : plus qu'un seul micro à main
+Quatre moments suffisent : l’arrivée des invités, l’entrée, une pause calme au milieu et la sortie.
+Indiquez le point de départ exact pour l’entrée et la sortie. Chargez quelqu’un de faire signe au DJ
+dès que la mariée est prête.
 
-Pour une cérémonie en plein air avec plusieurs intervenants, un seul micro à main est rarement la
-meilleure solution : il impose des passages de main en main constants et des interruptions dans le
-fil du discours. Ce qui fonctionne mieux :
+DJ Veys joue aussi du saz et de la guitare en direct. Pour la sortie, le davul (tambour) et la zurna
+(hautbois) conviennent bien et s’ajoutent sur demande.
 
-- **Des micros-cravates** pour l'officiant et, le cas échéant, pour le couple.
-- **Un micro à main supplémentaire** pour les invités qui prennent la parole spontanément.
-- **Des enceintes discrètes mais en nombre suffisant**, pour que les derniers rangs entendent tout
-  sans que les premiers soient submergés par le volume.
+## Quelle liste de contrôle copier ?
 
-## Le vent : le perturbateur sous-estimé
+- distance jusqu’à la prise, circuit séparé
+- noms de toutes les personnes qui parlent, avec leur micro
+- bonnettes et micro de secours
+- chansons pour l’arrivée, l’entrée, le milieu et la sortie
+- salle de repli et heure de la décision
+- ombre, eau, voisins prévenus
+- autorisation si la pelouse appartient à la commune
 
-En plein air, le vent pose souvent plus de problèmes que la pluie : même un vent léger produit un
-bruit nettement audible sur un micro non protégé. Une bonnette anti-vent sur le micro est donc la
-norme, pas une option.
+## Questions fréquentes
 
-## Un plan pluie : décidé à l'avance, pas improvisé
+### Faut-il un micro pour 30 invités ?
 
-Toute cérémonie en plein air devrait avoir un plan B clair : une alternative couverte à proximité,
-déjà pensée techniquement à l'avance et non improvisée lorsque les nuages s'accumulent.
+À l’intérieur, souvent non. Dehors, presque toujours, car le vent, les oiseaux et la circulation
+s’en mêlent.
 
-## De combien d'enceintes une cérémonie en plein air a-t-elle vraiment besoin ?
+### L’officier d’état civil vient-il au jardin ?
 
-La réponse dépend moins du seul nombre d'invités que de la forme de l'espace de cérémonie. Une zone
-longue et étroite demande une répartition différente d'une disposition large en demi-cercle. En
-règle générale : à partir d'environ 60 à 80 invités en extérieur, une deuxième paire d'enceintes est
-généralement utile, pour que les derniers rangs entendent tout clairement sans que les premiers
-soient submergés par le volume.
+En Allemagne, c’est la commune qui décide. Certaines ont des lieux fixes en plein air pour le
+mariage au Standesamt (état civil). Une cérémonie laïque ne le remplace pas.
 
-## Matériel de secours : pourquoi un deuxième micro ne devrait pas être négociable
+### Quand le DJ doit-il arriver ?
 
-Lors d'un événement en intérieur, une panne technique peut souvent être réglée rapidement. En plein
-air, sans atelier ni pièces de rechange à proximité, c'est différent : un micro qui lâche en pleine
-cérémonie ne peut pas être réparé sur place. C'est pourquoi un deuxième micro prêt à l'emploi fait
-partie de l'équipement standard de toute sonorisation professionnelle en extérieur, et n'est pas un
-supplément optionnel.
-
-## La musique de fond avant et après la cérémonie
-
-Au-delà de la sonorisation des discours et du rituel lui-même, il vaut la peine de penser aussi au
-cadre musical de la cérémonie : un morceau calme pendant l'arrivée des invités, une chanson d'entrée
-choisie délibérément pour le couple et un morceau adapté au moment qui suit le « oui », souvent la
-transition la plus émouvante de toute la cérémonie. Cette musique passe par le même système que le
-son des discours et doit donc être prévue techniquement, et non traitée comme un détail à part. Si
-de la musique live au saz ou à la guitare est utilisée à ce moment-là, elle a souvent en extérieur
-un effet particulièrement clair et direct, sans l'acoustique d'une salle fermée.
-
-## Quand la cérémonie a lieu ailleurs que la réception
-
-Dans de nombreux mariages, la cérémonie en plein air a lieu à un autre endroit que la réception qui
-suit, par exemple dans un vignoble, tandis que la fête elle-même se déroule dans une salle. Cela
-exige soit deux installations techniques distinctes, soit un déplacement du matériel clairement
-minuté entre les deux endroits. Les deux sont possibles, mais doivent être intégrés au planning dès
-le départ, pour qu'il reste assez de marge entre la cérémonie et la réception pour le changement.
-
-## Une check-list pour la visite du lieu
-
-1. Où se trouve la prise de courant la plus proche et quelle distance de câble faut-il couvrir ?
-2. Existe-t-il une alternative couverte en cas de pluie ?
-3. Quelle est la direction habituelle du vent à cet endroit ?
-4. Combien de personnes doivent prendre la parole ?
-5. À quelle distance se trouve le dernier rang de sièges par rapport au premier ?
-
-## Conclusion
-
-Une cérémonie en plein air peut généralement être résolue proprement sur le plan technique, mais
-seulement si l'électricité, le nombre de micros, le vent et un plan pluie sont pensés à l'avance
-plutôt qu'improvisés le jour même. Ce sont précisément ces points qui sont abordés lors de
-l'entretien de préparation, à partir du lieu réel.
+Comptez deux à trois heures avant les premiers invités. S’il joue ensuite en salle le soir, les deux
+doivent figurer dans un même planning.
 `.trim();
 
 export const freieTrauungNl = `
-## Waarom een ceremonie in de buitenlucht technisch veeleisender is dan het lijkt
+Voor een symbolische ceremonie in de buitenlucht beantwoordt u vier vragen: waar komt de stroom
+vandaan, wie spreekt in welke microfoon, wat helpt tegen wind en waar gaat u heen als het regent? De
+rest is niet moeilijker dan in een zaal.
 
-Op het eerste gezicht lijkt een ceremonie in de buitenlucht technisch eenvoudig: een microfoon, wat
-achtergrondmuziek en klaar. In de praktijk is het vaak het meest veeleisende programmaonderdeel van de
-hele dag: geen vast stopcontact, wisselende wind, onvoorspelbaar weer en meerdere sprekers (de
-ceremoniemeester, het bruidspaar, vaak ook de getuigen) die allemaal verstaanbaar moeten zijn zonder
-dat de techniek het moment zichtbaar overheerst.
+## Welke microfoon past bij wie?
 
-## Drie kernproblemen buiten
+| Wie spreekt? | Past goed | Let op |
+|---|---|---|
+| Ceremoniespreker | headset of reversmicrofoon | beide handen blijven vrij voor de map |
+| Bruidspaar | reversmicrofoon of statief in het midden | kant en ketting mogen niet tegen de microfoon schuren |
+| Familie en getuigen | draadloze handmicrofoon | dicht bij de mond houden |
+| Zang, saz of gitaar | eigen microfoon | geluidstest voor de gasten komen |
 
-| Probleem | Waarom het belangrijk is |
+De saz is een Turks snaarinstrument met een lange hals. Gaat één handmicrofoon van hand tot hand,
+dan vallen er telkens een paar woorden weg. Leg een tweede met volle batterijen klaar.
+
+## Waar komt de stroom vandaan?
+
+Tel de passen tot het dichtstbijzijnde stopcontact. Kabels over een looppad hebben een afdekking
+nodig, anders struikelt iemand. Hangen keuken, licht en geluid aan dezelfde leiding, dan kan de
+zekering eruit springen. Vraag de locatie om een eigen stroomgroep.
+
+Zonder stopcontact volstaat voor een korte ceremonie een speaker met accu. Wordt er ’s avonds buiten
+gedanst, dan is dat niet genoeg. Een aggregaat maakt lawaai en hoort ver van de stoelen.
+
+## Hoeveel speakers heeft een ceremonie buiten nodig?
+
+Buiten ontbreken de muren die het geluid terugkaatsen. Met de afstand wordt het snel zachter. Daarom
+is de vorm van de stoelrijen belangrijker dan het aantal gasten:
+
+- In een halve cirkel is één set van twee speakers vooraan meestal genoeg.
+- Bij lange, smalle rijen helpt een tweede set halverwege.
+- Speakers staan vóór wie spreekt, nooit erachter. Anders gaat het fluiten.
+
+Ga bij de test op de achterste rij zitten. Verstaat u daar elk woord, dan is de instelling goed.
+
+## Wind, zon en regen: wat plant u in?
+
+Al een licht briesje ruist in de microfoon. Op elke microfoon hoort een windkap van schuim, en wie
+spreekt, staat met de rug naar de wind. Steek losse bladen in een map. Op warme dagen hebben oudere
+gasten schaduw en water nodig.
+
+Voor regen legt u vooraf vast:
+
+- welke ruimte vrij blijft en of daar stoelen en stroom zijn
+- wie beslist en uiterlijk wanneer, bijvoorbeeld drie uur van tevoren
+- hoe iedereen het hoort, het eenvoudigst met een bericht
+
+## Tijdschema voor opbouw en ceremonie
+
+| Tijd | Wat er gebeurt |
 |---|---|
-| Stroomvoorziening | Zelden een stopcontact binnen bereik, vooral op ceremonieplekken ver van het hoofdgebouw |
-| Wind en weer | Windgeruis op de microfoon, regenrisico voor gevoelige apparatuur |
-| Meerdere sprekers | Ceremoniemeester, bruidspaar en getuigen hebben allemaal helder geluid nodig zonder voortdurend een microfoon door te geven |
+| 11:00 | Besluit: buiten of binnen |
+| 11:15 | Opbouw van speakers, kabels en microfoons |
+| 13:00 | Geluidstest met de ceremoniespreker |
+| 13:30 | Zachte muziek, de eerste gasten komen |
+| 14:00 | Binnenkomst |
+| 14:05 | Ceremonie met toespraken en ringen |
+| 14:40 | Vertrek van het paar op een vrolijk nummer |
+| 14:50 | Bubbels, foto’s en muziek op de achtergrond |
 
-## Stroomvoorziening: oplossingen die echt werken
+Is het feest op een andere plek, dan verhuist de techniek mee, of er staat daar al een tweede
+installatie. Houd voor de verhuizing minstens anderhalf uur vrij.
 
-Als er geen vast stopcontact bij de ceremonie is, zijn er in wezen twee werkbare routes: een
-voldoende lange, veilig gelegde kabel naar de dichtstbijzijnde beschikbare stroombron, of een
-zelfvoorzienende oplossing op accu voor de duur van de ceremonie. Welke zinvol is, hangt af van de
-afstand tot het dichtstbijzijnde stopcontact en de lengte van de ceremonie, en moet tijdens het
-locatiebezoek worden opgehelderd, niet op de dag zelf.
+## Welke muziek past bij de ceremonie?
 
-## De microfoonopstelling: meer dan één handmicrofoon
+Vier momenten zijn genoeg: de aankomst van de gasten, de binnenkomst, een rustig moment halverwege
+en het vertrek. Geef voor binnenkomst en vertrek het exacte startpunt door. Wijs iemand aan die naar
+de dj zwaait zodra de bruid klaar is.
 
-Bij een ceremonie in de buitenlucht met meerdere sprekers is één handmicrofoon zelden de beste
-oplossing: het betekent voortdurend doorgeven en onderbrekingen in het spreken. Wat beter werkt:
+DJ Veys speelt ook live saz en gitaar. Bij het vertrek passen davul (trom) en zurna (blaasfluit),
+die op verzoek meekomen.
 
-- **Dasspeldmicrofoons** voor de ceremoniemeester en, waar relevant, het bruidspaar.
-- **Een extra handmicrofoon** voor gasten die spontaan iets willen zeggen.
-- **Discrete maar voldoende geplaatste speakers**, zodat de achterste rijen alles horen zonder dat de
-  voorste rijen door het volume worden overweldigd.
+## Checklist om over te nemen
 
-## Wind: de onderschatte stoorzender
+- Afstand tot het stopcontact, eigen stroomgroep
+- Namen van alle sprekers, met hun microfoon
+- Windkap en reservemicrofoon
+- Nummers voor aankomst, binnenkomst, midden en vertrek
+- Uitwijkruimte en tijdstip van het besluit
+- Schaduw, water, buren ingelicht
+- Toestemming als het grasveld van de gemeente is
 
-Wind is bij ceremonies in de buitenlucht vaak een groter probleem dan regen: zelfs lichte wind
-veroorzaakt duidelijk hoorbaar geruis op een onbeschermde microfoon. Een windkap op de microfoon is
-daarom standaard, niet optioneel.
+## Veelgestelde vragen
 
-## Een regenplan: vooraf besloten, niet geïmproviseerd
+### Is bij 30 gasten een microfoon nodig?
 
-Elke ceremonie in de buitenlucht zou een duidelijk plan B moeten hebben: een overdekt alternatief in
-de buurt, vooraf technisch doordacht en niet geïmproviseerd zodra de wolken zich samenpakken.
+Binnen vaak niet. Buiten bijna altijd, omdat wind, vogels en verkeer meepraten.
 
-## Hoeveel speakers heeft een ceremonie in de buitenlucht echt nodig?
+### Komt de Duitse trouwambtenaar ook naar de tuin?
 
-Het antwoord hangt minder af van alleen het aantal gasten dan van de vorm van de ceremonieruimte. Een
-lang, smal gebied vraagt om een andere verdeling dan een brede, halfronde opstelling. Als grove
-vuistregel: vanaf ongeveer 60 tot 80 gasten buiten loont een tweede paar speakers meestal, zodat de
-achterste rijen alles duidelijk horen zonder dat de voorste rijen door het volume worden overweldigd.
+Dat beslist de gemeente. Sommige Duitse gemeenten hebben vaste plekken in de buitenlucht waar ze
+huwelijken voltrekken. Een symbolische ceremonie vervangt het huwelijk bij het Standesamt, de
+burgerlijke stand, niet.
 
-## Reserveapparatuur: waarom een tweede microfoon niet onderhandelbaar zou moeten zijn
+### Wanneer moet de dj er zijn?
 
-Bij een evenement binnen kan een technische storing vaak snel worden verholpen. Bij een ceremonie in de
-buitenlucht, zonder werkplaats of reserveonderdelen in de buurt, is dat anders: een microfoon die
-midden in de ceremonie uitvalt, kan niet ter plekke worden gerepareerd. Daarom is een gebruiksklare
-tweede microfoon standaarduitrusting bij elke professionele geluidsopstelling buiten, geen optionele
-extra.
-
-## Achtergrondmuziek vóór en na de ceremonie
-
-Naast het versterken van speeches en het ritueel zelf loont het om ook de muzikale omlijsting van de
-ceremonie te doordenken: een rustig nummer terwijl de gasten aankomen, een bewust gekozen
-binnenkomstnummer voor het bruidspaar en een passend stuk voor het moment direct na het «ja», vaak de
-meest emotionele overgang van de hele ceremonie. Deze muziek loopt via hetzelfde systeem als het
-spraakgeluid en moet daarom technisch worden meegepland, niet als apart detail worden behandeld. Als op
-dit moment livemuziek op saz of gitaar wordt ingezet, heeft die buiten vaak een bijzonder heldere,
-directe uitwerking, zonder de akoestiek van een gesloten ruimte.
-
-## Als de ceremonie op een andere plek plaatsvindt dan het feest
-
-Bij veel bruiloften vindt de ceremonie in de buitenlucht op een andere plek plaats dan het latere
-feest, bijvoorbeeld in een wijngaard, terwijl het feest zelf in een zaal wordt gehouden. Dat vraagt om
-twee aparte technische opstellingen of om een duidelijk getimede verhuizing van de apparatuur tussen
-beide plekken. Beide zijn mogelijk, maar moeten vanaf het begin in de planning worden meegenomen, zodat
-er tussen ceremonie en feest genoeg buffer overblijft voor de wissel.
-
-## Een checklist voor het locatiebezoek
-
-1. Waar is het dichtstbijzijnde stopcontact en hoe lang is de kabelafstand?
-2. Is er een overdekt alternatief bij regen?
-3. Wat is de gebruikelijke windrichting op deze plek?
-4. Hoeveel mensen gaan er spreken?
-5. Hoe ver staat de achterste rij stoelen van de voorste?
-
-## Conclusie
-
-Een ceremonie in de buitenlucht is technisch meestal netjes op te lossen, maar alleen als stroom, aantal
-microfoons, wind en een regenplan vooraf worden doordacht in plaats van op de dag zelf te worden
-geïmproviseerd. Precies deze punten komen aan bod in het voorgesprek, op basis van de werkelijke
-locatie.
+Reken erop dat hij twee tot drie uur vóór de eerste gasten komt. Draait hij ’s avonds in de zaal
+door, dan hoort alles in één gezamenlijk tijdschema.
 `.trim();
 
 export const freieTrauungPost: BlogPost = {
@@ -618,81 +624,87 @@ export const freieTrauungPost: BlogPost = {
   publishedAt: '2026-09-01',
   updatedAt: '2026-07-25',
   tags: ['technik', 'freie-trauung', 'beschallung', 'outdoor'],
-  readingTimeMinutes: 6,
+  readingTimeMinutes: 3,
   links: ['/hochzeit-events'],
   relatedAnswers: ['outdoor-ceremony-power', 'power-requirements', 'outdoor-weather'],
   relatedCities: ['esslingen', 'ludwigsburg'],
   relatedPosts: ['location-akustik-checkliste', 'laermschutz-sperrzeiten-baden-wuerttemberg'],
   translations: {
     de: {
-      title: 'Freie Trauung: Beschallung, Mikrofone, Wetter',
+      title: 'Freie Trauung im Freien: Mikrofon, Lautsprecher, Strom und Regenplan',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Eine freie Trauung im Freien ist technisch oft anspruchsvoller als sie aussieht: fehlende Steckdose, Wind, mehrere Sprecher. Dieser Guide zeigt praktikable Lösungen für Stromversorgung, Mikrofontechnik und einen Regenplan.',
+        'Klären Sie vier Fragen: Woher kommt der Strom, wer spricht in welches Mikrofon, was hilft gegen Wind, und wohin gehen Sie bei Regen? Mit Zeitplan und Checkliste zum Kopieren.',
       body: freieTrauungDe,
       seo: {
-        metaTitle: 'Freie Trauung: Beschallung & Mikrofone | DJ Veys',
+        metaTitle: 'Freie Trauung: Mikrofon, Ton und Regenplan | DJ Veys',
         metaDescription:
-          'Wie wird eine freie Trauung im Freien technisch sauber beschallt? Stromversorgung ohne Steckdose, Mikrofonanzahl, Windschutz und Regenplan.',
+          'Technik für die freie Trauung: welches Mikrofon für wen, Strom ohne Steckdose, Schutz vor Wind, Regenplan und ein Zeitplan für den Aufbau.',
       },
     },
     tr: {
       slug: 'acik-hava-toreni-ses-mikrofon',
-      title: 'Açık hava töreni: ses sistemi, mikrofonlar, hava durumu',
+      title: 'Kır düğünü ve bahçede tören: ses, mikrofon ve yağmur planı',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Açık havada bir tören, teknik olarak göründüğünden çoğu zaman daha zorludur: priz yokluğu, rüzgar, birden fazla konuşmacı. Bu rehber, elektrik, mikrofon düzeni ve bir yağmur planı için uygulanabilir çözümler gösteriyor.',
+        'Açık havada dört şey önceden çözülür: elektrik nereden gelecek, kim hangi mikrofona konuşacak, rüzgâr nasıl kesilecek ve yağmur yağarsa nereye geçilecek. Kontrol listesi aşağıda.',
       body: freieTrauungTr,
       seo: {
-        metaTitle: 'Açık Hava Töreni: Ses Sistemi & Mikrofon | DJ Veys',
+        metaTitle: 'Kır Düğünü ve Bahçe Töreni: Ses Planı | DJ Veys',
         metaDescription:
-          'Açık havada bir tören teknik olarak nasıl sorunsuz seslendirilir? Prizsiz elektrik, mikrofon sayısı, rüzgar koruması ve yağmur planı.',
+          'Bahçede kına, kır düğünü ya da açık hava töreni: elektrik, mikrofon, rüzgâr ve yağmur için kontrol listesi ve saatli kurulum planı.',
       },
     },
     en: {
       slug: 'outdoor-ceremony-sound-microphones',
-      title: 'Outdoor ceremony: sound, microphones, weather',
+      title: 'Outdoor wedding ceremony: microphones, speakers, power, rain plan',
+      updatedAt: '2026-12-31',
       excerpt:
-        'An outdoor ceremony is often more technically demanding than it looks: no power socket, wind, multiple speakers. This guide shows practical solutions for power, microphone setup and a rain plan.',
+        'Settle four questions: where the power comes from, who speaks into which microphone, what helps against wind and where you go if it rains. With a schedule to copy.',
       body: freieTrauungEn,
       seo: {
-        metaTitle: 'Outdoor Ceremony: Sound & Microphones | DJ Veys',
+        metaTitle: 'Outdoor Ceremony: Sound and Microphones | DJ Veys',
         metaDescription:
-          'How do you get clean sound for an outdoor ceremony? Power without a socket, microphone setup, wind protection and a rain plan.',
+          'Sound for an outdoor symbolic wedding ceremony: who needs which microphone, power without a socket, wind, a rain plan and a set-up schedule.',
       },
     },
     es: {
       slug: 'ceremonia-al-aire-libre-sonido-microfonos-clima',
-      title: 'Ceremonia al aire libre: sonido, micrófonos y clima',
+      title: 'Ceremonia simbólica al aire libre: micrófonos, sonido y lluvia',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Una ceremonia al aire libre suele ser técnicamente más exigente de lo que parece: sin toma de corriente, con viento y con varios oradores. Esta guía muestra soluciones prácticas para la electricidad, el montaje de micrófonos y un plan para la lluvia.',
+        'Aclaren cuatro cosas: de dónde sale la electricidad, quién habla por qué micrófono, qué hacer contra el viento y adónde ir si llueve. Con horario y lista para copiar.',
       body: freieTrauungEs,
       seo: {
-        metaTitle: 'Sonido para ceremonias al aire libre | DJ Veys',
+        metaTitle: 'Boda simbólica al aire libre: sonido | DJ Veys',
         metaDescription:
-          'Ceremonia al aire libre: electricidad, micrófonos de solapa, viento, plan para la lluvia y lista de comprobación para la visita.',
+          'Sonido para una ceremonia simbólica: qué micrófono para cada persona, electricidad sin enchufe, viento, plan de lluvia y horario de montaje.',
       },
     },
     fr: {
       slug: 'ceremonie-plein-air-sono-micros-meteo',
-      title: 'Cérémonie en plein air : sonorisation, micros, météo',
+      title: 'Cérémonie laïque en plein air : micro, sono, courant et pluie',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Une cérémonie en plein air est souvent plus exigeante techniquement qu\'il n\'y paraît : pas de prise de courant, du vent, plusieurs intervenants. Ce guide présente des solutions pratiques pour l\'électricité, l\'installation des micros et un plan pluie.',
+        'Réglez quatre questions : d’où vient le courant, qui parle dans quel micro, que faire contre le vent et où aller s’il pleut. Avec un planning et une liste à copier.',
       body: freieTrauungFr,
       seo: {
-        metaTitle: 'Sonoriser une cérémonie en plein air | DJ Veys',
+        metaTitle: 'Cérémonie laïque : micro, sono, plan pluie | DJ Veys',
         metaDescription:
-          'Cérémonie en plein air : électricité, micros-cravates, protection contre le vent, plan pluie et check-list pour la visite du lieu.',
+          'Sonoriser une cérémonie laïque en plein air : quel micro pour qui, courant sans prise, protection contre le vent, plan pluie et horaires.',
       },
     },
     nl: {
       slug: 'ceremonie-buitenlucht-geluid-microfoons-weer',
-      title: 'Ceremonie in de buitenlucht: geluid, microfoons en weer',
+      title: 'Ceremonie in de buitenlucht: microfoon, speakers, stroom en regenplan',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Een ceremonie in de buitenlucht is technisch vaak veeleisender dan het lijkt: geen stopcontact, wind, meerdere sprekers. Deze gids laat praktische oplossingen zien voor stroom, de microfoonopstelling en een regenplan.',
+        'Regel vier dingen: waar komt de stroom vandaan, wie spreekt in welke microfoon, wat helpt tegen wind en waarheen bij regen. Met tijdschema en checklist om over te nemen.',
       body: freieTrauungNl,
       seo: {
-        metaTitle: 'Geluid voor een ceremonie in de buitenlucht | DJ Veys',
+        metaTitle: 'Buitenceremonie: microfoon en regenplan | DJ Veys',
         metaDescription:
-          'Ceremonie in de buitenlucht: stroom, dasspeldmicrofoons, windbescherming, regenplan en een checklist voor het locatiebezoek.',
+          'Techniek voor een symbolische ceremonie buiten: welke microfoon voor wie, stroom zonder stopcontact, windbescherming, regenplan en opbouwschema.',
       },
     },
   },

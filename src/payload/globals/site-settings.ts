@@ -224,7 +224,7 @@ export const SiteSettings: GlobalConfig = {
       type: 'group',
       admin: {
         description:
-          'Das Badge und das AggregateRating-Schema erscheinen nur, wenn sowohl "count" > 0 als auch "rating" > 0 sind — niemals eine erfundene Bewertungszahl eintragen (siehe BRAND-FACTS.md).',
+          'Das Badge erscheint nur, wenn sowohl "count" > 0 als auch "rating" > 0 sind — niemals eine erfundene Bewertungszahl eintragen (siehe BRAND-FACTS.md).',
       },
       fields: [
         { name: 'googlePlaceId', type: 'text' },

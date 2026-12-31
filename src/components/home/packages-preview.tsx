@@ -96,7 +96,7 @@ export async function PackagesPreview() {
                       size="md"
                       className="mt-6 w-full"
                     >
-                      {tCommon('readMore')}
+                      {t('details', { name: tItems(`${tier}.name`) })}
                     </Button>
                   </div>
                   </div>

@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { BadgeCheck, Plane } from 'lucide-react';
-import { resolveLocalized, type PublishedRegion } from '@/content/regions';
+import { countryValues, resolveLocalized, type PublishedRegion } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 
 /**
@@ -13,7 +13,7 @@ import type { Locale } from '@/i18n/routing';
  */
 export function RegionAvailabilityBadge({ region, locale }: { region: PublishedRegion; locale: Locale }) {
   const t = useTranslations('regions.country.availability');
-  const countryName = resolveLocalized(region.name, locale) ?? region.name.de;
+  const values = countryValues(region, locale);
 
   if (region.verified && region.verifiedCity) {
     return (
@@ -22,7 +22,7 @@ export function RegionAvailabilityBadge({ region, locale }: { region: PublishedR
         <span className="text-sm text-ink">
           <span className="font-medium text-gold">{t('verifiedTitle')}</span>
           {' — '}
-          {t('verifiedText', { city: region.verifiedCity })}
+          {t('verifiedText', { city: resolveLocalized(region.verifiedCity, locale) ?? region.verifiedCity.de })}
         </span>
       </div>
     );
@@ -32,9 +32,9 @@ export function RegionAvailabilityBadge({ region, locale }: { region: PublishedR
     <div className="inline-flex items-center gap-3 rounded-full border border-line bg-surface px-5 py-2.5">
       <Plane aria-hidden="true" className="h-4 w-4 shrink-0 text-ink-faint" />
       <span className="text-sm text-ink-muted">
-        <span className="font-medium text-ink">{t('availableTitle', { country: countryName })}</span>
+        <span className="font-medium text-ink">{t('availableTitle', values)}</span>
         {' — '}
-        {t('availableText', { country: countryName })}
+        {t('availableText', values)}
       </span>
     </div>
   );

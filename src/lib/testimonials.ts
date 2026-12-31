@@ -12,14 +12,8 @@ import { readFromCms } from '@/lib/payload';
  * home page carried a hardcoded empty array and a TODO, so anything the
  * operator entered in the admin simply never appeared.
  *
- * Why it matters beyond showing quotes: these are the ONLY ratings that may
- * legally feed schema.org `aggregateRating`. Google's review-snippet
- * guidelines require a marked-up rating to come from the site's own users and
- * forbid carrying over another platform's aggregation, which is why the
- * Google profile's 5.0/31 is display-only (see the note on `site.reviews` and
- * docs/GOOGLE-BUSINESS-PROFILE.md §12). Every quote the operator collects
- * here is therefore worth more than a Google review in search results — it is
- * what can put stars next to the listing.
+ * Their ratings are not marked up as schema.org `aggregateRating`: Google shows
+ * no stars for reviews a business publishes about itself on its own site.
  *
  * Reads go through `readFromCms`, like every other CMS access in a render
  * path: an unmigrated or slow database must degrade to "no testimonials",
@@ -86,33 +80,4 @@ export async function getPublishedTestimonials(limit = 12): Promise<PublishedTes
     [],
     'testimonials',
   );
-}
-
-export interface FirstPartyAggregate {
-  /** Mean of the given ratings, rounded to one decimal — what schema.org expects. */
-  rating: number;
-  /** How many testimonials carried a rating. NOT the number of quotes. */
-  count: number;
-}
-
-/**
- * Aggregates only the entries that actually carry a rating.
- *
- * Returns `null` below `MIN_RATINGS_FOR_AGGREGATE`. A single five-star quote
- * is a true statement and still a bad rich snippet: "5.0 from 1 review" reads
- * as thin at best and self-serving at worst, and Google's guidelines expect an
- * aggregate to represent something. Three is the smallest number that reads as
- * a body of opinion rather than a favour from a friend.
- */
-const MIN_RATINGS_FOR_AGGREGATE = 3;
-
-export function firstPartyAggregate(testimonials: PublishedTestimonial[]): FirstPartyAggregate | null {
-  const ratings = testimonials
-    .map((t) => t.rating)
-    .filter((r): r is number => typeof r === 'number');
-
-  if (ratings.length < MIN_RATINGS_FOR_AGGREGATE) return null;
-
-  const mean = ratings.reduce((sum, r) => sum + r, 0) / ratings.length;
-  return { rating: Math.round(mean * 10) / 10, count: ratings.length };
 }

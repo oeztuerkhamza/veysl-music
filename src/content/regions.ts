@@ -15,8 +15,10 @@
  * HARD RULES (mirrors src/content/cities.ts's discipline exactly):
  *
  *  - `verified` is `true` for EXACTLY ONE entry: Österreich/Wien — the one
- *    international booking confirmed in `.claude/BRAND-FACTS.md`
- *    (`site.verifiedInternational`). Every other country is phrased as
+ *    booking in these five countries confirmed in `.claude/BRAND-FACTS.md`
+ *    (`site.verifiedInternational`). It is not the only one abroad: the client
+ *    published a wedding in Hostivice near Prague in the CMS, so never write
+ *    "the only place outside Germany". Every other country is phrased as
  *    AVAILABILITY ("buchbar in …", "wir reisen an"), never as track record
  *    ("regelmäßig gebucht in …"). Do not flip a second country to `verified`
  *    without the client confirming a real, nameable event.
@@ -71,8 +73,10 @@ export interface Region {
   slug: string;
   /** Localized country name — country names are NOT the same string across locales (unlike city names). */
   name: LocalizedProse;
-  /** The city used as the headline distance anchor (e.g. 'Wien', 'Zürich'). */
-  referenceCity: string;
+  /** The name as a sentence needs it: "in der Schweiz", "in die Schweiz", "für die Schweiz". German articles and Turkish suffixes cannot be built from `name`. */
+  phrases: { in: LocalizedProse; to: LocalizedProse; for: LocalizedProse };
+  /** The city used as the headline distance anchor (e.g. 'Wien', 'Zürich'), in every locale the country page exists in. */
+  referenceCity: LocalizedProse;
   /**
    * Straight-line Stuttgart → `referenceCity`, km. General-knowledge
    * approximation, same discipline as the smaller/less-precisely-sourced
@@ -85,7 +89,7 @@ export interface Region {
    * vs. "buchbar in" wording — see the file-level doc comment.
    */
   verified: boolean;
-  verifiedCity?: string;
+  verifiedCity?: LocalizedProse;
   /** Gates the diaspora section's emphasis — kept explicit per country rather than assumed. */
   turkishDiaspora: boolean;
   kurdishDiaspora: boolean;
@@ -106,6 +110,17 @@ export interface Region {
 /** Resolves a `LocalizedProse` field for one locale — WITHOUT falling back to German. */
 export function resolveLocalized(text: LocalizedProse | undefined, locale: Locale): string | undefined {
   return text?.[locale];
+}
+
+/** Placeholders for the texts under `regions.country` in messages/*.json. */
+export function countryValues(region: Region, locale: Locale) {
+  const pick = (text: LocalizedProse) => resolveLocalized(text, locale) ?? text.de;
+  return {
+    country: pick(region.name),
+    inCountry: pick(region.phrases.in),
+    toCountry: pick(region.phrases.to),
+    forCountry: pick(region.phrases.for),
+  };
 }
 
 /**
@@ -224,36 +239,41 @@ export const allRegionEntries: Region[] = [
   {
     slug: 'oesterreich',
     name: { de: 'Österreich', en: 'Austria', tr: 'Avusturya' },
-    referenceCity: 'Wien',
-    distanceKm: 500,
+    phrases: {
+      in: { de: 'in Österreich', en: 'in Austria', tr: 'Avusturya’da' },
+      to: { de: 'nach Österreich', en: 'to Austria', tr: 'Avusturya’ya' },
+      for: { de: 'für Österreich', en: 'for Austria', tr: 'Avusturya için' },
+    },
+    referenceCity: { de: 'Wien', en: 'Vienna', tr: 'Viyana', fr: 'Vienne', nl: 'Wenen' },
+    distanceKm: 535,
     verified: true,
-    verifiedCity: 'Wien',
+    verifiedCity: { de: 'Wien', en: 'Vienna', tr: 'Viyana', fr: 'Vienne', nl: 'Wenen' },
     turkishDiaspora: true,
     kurdishDiaspora: false,
     intro: {
-      de: 'Wien ist der einzige Ort außerhalb Deutschlands, an dem DJ Veys bereits nachweislich gespielt hat – zu sehen im Instagram-Highlight „Viyana“. Österreich ist damit kein theoretisches „wir kommen überallhin“, sondern ein belegter Auftritt, der zeigt, dass Anreise, Technik-Transport und ein voller Abend im Ausland zuverlässig funktionieren.',
-      en: "Vienna is the only place outside Germany where DJ Veys has a confirmed, verifiable booking — visible in the Instagram highlight 'Viyana'. Austria isn't a theoretical 'we travel anywhere' claim; it's proof that travel, equipment transport and a full night abroad already work in practice.",
-      tr: "Viyana, DJ Veys'in Almanya dışında kanıtlanmış şekilde çaldığı tek yer — Instagram'daki 'Viyana' öne çıkanında görülebilir. Avusturya bu yüzden teorik bir 'her yere geliriz' vaadi değil; ulaşımın, ekipman taşımasının ve yurt dışında dolu bir gecenin gerçekten işlediğinin kanıtı.",
+      de: 'In Wien hat DJ Veys bereits gespielt, zu sehen im Instagram-Highlight „Viyana“. Österreich ist damit kein theoretisches „wir kommen überallhin“: Anreise, Techniktransport und ein voller Abend im Ausland sind erprobt. Eine weitere Auslandshochzeit, in Hostivice bei Prag, steht mit Datum und Gästezahl bei den echten Hochzeiten.',
+      en: 'DJ Veys has already played in Vienna; you can see it in the “Viyana” highlight on Instagram. So Austria is not a theoretical “we travel anywhere”: the journey, the equipment transport and a full night abroad are tried and tested. Another wedding abroad, in Hostivice near Prague, is listed with its date and guest numbers among the real weddings.',
+      tr: 'DJ Veys Viyana’da daha önce çaldı; Instagram’daki “Viyana” öne çıkanında görebilirsiniz. Yani Avusturya kâğıt üzerinde bir “her yere geliriz” sözü değil: yol, ekipman taşıma ve yurt dışında dolu dolu bir gece denenmiş işler. Yurt dışındaki bir başka düğün, Prag yakınındaki Hostivice, tarihi ve davetli sayısıyla gerçek düğünler sayfasında yer alıyor.',
     },
     logistics: {
-      de: 'Die Luftlinie Stuttgart–Wien liegt bei rund 500 Kilometern. Anders als bei den Städten im Kernradius ist die Anfahrt hier grundsätzlich nicht inklusive: Fahrtstrecke, gegebenenfalls ein Flug für Technik-Leichtgepäck und mindestens eine Übernachtung werden im individuellen Angebot einzeln und nachvollziehbar ausgewiesen – exakt so, wie es bereits für Ziele außerhalb des 50-km-Radius gehandhabt wird, nur mit größeren Posten.',
-      en: 'The straight-line distance from Stuttgart to Vienna is roughly 500 km. Unlike the core-radius cities, travel here is never included by default: mileage, potentially a flight for lightweight gear, and at least one overnight stay are itemised individually and transparently in your quote — the same principle already used for anything outside the 50 km zone, just with larger line items.',
-      tr: 'Stuttgart–Viyana arası kuş uçuşu mesafe yaklaşık 500 kilometre. Çekirdek bölgedeki şehirlerin aksine burada ulaşım varsayılan olarak dahil değildir: kilometre, gerekirse hafif ekipman için bir uçuş ve en az bir gecelik konaklama, teklifte ayrı ayrı ve şeffaf şekilde gösterilir — 50 km yarıçapının dışındaki her hedef için zaten uygulanan aynı ilke, sadece kalemler daha büyük.',
+      de: 'Stuttgart und Wien liegen rund 535 Kilometer Luftlinie auseinander. Die Anfahrt ist hier also nicht enthalten: Fahrt, gegebenenfalls ein Flug und mindestens eine Übernachtung stehen im Angebot als einzelne Posten, genauso wie bei jedem Ziel außerhalb des 50-Kilometer-Umkreises.',
+      en: 'Stuttgart and Vienna are about 535 km apart in a straight line, so travel is not included here: the drive, possibly a flight, and at least one overnight stay are listed as separate items in your quote, just like for any destination outside the 50 km radius.',
+      tr: 'Stuttgart ile Viyana arası kuş uçuşu yaklaşık 535 kilometre. Bu yüzden yol burada fiyata dahil değil: yol, gerekirse uçuş ve en az bir gecelik konaklama teklifte ayrı kalemler olarak yazılır. 50 kilometrelik çevrenin dışındaki her yer için kural aynıdır.',
     },
     whatChanges: {
-      de: 'Im Ausland ändert sich mehr als nur die Kilometerzahl. Ob die komplette Technik mitreist oder ein Teil vor Ort gemietet wird, hängt vom Veranstaltungsort ab und wird vorab geklärt – Österreich nutzt wie Deutschland Schuko-Steckdosen und 230V/50Hz, technisch also der unkomplizierteste Fall unter den fünf Ländern. Lautstärke- und Sperrstundenregelungen unterscheiden sich je nach Location und Bundesland und werden direkt mit dem Veranstaltungsort abgestimmt, nicht pauschal angenommen.',
-      en: "Abroad, more changes than just the kilometre count. Whether the full setup travels or part of the equipment is rented locally depends on the venue and is clarified in advance — Austria uses the same Schuko sockets and 230V/50Hz as Germany, technically the simplest of the five countries here. Noise limits and curfew rules vary by venue and federal state and are coordinated directly with the venue, never assumed.",
-      tr: "Yurt dışında sadece kilometre sayısı değişmez. Tüm ekipmanın mı taşınacağı yoksa bir kısmının yerinde mi kiralanacağı mekâna bağlıdır ve önceden netleştirilir — Avusturya, Almanya ile aynı Schuko prizlerini ve 230V/50Hz'i kullanır, bu da beş ülke arasında teknik olarak en sorunsuz olanıdır. Ses seviyesi ve saat kısıtlamaları mekâna ve eyalete göre değişir; genellemek yerine doğrudan mekânla netleştirilir.",
+      de: 'Steckdosen und Spannung sind in Österreich dieselben wie in Deutschland, technisch ist es also der einfachste Fall unter den fünf Ländern. Ob die komplette Technik mitreist oder ein Teil vor Ort gemietet wird, hängt vom Saal ab und wird vorab geklärt. Sperrstunde und Lautstärke sind je nach Bundesland und Location verschieden; wir fragen beides direkt beim Veranstaltungsort ab.',
+      en: 'Sockets and voltage in Austria are the same as in Germany, which makes it the simplest of the five countries technically. Whether all the equipment travels along or part of it is hired locally depends on the hall and is settled beforehand. Closing times and volume limits vary by federal state and venue; we ask the venue about both directly.',
+      tr: 'Avusturya’da priz ve voltaj Almanya’dakiyle aynıdır; teknik açıdan beş ülke arasında en kolayı budur. Ekipmanın tamamı mı gelir, yoksa bir kısmı orada mı kiralanır, salona bağlıdır ve önceden netleştirilir. Kapanış saati ve ses sınırı eyalete ve mekâna göre değişir; ikisini de doğrudan mekâna sorarız.',
     },
     diaspora: {
-      de: 'Österreich hat eine der größeren türkischen Communities Europas außerhalb Deutschlands, mit Schwerpunkten in Wien, Graz und Vorarlberg. Genau für diese Zielgruppe – deutsch-türkische und rein türkische Hochzeiten, oft mit Gästen aus beiden Ländern – ist ein DJ gefragt, der Halay genauso sicher spielt wie einen klassischen Discofox, und der auf Deutsch, Türkisch und Englisch durch den Abend führt.',
-      en: "Austria has one of the larger Turkish communities in Europe outside Germany, concentrated around Vienna, Graz and Vorarlberg. That's exactly the audience this fits — German-Turkish and purely Turkish weddings, often with guests from both countries — where a DJ who plays Halay as confidently as a classic waltz, and hosts in German, Turkish and English, is genuinely in demand.",
-      tr: "Avusturya, Almanya dışında Avrupa'nın en büyük Türk topluluklarından birine ev sahipliği yapıyor; ağırlıklı olarak Viyana, Graz ve Vorarlberg'de. Tam olarak bu kitle için — genellikle her iki ülkeden davetlilerin bulunduğu Alman-Türk ve tamamen Türk düğünleri — halayı klasik bir vals kadar özgüvenle çalan ve akşamı Almanca, Türkçe ve İngilizce yöneten bir DJ gerçekten aranıyor.",
+      de: 'In Österreich lebt eine große türkische Community, vor allem in Wien und in Vorarlberg. Für deutsch-türkische und türkische Hochzeiten, oft mit Gästen aus beiden Ländern, braucht es einen DJ, der Halay genauso sicher spielt wie einen Walzer und der auf Deutsch, Türkisch und Englisch durch den Abend führt.',
+      en: 'Austria has a large Turkish community, above all in Vienna and in Vorarlberg. German-Turkish and Turkish weddings, often with guests from both countries, need a DJ who plays halay as confidently as a waltz and who hosts the evening in German, Turkish and English.',
+      tr: 'Avusturya’da büyük bir Türk topluluğu yaşıyor, en çok Viyana ve Vorarlberg’de. Her iki ülkeden davetlinin geldiği Alman-Türk ve Türk düğünlerinde halayı da vals kadar rahat çalan, akşamı Almanca, Türkçe ve İngilizce yöneten bir DJ gerekir.',
     },
     languagesNote: {
       de: 'Live moderiert wird ausschließlich auf Deutsch, Türkisch und Englisch – das gilt für Österreich genauso wie für Stuttgart. Für ein rein deutschsprachiges Fest in Wien ändert das nichts; für eine deutsch-türkische Feier ist es meist genau die Kombination, nach der gesucht wird.',
       en: "Live hosting is German, Turkish and English only — the same in Austria as in Stuttgart. For a purely German-speaking celebration in Vienna, that changes nothing; for a German-Turkish one, it's usually exactly the combination people are looking for.",
-      tr: "Canlı sunum yalnızca Almanca, Türkçe ve İngilizce yapılır — bu, Stuttgart'ta olduğu gibi Avusturya için de geçerli. Viyana'da tamamen Almanca bir kutlama için bu bir şey değiştirmez; Alman-Türk bir kutlama içinse genellikle tam da aranan kombinasyon budur.",
+      tr: 'Sunuculuk yalnızca Almanca, Türkçe ve İngilizce yapılır; bu, Avusturya’da da Stuttgart’taki gibidir. Viyana’da tamamen Almanca bir düğün için bir şey değişmez. Alman-Türk düğünlerinde ise çoğu zaman aranan tam da budur.',
     },
     faq: [
       {
@@ -263,9 +283,9 @@ export const allRegionEntries: Region[] = [
           tr: 'Daha önce Avusturya’da çaldınız mı?',
         },
         answer: {
-          de: 'Ja, in Wien – der einzige nachweisliche Auftritt außerhalb Deutschlands, dokumentiert im Instagram-Highlight „Viyana“. Für andere österreichische Städte gilt: buchbar, aber noch nicht mit einem eigenen Referenz-Event belegt.',
-          en: "Yes, in Vienna — the only verifiable booking outside Germany, documented in the Instagram highlight 'Viyana'. For other Austrian cities: available to book, just not yet backed by a dedicated reference event.",
-          tr: "Evet, Viyana'da — Almanya dışındaki tek kanıtlanmış rezervasyon, Instagram'daki 'Viyana' öne çıkanında belgelenmiş. Diğer Avusturya şehirleri için: rezervasyona açık, ancak henüz kendine ait bir referans etkinlikle desteklenmiyor.",
+          de: 'Ja, in Wien, dokumentiert im Instagram-Highlight „Viyana“. Andere österreichische Städte sind ebenso buchbar, dort gibt es aber noch keine eigene Referenz.',
+          en: 'Yes, in Vienna, documented in the “Viyana” highlight on Instagram. Other Austrian cities can be booked just the same, but there is no reference from there yet.',
+          tr: 'Evet, Viyana’da; Instagram’daki “Viyana” öne çıkanında görülebilir. Avusturya’nın diğer şehirlerine de geliyoruz, ama oralardan henüz gösterebileceğimiz bir düğün yok.',
         },
       },
       {
@@ -275,9 +295,9 @@ export const allRegionEntries: Region[] = [
           tr: 'Avusturya’daki bir düğün, Stuttgart teklifine ek olarak ne kadar tutar?',
         },
         answer: {
-          de: 'Anfahrt (bzw. Flug für Technik-Leichtgepäck) und Übernachtung werden im individuellen Angebot als eigene Posten ausgewiesen, transparent und vor Vertragsschluss – keine Überraschung auf der Rechnung.',
-          en: 'Travel (or a flight for lightweight gear) and accommodation are itemised as separate line items in your individual quote, transparently and before any contract is signed — no surprises on the invoice.',
-          tr: 'Ulaşım (ya da hafif ekipman için uçuş) ve konaklama, size özel teklifte ayrı kalemler olarak, şeffaf şekilde ve sözleşme imzalanmadan önce gösterilir — faturada sürpriz olmaz.',
+          de: 'Dazu kommen Fahrt oder Flug und Übernachtung. Beides steht als eigener Posten im Angebot, bevor Sie einen Vertrag unterschreiben.',
+          en: 'The drive or flight and accommodation come on top. Both are listed as separate items in the quote before you sign a contract.',
+          tr: 'Yol ya da uçuş ile konaklama eklenir. İkisi de sözleşmeyi imzalamadan önce teklifte ayrı kalemler olarak yazılır.',
         },
       },
     ],
@@ -285,39 +305,44 @@ export const allRegionEntries: Region[] = [
   {
     slug: 'schweiz',
     name: { de: 'Schweiz', en: 'Switzerland', tr: 'İsviçre', fr: 'Suisse' },
-    referenceCity: 'Zürich',
-    distanceKm: 200,
+    phrases: {
+      in: { de: 'in der Schweiz', en: 'in Switzerland', tr: 'İsviçre’de', fr: 'en Suisse' },
+      to: { de: 'in die Schweiz', en: 'to Switzerland', tr: 'İsviçre’ye', fr: 'en Suisse' },
+      for: { de: 'für die Schweiz', en: 'for Switzerland', tr: 'İsviçre için', fr: 'pour la Suisse' },
+    },
+    referenceCity: { de: 'Zürich', en: 'Zurich', tr: 'Zürih', fr: 'Zurich', nl: 'Zürich' },
+    distanceKm: 165,
     verified: false,
     turkishDiaspora: true,
     kurdishDiaspora: false,
     intro: {
-      de: 'Die Schweiz ist geografisch die nächstgelegene Auslandsdestination – und gleichzeitig die einzige der fünf Länder außerhalb der EU und der Eurozone. Das ändert praktische Details (Zoll für mitgeführte Technik, Abrechnung in Franken), nicht aber den Anspruch: derselbe Ablauf, dasselbe Setup, dieselbe dreisprachige Moderation wie in Stuttgart.',
-      en: 'Switzerland is geographically the closest destination abroad — and, at the same time, the only one of these five countries outside the EU and the eurozone. That changes a few practical details (customs for equipment crossing the border, billing in francs), not the standard: the same process, the same setup, the same trilingual hosting as in Stuttgart.',
-      tr: 'İsviçre coğrafi olarak en yakın yurt dışı hedef — aynı zamanda bu beş ülke arasında AB ve euro bölgesi dışında kalan tek ülke. Bu, bazı pratik ayrıntıları değiştirir (taşınan ekipman için gümrük, frank cinsinden faturalama), ama standardı değiştirmez: Stuttgart’takiyle aynı süreç, aynı kurulum, aynı üç dilli sunum.',
-      fr: "La Suisse est géographiquement la destination étrangère la plus proche, et en même temps le seul de ces cinq pays situé hors de l'UE et de la zone euro. Cela change quelques détails pratiques (douane pour le matériel transporté, facturation en francs), mais pas l'exigence : le même déroulement, la même installation, la même animation trilingue qu'à Stuttgart.",
+      de: 'Die Schweiz ist von Stuttgart aus schnell erreicht und zugleich das einzige der fünf Länder außerhalb von EU und Eurozone. Das ändert praktische Details, vor allem den Zoll für mitgeführte Technik. Gleich bleiben Ablauf, Technik und die Moderation auf Deutsch, Türkisch und Englisch.',
+      en: 'Switzerland is a short trip from Stuttgart and the only one of these five countries outside the EU and the eurozone. That changes practical details, above all customs for the equipment. What stays the same is the process, the equipment and the hosting in German, Turkish and English.',
+      tr: 'İsviçre Stuttgart’a yakın, ama bu beş ülke arasında AB ve euro bölgesi dışında kalan tek ülke. Bu bazı pratik ayrıntıları değiştirir, en başta götürülen ekipmanın gümrüğünü. Süreç, ekipman ve Almanca, Türkçe, İngilizce sunuculuk ise aynı kalır.',
+      fr: 'La Suisse est vite atteinte depuis Stuttgart et c’est le seul de ces cinq pays situé hors de l’UE et de la zone euro. Cela change des détails pratiques, surtout la douane pour le matériel transporté. Le déroulement, le matériel et l’animation en allemand, en turc et en anglais restent les mêmes.',
     },
     logistics: {
-      de: 'Rund 200 Kilometer Luftlinie trennen Stuttgart von Zürich – oft an einem Tag machbar, ohne zwingende Übernachtung, was die Anfahrtskosten gegenüber weiter entfernten Zielen spürbar senkt. Trotzdem wird auch hier die Fahrtstrecke im individuellen Angebot offen ausgewiesen, inklusive eines Hinweises, falls für den Grenzübertritt der mitgeführten Technik zusätzliche Zeit eingeplant werden muss.',
-      en: 'About 200 km of straight-line distance separates Stuttgart from Zürich — often manageable in a single day without a mandatory overnight stay, which noticeably lowers travel costs compared to further destinations. Even so, the distance is itemised openly in your individual quote, including a note if extra time needs to be planned for equipment crossing the border.',
-      tr: 'Stuttgart ile Zürih arasında kuş uçuşu yaklaşık 200 kilometre var — genellikle tek günde, zorunlu bir gecelemeye gerek kalmadan halledilebilir; bu da daha uzak hedeflere kıyasla ulaşım maliyetini belirgin şekilde düşürür. Yine de mesafe teklifte açıkça belirtilir; ekipmanın sınırdan geçişi için ek zaman gerekirse bu da ayrıca not edilir.',
-      fr: "Environ 200 kilomètres à vol d'oiseau séparent Stuttgart de Zurich : souvent faisable en une journée, sans nuitée obligatoire, ce qui réduit sensiblement les frais de déplacement par rapport à des destinations plus lointaines. Le trajet est malgré tout indiqué clairement dans le devis individuel, avec une mention si du temps supplémentaire doit être prévu pour le passage de la frontière avec le matériel.",
+      de: 'Rund 165 Kilometer Luftlinie trennen Stuttgart und Zürich. Je nach Ort und Ende der Feier geht das ohne Übernachtung, was die Kosten gegenüber weiter entfernten Zielen senkt. Die Strecke steht trotzdem einzeln im Angebot, und für den Zoll mit der Technik planen wir zusätzliche Zeit ein.',
+      en: 'Stuttgart and Zurich are about 165 km apart in a straight line. Depending on the place and on when the party ends, this works without an overnight stay, which keeps costs below those for destinations further away. The distance is still listed separately in the quote, and we plan extra time for customs with the equipment.',
+      tr: 'Stuttgart ile Zürih arası kuş uçuşu yaklaşık 165 kilometre. Yere ve düğünün bitiş saatine göre konaklamadan da dönülebilir; bu, daha uzak yerlere göre masrafı azaltır. Yol yine de teklifte ayrı yazılır, ekipmanla gümrükten geçmek için de ek süre ayrılır.',
+      fr: 'Environ 165 kilomètres à vol d’oiseau séparent Stuttgart de Zurich. Selon le lieu et l’heure de fin de la fête, cela peut se faire sans nuitée, ce qui réduit les frais par rapport à des destinations plus lointaines. Le trajet figure malgré tout séparément dans le devis, et nous prévoyons du temps en plus pour la douane avec le matériel.',
     },
     whatChanges: {
-      de: 'Die Schweiz nutzt einen eigenen Steckertyp (Typ J) und teils andere Vorschriften für Veranstaltungstechnik als Deutschland – ob ein Adapter reicht oder Teile der Anlage vor Ort geliehen werden, wird vorab mit der Location geklärt. Größter praktischer Unterschied zu den EU-Ländern in dieser Übersicht: Die Schweiz liegt außerhalb der EU-Zollunion, mitgeführte Technik wird deshalb über ein ATA-Carnet (internationales Zolldokument für vorübergehend ausgeführte Berufsausrüstung) verzollt – ein bekanntes, planbares Verfahren, kein Hindernis, aber ein zusätzlicher Vorbereitungsschritt. Lautstärkeauflagen sind in vielen Schweizer Gemeinden strenger reguliert als in Baden-Württemberg, insbesondere bei Freiluft-Feiern; das wird nicht pauschal angenommen, sondern direkt mit dem Veranstaltungsort abgestimmt.',
-      en: "Switzerland uses its own plug standard (Type J) and, in places, different regulations for event equipment than Germany — whether an adapter is enough or part of the setup needs to be rented locally is clarified with the venue in advance. The biggest practical difference from the EU countries in this overview: Switzerland sits outside the EU customs union, so equipment travelling across the border is cleared via an ATA Carnet (the international customs document for temporarily exported professional equipment) — a well-established, plannable process, not an obstacle, just an extra preparation step. Noise limits in many Swiss municipalities are stricter than in Baden-Württemberg, especially for outdoor celebrations; that's never assumed, only coordinated directly with the venue.",
-      tr: 'İsviçre, Almanya’dan farklı bir priz standardı kullanır (Tip J) ve etkinlik ekipmanına dair kimi zaman farklı kurallar geçerlidir — bir adaptörün yeterli olup olmayacağı ya da kurulumun bir kısmının yerinde kiralanması gerekip gerekmediği önceden mekânla netleştirilir. Bu genel bakıştaki AB ülkelerinden en büyük pratik fark: İsviçre, AB gümrük birliğinin dışında yer alır, bu yüzden taşınan ekipman bir ATA Karnesi (geçici olarak ihraç edilen mesleki ekipman için uluslararası gümrük belgesi) ile gümrükten geçirilir — bilinen, planlanabilir bir süreç, bir engel değil, sadece ek bir hazırlık adımı. Birçok İsviçre belediyesinde ses seviyesi kısıtlamaları, özellikle açık hava kutlamalarında, Baden-Württemberg’e göre daha sıkı olabilir; bu asla varsayılmaz, doğrudan mekânla netleştirilir.',
-      fr: "La Suisse utilise son propre type de prise (type J) et parfois d'autres règles que l'Allemagne pour le matériel événementiel : on clarifie à l'avance avec le lieu si un adaptateur suffit ou si une partie de l'installation doit être louée sur place. La plus grande différence pratique avec les pays de l'UE de cette présentation : la Suisse se trouve hors de l'union douanière de l'UE, le matériel transporté est donc dédouané au moyen d'un carnet ATA (document douanier international pour l'équipement professionnel exporté temporairement), une procédure connue et planifiable, pas un obstacle, mais une étape de préparation supplémentaire. Les contraintes de volume sont plus strictes dans de nombreuses communes suisses que dans le Bade-Wurtemberg, en particulier pour les fêtes en plein air ; ce n'est jamais supposé, mais toujours coordonné directement avec le lieu.",
+      de: 'Die Schweiz hat eigene Steckdosen (Typ J). Ob Adapter reichen oder ein Teil der Anlage vor Ort geliehen wird, klären wir vorab mit der Location. Der größte Unterschied zu den EU-Ländern: Die Schweiz liegt außerhalb der Zollunion. Mitgeführte Technik reist deshalb mit einem Carnet ATA, dem internationalen Zolldokument für vorübergehend ausgeführte Berufsausrüstung. Das ist ein bekanntes, planbares Verfahren. Endzeiten und Lautstärke fragen wir direkt bei der Location ab.',
+      en: 'Switzerland has its own sockets (type J). Whether adapters are enough or part of the system is hired locally is settled with the venue beforehand. The biggest difference from the EU countries: Switzerland is outside the customs union. The equipment therefore travels with an ATA Carnet, the international customs document for professional equipment taken abroad temporarily. It is a well-known procedure that can be planned. We ask the venue directly about end times and volume limits.',
+      tr: 'İsviçre’de prizler farklıdır (J tipi). Adaptör yeter mi, yoksa ekipmanın bir kısmı orada mı kiralanır, önceden mekânla netleştirilir. AB ülkelerinden en büyük fark gümrük: İsviçre gümrük birliğinin dışında olduğu için ekipman ATA Karnesi ile taşınır. Bu, geçici olarak yurt dışına çıkarılan mesleki ekipman için kullanılan uluslararası gümrük belgesidir; bilinen ve planlanabilen bir işlemdir. Bitiş saatini ve ses sınırını doğrudan mekâna sorarız.',
+      fr: 'La Suisse a ses propres prises (type J). Nous voyons à l’avance avec le lieu si des adaptateurs suffisent ou si une partie du matériel est louée sur place. La plus grande différence avec les pays de l’UE : la Suisse est hors de l’union douanière. Le matériel voyage donc avec un carnet ATA, le document douanier international pour l’équipement professionnel exporté temporairement. C’est une procédure connue, qui se planifie. Nous demandons directement au lieu les horaires de fin et les limites de volume.',
     },
     diaspora: {
-      de: 'Auch die Schweiz hat, insbesondere im Raum Zürich und Basel, eine gewachsene türkische Community. Für deutsch-türkische Paare mit Familie diesseits und jenseits der Grenze ist ein Anbieter attraktiv, der beide Sprachen und beide Feierkulturen gleichermaßen sicher bedient – ohne dass die Schweizer Seite der Familie sich mit einem rein türkischen Programm oder die türkische Seite mit einem rein deutschen Programm abfinden muss.',
-      en: 'Switzerland also has a well-established Turkish community, particularly around Zürich and Basel. For German-Turkish couples with family on both sides of the border, a provider who handles both languages and both celebration styles equally confidently is genuinely appealing — neither side of the family has to settle for a programme built around only one culture.',
-      tr: 'İsviçre’de de, özellikle Zürih ve Basel çevresinde, köklü bir Türk topluluğu var. Sınırın iki tarafında da ailesi olan Alman-Türk çiftler için, her iki dili ve her iki kutlama kültürünü de aynı özgüvenle sunan bir sağlayıcı gerçekten cazip — ailenin İsviçre tarafının sadece Türkçe, Türk tarafının sadece Almanca bir programa razı olması gerekmiyor.',
-      fr: "La Suisse compte elle aussi une communauté turque bien établie, en particulier dans les régions de Zurich et de Bâle. Pour les couples germano-turcs dont la famille vit des deux côtés de la frontière, un prestataire qui maîtrise avec la même assurance les deux langues et les deux cultures festives est réellement attrayant : aucun côté de la famille ne doit se contenter d'un programme construit autour d'une seule culture.",
+      de: 'Auch in der Schweiz lebt eine große türkische Community, besonders im Raum Zürich und Basel. Paare mit Familie auf beiden Seiten der Grenze brauchen jemanden, der Deutsch und Türkisch spricht und beide Feierkulturen kennt. So muss sich keine Seite mit einem Abend abfinden, der nur für die andere gemacht ist.',
+      en: 'Switzerland, too, has a large Turkish community, especially around Zurich and Basel. Couples with family on both sides of the border need someone who speaks German and Turkish and knows both ways of celebrating. That way neither side has to sit through an evening made only for the other.',
+      tr: 'İsviçre’de de, özellikle Zürih ve Basel çevresinde, büyük bir Türk topluluğu yaşıyor. Ailesi sınırın iki yanında olan çiftlere Almanca ve Türkçe konuşan, iki kutlama kültürünü de bilen biri gerekir. Böylece hiçbir taraf yalnızca diğeri için hazırlanmış bir gece geçirmez.',
+      fr: 'La Suisse compte elle aussi une importante communauté turque, surtout dans les régions de Zurich et de Bâle. Les couples dont la famille vit des deux côtés de la frontière ont besoin de quelqu’un qui parle allemand et turc et qui connaît les deux façons de faire la fête. Ainsi, personne ne passe une soirée pensée seulement pour l’autre côté.',
     },
     languagesNote: {
-      de: 'Moderiert wird live auf Deutsch, Türkisch und Englisch. Für die Deutschschweiz passt das direkt; für die französisch- oder italienischsprachige Schweiz ist das offen zu sagen: Live-Moderation auf Französisch oder Italienisch bieten wir nicht an.',
+      de: 'Moderiert wird live auf Deutsch, Türkisch und Englisch. Für die Deutschschweiz passt das direkt. Für die französisch- und die italienischsprachige Schweiz sagen wir es offen: Moderation auf Französisch oder Italienisch bieten wir nicht an.',
       en: "Live hosting is in German, Turkish and English. That fits German-speaking Switzerland directly; for French- or Italian-speaking Switzerland, we're upfront: we don't offer live hosting in French or Italian.",
-      tr: 'Canlı sunum Almanca, Türkçe ve İngilizce yapılır. Bu, Almanca konuşulan İsviçre bölgeleri için doğrudan uygundur; Fransızca veya İtalyanca konuşulan İsviçre bölgeleri için açıkça belirtmek gerekir: Fransızca veya İtalyanca canlı sunum sunmuyoruz.',
+      tr: 'Sunuculuk Almanca, Türkçe ve İngilizce yapılır. Almanca konuşulan İsviçre için bu tam uyar. Fransızca ve İtalyanca konuşulan bölgeler için açıkça söyleyelim: Fransızca ya da İtalyanca sunuculuk yapmıyoruz.',
       fr: "L'animation se fait en direct en allemand, en turc et en anglais. Cela convient directement à la Suisse alémanique ; pour la Suisse romande ou italienne, il faut le dire clairement : nous ne proposons pas d'animation en direct en français ou en italien.",
     },
     faq: [
@@ -325,13 +350,13 @@ export const allRegionEntries: Region[] = [
         question: {
           de: 'Ist die Schweiz trotz Nicht-EU-Land problemlos buchbar?',
           en: 'Is Switzerland straightforward to book despite not being an EU country?',
-          tr: 'İsviçre, AB üyesi olmamasına rağmen sorunsuz rezerve edilebiliyor mu?',
+          tr: 'İsviçre AB üyesi değil; yine de sorunsuz gelebiliyor musunuz?',
           fr: "La Suisse est-elle facile à réserver bien qu'elle ne soit pas membre de l'UE ?",
         },
         answer: {
           de: 'Ja. Der Ablauf ist derselbe wie bei jeder anderen Auslandsanfrage – Anfahrt, Zoll für die Technik und Übernachtung (falls nötig) werden im Angebot einzeln ausgewiesen, bevor Sie sich festlegen.',
           en: 'Yes. The process is the same as any other international enquiry — travel, customs for the equipment and accommodation (if needed) are itemised in the quote before you commit.',
-          tr: 'Evet. Süreç diğer her yurt dışı talebiyle aynı — ulaşım, ekipman için gümrük ve gerekiyorsa konaklama, siz karar vermeden önce teklifte ayrı ayrı gösterilir.',
+          tr: 'Evet. Süreç diğer yurt dışı taleplerindeki gibidir: yol, ekipmanın gümrüğü ve gerekiyorsa konaklama, siz karar vermeden önce teklifte ayrı ayrı yazılır.',
           fr: "Oui. Le déroulement est le même que pour toute autre demande à l'étranger : le déplacement, la douane pour le matériel et l'hébergement (si nécessaire) sont détaillés séparément dans le devis avant que vous ne vous engagiez.",
         },
       },
@@ -343,10 +368,10 @@ export const allRegionEntries: Region[] = [
           fr: "Jouez-vous aussi en Suisse romande ou en Suisse italienne ?",
         },
         answer: {
-          de: 'Musikalisch ja, moderiert wird dort aber weiterhin auf Deutsch, Türkisch und Englisch – nicht auf Französisch oder Italienisch. Bitte vorab abklären, ob das für Ihre Feier passt.',
-          en: "Musically, yes — but hosting there is still in German, Turkish and English, not French or Italian. Please confirm in advance whether that fits your celebration.",
-          tr: 'Müzik açısından evet — ancak orada da sunum Almanca, Türkçe ve İngilizce yapılır, Fransızca veya İtalyanca değil. Bunun kutlamanıza uygun olup olmadığını lütfen önceden netleştirin.',
-          fr: "Musicalement, oui, mais l'animation s'y fait toujours en allemand, en turc et en anglais, pas en français ni en italien. Merci de vérifier à l'avance si cela convient à votre fête.",
+          de: 'Musikalisch ja, moderiert wird aber auch dort auf Deutsch, Türkisch und Englisch, nicht auf Französisch oder Italienisch. Überlegen Sie vorab, ob das für Ihre Gäste passt.',
+          en: 'Musically, yes, but hosting there is also in German, Turkish and English, not in French or Italian. Please consider beforehand whether that works for your guests.',
+          tr: 'Müzik için evet. Anonslar orada da Almanca, Türkçe ve İngilizce yapılır, Fransızca ya da İtalyanca değil. Bunun davetlilerinize uyup uymadığını önceden düşünün.',
+          fr: 'Pour la musique, oui. L’animation se fait toutefois là aussi en allemand, en turc et en anglais, pas en français ni en italien. Réfléchissez à l’avance si cela convient à vos invités.',
         },
       },
     ],
@@ -359,39 +384,44 @@ export const allRegionEntries: Region[] = [
     // agent's final report for the native-review flag (same discipline as
     // the `tr`/`fr` copy elsewhere in this file).
     name: { de: 'Niederlande', en: 'Netherlands', tr: 'Hollanda', nl: 'Nederland' },
-    referenceCity: 'Amsterdam',
+    phrases: {
+      in: { de: 'in den Niederlanden', en: 'in the Netherlands', tr: 'Hollanda’da', nl: 'in Nederland' },
+      to: { de: 'in die Niederlande', en: 'to the Netherlands', tr: 'Hollanda’ya', nl: 'naar Nederland' },
+      for: { de: 'für die Niederlande', en: 'for the Netherlands', tr: 'Hollanda için', nl: 'voor Nederland' },
+    },
+    referenceCity: { de: 'Amsterdam', en: 'Amsterdam', tr: 'Amsterdam', fr: 'Amsterdam', nl: 'Amsterdam' },
     distanceKm: 500,
     verified: false,
     turkishDiaspora: true,
     kurdishDiaspora: true,
     intro: {
-      de: 'Die Niederlande sind für viele DJs aus Deutschland Neuland – für deutsch-türkische und türkische Communities dagegen sehr vertrautes Feld: In Städten wie Rotterdam, Den Haag und Amsterdam leben seit Jahrzehnten große türkische und kurdische Communities. Genau in diesem Umfeld ist ein Anbieter gefragt, der Halay und internationale Popmusik gleichermaßen sicher mixt und auf Deutsch, Türkisch und Englisch führt.',
-      en: "The Netherlands are unfamiliar ground for many Germany-based DJs — for German-Turkish and Turkish communities, though, it's very familiar territory: cities like Rotterdam, The Hague and Amsterdam have had large Turkish and Kurdish communities for decades. That's exactly the setting where a provider who mixes Halay and international pop with equal confidence, and hosts in German, Turkish and English, is in demand.",
-      tr: 'Hollanda, Almanya merkezli birçok DJ için yabancı bir bölge — Alman-Türk ve Türk toplulukları içinse çok tanıdık bir alan: Rotterdam, Lahey ve Amsterdam gibi şehirlerde on yıllardır büyük Türk ve Kürt toplulukları yaşıyor. Tam olarak bu ortamda, halayı ve uluslararası pop müziği aynı özgüvenle çalan, Almanca, Türkçe ve İngilizce sunum yapan bir sağlayıcıya ihtiyaç var.',
-      nl: "Nederland is voor veel dj's uit Duitsland onbekend terrein – voor Duits-Turkse en Turkse gemeenschappen juist heel vertrouwd gebied: in steden als Rotterdam, Den Haag en Amsterdam wonen al decennialang grote Turkse en Koerdische gemeenschappen. Precies in die omgeving is een aanbieder gevraagd die halay en internationale popmuziek even zeker mixt en presenteert in het Duits, Turks en Engels.",
+      de: 'In Rotterdam, Den Haag und Amsterdam leben seit Jahrzehnten große türkische und kurdische Communities. Für Hochzeiten mit Familie in beiden Ländern bringt DJ Veys Halay, Govend und internationale Musik mit und moderiert auf Deutsch, Türkisch und Englisch.',
+      en: 'Rotterdam, The Hague and Amsterdam have been home to large Turkish and Kurdish communities for decades. For weddings with family in both countries, DJ Veys brings halay, govend and international music and hosts in German, Turkish and English.',
+      tr: 'Rotterdam, Lahey ve Amsterdam’da on yıllardır büyük Türk ve Kürt toplulukları yaşıyor. Ailesi iki ülkeye dağılmış çiftlerin düğünlerinde DJ Veys halay, govend ve uluslararası müziği bir arada çalıyor, Almanca, Türkçe ve İngilizce anons yapıyor.',
+      nl: 'In Rotterdam, Den Haag en Amsterdam wonen al tientallen jaren grote Turkse en Koerdische gemeenschappen. Voor bruiloften met familie in beide landen brengt DJ Veys halay, govend en internationale muziek mee en presenteert hij in het Duits, Turks en Engels.',
     },
     logistics: {
-      de: 'Die Luftlinie Stuttgart–Amsterdam liegt bei rund 500 Kilometern – vergleichbar mit Wien, nur in die andere Richtung. Anfahrt (meist mit dem Transporter für die komplette Technik), mindestens eine Übernachtung und gegebenenfalls Mautkosten für die Fahrtstrecke werden im individuellen Angebot einzeln ausgewiesen.',
-      en: 'The straight-line distance from Stuttgart to Amsterdam is roughly 500 km — comparable to Vienna, just in the opposite direction. Travel (usually by van for the full equipment setup), at least one overnight stay, and any toll costs along the route are itemised individually in your quote.',
-      tr: 'Stuttgart–Amsterdam arası kuş uçuşu yaklaşık 500 kilometre — yön farklı olsa da Viyana ile kıyaslanabilir bir mesafe. Ulaşım (genellikle tüm ekipman için bir araçla), en az bir gecelik konaklama ve güzergâh üzerindeki olası geçiş ücretleri, teklifte ayrı ayrı gösterilir.',
-      nl: 'De afstand hemelsbreed tussen Stuttgart en Amsterdam is ongeveer 500 kilometer – vergelijkbaar met Wenen, maar dan de andere kant op. Reis (meestal met een busje voor de volledige apparatuur), minstens één overnachting en eventuele tolkosten onderweg worden apart vermeld in de persoonlijke offerte.',
+      de: 'Stuttgart und Amsterdam liegen rund 500 Kilometer Luftlinie auseinander. Die Technik reist meist im Transporter mit. Anfahrt, mindestens eine Übernachtung und mögliche Mautkosten stehen einzeln im Angebot.',
+      en: 'Stuttgart and Amsterdam are about 500 km apart in a straight line. The equipment usually travels along in the van. Travel, at least one overnight stay and any tolls are listed separately in the quote.',
+      tr: 'Stuttgart ile Amsterdam arası kuş uçuşu yaklaşık 500 kilometre. Ekipman çoğunlukla ekipman aracıyla gelir. Yol, en az bir gecelik konaklama ve olası geçiş ücretleri teklifte ayrı ayrı yazılır.',
+      nl: 'Stuttgart en Amsterdam liggen hemelsbreed ongeveer 500 kilometer uit elkaar. De apparatuur reist meestal mee in de bus. De reis, minstens één overnachting en eventuele tol staan apart in de offerte.',
     },
     whatChanges: {
-      de: 'Die Niederlande nutzen wie Deutschland Schuko-kompatible Steckdosen und 230V/50Hz, technisch also unkompliziert. Größere Unterschiede gibt es bei den Lärmschutzauflagen: Viele niederländische Locations und Gemeinden regeln Enddauer und Maximalpegel strenger und genauer als in Baden-Württemberg üblich – das wird vorab direkt mit der Location geklärt, nicht angenommen.',
-      en: "The Netherlands use Schuko-compatible sockets and 230V/50Hz like Germany, so technically it's straightforward. The bigger differences are in noise regulations: many Dutch venues and municipalities set stricter, more precisely defined end times and volume caps than is typical in Baden-Württemberg — that's clarified directly with the venue in advance, never assumed.",
-      tr: 'Hollanda, Almanya gibi Schuko uyumlu prizler ve 230V/50Hz kullanır, yani teknik olarak sorunsuzdur. Daha büyük farklar gürültü kurallarında ortaya çıkar: birçok Hollanda mekânı ve belediyesi, Baden-Württemberg’de alışılandan daha sıkı ve net bitiş saatleri ile ses seviyesi sınırları belirler — bu varsayılmaz, önceden doğrudan mekânla netleştirilir.',
-      nl: 'Nederland gebruikt, net als Duitsland, Schuko-compatibele stopcontacten en 230V/50Hz, technisch dus geen probleem. De grotere verschillen zitten in de geluidsvoorschriften: veel Nederlandse locaties en gemeenten hanteren strengere, preciezer omschreven eindtijden en maximale geluidsniveaus dan in Baden-Württemberg gebruikelijk is – dat wordt vooraf altijd rechtstreeks met de locatie afgestemd, nooit zomaar aangenomen.',
+      de: 'Steckdosen und Spannung sind wie in Deutschland, technisch ist also nichts umzustellen. Anders ist die Nacht geregelt: Schließzeiten legt jede Gemeinde selbst fest, und viele Säle haben zusätzlich eigene Lautstärkegrenzen. Beides klären wir vorab mit der Location.',
+      en: 'Sockets and voltage are the same as in Germany, so nothing has to be changed technically. The night rules differ: each municipality sets its own closing times, and many halls add their own volume limits. We clarify both with the venue in advance.',
+      tr: 'Priz ve voltaj Almanya’daki gibidir, teknik olarak değişen bir şey yok. Gece kuralları ise farklı: kapanış saatini her belediye kendisi belirler, birçok salon da ayrıca ses sınırı koyar. İkisini de önceden mekânla konuşuruz.',
+      nl: 'Stopcontacten en spanning zijn hetzelfde als in Duitsland, technisch verandert er dus niets. De nachtregels zijn anders: elke gemeente bepaalt zelf de sluitingstijden en veel zalen hebben daarnaast eigen geluidslimieten. Beide bespreken wij vooraf met de locatie.',
     },
     diaspora: {
-      de: 'Die türkische und kurdische Community in den Niederlanden zählt zu den größeren in Westeuropa, mit langer Geschichte in Städten wie Rotterdam und Den Haag. Zweisprachig – oder mit kurdischen Programmpunkten dreisprachig – moderierte Hochzeiten sind hier keine Ausnahme, sondern eine reale Nachfrage, die viele lokale Anbieter nicht abdecken.',
-      en: "The Turkish and Kurdish community in the Netherlands is among the larger ones in Western Europe, with a long history in cities like Rotterdam and The Hague. Bilingual — or, with Kurdish elements, trilingual — hosted weddings aren't the exception here; they're real demand that many local providers don't cover.",
-      tr: 'Hollanda’daki Türk ve Kürt topluluğu, Batı Avrupa’nın daha büyük topluluklarından biri; Rotterdam ve Lahey gibi şehirlerde uzun bir geçmişe sahip. İki dilli — ya da Kürtçe unsurlarla üç dilli — sunulan düğünler burada istisna değil; birçok yerel sağlayıcının karşılamadığı gerçek bir talep.',
-      nl: 'De Turkse en Koerdische gemeenschap in Nederland behoort tot de grotere in West-Europa, met een lange geschiedenis in steden als Rotterdam en Den Haag. Tweetalig – of met Koerdische elementen drietalig – gepresenteerde bruiloften zijn hier geen uitzondering, maar een reële vraag die veel lokale aanbieders niet dekken.',
+      de: 'Viele türkische und kurdische Familien leben in und um Rotterdam und Den Haag. Auf zweisprachigen Hochzeiten laufen Halay und Govend neben Popmusik, die auch die niederländischen Gäste kennen. Schicken Sie mit der Anfrage die Lieder beider Seiten; daraus entsteht im Planungsgespräch die Reihenfolge des Abends.',
+      en: 'Many Turkish and Kurdish families live in and around Rotterdam and The Hague. At bilingual weddings, halay and govend run alongside pop music the Dutch guests know too. Send the songs of both sides with your enquiry; the planning call turns them into the order of the evening.',
+      tr: 'Birçok Türk ve Kürt aile Rotterdam ve Lahey çevresinde yaşıyor. İki dilli düğünlerde halay ve govend, Hollandalı davetlilerin de bildiği pop müzikle yan yana çalınır. Taleple birlikte iki tarafın şarkılarını gönderin; akşamın sırası planlama görüşmesinde bunlardan çıkar.',
+      nl: 'Veel Turkse en Koerdische families wonen in en rond Rotterdam en Den Haag. Op tweetalige bruiloften klinken halay en govend naast popmuziek die ook de Nederlandse gasten kennen. Stuur bij uw aanvraag de nummers van beide kanten mee; in het planningsgesprek ontstaat daaruit de volgorde van de avond.',
     },
     languagesNote: {
-      de: 'Live moderiert wird auf Deutsch, Türkisch und Englisch – Niederländisch gehört nicht dazu. Diese Seite gibt es auf Deutsch, Englisch und Türkisch, damit Paare aus den Niederlanden lesen und anfragen können; ein niederländischsprachiges Publikum sollte auf der Feier selbst keine niederländische Moderation erwarten.',
-      en: "Live hosting is in German, Turkish and English — Dutch is not among them. This page exists in German, English and Turkish so couples from the Netherlands can read it and get in touch; a Dutch-speaking audience shouldn't expect Dutch hosting on the night itself.",
-      tr: 'Canlı sunum Almanca, Türkçe ve İngilizce yapılır — Felemenkçe bunların arasında değil. Bu sayfa, Hollanda’dan çiftlerin okuyup iletişime geçebilmesi için Almanca, İngilizce ve Türkçe olarak sunuluyor; Felemenkçe konuşan bir davetli kitlesi, gece boyunca Felemenkçe sunum beklememeli.',
+      de: 'Moderiert wird auf Deutsch, Türkisch und Englisch, nicht auf Niederländisch. Diese Seite gibt es auch auf Niederländisch, damit Sie bequem lesen und anfragen können. Auf der Feier selbst gibt es keine niederländische Moderation.',
+      en: 'Hosting is in German, Turkish and English, not in Dutch. This page also exists in Dutch so that you can read and enquire comfortably. At the celebration itself there is no Dutch hosting.',
+      tr: 'Sunuculuk Almanca, Türkçe ve İngilizce yapılır, Felemenkçe yapılmaz. Rahatça okuyup yazabilmeniz için bu sayfanın Felemenkçesi de var. Düğünde ise Felemenkçe anons olmaz.',
       nl: 'Live wordt er gepresenteerd in het Duits, Turks en Engels – Nederlands hoort daar niet bij. Deze pagina bestaat wél in het Nederlands, zodat u comfortabel kunt lezen en aanvragen; op de avond zelf moet u geen Nederlandstalige presentatie verwachten.',
     },
     faq: [
@@ -399,14 +429,14 @@ export const allRegionEntries: Region[] = [
         question: {
           de: 'Moderieren Sie auch auf Niederländisch?',
           en: 'Do you also host in Dutch?',
-          tr: 'Felemenkçe sunum da yapıyor musunuz?',
+          tr: 'Felemenkçe sunuculuk da yapıyor musunuz?',
           nl: 'Presenteert u ook in het Nederlands?',
         },
         answer: {
-          de: 'Nein. Live moderiert wird auf Deutsch, Türkisch und Englisch. Diese Seite ist auf Deutsch, Englisch und Türkisch verfügbar, damit Sie anfragen können – die Moderation selbst bleibt bei den drei genannten Sprachen.',
-          en: "No. Live hosting is in German, Turkish and English. This page is available in German, English and Turkish so you can get in touch — hosting itself stays within those three languages.",
-          tr: 'Hayır. Canlı sunum Almanca, Türkçe ve İngilizce yapılır. Bu sayfa iletişime geçebilmeniz için Almanca, İngilizce ve Türkçe olarak sunuluyor — sunumun kendisi bu üç dille sınırlı kalır.',
-          nl: 'Nee. Live wordt er gepresenteerd in het Duits, Turks en Engels. Deze pagina is beschikbaar in het Nederlands zodat u kunt lezen en aanvragen – de presentatie zelf blijft bij die drie talen.',
+          de: 'Nein. Moderiert wird auf Deutsch, Türkisch und Englisch. Sprechen viele Gäste nur Niederländisch, übersetzt am besten jemand aus Familie oder Freundeskreis die wichtigsten Ansagen.',
+          en: 'No. Hosting is in German, Turkish and English. If many guests speak only Dutch, it is best if a relative or friend translates the main announcements.',
+          tr: 'Hayır. Sunuculuk Almanca, Türkçe ve İngilizce yapılır. Davetlilerin çoğu yalnızca Felemenkçe konuşuyorsa önemli anonsları aileden ya da arkadaşlardan birinin çevirmesi iyi olur.',
+          nl: 'Nee. Er wordt gepresenteerd in het Duits, Turks en Engels. Spreken veel gasten alleen Nederlands, dan vertaalt het liefst iemand uit de familie of vriendenkring de belangrijkste aankondigingen.',
         },
       },
       {
@@ -414,12 +444,12 @@ export const allRegionEntries: Region[] = [
           de: 'Wie läuft der Techniktransport in die Niederlande ab?',
           en: 'How does equipment transport to the Netherlands work?',
           tr: 'Hollanda’ya ekipman taşıması nasıl işliyor?',
-          nl: 'Hoe verloopt het techniektransport naar Nederland?',
+          nl: 'Hoe komt de apparatuur naar Nederland?',
         },
         answer: {
           de: 'Die komplette Technik reist in der Regel im eigenen Transporter mit. Details zu Auf- und Abbauzeiten und Stromanschluss werden im Vorgespräch mit Ihnen und der Location geklärt.',
           en: "The full equipment setup usually travels by van. Details on setup/teardown times and power supply are clarified in the planning call with you and the venue.",
-          tr: 'Tüm ekipman genellikle bir araçla taşınır. Kurulum/toplama saatleri ve elektrik bağlantısına dair ayrıntılar, sizinle ve mekânla yapılan ön görüşmede netleştirilir.',
+          tr: 'Ekipmanın tamamı genellikle ekipman aracıyla gelir. Kurulum ve toplama saatleri ile elektrik bağlantısı, sizinle ve mekânla yapılan ön görüşmede netleştirilir.',
           nl: 'De volledige apparatuur reist meestal mee in een busje. Details over op- en afbouwtijden en stroomvoorziening worden besproken tijdens het planningsgesprek met u en de locatie.',
         },
       },
@@ -433,59 +463,64 @@ export const allRegionEntries: Region[] = [
     // `fr` is not yet enabled site-wide (see `getReadyLocalesForRegion`
     // above), but the prose stays ready for when it is.
     name: { de: 'Belgien', en: 'Belgium', tr: 'Belçika', fr: 'Belgique', nl: 'België' },
-    referenceCity: 'Brüssel',
-    distanceKm: 430,
+    phrases: {
+      in: { de: 'in Belgien', en: 'in Belgium', tr: 'Belçika’da', fr: 'en Belgique', nl: 'in België' },
+      to: { de: 'nach Belgien', en: 'to Belgium', tr: 'Belçika’ya', fr: 'en Belgique', nl: 'naar België' },
+      for: { de: 'für Belgien', en: 'for Belgium', tr: 'Belçika için', fr: 'pour la Belgique', nl: 'voor België' },
+    },
+    referenceCity: { de: 'Brüssel', en: 'Brussels', tr: 'Brüksel', fr: 'Bruxelles', nl: 'Brussel' },
+    distanceKm: 415,
     verified: false,
     turkishDiaspora: true,
     kurdishDiaspora: true,
     intro: {
-      de: 'Belgien ist zweigeteilt – niederländischsprachig im Norden (Flandern), französischsprachig im Süden (Wallonien) – und ist zugleich, in Brüssel, das institutionelle Herz der EU. Für deutsch-türkische und türkische Communities ist vor allem der Großraum Brüssel und Antwerpen relevant, mit einer langen, gewachsenen Geschichte.',
-      en: "Belgium is split in two — Dutch-speaking in the north (Flanders), French-speaking in the south (Wallonia) — and is also home, in Brussels, to the EU's institutional heart. For German-Turkish and Turkish communities, the greater Brussels and Antwerp areas are the most relevant, with a long, well-established history.",
-      tr: 'Belçika ikiye bölünmüş bir ülke — kuzeyde Felemenkçe konuşulan Flandre, güneyde Fransızca konuşulan Valonya — ve aynı zamanda Brüksel’de AB’nin kurumsal merkezine ev sahipliği yapıyor. Alman-Türk ve Türk toplulukları için özellikle Brüksel ve Anvers çevresi, uzun ve köklü bir geçmişle öne çıkıyor.',
-      fr: "La Belgique est un pays à deux visages — néerlandophone au nord (Flandre), francophone au sud (Wallonie) — et abrite, à Bruxelles, le cœur institutionnel de l'UE. Pour les communautés germano-turques et turques, ce sont surtout les régions de Bruxelles et d'Anvers qui comptent, avec une histoire longue et bien établie.",
-      nl: 'België kent twee gezichten – Nederlandstalig in het noorden (Vlaanderen), Franstalig in het zuiden (Wallonië) – en is met Brussel ook het institutionele hart van de EU. Voor Duits-Turkse en Turkse gemeenschappen zijn vooral de regio’s Brussel en Antwerpen relevant, met een lange, gevestigde geschiedenis.',
+      de: 'In Belgien spricht man im Norden Niederländisch und im Süden Französisch, und in Brüssel trifft sich beides. Für deutsch-türkische und türkische Familien sind vor allem Brüssel und Antwerpen wichtig, wo die Community über Jahrzehnte gewachsen ist.',
+      en: 'Belgium speaks Dutch in the north and French in the south, and Brussels brings the two together. For German-Turkish and Turkish families, Brussels and Antwerp matter most, with communities that have grown over decades.',
+      tr: 'Belçika’nın kuzeyinde Felemenkçe, güneyinde Fransızca konuşulur; Brüksel’de ikisi buluşur. Alman-Türk ve Türk aileler için en önemli yerler, topluluğun on yıllardır yaşadığı Brüksel ve Anvers.',
+      fr: 'En Belgique, on parle néerlandais au nord et français au sud, et Bruxelles réunit les deux. Pour les familles germano-turques et turques, ce sont surtout Bruxelles et Anvers qui comptent, où la communauté s’est construite au fil des décennies.',
+      nl: 'In België spreekt men in het noorden Nederlands en in het zuiden Frans, en in Brussel komt het samen. Voor Duits-Turkse en Turkse families zijn vooral Brussel en Antwerpen belangrijk, waar de gemeenschap in tientallen jaren is gegroeid.',
     },
     logistics: {
-      de: 'Rund 430 Kilometer Luftlinie liegen zwischen Stuttgart und Brüssel – die Fahrtstrecke führt größtenteils durch Deutschland und einen kurzen Abschnitt durch Belgien selbst. Anfahrt mit Transporter, Übernachtung und – bei größeren Feiern – ein zusätzlicher Auf-/Abbautag werden im Angebot transparent kalkuliert.',
-      en: 'About 430 km of straight-line distance separates Stuttgart and Brussels — the route runs mostly through Germany with a short stretch through Belgium itself. Travel by van, an overnight stay, and — for larger celebrations — an extra setup/teardown day are calculated transparently in the quote.',
-      tr: 'Stuttgart ile Brüksel arasında kuş uçuşu yaklaşık 430 kilometre var — güzergâhın büyük kısmı Almanya’dan, kısa bir bölümü ise Belçika’nın kendisinden geçiyor. Araçla ulaşım, gecelik konaklama ve — büyük kutlamalarda — ek bir kurulum/toplama günü, teklifte şeffaf şekilde hesaplanır.',
-      fr: "Environ 430 kilomètres à vol d'oiseau séparent Stuttgart de Bruxelles — le trajet passe majoritairement par l'Allemagne, avec un court tronçon en Belgique même. Le déplacement en camionnette, la nuitée et, pour les grandes réceptions, une journée supplémentaire de montage/démontage sont calculés de façon transparente dans le devis.",
-      nl: 'Ongeveer 430 kilometer hemelsbreed scheidt Stuttgart van Brussel – de route loopt grotendeels door Duitsland, met een kort stuk door België zelf. Reis met een busje, een overnachting en, bij grotere feesten, een extra dag voor op- en afbouw worden transparant berekend in de offerte.',
+      de: 'Zwischen Stuttgart und Brüssel liegen rund 415 Kilometer Luftlinie. Anfahrt mit dem Transporter, Übernachtung und bei großen Feiern ein zusätzlicher Tag für Auf- und Abbau stehen einzeln im Angebot.',
+      en: 'Stuttgart and Brussels are about 415 km apart in a straight line. Travel by van, an overnight stay and, for large celebrations, an extra day for setup and teardown are listed separately in the quote.',
+      tr: 'Stuttgart ile Brüksel arası kuş uçuşu yaklaşık 415 kilometre. Ekipman aracıyla yol, konaklama ve büyük düğünlerde kurulumla toplama için ek bir gün teklifte ayrı ayrı yazılır.',
+      fr: 'Stuttgart et Bruxelles sont distantes d’environ 415 kilomètres à vol d’oiseau. Le déplacement en camionnette, la nuitée et, pour les grandes fêtes, une journée de plus pour le montage et le démontage figurent séparément dans le devis.',
+      nl: 'Stuttgart en Brussel liggen hemelsbreed ongeveer 415 kilometer uit elkaar. De reis met de bus, een overnachting en bij grote feesten een extra dag voor op- en afbouw staan apart in de offerte.',
     },
     whatChanges: {
-      de: 'Belgien nutzt, wie Deutschland, Schuko-Steckdosen und 230V/50Hz – technisch der unkomplizierte Fall. Lautstärkeauflagen und Sperrstunden unterscheiden sich stark zwischen Region, Gemeinde und Location-Typ (Saal, Schloss, Eventhalle); das wird für jede Feier einzeln mit dem Veranstaltungsort geklärt, nicht pauschal vorausgesetzt.',
-      en: "Belgium uses Schuko sockets and 230V/50Hz like Germany — technically the straightforward case. Noise limits and curfews vary a lot by region, municipality and venue type (hall, château, event space); that's clarified individually for each celebration directly with the venue, never assumed as a blanket rule.",
-      tr: 'Belçika, Almanya gibi Schuko prizleri ve 230V/50Hz kullanır — teknik açıdan sorunsuz bir durum. Ses seviyesi kısıtlamaları ve saat sınırlamaları bölgeye, belediyeye ve mekân tipine (salon, şato, etkinlik alanı) göre büyük ölçüde değişir; bu her kutlama için ayrı ayrı, doğrudan mekânla netleştirilir, genellenmez.',
-      fr: "La Belgique utilise, comme l'Allemagne, des prises Schuko et le 230V/50Hz — techniquement le cas le plus simple. Les limites de volume sonore et les heures de couvre-feu varient fortement selon la région, la commune et le type de lieu (salle, château, espace événementiel) ; cela est clarifié individuellement pour chaque réception directement avec le lieu, jamais supposé de façon générale.",
-      nl: 'België gebruikt, net als Duitsland, Schuko-stopcontacten en 230V/50Hz – technisch het eenvoudige geval. Geluidsvoorschriften en sluitingstijden verschillen sterk per regio, gemeente en type locatie (zaal, kasteel, evenementenhal); dat wordt voor elk feest apart rechtstreeks met de locatie afgestemd, nooit als algemene regel aangenomen.',
+      de: 'Belgien hat 230 Volt wie Deutschland und Steckdosen vom Typ E, in die die üblichen Gerätestecker passen. Sperrstunden und Lautstärke sind je nach Gemeinde und Saal verschieden. Deshalb fragen wir für jede Feier einzeln beim Veranstaltungsort nach.',
+      en: 'Belgium has 230 volts like Germany and type E sockets that fit the usual equipment plugs. Closing times and volume limits differ by municipality and hall, so we ask the venue individually for every celebration.',
+      tr: 'Belçika’da Almanya’daki gibi 230 volt var; prizler E tipidir ve ekipmanın olağan fişleri bunlara uyar. Kapanış saati ve ses sınırı belediyeye ve salona göre değişir. Bu yüzden her düğün için mekâna ayrıca sorarız.',
+      fr: 'La Belgique a du 230 volts comme l’Allemagne et des prises de type E, compatibles avec les fiches habituelles du matériel. Les heures de fermeture et les limites de volume varient selon la commune et la salle. Nous interrogeons donc le lieu pour chaque fête.',
+      nl: 'België heeft net als Duitsland 230 volt en stopcontacten van type E, waar de gangbare apparaatstekkers in passen. Sluitingstijden en geluidslimieten verschillen per gemeente en per zaal. Daarom vragen wij dit voor elk feest apart na bij de locatie.',
     },
     diaspora: {
-      de: 'Belgien, insbesondere der Großraum Brüssel, hat eine gewachsene türkische und kurdische Community mit eigenen Vereinen, Sälen und einer langen Feierkultur. Für binationale und rein türkische bzw. kurdische Hochzeiten hier ist ein Anbieter attraktiv, der Halay und westliche Partymusik gleichermaßen kennt – nicht als Zusatzoption, sondern als Grundangebot.',
-      en: "Belgium, especially greater Brussels, has a well-established Turkish and Kurdish community with its own associations, halls and a long celebration culture. For binational and purely Turkish or Kurdish weddings here, a provider who knows Halay and Western party music equally well is appealing — not as an add-on, but as the baseline offer.",
-      tr: 'Belçika, özellikle Brüksel çevresi, kendi dernekleri, salonları ve uzun bir kutlama kültürüyle köklü bir Türk ve Kürt topluluğuna sahip. Burada iki uluslu ya da tamamen Türk veya Kürt düğünleri için, halayı ve batı parti müziğini aynı derecede iyi bilen bir sağlayıcı cazip — ek seçenek değil, temel teklif olarak.',
-      fr: "La Belgique, en particulier la région bruxelloise, compte une communauté turque et kurde bien établie, avec ses propres associations, salles et une longue culture festive. Pour les mariages binationaux ou purement turcs ou kurdes, un prestataire maîtrisant aussi bien le halay que la musique festive occidentale est un vrai atout — pas une option, mais une base.",
-      nl: 'België, vooral de regio Brussel, heeft een gevestigde Turkse en Koerdische gemeenschap met eigen verenigingen, zalen en een lange feestcultuur. Voor binationale en volledig Turkse of Koerdische bruiloften hier is een aanbieder aantrekkelijk die halay en westerse feestmuziek even goed kent – niet als extra optie, maar als basis.',
+      de: 'Im Großraum Brüssel gibt es eine gewachsene türkische und kurdische Community mit eigenen Vereinen. Auf türkischen, kurdischen und binationalen Hochzeiten gehören Halay und westliche Partymusik zum selben Abend, nicht als Zusatz, sondern als Grundprogramm.',
+      en: 'Greater Brussels has a long-established Turkish and Kurdish community with its own associations. At Turkish, Kurdish and binational weddings, halay and Western party music belong to the same evening, not as an extra but as the core programme.',
+      tr: 'Brüksel çevresinde kendi dernekleri olan, köklü bir Türk ve Kürt topluluğu var. Türk, Kürt ve karma düğünlerde halay ile Batı parti müziği aynı geceye aittir; ek bir seçenek değil, programın temelidir.',
+      fr: 'La région bruxelloise compte une communauté turque et kurde établie de longue date, avec ses propres associations. Lors des mariages turcs, kurdes et binationaux, le halay et la musique de fête occidentale font partie de la même soirée, non comme option, mais comme programme de base.',
+      nl: 'In de regio Brussel woont een gevestigde Turkse en Koerdische gemeenschap met eigen verenigingen. Op Turkse, Koerdische en binationale bruiloften horen halay en westerse feestmuziek bij dezelfde avond, niet als extra, maar als basisprogramma.',
     },
     languagesNote: {
-      de: 'Live moderiert wird auf Deutsch, Türkisch und Englisch. Für die deutschsprachige Gemeinschaft Belgiens passt das direkt; für Flandern und Wallonien gilt dieselbe Ehrlichkeit wie fürs Elsass: Diese Seite gibt es auf Niederländisch und Französisch, damit Sie lesen und anfragen können – moderiert wird deshalb aber weder auf Niederländisch noch auf Französisch.',
-      en: "Live hosting is in German, Turkish and English. That fits Belgium's German-speaking community directly; for Flanders and Wallonia, the same honesty applies as for Alsace: this page exists in Dutch and French so you can read it and get in touch — but hosting itself is neither in Dutch nor in French.",
-      tr: 'Canlı sunum Almanca, Türkçe ve İngilizce yapılır. Bu, Belçika’nın Almanca konuşan topluluğu için doğrudan uygundur; Flandre ve Valonya için de Alsace için geçerli olan aynı dürüstlük geçerlidir: bu sayfa, okuyup iletişime geçebilmeniz için Felemenkçe ve Fransızca olarak da sunuluyor — ama sunum ne Felemenkçe ne de Fransızca yapılıyor.',
-      fr: "L'animation en direct se fait en allemand, en turc et en anglais. Cela convient directement à la communauté germanophone de Belgique ; pour la Flandre et la Wallonie, la même transparence que pour l'Alsace s'applique : cette page existe en néerlandais et en français pour que vous puissiez la lire et nous contacter — mais l'animation elle-même ne se fait ni en néerlandais ni en français.",
-      nl: 'Live wordt er gepresenteerd in het Duits, Turks en Engels. Voor de Duitstalige gemeenschap van België past dat direct; voor Vlaanderen en Wallonië geldt dezelfde eerlijkheid als voor de Elzas: deze pagina bestaat in het Nederlands en het Frans, zodat u comfortabel kunt lezen en aanvragen – de presentatie zelf is echter noch in het Nederlands, noch in het Frans.',
+      de: 'Moderiert wird auf Deutsch, Türkisch und Englisch. Für die Deutschsprachige Gemeinschaft passt das direkt. Diese Seite gibt es auch auf Niederländisch und Französisch, damit Sie bequem lesen und anfragen können. Auf der Feier selbst wird in diesen beiden Sprachen nicht moderiert.',
+      en: 'Hosting is in German, Turkish and English. That suits Belgium’s German-speaking community directly. This page also exists in Dutch and French so that you can read and enquire comfortably. There is no hosting in those two languages at the celebration itself.',
+      tr: 'Sunuculuk Almanca, Türkçe ve İngilizce yapılır. Belçika’nın Almanca konuşulan bölgesi için bu tam uyar. Rahatça okuyup yazabilmeniz için bu sayfa Felemenkçe ve Fransızca da var. Düğünde ise bu iki dilde anons yapılmaz.',
+      fr: 'L’animation se fait en allemand, en turc et en anglais. Cela convient directement à la Communauté germanophone. Cette page existe aussi en néerlandais et en français pour que vous puissiez la lire et nous écrire facilement. Pendant la fête, il n’y a pas d’animation dans ces deux langues.',
+      nl: 'Er wordt gepresenteerd in het Duits, Turks en Engels. Voor de Duitstalige Gemeenschap past dat direct. Deze pagina bestaat ook in het Nederlands en het Frans, zodat u gemakkelijk kunt lezen en aanvragen. Op het feest zelf wordt in die twee talen niet gepresenteerd.',
     },
     faq: [
       {
         question: {
           de: 'Spielen Sie auch in Wallonien, obwohl dort nicht auf Französisch moderiert wird?',
           en: "Do you also play Wallonia, even though hosting isn't in French there?",
-          tr: 'Orada sunum Fransızca yapılmasa da Valonya’da çalıyor musunuz?',
+          tr: 'Fransızca sunuculuk yapmadığınız hâlde Valonya’da da çalıyor musunuz?',
           fr: "Jouez-vous aussi en Wallonie, même si l'animation n'y est pas en français ?",
-          nl: 'Speelt u ook in Wallonië, ook al wordt daar niet in het Frans gepresenteerd?',
+          nl: 'Draait u ook in Wallonië, ook al presenteert u daar niet in het Frans?',
         },
         answer: {
           de: 'Ja. Musik und Ablauf funktionieren unabhängig von der Moderationssprache; für Ansagen und Programmpunkte gilt Deutsch, Türkisch oder Englisch. Das wird vorab klar besprochen, damit es am Feiertag keine Überraschung gibt.',
           en: "Yes. Music and the overall run of the evening work independently of the hosting language; announcements and programme items are in German, Turkish or English. That's discussed clearly in advance, so there's no surprise on the day.",
-          tr: 'Evet. Müzik ve akış, sunum dilinden bağımsız işler; anonslar ve program noktaları Almanca, Türkçe veya İngilizce olur. Bu, kutlama gününde sürpriz olmasın diye önceden açıkça konuşulur.',
+          tr: 'Evet. Müzik ve akış sunuculuğun dilinden bağımsızdır; anonslar Almanca, Türkçe ya da İngilizce yapılır. Düğün günü sürpriz olmasın diye bunu önceden açıkça konuşuruz.',
           fr: "Oui. La musique et le déroulé fonctionnent indépendamment de la langue d'animation ; les annonces et les temps forts se font en allemand, en turc ou en anglais. Cela est clarifié à l'avance, pour qu'il n'y ait aucune surprise le jour J.",
           nl: 'Ja. Muziek en verloop werken onafhankelijk van de presentatietaal; aankondigingen en programmaonderdelen zijn in het Duits, Turks of Engels. Dat wordt vooraf duidelijk besproken, zodat er op de dag zelf geen verrassingen zijn.',
         },
@@ -501,7 +536,7 @@ export const allRegionEntries: Region[] = [
         answer: {
           de: 'Bei Auslandsterminen empfiehlt sich eine frühere Anfrage als für Stuttgart selbst – allein wegen der Reise- und Übernachtungsplanung. Eine erste unverbindliche Anfrage ist jederzeit möglich, auch weit im Voraus.',
           en: "For international dates, enquiring earlier than you would for Stuttgart itself is worthwhile — simply because of travel and accommodation planning. A first, no-obligation enquiry is possible at any time, even far in advance.",
-          tr: 'Yurt dışı tarihler için Stuttgart’a göre daha erken talepte bulunmak faydalıdır — sadece seyahat ve konaklama planlaması nedeniyle. İlk, taahhüt gerektirmeyen talep her zaman, hatta çok önceden bile mümkündür.',
+          tr: 'Yol ve konaklama planlandığı için yurt dışı tarihlerinde Stuttgart’a göre daha erken yazmanızı öneririz. Bağlayıcı olmayan ilk talebi istediğiniz zaman, çok önceden de gönderebilirsiniz.',
           fr: "Pour une date à l'étranger, il est utile de faire sa demande plus tôt que pour Stuttgart même — ne serait-ce que pour planifier le déplacement et l'hébergement. Une première demande sans engagement est possible à tout moment, même très en avance.",
           nl: 'Voor data in het buitenland is het verstandig eerder aan te vragen dan voor Stuttgart zelf – alleen al vanwege de reis- en overnachtingsplanning. Een eerste vrijblijvende aanvraag kan echter altijd, ook ver vooruit.',
         },
@@ -511,53 +546,58 @@ export const allRegionEntries: Region[] = [
   {
     slug: 'frankreich',
     name: { de: 'Frankreich', en: 'France', tr: 'Fransa', fr: 'France' },
-    referenceCity: 'Straßburg',
+    phrases: {
+      in: { de: 'in Frankreich', en: 'in France', tr: 'Fransa’da', fr: 'en France' },
+      to: { de: 'nach Frankreich', en: 'to France', tr: 'Fransa’ya', fr: 'en France' },
+      for: { de: 'für Frankreich', en: 'for France', tr: 'Fransa için', fr: 'pour la France' },
+    },
+    referenceCity: { de: 'Straßburg', en: 'Strasbourg', tr: 'Strasbourg', fr: 'Strasbourg', nl: 'Straatsburg' },
     distanceKm: 110,
     verified: false,
     turkishDiaspora: true,
     kurdishDiaspora: true,
     intro: {
-      de: 'Frankreich ist kein einheitliches Ziel, sondern zwei sehr unterschiedliche Szenarien. Das Elsass, direkt jenseits der Grenze bei Karlsruhe und Straßburg, ist praktisch eine Fortsetzung der badischen Nachbarschaft – die Fahrt dorthin unterscheidet sich kaum von einer Fahrt nach Karlsruhe. Der Rest Frankreichs, allen voran der Großraum Paris, ist eine echte Auslandsreise mit entsprechend größerem Vorlauf.',
-      en: "France isn't one uniform destination — it's two quite different scenarios. Alsace, right across the border from Karlsruhe and Strasbourg, is practically an extension of the neighbouring Baden region; the trip there is barely different from a trip to Karlsruhe. The rest of France, above all greater Paris, is a genuine trip abroad that needs correspondingly more lead time.",
-      tr: 'Fransa tek tip bir hedef değil, iki oldukça farklı senaryo. Karlsruhe ve Strasbourg’un hemen sınır ötesindeki Alsace bölgesi, komşu Baden bölgesinin neredeyse bir devamı gibi — oraya gitmek Karlsruhe’ye gitmekten neredeyse farksız. Fransa’nın geri kalanı, başta Paris çevresi olmak üzere, daha fazla hazırlık süresi gerektiren gerçek bir yurt dışı seyahati.',
-      fr: "La France n'est pas une destination uniforme, mais deux scénarios bien différents. L'Alsace, juste de l'autre côté de la frontière depuis Karlsruhe et Strasbourg, est pratiquement le prolongement du Pays de Bade voisin — le trajet n'est guère différent d'un déplacement à Karlsruhe. Le reste de la France, à commencer par la région parisienne, est un véritable déplacement à l'étranger, qui demande logiquement plus de délai.",
+      de: 'Frankreich bedeutet für uns zwei verschiedene Fälle. Das Elsass liegt gleich hinter dem Rhein, und Straßburg ist nur wenig weiter entfernt als Mannheim. Der Rest des Landes, allen voran Paris, ist eine echte Auslandsreise mit entsprechend größerem Vorlauf.',
+      en: 'For us, France means two different cases. Alsace lies just across the Rhine, and Strasbourg is only slightly further away than Mannheim. The rest of the country, above all Paris, is a real trip abroad that needs more lead time.',
+      tr: 'Fransa bizim için iki ayrı durum demek. Alsace, Ren’in hemen karşı kıyısında; Strasbourg da Mannheim’dan yalnızca biraz daha uzak. Ülkenin geri kalanı, en başta Paris, daha uzun hazırlık isteyen gerçek bir yurt dışı yolculuğu.',
+      fr: 'Pour nous, la France, ce sont deux cas différents. L’Alsace est juste de l’autre côté du Rhin, et Strasbourg est à peine plus loin que Mannheim. Le reste du pays, Paris en tête, est un vrai déplacement à l’étranger qui demande plus de délai.',
     },
     logistics: {
-      de: 'Straßburg liegt nur rund 110 Kilometer von Stuttgart entfernt – näher als Mannheim. Paris dagegen liegt bei rund 480 Kilometern, technisch und planerisch ein anderer Fall: mehr Vorlaufzeit, mindestens eine Übernachtung, oft ein zusätzlicher Reisetag für Technik-Auf- und -abbau. In beiden Fällen wird die tatsächliche Distanz einzeln und nachvollziehbar im Angebot ausgewiesen.',
-      en: 'Strasbourg is only about 110 km from Stuttgart — closer than Mannheim. Paris, on the other hand, is roughly 480 km away, a different case both technically and logistically: more lead time, at least one overnight stay, often an extra travel day for equipment setup and teardown. Either way, the actual distance is itemised individually and transparently in the quote.',
-      tr: 'Strasbourg, Stuttgart’a sadece yaklaşık 110 kilometre uzaklıkta — Mannheim’dan bile daha yakın. Paris ise yaklaşık 480 kilometre uzaklıkta, hem teknik hem planlama açısından farklı bir durum: daha fazla hazırlık süresi, en az bir gecelik konaklama, çoğu zaman ekipman kurulumu ve toplanması için ek bir seyahat günü. Her iki durumda da gerçek mesafe, teklifte ayrı ayrı ve şeffaf şekilde gösterilir.',
-      fr: "Strasbourg n'est qu'à environ 110 kilomètres de Stuttgart — plus proche que Mannheim. Paris, en revanche, se trouve à environ 480 kilomètres, un cas différent tant sur le plan technique que logistique : plus de délai, au moins une nuitée, souvent une journée de déplacement supplémentaire pour le montage et le démontage. Dans les deux cas, la distance réelle est indiquée individuellement et de façon transparente dans le devis.",
+      de: 'Straßburg liegt rund 110 Kilometer Luftlinie von Stuttgart entfernt, Paris rund 500. Für Paris heißt das: mehr Vorlauf, mindestens eine Übernachtung und oft ein zusätzlicher Tag für Auf- und Abbau. In beiden Fällen steht die Anfahrt einzeln im Angebot.',
+      en: 'Strasbourg is about 110 km from Stuttgart in a straight line, Paris about 500. For Paris, that means more lead time, at least one overnight stay and often an extra day for setup and teardown. In both cases, travel is listed separately in the quote.',
+      tr: 'Strasbourg Stuttgart’a kuş uçuşu yaklaşık 110, Paris ise yaklaşık 500 kilometre uzaklıkta. Paris için bu, daha uzun hazırlık, en az bir gece konaklama ve çoğu zaman kurulumla toplama için ek bir gün demek. İki durumda da yol teklifte ayrı yazılır.',
+      fr: 'Strasbourg est à environ 110 kilomètres de Stuttgart à vol d’oiseau, Paris à environ 500. Pour Paris, cela signifie plus de délai, au moins une nuitée et souvent une journée de plus pour le montage et le démontage. Dans les deux cas, le déplacement figure séparément dans le devis.',
     },
     whatChanges: {
-      de: 'Frankreich nutzt wie Deutschland Schuko-kompatible Steckdosen und 230V/50Hz – auch hier ein technisch unkomplizierter Fall. Anders als bei Kilometern und Steckdosen unterscheiden sich Lärmschutzauflagen deutlich: Viele französische Gemeinden und Locations regeln Enddauer und Lautstärke strenger als im Elsass gewohnt, besonders außerhalb der grenznahen Region – auch das wird vorab direkt mit der Location geklärt.',
-      en: "France uses Schuko-compatible sockets and 230V/50Hz like Germany — technically another straightforward case. Unlike kilometres and sockets, noise regulations differ noticeably: many French municipalities and venues set stricter end times and volume limits than is typical in Alsace, especially further from the border — that's also clarified directly with the venue in advance.",
-      tr: 'Fransa, Almanya gibi Schuko uyumlu prizler ve 230V/50Hz kullanır — bu açıdan da teknik olarak sorunsuz. Kilometre ve prizlerin aksine, gürültü kuralları belirgin şekilde farklılık gösterir: birçok Fransız belediyesi ve mekânı, özellikle sınırdan uzaklaştıkça, Alsace’da alışılandan daha sıkı bitiş saatleri ve ses sınırları belirler — bu da önceden doğrudan mekânla netleştirilir.',
-      fr: "La France utilise, comme l'Allemagne, des prises compatibles Schuko et le 230V/50Hz — techniquement, un autre cas simple. Contrairement aux kilomètres et aux prises, la réglementation sur le bruit diffère nettement : de nombreuses communes et lieux français fixent des horaires de fin et des limites de volume plus stricts qu'en Alsace, surtout loin de la frontière — cela aussi est clarifié directement avec le lieu au préalable.",
+      de: 'Auch Frankreich hat 230 Volt, und in die Steckdosen vom Typ E passen die üblichen Gerätestecker. Endzeiten und Lautstärke hängen von der Gemeinde und vom Veranstaltungsort ab. Wir klären beides direkt mit der Location, bevor der Ablauf steht.',
+      en: 'France also has 230 volts, and the usual equipment plugs fit its type E sockets. End times and volume limits depend on the municipality and the venue. We clarify both directly with the venue before the running order is fixed.',
+      tr: 'Fransa’da da 230 volt var ve ekipmanın olağan fişleri E tipi prizlere uyar. Bitiş saati ve ses sınırı belediyeye ve mekâna göre değişir. İkisini de akış kesinleşmeden önce doğrudan mekânla konuşuruz.',
+      fr: 'La France a aussi du 230 volts, et les fiches habituelles du matériel sont compatibles avec les prises de type E. Les horaires de fin et les limites de volume dépendent de la commune et du lieu. Nous réglons les deux directement avec le lieu avant de fixer le déroulement.',
     },
     diaspora: {
-      de: 'Frankreich hat eine der größten türkischen und kurdischen Communities Westeuropas, mit historischen Zentren unter anderem im Elsass, in der Region Straßburg und im Großraum Paris. Für binationale Feiern zwischen Deutschland und Frankreich – ebenso wie für türkische und kurdische Communities beiderseits der Grenze – bringt ein DJ, der beide Feierkulturen kennt, genau das zusammen, was sonst zwei getrennte Programme bräuchte.',
-      en: "France has one of Western Europe's largest Turkish and Kurdish communities, with historic centres including Alsace, the Strasbourg region and greater Paris. For binational celebrations between Germany and France — and for Turkish and Kurdish communities on both sides of the border — a DJ who knows both celebration cultures brings together what would otherwise need two separate programmes.",
-      tr: 'Fransa, Batı Avrupa’nın en büyük Türk ve Kürt topluluklarından birine sahip; tarihsel merkezleri arasında Alsace, Strasbourg bölgesi ve Paris çevresi de yer alıyor. Almanya ile Fransa arasındaki iki uluslu kutlamalar için — ve sınırın iki tarafındaki Türk ve Kürt toplulukları için de — her iki kutlama kültürünü de bilen bir DJ, aksi halde iki ayrı program gerektirecek şeyi tek çatı altında birleştiriyor.',
-      fr: "La France abrite l'une des plus grandes communautés turques et kurdes d'Europe de l'Ouest, avec des centres historiques notamment en Alsace, dans la région de Strasbourg et en région parisienne. Pour les célébrations binationales entre l'Allemagne et la France — tout comme pour les communautés turques et kurdes des deux côtés de la frontière — un DJ connaissant les deux cultures festives réunit ce qui nécessiterait autrement deux programmes séparés.",
+      de: 'In Frankreich lebt eine der größten türkischen und kurdischen Communities Westeuropas, unter anderem im Elsass und im Großraum Paris. Verbindet Ihre Feier Familien beiderseits des Rheins, braucht es dafür keinen zweiten DJ und kein getrenntes Programm: Halay, Govend und internationale Hits haben im selben Abend Platz.',
+      en: 'France has one of the largest Turkish and Kurdish communities in Western Europe, including in Alsace and greater Paris. If your celebration brings together families from both sides of the Rhine, that takes neither a second DJ nor a separate programme: halay, govend and international hits all fit into one evening.',
+      tr: 'Fransa’da, özellikle Alsace ve Paris çevresinde, Batı Avrupa’nın en büyük Türk ve Kürt topluluklarından biri yaşıyor. Düğününüz Ren’in iki yakasındaki aileleri bir araya getiriyorsa ikinci bir DJ’e ya da ayrı bir programa gerek yok: halay, govend ve uluslararası hitler aynı geceye sığar.',
+      fr: 'La France compte l’une des plus grandes communautés turques et kurdes d’Europe occidentale, notamment en Alsace et en région parisienne. Si votre mariage réunit des familles des deux côtés du Rhin, il ne faut ni deuxième DJ ni programme séparé : le halay, le govend et les tubes internationaux trouvent leur place dans la même soirée.',
     },
     languagesNote: {
-      de: 'Live moderiert wird auf Deutsch, Türkisch und Englisch. Die französische Sprachversion dieser Website existiert nicht, um Französisch als Moderationssprache zu suggerieren – sie existiert, damit Paare aus dem Elsass und dem restlichen Frankreich lesen und anfragen können. Wer eine französischsprachige Moderation erwartet, sollte das vorab klären.',
-      en: "Live hosting is in German, Turkish and English. The French version of this site doesn't exist to suggest French as a hosting language — it exists so couples from Alsace and the rest of France can read it and get in touch. Anyone expecting French-language hosting should clarify this in advance.",
-      tr: 'Canlı sunum Almanca, Türkçe ve İngilizce yapılır. Bu sitenin Fransızca sürümü, Fransızcanın bir sunum dili olduğunu düşündürmek için değil, Alsace ve Fransa’nın geri kalanından çiftlerin okuyup iletişime geçebilmesi için var. Fransızca sunum bekleyenlerin bunu önceden netleştirmesi gerekir.',
-      fr: "L'animation en direct se fait en allemand, en turc et en anglais. La version française de ce site n'existe pas pour laisser entendre que le français serait une langue d'animation — elle existe pour que les couples d'Alsace et du reste de la France puissent la lire et nous contacter. Toute personne attendant une animation en français doit le clarifier au préalable.",
+      de: 'Moderiert wird auf Deutsch, Türkisch und Englisch, nicht auf Französisch. Diese Seite gibt es auch auf Französisch, damit Paare aus dem Elsass und dem übrigen Frankreich lesen und anfragen können. Erwarten viele Gäste französische Ansagen, planen Sie dafür jemanden aus der Familie ein.',
+      en: 'Hosting is in German, Turkish and English, not in French. This page also exists in French so that couples from Alsace and the rest of France can read it and enquire. If many guests expect announcements in French, plan for someone from the family to make them.',
+      tr: 'Sunuculuk Almanca, Türkçe ve İngilizce yapılır, Fransızca yapılmaz. Alsace’tan ve Fransa’nın geri kalanından çiftler okuyup yazabilsin diye bu sayfanın Fransızcası da var. Davetlilerin çoğu Fransızca anons bekliyorsa bunu aileden birinin yapmasını planlayın.',
+      fr: 'L’animation se fait en allemand, en turc et en anglais, pas en français. Cette page existe aussi en français pour que les couples d’Alsace et du reste de la France puissent la lire et nous écrire. Si beaucoup d’invités attendent des annonces en français, prévoyez quelqu’un de la famille pour les faire.',
     },
     faq: [
       {
         question: {
           de: 'Moderieren Sie auf Französisch?',
           en: 'Do you host in French?',
-          tr: 'Fransızca sunum yapıyor musunuz?',
+          tr: 'Fransızca sunuculuk yapıyor musunuz?',
           fr: 'Animez-vous en français ?',
         },
         answer: {
           de: 'Nein. Live moderiert wird auf Deutsch, Türkisch und Englisch. Diese Seite ist auf Französisch verfügbar, damit Sie sie lesen und anfragen können – die Moderation selbst bleibt bei den drei genannten Sprachen.',
           en: 'No. Live hosting is in German, Turkish and English. This page is available in French so you can read it and get in touch — hosting itself stays within those three languages.',
-          tr: 'Hayır. Canlı sunum Almanca, Türkçe ve İngilizce yapılır. Bu sayfa okuyup iletişime geçebilmeniz için Fransızca olarak da sunuluyor — sunumun kendisi bu üç dille sınırlı kalır.',
+          tr: 'Hayır. Sunuculuk Almanca, Türkçe ve İngilizce yapılır. Bu sayfanın Fransızcası, okuyup bize yazabilmeniz için var.',
           fr: "Non. L'animation en direct se fait en allemand, en turc et en anglais. Cette page est disponible en français pour que vous puissiez la lire et nous contacter — l'animation elle-même reste dans ces trois langues.",
         },
       },
@@ -565,14 +605,14 @@ export const allRegionEntries: Region[] = [
         question: {
           de: 'Ist eine Hochzeit im Elsass genauso einfach wie in Karlsruhe?',
           en: 'Is a wedding in Alsace just as easy as one in Karlsruhe?',
-          tr: 'Alsace’taki bir düğün, Karlsruhe’dekiyle aynı derecede kolay mı?',
+          tr: 'Alsace’ta düğün, Karlsruhe’deki kadar kolay mı?',
           fr: 'Un mariage en Alsace est-il aussi simple qu\'à Karlsruhe ?',
         },
         answer: {
-          de: 'Fast. Die Distanz ist vergleichbar, die Technik funktioniert identisch – einzig die Anfahrt wird für das Elsass separat im Angebot ausgewiesen, da es außerhalb der deutschen Inklusiv-Zone liegt.',
-          en: "Almost. The distance is comparable and the equipment works identically — the only difference is that travel to Alsace is itemised separately in the quote, since it falls outside the German travel-included zone.",
-          tr: 'Neredeyse. Mesafe kıyaslanabilir, ekipman aynı şekilde çalışır — tek fark, Alsace için ulaşımın teklifte ayrı gösterilmesi, çünkü orası Almanya’daki ücretsiz ulaşım bölgesinin dışında kalıyor.',
-          fr: "Presque. La distance est comparable, le matériel fonctionne à l'identique — seule différence : le déplacement vers l'Alsace est indiqué séparément dans le devis, car elle se trouve hors de la zone de déplacement inclus en Allemagne.",
+          de: 'Fast. Die Technik funktioniert genauso, und die Strecke ist überschaubar. Wie bei Karlsruhe steht die Anfahrt einzeln im Angebot, weil beide außerhalb des 50-Kilometer-Umkreises liegen. Neu ist nur die Sprachfrage: Moderiert wird nicht auf Französisch.',
+          en: 'Almost. The equipment works the same way, and the distance is manageable. As with Karlsruhe, travel is listed separately in the quote because both lie outside the 50 km radius. The only new question is language: there is no hosting in French.',
+          tr: 'Neredeyse. Ekipman aynı şekilde çalışır, mesafe de makul. Karlsruhe’de olduğu gibi yol teklifte ayrı yazılır, çünkü ikisi de 50 kilometrelik çevrenin dışında. Tek fark dil: Fransızca sunuculuk yapılmaz.',
+          fr: 'Presque. Le matériel fonctionne de la même façon et la distance reste raisonnable. Comme pour Karlsruhe, le déplacement figure séparément dans le devis, car les deux sont hors du rayon de 50 kilomètres. Seule la langue change : il n’y a pas d’animation en français.',
         },
       },
       {
@@ -583,10 +623,10 @@ export const allRegionEntries: Region[] = [
           fr: 'Jouez-vous aussi à Paris ou dans des régions plus éloignées de la France ?',
         },
         answer: {
-          de: 'Ja, das ist grundsätzlich möglich. Bei rund 480 Kilometern Entfernung braucht es mehr Vorlaufzeit, eine Übernachtung und eine sorgfältige Logistikplanung – all das wird im individuellen Angebot berücksichtigt.',
-          en: "Yes, that's possible in principle. At roughly 480 km, it needs more lead time, an overnight stay and careful logistics planning — all of that is accounted for in your individual quote.",
-          tr: 'Evet, prensipte mümkün. Yaklaşık 480 kilometrelik mesafede daha fazla hazırlık süresi, bir gecelik konaklama ve dikkatli bir lojistik planlaması gerekir — bunların hepsi size özel teklifte dikkate alınır.',
-          fr: "Oui, c'est possible en principe. À environ 480 kilomètres, cela demande plus de délai, une nuitée et une planification logistique soignée — tout cela est pris en compte dans le devis individuel.",
+          de: 'Ja. Bei rund 500 Kilometern Luftlinie bis Paris braucht es mehr Vorlauf, eine Übernachtung und eine genaue Planung der Technik. Alles steht vorab im Angebot.',
+          en: 'Yes. At about 500 km in a straight line to Paris, it takes more lead time, an overnight stay and careful planning of the equipment. Everything is in the quote beforehand.',
+          tr: 'Evet. Paris kuş uçuşu yaklaşık 500 kilometre olduğu için daha uzun hazırlık, bir gece konaklama ve ekipmanın dikkatli planlanması gerekir. Hepsi önceden teklifte yazar.',
+          fr: 'Oui. Avec environ 500 kilomètres à vol d’oiseau jusqu’à Paris, il faut plus de délai, une nuitée et une planification précise du matériel. Tout figure à l’avance dans le devis.',
         },
       },
     ],

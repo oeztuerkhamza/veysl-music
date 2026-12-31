@@ -5,12 +5,14 @@ import { site } from '@/content/site';
 import { absoluteUrl, buildMetadata } from '@/lib/seo';
 import { localBusinessSchema, serviceSchema, websiteSchema } from '@/lib/schema';
 import { services } from '@/content/services';
-import { firstPartyAggregate, getPublishedTestimonials } from '@/lib/testimonials';
+import { getPublishedTestimonials } from '@/lib/testimonials';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Hero } from '@/components/hero/hero';
 import { StageBand } from '@/components/home/stage-band';
 import { Intro } from '@/components/home/intro';
 import { TrustStrip } from '@/components/home/trust-strip';
 import { ServicesPreview } from '@/components/home/services-preview';
+import { WeddingCulturesPreview } from '@/components/home/wedding-cultures-preview';
 import { Showreel } from '@/components/home/showreel';
 import { GalleryStrip } from '@/components/home/gallery-strip';
 import { PackagesPreview } from '@/components/home/packages-preview';
@@ -48,11 +50,6 @@ export default async function HomePage({ params }: HomePageProps) {
     date: t.eventDate ?? '',
   }));
 
-  // The only ratings allowed to become `aggregateRating` — see the note on
-  // that builder. `null` until at least three testimonials carry a rating,
-  // which is also the state today.
-  const firstPartyRating = firstPartyAggregate(published);
-
   // Entity graph for AI/GEO citations: the site itself + the bookable business/act.
   // NOTE: this should be `<JsonLd data={jsonLd} />` from `@/lib/schema.tsx`, but that
   // file and `@/lib/schema.ts` share a base name — the bare `@/lib/schema` specifier
@@ -79,7 +76,7 @@ export default async function HomePage({ params }: HomePageProps) {
 
   const jsonLd = JSON.stringify([
     websiteSchema(locale),
-    localBusinessSchema(locale, firstPartyRating),
+    localBusinessSchema(locale),
     ...serviceNodes,
   ]).replace(/</g, '\\u003c');
 
@@ -101,6 +98,7 @@ export default async function HomePage({ params }: HomePageProps) {
       <Intro />
       <TrustStrip />
       <ServicesPreview />
+      <WeddingCulturesPreview />
       <Showreel />
       {/* Direkt hinter dem Showreel: Dort erwartet man nach dem Standbild
           ohnehin mehr Bildmaterial, und der Streifen fängt genau die Leute ab,
@@ -130,8 +128,8 @@ export default async function HomePage({ params }: HomePageProps) {
 
         Platziert direkt hinter den Google-Bewertungen: Das ist der Block, in
         dem die Seite ohnehin von fremden Stimmen auf eigene Belege umschaltet.
-        Beide vertragen einen leeren Zustand (`<SocialEmptyState>`), fallen
-        also nicht auf, solange eine Quelle noch keine Daten liefert.
+        Ohne Videos rendert der YouTube-Abschnitt nichts; Instagram zeigt
+        dann `<SocialEmptyState>` mit der Followerzahl.
       */}
       <YouTubeStrip />
       <InstagramStrip />
@@ -142,6 +140,7 @@ export default async function HomePage({ params }: HomePageProps) {
       <ServiceAreas />
       <GuideLinks ids={GUIDE_LINKS_BY_PAGE.home} locale={locale} />
       <FinalCta />
+      <PageLanguages locale={locale} pathname="/" />
     </>
   );
 }

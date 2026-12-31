@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import { getLocale } from 'next-intl/server';
+import type { Locale } from '@/i18n/routing';
 import { getSlotFallback, resolveSlot } from '@/content/site-images';
 
 /**
@@ -23,7 +25,8 @@ import { getSlotFallback, resolveSlot } from '@/content/site-images';
  * slot default, else the band renders nothing and the page closes back up.
  */
 export async function StageBand() {
-  const image = (await resolveSlot('home.stage.image')) ?? getSlotFallback('home.stage.image');
+  const locale = (await getLocale()) as Locale;
+  const image = (await resolveSlot('home.stage.image', locale)) ?? getSlotFallback('home.stage.image', locale);
   if (!image?.src) return null;
 
   return (

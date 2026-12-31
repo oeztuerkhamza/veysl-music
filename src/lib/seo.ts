@@ -153,6 +153,40 @@ const DEFAULT_OG_IMAGE: OgImage = {
   alt: `${site.name} — ${site.tagline.de}`,
 };
 
+/** Was eine Seite über ihre Sprachfassungen weiß: die Angaben, aus denen hreflang entsteht. */
+export interface PageLocales {
+  locale: Locale;
+  pathname: AppPathname;
+  params?: Record<string, string>;
+  /** Siehe `buildMetadata()`: eigene Slugs je Sprache, etwa bei Ratgeber-Artikeln. */
+  paramsByLocale?: Partial<Record<Locale, Record<string, string>>>;
+  availableLocales?: readonly Locale[];
+}
+
+/**
+ * Die Adressen einer Seite in allen Sprachen, in denen es sie gibt. Gemeinsame
+ * Quelle für hreflang (`buildMetadata()`) und für die sichtbaren Links am
+ * Seitenende (`<PageLanguages>`), damit beide nicht auseinanderlaufen.
+ */
+export function localeAlternates({
+  locale,
+  pathname,
+  params,
+  paramsByLocale,
+  availableLocales = locales,
+}: PageLocales): { locale: Locale; url: string }[] {
+  // The current page's own locale must always be reachable via hreflang, even
+  // if a caller's `availableLocales` omits it by mistake.
+  const included = availableLocales.includes(locale) ? availableLocales : [...availableLocales, locale];
+  return included.map((entry) => {
+    const localeParams = paramsByLocale?.[entry] ?? params;
+    const url = localeParams
+      ? absoluteUrl(pathname as DynamicPathname, entry, localeParams as RouteParamsMap[DynamicPathname])
+      : absoluteUrl(pathname as StaticPathname, entry);
+    return { locale: entry, url };
+  });
+}
+
 interface BuildMetadataBase<P extends AppPathname> {
   /** Current request locale. */
   locale: Locale;
@@ -160,6 +194,10 @@ interface BuildMetadataBase<P extends AppPathname> {
   pathname: P;
   /** ICU interpolation values for the meta title/description, e.g. `{ city: cityName }`. */
   values?: Record<string, string | number>;
+  /** Hand-written title for this one page, instead of the message template. */
+  title?: string;
+  /** Hand-written description for this one page, instead of the message template. */
+  description?: string;
   /** Marks legal/utility/thank-you pages as noindex. */
   noIndex?: boolean;
   /** Per-page OG/Twitter image. Falls back to `DEFAULT_OG_IMAGE`. */
@@ -224,29 +262,20 @@ export async function buildMetadata(
     paramsByLocale?: Partial<Record<Locale, Record<string, string>>>;
   },
 ): Promise<Metadata> {
-  const { locale, pathname, values, noIndex = false, image, params, paramsByLocale, availableLocales = locales } = options;
+  const { locale, pathname, values, noIndex = false, image, params, paramsByLocale, availableLocales } = options;
 
   const namespace = messageNamespaceByPathname[pathname];
   const t = await getTranslations({ locale, namespace });
-  const title = t('title', values);
-  const description = t('description', values);
+  const title = options.title ?? t('title', values);
+  const description = options.description ?? t('description', values);
 
-  const urlFor = (forLocale: Locale): string => {
-    const localeParams = paramsByLocale?.[forLocale] ?? params;
-    return localeParams
-      ? absoluteUrl(pathname as DynamicPathname, forLocale, localeParams as RouteParamsMap[DynamicPathname])
-      : absoluteUrl(pathname as StaticPathname, forLocale);
-  };
-
-  const canonical = urlFor(locale);
-
-  // The current page's own locale must always be reachable via hreflang, even
-  // if a caller's `availableLocales` omits it by mistake.
-  const hreflangLocales = availableLocales.includes(locale) ? availableLocales : [...availableLocales, locale];
+  const alternates = localeAlternates({ locale, pathname, params, paramsByLocale, availableLocales });
+  const hreflangLocales = alternates.map((entry) => entry.locale);
   // `hreflangTags`, not `localeTags`: bare language codes so e.g. Turkish
   // speakers IN GERMANY (the core audience) match `tr` — `tr-TR` only matched
   // Turkey. See the map's comment in src/i18n/routing.ts.
-  const languages = Object.fromEntries(hreflangLocales.map((l) => [hreflangTags[l], urlFor(l)]));
+  const languages = Object.fromEntries(alternates.map((entry) => [hreflangTags[entry.locale], entry.url]));
+  const canonical = languages[hreflangTags[locale]];
   const xDefaultLocale = hreflangLocales.includes(defaultLocale) ? defaultLocale : locale;
 
   const ogImage = image ?? DEFAULT_OG_IMAGE;

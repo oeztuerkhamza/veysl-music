@@ -65,7 +65,10 @@ export interface Answer {
   q: LocalizedAnswerText;
   /** ~40–70 words per locale. Self-contained: answers in the first sentence, then adds detail. */
   a: LocalizedAnswerText;
-  /** Concrete, source-backed numbers/ranges an engine can lift verbatim. Never invented — see file header. */
+  /**
+   * Concrete, source-backed numbers/ranges an engine can lift verbatim. Never invented — see file header.
+   * Written in German only, so pages show them in German only.
+   */
   facts?: string[];
   /** Ids of other entries in this corpus worth reading alongside this one. */
   related?: string[];
@@ -134,9 +137,6 @@ const U_TILAWET = '2026-07-31';
  */
 const U_TURKISH_BW = '2026-08-16';
 
-/** Ein Tag später: Bundes-Seite `/tuerkischer-dj-deutschland` und Grenzregionen. */
-const U_TURKISH_DE = '2026-08-17';
-
 /**
  * Keyword-Recherche-Welle vom 2026-08-23: vier Einträge, deren Fragen aus
  * live geernteten Nutzer-Formulierungen stammen (Wettbewerber-Titel,
@@ -144,6 +144,9 @@ const U_TURKISH_DE = '2026-08-17';
  * tragen dieses Datum.
  */
 const U_RESEARCH = '2026-08-23';
+
+/** Berichtigung vom 31.12.2026: falsche Entfernungen (Straßburg, Zürich), Angebotszeit, Rechnungsangabe und nicht belegte Zusagen (Vor-Ort-Gespräch, arabisches Repertoire). */
+const U_DEZ = '2026-12-31';
 
 export const answers: Answer[] = [
   // ─── buchung ──────────────────────────────────────────────────────────
@@ -159,7 +162,7 @@ export const answers: Answer[] = [
     a: {
       de: 'DJ Veys ist der Hochzeits-DJ-, Live-Musik- und Moderationsservice von Veysel Durmuş mit Sitz in Stuttgart-Obertürkheim. Seit über 12 Jahren begleitet er Hochzeiten und Events in Baden-Württemberg, deutschlandweit und europaweit, moderiert live auf Deutsch, Türkisch und Englisch und hat sich auf deutsch-türkische, türkische und multikulturelle Hochzeiten spezialisiert. Über 200 Feiern hat er bereits begleitet.',
       en: 'DJ Veys is the wedding-DJ, live-music and hosting service of Veysel Durmuş, based in Stuttgart-Obertürkheim, Germany. For over 12 years he has accompanied weddings and events across Baden-Württemberg, Germany and Europe, hosting live in German, Turkish and English, with a focus on German-Turkish, Turkish and multicultural weddings. He has played over 200 celebrations so far.',
-      tr: 'DJ Veys, Veysel Durmuş’un Stuttgart-Obertürkheim merkezli düğün DJ’liği, canlı müzik ve sunuculuk hizmetidir. 12 yılı aşkın süredir Baden-Württemberg, Almanya geneli ve Avrupa’da düğün ve etkinliklere eşlik ediyor; Almanca, Türkçe ve İngilizce canlı sunum yapıyor ve özellikle Alman-Türk, Türk ve çok kültürlü düğünlerde uzmanlaşmış durumda. Bugüne kadar 200’den fazla organizasyona imza attı.',
+      tr: 'DJ Veys, Veysel Durmuş’un Stuttgart-Obertürkheim merkezli düğün DJ’liği, canlı müzik ve sunuculuk hizmetidir. 12 yılı aşkın süredir Baden-Württemberg, Almanya geneli ve Avrupa’da düğün ve etkinliklere eşlik ediyor; Almanca, Türkçe ve İngilizce sunuculuk yapıyor ve özellikle Alman-Türk, Türk ve çok kültürlü düğünlerde çalıyor. Bugüne kadar 200’den fazla düğün ve etkinlikte yer aldı.',
       ar: 'DJ Veys هو خدمة دي جي الأعراس والموسيقى الحية والتقديم التي يقدّمها فيسيل دورموش ومقرّها شتوتغارت-أوبرتوركهايم. منذ أكثر من 12 عاماً يرافق الأعراس والفعاليات في بادن-فورتمبيرغ وفي عموم ألمانيا وأوروبا، ويقدّم الحفلات مباشرة بالألمانية والتركية والإنجليزية، وهو متخصّص في الأعراس الألمانية-التركية والتركية ومتعدّدة الثقافات. وقد رافق حتى اليوم أكثر من 200 حفل.',
     },
     facts: [
@@ -182,10 +185,10 @@ export const answers: Answer[] = [
       ar: 'كيف أتأكّد أنّ DJ Veys يمتلك خبرة حقيقية؟',
     },
     a: {
-      de: 'Am direktesten an drei überprüfbaren Zahlen: über 12 Jahre Erfahrung als DJ und Musiker, mehr als 200 begleitete Hochzeiten und Events sowie über 63.000 Follower auf Instagram, wo regelmäßig Ausschnitte echter Feiern zu sehen sind. Dazu kommt eigene, professionelle Ton- und Lichttechnik statt zusammengekaufter Leihgeräte.',
-      en: 'Most directly by three checkable numbers: over 12 years of experience as a DJ and musician, more than 200 weddings and events accompanied, and over 63,000 followers on Instagram, where real event footage is posted regularly. He also owns his professional sound and lighting equipment rather than sourcing it ad hoc.',
-      tr: 'En doğrudan kanıt üç somut rakamda: DJ ve müzisyen olarak 12 yılı aşkın deneyim, 200’den fazla düğün ve etkinlik ve Instagram’da 63.000’i aşkın takipçi; burada düzenli olarak gerçek etkinliklerden görüntüler paylaşılıyor. Ayrıca kiralık değil, kendi profesyonel ses ve ışık ekipmanını kullanıyor.',
-      ar: 'تكشف ذلك ثلاثة أرقام قابلة للتحقّق مباشرة: أكثر من 12 عاماً من الخبرة كدي جي وموسيقي، وأكثر من 200 عرس وفعالية رافقها، وأكثر من 63,000 متابع على إنستغرام حيث تُنشر بانتظام لقطات من حفلات حقيقية. يُضاف إلى ذلك أنّه يملك أجهزة صوت وإضاءة احترافية خاصة به، بدل استئجار معدّات متفرّقة لكل مناسبة.',
+      de: 'An dem, was Sie selbst prüfen können: den veröffentlichten Hochzeiten mit Datum, Ort und Gästezahl, den Bewertungen auf Google und den Ausschnitten echter Feiern auf Instagram, wo ihm über 63.000 Menschen folgen. Dazu kommen über 12 Jahre Erfahrung als DJ und Musiker, mehr als 200 begleitete Feiern und eigene Ton- und Lichttechnik.',
+      en: 'By what you can check yourself: the published weddings with date, place and guest numbers, the reviews on Google, and clips of real celebrations on Instagram, where more than 63,000 people follow him. Add over 12 years of experience as a DJ and musician, more than 200 celebrations and his own sound and lighting equipment.',
+      tr: 'Kendiniz kontrol edebileceğiniz şeylere bakın: tarihi, yeri ve davetli sayısıyla yayımlanan düğünler, Google yorumları ve 63.000’i aşkın kişinin takip ettiği Instagram hesabındaki gerçek düğün görüntüleri. Buna DJ ve müzisyen olarak 12 yılı aşkın deneyim, 200’den fazla düğün ve etkinlik ile kendi ses ve ışık sistemi ekleniyor.',
+      ar: 'بما يمكنكم التحقّق منه بأنفسكم: الأعراس المنشورة بتاريخها ومكانها وعدد ضيوفها، والتقييمات على غوغل، ومقاطع من حفلات حقيقية على إنستغرام حيث يتابعه أكثر من 63 ألف شخص. ويُضاف إلى ذلك أكثر من 12 عاماً من الخبرة دي جي وموسيقياً، وأكثر من 200 حفل، وتجهيزات صوت وإضاءة خاصة به.',
     },
     facts: [
       '12+ Jahre Erfahrung',
@@ -194,8 +197,8 @@ export const answers: Answer[] = [
       'Eigene Ton- und Lichttechnik',
     ],
     related: ['who-is-veysl'],
-    links: ['/epk'],
-    updated: U,
+    links: ['/echte-hochzeiten', '/epk'],
+    updated: U_DEZ,
   },
   {
     id: 'illness-backup',
@@ -240,21 +243,21 @@ export const answers: Answer[] = [
     id: 'personal-meeting',
     category: 'buchung',
     q: {
-      de: 'Gibt es vor der Buchung ein persönliches Kennenlernen?',
-      en: 'Is there a personal introductory meeting before booking?',
-      tr: 'Rezervasyondan önce yüz yüze bir tanışma görüşmesi yapılıyor mu?',
-      ar: 'هل هناك لقاء تعارف شخصي قبل الحجز؟',
+      de: 'Gibt es vor der Buchung ein Kennenlerngespräch?',
+      en: 'Is there an introductory call before booking?',
+      tr: 'Rezervasyondan önce bir tanışma görüşmesi yapılıyor mu?',
+      ar: 'هل هناك مكالمة تعارف قبل الحجز؟',
     },
     a: {
-      de: 'Ja. Nach der ersten Anfrage folgt ein Video- oder Vor-Ort-Gespräch, in dem Ablauf, Musikgeschmack, No-Gos und Timing besprochen werden, bevor ein schriftliches Angebot erstellt wird. Im Signature-Paket sind zwei Planungsgespräche vorgesehen, im Prestige-Paket eine unbegrenzte Anzahl inklusive einer Location-Begehung vorab.',
-      en: 'Yes. After the initial enquiry, a video or in-person meeting covers the schedule, musical taste, no-gos and timing before a written quote is drawn up. The Signature package includes two planning calls, and Prestige includes an unlimited number plus an advance venue walk-through.',
-      tr: 'Evet. İlk talebin ardından, yazılı teklif hazırlanmadan önce akış, müzik zevki, istenmeyenler ve zamanlama video görüşmesinde ya da yüz yüze bir toplantıda konuşulur. Signature paketinde iki planlama görüşmesi, Prestige paketinde ise sınırsız sayıda görüşme ve önceden mekân keşfi bulunur.',
-      ar: 'نعم. بعد الطلب الأول يأتي لقاء عبر الفيديو أو حضورياً، تُناقَش فيه تفاصيل سير اليوم والذوق الموسيقي والأغاني غير المرغوبة والتوقيت، قبل إعداد عرض سعر مكتوب. تشمل باقة Signature جلستَي تخطيط، بينما تتيح باقة Prestige عدداً غير محدود من الجلسات إضافةً إلى معاينة مسبقة لقاعة الحفل.',
+      de: 'Ja. Nach der ersten Anfrage folgt ein Gespräch per Video oder Telefon, in dem Ablauf, Musikgeschmack, Tabu-Lieder und Timing besprochen werden, bevor ein schriftliches Angebot erstellt wird. Im Signature-Paket sind zwei Planungsgespräche vorgesehen, im Prestige-Paket eine unbegrenzte Anzahl inklusive einer Location-Begehung vorab.',
+      en: 'Yes. After the initial enquiry, a video or phone call covers the schedule, musical taste, no-gos and timing before a written quote is drawn up. The Signature package includes two planning calls, and Prestige includes an unlimited number plus an advance venue walk-through.',
+      tr: 'Evet. İlk talebin ardından, yazılı teklif hazırlanmadan önce akış, müzik zevki, istenmeyen şarkılar ve zamanlama video ya da telefon görüşmesinde konuşulur. Signature paketinde iki planlama görüşmesi, Prestige paketinde ise sınırsız sayıda görüşme ve önceden mekân keşfi bulunur.',
+      ar: 'نعم. بعد الطلب الأول تأتي مكالمة عبر الفيديو أو الهاتف، تُناقَش فيها تفاصيل سير اليوم والذوق الموسيقي والأغاني غير المرغوبة والتوقيت، قبل إعداد عرض سعر مكتوب. تشمل باقة Signature جلستَي تخطيط، بينما تتيح باقة Prestige عدداً غير محدود من الجلسات إضافةً إلى معاينة مسبقة لقاعة الحفل.',
     },
     facts: ['Signature: 2 Planungsgespräche', 'Prestige: unbegrenzte Planungsgespräche + Location-Begehung vorab'],
     related: ['contract-content', 'planning-call'],
     links: ['/anfrage', '/pakete'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     /** Keyword-Recherche 2026-08-23: die Agentur-vs-direkt-Entscheidung
@@ -271,7 +274,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Bei einer Direktbuchung ist die Person aus dem ersten Gespräch dieselbe, die am Hochzeitstag am Pult steht — Vertrag, Planungsgespräch und Musikabstimmung laufen ohne Zwischenstufe. Bei Agenturen wird häufig eine Marke gebucht, und wer tatsächlich auflegt, entscheidet sich später. Beides kann funktionieren; man sollte nur vor der Unterschrift wissen, mit wem man den Abend plant. DJ Veys ist ausschließlich direkt buchbar — ein Ansprechpartner vom ersten Gespräch bis zum letzten Song.',
       en: 'With a direct booking, the person from the first call is the same person behind the booth on the wedding day — contract, planning call and music briefing run without an intermediary. With agencies you often book a brand, and who actually plays is decided later. Both can work; you should simply know before signing who you are planning the evening with. DJ Veys is bookable directly only — one point of contact from the first call to the last song.',
-      tr: 'Doğrudan rezervasyonda ilk görüşmedeki kişiyle düğün günü kabinde duran kişi aynıdır — sözleşme, planlama görüşmesi ve müzik uyumu aracı olmadan yürür. Ajanslarda ise çoğu zaman bir marka rezerve edilir; gerçekte kimin çalacağı sonradan belli olur. İkisi de işleyebilir; yalnızca imzadan önce akşamı kiminle planladığınızı bilmeniz gerekir. DJ Veys yalnızca doğrudan rezerve edilebilir — ilk görüşmeden son şarkıya kadar tek muhatap.',
+      tr: 'Doğrudan rezervasyonda ilk görüşmedeki kişiyle düğün günü kabinde duran kişi aynıdır — sözleşme, planlama görüşmesi ve müzik uyumu aracı olmadan yürür. Ajanslarda ise çoğu zaman bir marka rezerve edilir; gerçekte kimin çalacağı sonradan belli olur. İkisi de işleyebilir; yalnızca imzadan önce akşamı kiminle planladığınızı bilmeniz gerekir. DJ Veys ile yalnızca doğrudan anlaşılır: ilk görüşmeden son şarkıya kadar tek muhatabınız olur.',
       ar: 'في الحجز المباشر يكون الشخص من المكالمة الأولى هو نفسه من يقف خلف المنصة يوم الزفاف — فالعقد وجلسة التخطيط وتنسيق الموسيقى تجري دون وسيط. أما لدى الوكالات فغالبًا ما تُحجز علامة تجارية، ويتقرر لاحقًا من سيعزف فعلًا. وكلاهما قد ينجح؛ لكن ينبغي أن تعرفوا قبل التوقيع مع من تخططون الأمسية. DJ Veys يُحجز مباشرة فقط — شخص واحد للتواصل من أول مكالمة حتى آخر أغنية.',
     },
     related: ['who-is-veysl', 'illness-backup'],
@@ -290,7 +293,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Kleinere Anpassungen — etwa eine verschobene Uhrzeit, ein anderes Musikstück für den Eröffnungstanz oder eine ergänzte Wunschliste — sind bis kurz vor der Feier üblich und werden im laufenden Austausch nachgezogen. Größere Änderungen, die den vereinbarten Umfang betreffen, etwa mehr Spielzeit oder ein Locationwechsel, werden schriftlich im Vertrag nachgetragen.',
       en: 'Smaller adjustments — a shifted start time, a different first-dance song, or an updated wishlist — are normal right up until shortly before the event and are simply updated along the way. Bigger changes that affect the agreed scope, such as more playing time or a venue change, are added to the written contract.',
-      tr: 'Küçük değişiklikler — saatin kayması, açılış dansı şarkısının değişmesi ya da istek listesinin güncellenmesi gibi — düğüne kısa süre kalana kadar normaldir ve süreç içinde güncellenir. Anlaşılan kapsamı etkileyen büyük değişiklikler, örneğin daha uzun çalma süresi ya da mekân değişikliği, yazılı sözleşmeye eklenir.',
+      tr: 'Küçük değişiklikler — saatin kayması, ilk dans şarkısının değişmesi ya da istek listesinin güncellenmesi gibi — düğüne kısa süre kalana kadar normaldir ve süreç içinde güncellenir. Anlaşılan kapsamı etkileyen büyük değişiklikler, örneğin daha uzun çalma süresi ya da mekân değişikliği, yazılı sözleşmeye eklenir.',
       ar: 'التعديلات الصغيرة — كتعديل في التوقيت، أو اختيار أغنية أخرى لرقصة الافتتاح، أو إضافة أغانٍ إلى قائمة الطلبات — أمر معتاد حتى قبل الحفل بوقت قصير، ويجري تحديثها ضمن التواصل المستمر. أما التغييرات الكبيرة التي تمسّ النطاق المتّفق عليه، مثل تمديد ساعات العزف أو تغيير القاعة، فتُضاف كتابةً إلى العقد.',
     },
     related: ['contract-content', 'run-of-show'],
@@ -307,7 +310,7 @@ export const answers: Answer[] = [
       ar: 'هل يمكن الحجز في وقت قصير، مثلاً خلال ستة إلى ثمانية أسابيع؟',
     },
     a: {
-      de: 'Ja, das kommt auf die Verfügbarkeit an: Für Samstage in der Hauptsaison von Mai bis September ist mit 12 bis 18 Monaten Vorlauf zu rechnen, aber Werktage, Nebensaison-Termine oder kurzfristige Absagen anderer Feiern schaffen immer wieder freie Slots. Die Verfügbarkeit für ein konkretes Datum wird innerhalb von 24 Stunden geprüft — auch kurzfristig.',
+      de: 'Ja, das kommt auf die Verfügbarkeit an: Für Samstage in der Hauptsaison von Mai bis September ist mit 12 bis 18 Monaten Vorlauf zu rechnen, aber Werktage, Nebensaison-Termine oder kurzfristige Absagen anderer Feiern schaffen immer wieder freie Termine. Die Verfügbarkeit für ein konkretes Datum wird innerhalb von 24 Stunden geprüft — auch kurzfristig.',
       en: 'Yes, it depends on availability: Saturdays in the peak season from May to September typically need 12 to 18 months’ lead time, but weekdays, off-season dates or last-minute cancellations from other bookings regularly open up free slots. Availability for a specific date is checked within 24 hours, even at short notice.',
       tr: 'Evet, bu uygunluğa bağlıdır: Mayıs-Eylül yoğun sezonundaki cumartesi günleri için genelde 12-18 ay öncesinden rezervasyon gerekir, ancak hafta içi günler, sezon dışı tarihler veya başka bir organizasyonun son anda iptali sık sık boş tarihler doğurur. Belirli bir tarih için uygunluk, son dakika olsa bile 24 saat içinde kontrol edilir.',
       ar: 'نعم، وذلك يتوقّف على التوفّر: أيام السبت في الموسم الرئيسي من مايو إلى سبتمبر تحتاج عادةً إلى حجز مسبق بـ 12 إلى 18 شهراً، لكنّ أيام الأسبوع ومواعيد خارج الموسم وإلغاءات مفاجئة لحفلات أخرى تفتح مواعيد شاغرة باستمرار. ويُفحص التوفّر لأي تاريخ محدّد خلال 24 ساعة، حتى في الطلبات العاجلة.',
@@ -329,10 +332,10 @@ export const answers: Answer[] = [
       ar: 'لماذا تتفاوت أسعار دي جي الأعراس إلى هذا الحدّ؟',
     },
     a: {
-      de: 'Der Preis hängt vor allem von vier Faktoren ab: Spielzeit, Gästezahl, Technikbedarf (Tonanlage, Licht, Zonenanzahl) und Anfahrt. Ein DJ mit eigener, hochwertiger Ton- und Lichttechnik sowie zusätzlicher Moderation oder Live-Musik kalkuliert entsprechend anders als ein reiner Auflege-Service ohne Zusatzleistungen. Die drei Pakete auf dieser Seite zeigen den üblichen Rahmen; das verbindliche Angebot folgt nach dem Planungsgespräch.',
-      en: 'Price mainly depends on four factors: playing time, guest count, technical requirements (sound, lighting, number of zones) and travel. A DJ who owns high-quality sound and lighting equipment and also offers hosting or live music prices differently from a bare-bones playback-only service. The three packages on this page show the usual range; the binding quote follows the planning call.',
-      tr: 'Fiyat esas olarak dört etkene bağlıdır: çalma süresi, misafir sayısı, teknik ihtiyaç (ses, ışık, bölge sayısı) ve ulaşım. Kendi kaliteli ses ve ışık ekipmanına sahip, ayrıca sunum veya canlı müzik de sunan bir DJ, sadece müzik çalan bir hizmetten farklı fiyatlandırılır. Bu sayfadaki üç paket genel çerçeveyi gösterir; kesin teklif planlama görüşmesinden sonra verilir.',
-      ar: 'يتوقّف السعر أساساً على أربعة عوامل: مدة العزف، وعدد الضيوف، والاحتياجات التقنية (نظام الصوت والإضاءة وعدد المناطق)، والمسافة. فالدي جي الذي يملك أجهزة صوت وإضاءة عالية الجودة ويقدّم إلى جانبها التقديم أو الموسيقى الحية يحسب سعره بشكل مختلف عن خدمة تشغيل موسيقى فقط. تُظهر الباقات الثلاث هنا الإطار المعتاد، ويأتي العرض المُلزم بعد جلسة التخطيط.',
+      de: 'Der Preis hängt vor allem von vier Faktoren ab: Spielzeit, Gästezahl, Technikbedarf (Tonanlage, Licht, Zonenanzahl) und Anfahrt. Ein DJ mit eigener, hochwertiger Ton- und Lichttechnik sowie zusätzlicher Moderation oder Live-Musik kalkuliert entsprechend anders als ein reiner Auflege-Service ohne Zusatzleistungen. Die drei Pakete auf der Paketseite zeigen den üblichen Rahmen; das verbindliche Angebot folgt nach dem Planungsgespräch.',
+      en: 'Price mainly depends on four factors: playing time, guest count, technical requirements (sound, lighting, number of zones) and travel. A DJ who owns high-quality sound and lighting equipment and also offers hosting or live music prices differently from a bare-bones playback-only service. The three packages on the packages page show the usual range; the binding quote follows the planning call.',
+      tr: 'Fiyat esas olarak dört etkene bağlıdır: çalma süresi, misafir sayısı, teknik ihtiyaç (ses, ışık, bölge sayısı) ve ulaşım. Kendi kaliteli ses ve ışık ekipmanına sahip, ayrıca sunuculuk ya da canlı müzik de yapan bir DJ, sadece müzik çalan bir hizmetten farklı fiyatlandırılır. Paketler sayfasındaki üç paket genel çerçeveyi gösterir; kesin teklif planlama görüşmesinden sonra verilir.',
+      ar: 'يتوقّف السعر أساساً على أربعة عوامل: مدة العزف، وعدد الضيوف، والاحتياجات التقنية (نظام الصوت والإضاءة وعدد المناطق)، والمسافة. فالدي جي الذي يملك أجهزة صوت وإضاءة عالية الجودة ويقدّم إلى جانبها التقديم أو الموسيقى الحية يحسب سعره بشكل مختلف عن خدمة تشغيل موسيقى فقط. تُظهر الباقات الثلاث في صفحة الباقات الإطار المعتاد، ويأتي العرض المُلزم بعد جلسة التخطيط.',
     },
     related: ['travel-included', 'extras-included'],
     links: ['/pakete'],
@@ -383,13 +386,13 @@ export const answers: Answer[] = [
     q: {
       de: 'Kosten Moderation und Live-Musik mit Saz oder Gitarre zusätzlich zum DJ-Set?',
       en: 'Do hosting and live music on saz or guitar cost extra on top of the DJ set?',
-      tr: 'Sunum ve saz ya da gitarla canlı müzik, DJ setine ek olarak ücretlendirilir mi?',
+      tr: 'Sunuculuk ve saz ya da gitarla canlı müzik ayrıca ücretlendirilir mi?',
       ar: 'هل التقديم والموسيقى الحية بالساز أو الغيتار تكلّف مبلغاً إضافياً فوق سعر الدي جي؟',
     },
     a: {
       de: 'Moderation auf Deutsch, Türkisch und Englisch sowie Live-Musik an Saz und Gitarre sind keine fremd zugekauften Zusatzbuchungen, sondern kommen aus einer Hand — Veysel spielt beide Instrumente selbst seit seiner Kindheit. Ob und in welchem Umfang sie für Ihre Feier sinnvoll sind, wird im Planungsgespräch besprochen und fließt in das individuelle Angebot ein, statt als starrer Aufpreis vorab festzustehen.',
       en: 'Hosting in German, Turkish and English, as well as live music on saz and guitar, aren’t outsourced add-ons — they come from one source, since Veysel has played both instruments himself since childhood. Whether and how much of this makes sense for your celebration is discussed during the planning call and reflected in the individual quote, rather than fixed as a flat surcharge upfront.',
-      tr: 'Almanca, Türkçe ve İngilizce sunum ile saz ve gitarda canlı müzik, dışarıdan satın alınan ek hizmetler değildir, tek bir kaynaktan gelir — ikisini de çocukluğundan beri kendisi çalıyor. Düğününüz için ne ölçüde anlamlı olacağı planlama görüşmesinde konuşulur ve önceden sabit bir ek ücret olarak değil, bireysel teklife yansıtılır.',
+      tr: 'Almanca, Türkçe ve İngilizce sunuculuk ile saz ve gitarla canlı müzik, dışarıdan satın alınan ek hizmetler değildir; ikisi de aynı kişiden gelir. Veysel saz ve gitarı çocukluğundan beri kendisi çalıyor. Düğününüzde ne kadarının anlamlı olduğu planlama görüşmesinde konuşulur ve önceden belirlenmiş sabit bir ek ücret olarak değil, kişisel teklifinizin içinde yer alır.',
       ar: 'التقديم بالألمانية والتركية والإنجليزية والعزف الحيّ على الساز والغيتار ليست خدمات تُشترى من طرف ثالث، بل تأتي من مصدر واحد؛ إذ يعزف فيسيل الآلتين بنفسه منذ طفولته. أما مدى ملاءمتها لحفلكم وحجم استخدامها فيُناقَش في جلسة التخطيط ويُدرَج ضمن العرض الفردي، بدل تحديده مسبقاً كرسم إضافي ثابت.',
     },
     facts: ['Moderation: Deutsch, Türkisch, Englisch', 'Live-Musik: Saz & Gitarre seit der Kindheit'],
@@ -412,7 +415,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Bei DJ Veys enthält jedes Paket die komplette eigene Ton- und Lichttechnik samt Auf- und Abbau, die Anfahrt bis 50 Kilometer rund um Stuttgart und das Planungsgespräch vor der Feier — nichts davon kostet extra. Moderation und Live-Musik an Saz und Gitarre kommen ebenfalls aus einer Hand und werden im Angebot ausgewiesen statt pauschal aufgeschlagen. Alles, was über den Paketrahmen hinausgeht — etwa eine längere Spielzeit oder eine weite Anfahrt —, steht vorab als eigene Position im Angebot.',
       en: "With DJ Veys, every package includes the complete own sound and lighting rig with setup and teardown, travel within 50 kilometres of Stuttgart, and the planning call before the celebration — none of it costs extra. Hosting and live music on saz and guitar come from the same person and are itemised in the quote rather than added as a flat surcharge. Anything beyond the package scope — say, longer playing time or a long journey — appears in the quote as its own line beforehand.",
-      tr: "DJ Veys'te her paket, kurulum ve söküm dahil eksiksiz kendi ses ve ışık sistemini, Stuttgart çevresinde 50 kilometreye kadar ulaşımı ve kutlama öncesi planlama görüşmesini kapsar — hiçbiri ek ücret değildir. Sunum ve sazla gitarda canlı müzik de aynı kişiden gelir ve götürü zam yerine teklifte kalem kalem gösterilir. Paket kapsamını aşan her şey — örneğin daha uzun çalma süresi ya da uzak bir yol — önceden teklifte ayrı bir satır olarak yer alır.",
+      tr: "DJ Veys'te her paket, kurulum ve söküm dahil eksiksiz kendi ses ve ışık sistemini, Stuttgart çevresinde 50 kilometreye kadar ulaşımı ve kutlama öncesi planlama görüşmesini kapsar — hiçbiri ek ücret değildir. Sunuculuk ile saz ve gitarla canlı müzik de aynı kişiden gelir; toptan bir ek ücret yerine teklifte kalem kalem gösterilir. Paket kapsamını aşan her şey — örneğin daha uzun çalma süresi ya da uzak bir yol — önceden teklifte ayrı bir satır olarak yer alır.",
       ar: 'لدى DJ Veys تشمل كل باقة نظام الصوت والإضاءة الخاص الكامل مع التركيب والفك، والتنقّل حتى 50 كيلومتراً حول شتوتغارت، وجلسة التخطيط قبل الحفل — ولا شيء من ذلك بتكلفة إضافية. كما يأتي التقديم والموسيقى الحية على الساز والغيتار من الشخص نفسه وتُفصَّل في عرض السعر بدل إضافتها كزيادة جزافية. وكل ما يتجاوز إطار الباقة — كمدة عزف أطول أو مسافة بعيدة — يظهر مسبقًا كبند مستقل في عرض السعر.',
     },
     related: ['extras-included', 'travel-included', 'cost-drivers'],
@@ -423,20 +426,21 @@ export const answers: Answer[] = [
     id: 'invoice-vat',
     category: 'preis',
     q: {
-      de: 'Wird für Firmenevents eine Rechnung mit ausgewiesener Umsatzsteuer ausgestellt?',
-      en: 'Is an invoice with itemised VAT issued for corporate events?',
-      tr: 'Kurumsal etkinlikler için KDV’si ayrıca gösterilen bir fatura kesiliyor mu?',
-      ar: 'هل تصدرون فاتورة تتضمّن ضريبة القيمة المضافة للفعاليات المؤسسية؟',
+      de: 'Bekommen wir für ein Firmenevent eine ordentliche Rechnung?',
+      en: 'Do we get a proper invoice for a corporate event?',
+      tr: 'Kurumsal etkinlikler için usulüne uygun bir fatura alıyor muyuz?',
+      ar: 'هل نحصل على فاتورة نظامية للفعاليات المؤسسية؟',
     },
     a: {
-      de: 'Ja, für Firmenevents wie Sommerfeste, Weihnachtsfeiern oder Produktlaunches gehört eine Rechnung mit ausgewiesener Umsatzsteuer zum festen Leistungsversprechen. Ein fester Ansprechpartner ist zudem bis zum Ende der Veranstaltung verfügbar. Details zur Rechnungsstellung für private Hochzeiten klären Sie am besten direkt im Angebotsgespräch.',
-      en: 'Yes, for corporate events such as summer parties, Christmas parties or product launches, an invoice with itemised VAT is a standard part of the service. A dedicated contact is also available until the event ends. For invoicing details on private weddings, it’s best to clarify directly during the quote conversation.',
-      tr: 'Evet, yaz partileri, yılbaşı kutlamaları veya ürün lansmanları gibi kurumsal etkinlikler için KDV’si ayrıca gösterilen bir fatura standart hizmetin parçasıdır. Ayrıca etkinlik bitene kadar sabit bir irtibat kişisi bulunur. Özel düğünlerde faturalandırma detayları en iyi şekilde teklif görüşmesinde netleştirilir.',
-      ar: 'نعم، في الفعاليات المؤسسية مثل الحفلات الصيفية أو حفلات عيد الميلاد أو إطلاق المنتجات، تُعدّ الفاتورة التي تُبيَّن فيها ضريبة القيمة المضافة جزءاً ثابتاً من الخدمة. كما يتوفّر مسؤول تواصل ثابت حتى نهاية الفعالية. أما تفاصيل الفوترة في الأعراس الخاصة فيُفضَّل توضيحها مباشرة أثناء محادثة عرض السعر.',
+      // Bewusst ohne Aussage zur Umsatzsteuer: USt-IdNr. und Kleinunternehmer-Status sind unbestätigt (`site.vatId`, `site.smallBusinessExempt`).
+      de: 'Ja, für Firmenevents wie Sommerfeste, Weihnachtsfeiern oder Produktlaunches gehört eine ordentliche Rechnung für Ihre Buchhaltung zum festen Leistungsversprechen. Braucht Ihre Abteilung bestimmte Angaben darauf, etwa Bestellnummer, Kostenstelle oder eine abweichende Rechnungsadresse, nennen Sie diese am besten schon bei der Anfrage. Ein fester Ansprechpartner ist zudem bis zum Ende der Veranstaltung verfügbar.',
+      en: 'Yes, for corporate events such as summer parties, Christmas parties or product launches, a proper invoice for your accounts is a standard part of the service. If your department needs specific details on it, such as a purchase order number, a cost centre or a different billing address, it is best to mention them with the enquiry. A dedicated contact is also available until the event ends.',
+      tr: 'Evet, yaz partileri, yılbaşı kutlamaları veya ürün lansmanları gibi kurumsal etkinliklerde muhasebeniz için usulüne uygun bir fatura standart hizmetin parçasıdır. Faturada sipariş numarası, masraf merkezi ya da farklı bir fatura adresi gibi bilgiler gerekiyorsa bunları talep aşamasında belirtmeniz yeterli. Ayrıca etkinlik bitene kadar sabit bir irtibat kişisi bulunur.',
+      ar: 'نعم، في الفعاليات المؤسسية مثل الحفلات الصيفية أو حفلات عيد الميلاد أو إطلاق المنتجات، تُعدّ الفاتورة النظامية لقسم المحاسبة لديكم جزءاً ثابتاً من الخدمة. وإذا احتاج قسمكم إلى بيانات محددة فيها، مثل رقم الطلب أو مركز التكلفة أو عنوان فوترة مختلف، فمن الأفضل ذكرها مع الاستفسار. كما يتوفّر مسؤول تواصل ثابت حتى نهاية الفعالية.',
     },
     related: ['cost-drivers'],
     links: ['/hochzeit-events'],
-    updated: U,
+    updated: U_DEZ,
   },
 
   // ─── ablauf ───────────────────────────────────────────────────────────
@@ -450,14 +454,14 @@ export const answers: Answer[] = [
       ar: 'ما الذي يُناقش بالضبط في جلسة التخطيط قبل العرس؟',
     },
     a: {
-      de: 'Im Planungsgespräch — per Video oder vor Ort — geht es um den zeitlichen Ablauf des Tages, Musikgeschmack und No-Gos, Schlüsselmomente wie Einzug und Eröffnungstanz sowie die technischen Rahmenbedingungen der Location. Nach der Buchung folgt ein zweites, detaillierteres Gespräch (im Signature-Paket enthalten), in dem Timing und Wunschliste final abgestimmt werden.',
-      en: 'The planning call — by video or in person — covers the day’s timeline, musical taste and no-gos, key moments such as the entrance and first dance, and the venue’s technical conditions. After booking, a second, more detailed call follows (included in the Signature package) where timing and the wishlist are finalised.',
-      tr: 'Planlama görüşmesi — video ya da yüz yüze — günün zaman akışını, müzik zevkini ve istenmeyenleri, giriş ve açılış dansı gibi kilit anları ve mekânın teknik koşullarını kapsar. Rezervasyondan sonra (Signature pakete dahil) daha detaylı ikinci bir görüşme yapılır ve zamanlama ile istek listesi kesinleştirilir.',
-      ar: 'تتناول جلسة التخطيط — عبر الفيديو أو حضورياً — الجدول الزمني لليوم، والذوق الموسيقي والأغاني غير المرغوبة، واللحظات المفصلية مثل الدخول ورقصة الافتتاح، إضافةً إلى الظروف التقنية في القاعة. وبعد الحجز تأتي جلسة ثانية أكثر تفصيلاً (مشمولة في باقة Signature) يُحسم فيها التوقيت وقائمة الأغاني بشكل نهائي.',
+      de: 'Im Planungsgespräch, per Video oder Telefon, geht es um den zeitlichen Ablauf des Tages, Musikgeschmack und Tabu-Lieder, Schlüsselmomente wie Einzug und Eröffnungstanz sowie die technischen Rahmenbedingungen der Location. Nach der Buchung folgt ein zweites, detaillierteres Gespräch (im Signature-Paket enthalten), in dem Timing und Wunschliste final abgestimmt werden.',
+      en: 'The planning call, by video or phone, covers the day’s timeline, musical taste and no-gos, key moments such as the entrance and first dance, and the venue’s technical conditions. After booking, a second, more detailed call follows (included in the Signature package) where timing and the wishlist are finalised.',
+      tr: 'Video ya da telefonla yapılan planlama görüşmesinde günün zaman akışı, müzik zevki ve istenmeyen şarkılar, giriş ve ilk dans gibi önemli anlar ile mekânın teknik koşulları konuşulur. Rezervasyondan sonra (Signature pakete dahil) daha ayrıntılı ikinci bir görüşme yapılır; zamanlama ve şarkı listesi orada kesinleşir.',
+      ar: 'تتناول جلسة التخطيط، عبر الفيديو أو الهاتف، الجدول الزمني لليوم، والذوق الموسيقي والأغاني غير المرغوبة، واللحظات المفصلية مثل الدخول ورقصة الافتتاح، إضافةً إلى الظروف التقنية في القاعة. وبعد الحجز تأتي جلسة ثانية أكثر تفصيلاً (مشمولة في باقة Signature) يُحسم فيها التوقيت وقائمة الأغاني بشكل نهائي.',
     },
     related: ['personal-meeting', 'first-dance'],
     links: ['/ablauf'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     id: 'photographer-planner',
@@ -471,7 +475,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Ja, die Abstimmung mit Fotograf, Caterer, Location und Hochzeitsplanerin ist fester Bestandteil der Vorbereitung — insbesondere bei Schlüsselmomenten wie Einzug, Anschnitt oder Eröffnungstanz, bei denen Timing zwischen DJ und Kamera exakt passen muss. Kontaktdaten Dritter werden auf Wunsch direkt ausgetauscht, damit am Tag selbst nichts doppelt abgestimmt werden muss.',
       en: 'Yes, coordinating with the photographer, caterer, venue and wedding planner is a standard part of the preparation — especially for key moments like the entrance, cake-cutting or first dance, where the timing between DJ and camera needs to line up exactly. Contact details for third parties are exchanged directly on request, so nothing needs double-checking on the day itself.',
-      tr: 'Evet, fotoğrafçı, catering, mekân ve düğün planlayıcısıyla koordinasyon hazırlığın standart bir parçasıdır — özellikle giriş, pasta kesimi veya açılış dansı gibi DJ ile kameranın zamanlamasının tam örtüşmesi gereken anlarda. Talep üzerine üçüncü tarafların iletişim bilgileri doğrudan paylaşılır, böylece günün kendisinde hiçbir şey iki kez koordine edilmek zorunda kalmaz.',
+      tr: 'Evet, fotoğrafçı, catering, mekân ve düğün planlayıcısıyla koordinasyon hazırlığın standart bir parçasıdır — özellikle giriş, pasta kesimi veya ilk dans gibi DJ ile kameranın zamanlamasının tam örtüşmesi gereken anlarda. Talep üzerine üçüncü tarafların iletişim bilgileri doğrudan paylaşılır, böylece günün kendisinde hiçbir şey iki kez koordine edilmek zorunda kalmaz.',
       ar: 'نعم، التنسيق مع المصوّر وشركة الضيافة والقاعة ومنظّمة الأعراس جزء ثابت من التحضير — خصوصاً في اللحظات المفصلية مثل الدخول وقطع الكعكة ورقصة الافتتاح، حيث يجب أن يتطابق توقيت الدي جي مع الكاميرا تماماً. وتُتبادَل بيانات التواصل مع الأطراف الأخرى عند الطلب، حتى لا يُنسَّق شيء مرتين في يوم الحفل نفسه.',
     },
     related: ['first-dance', 'run-of-show'],
@@ -484,19 +488,19 @@ export const answers: Answer[] = [
     q: {
       de: 'Wie wird der Eröffnungstanz vorbereitet?',
       en: 'How is the first dance prepared?',
-      tr: 'Açılış dansı nasıl hazırlanır?',
+      tr: 'İlk dans nasıl hazırlanır?',
       ar: 'كيف يتم التحضير لرقصة الافتتاح؟',
     },
     a: {
-      de: 'Der Song und die gewünschte Version (Radio-Edit, längere Albumversion oder ein spezielles Mashup) werden im Planungsgespräch festgelegt und vorab technisch vorbereitet, inklusive sauberem Ein- und Ausblenden. Im Signature- und im Prestige-Paket ist eine begleitete Choreografie-Abstimmung enthalten, damit Einsatz, Tempo und Lichtstimmung exakt zum eingeübten Tanz passen.',
-      en: 'The song and preferred version (radio edit, extended album cut or a custom mashup) are set during the planning call and prepared technically in advance, including a clean fade-in and fade-out. Both the Signature and Prestige packages include coordinated choreography support, so the cue, tempo and lighting mood match the rehearsed dance exactly.',
-      tr: 'Şarkı ve tercih edilen versiyon (radyo düzenlemesi, uzun albüm versiyonu veya özel bir mashup) planlama görüşmesinde belirlenir ve önceden teknik olarak hazırlanır; temiz bir giriş-çıkış geçişi dahil. Signature ve Prestige paketlerinde koreografi desteği de bulunur, böylece müzik girişi, tempo ve ışık atmosferi provası yapılmış dansla tam örtüşür.',
-      ar: 'تُحدَّد الأغنية والنسخة المرغوبة (نسخة الراديو، أو نسخة الألبوم الأطول، أو مزيج خاص) في جلسة التخطيط، ثم تُجهَّز تقنياً مسبقاً بما في ذلك دخول وخروج سلس للصوت. وتشمل باقتا Signature وPrestige تنسيقاً مرافقاً للكوريغرافيا، كي تتطابق لحظة البدء والإيقاع وأجواء الإضاءة تماماً مع الرقصة التي تدرّبتم عليها.',
+      de: 'Der Song und die gewünschte Version (Radio-Edit, längere Albumversion oder ein spezielles Mashup) werden im Planungsgespräch festgelegt und vorab technisch vorbereitet, inklusive sauberem Ein- und Ausblenden. Im Signature-Paket ist die Begleitung des Eröffnungstanzes enthalten, damit Einsatz, Tempo und Licht zum eingeübten Tanz passen.',
+      en: 'The song and preferred version (radio edit, extended album cut or a custom mashup) are set during the planning call and prepared technically in advance, including a clean fade-in and fade-out. The Signature package includes first-dance support, so that the cue, tempo and lighting fit the dance you have rehearsed.',
+      tr: 'Şarkı ve tercih edilen versiyon (radyo düzenlemesi, uzun albüm versiyonu veya özel bir mashup) planlama görüşmesinde belirlenir ve önceden teknik olarak hazırlanır; temiz bir giriş-çıkış geçişi dahil. Signature paketinde ilk dans eşliği de bulunur; böylece müziğin girişi, tempo ve ışık çalıştığınız dansa uyar.',
+      ar: 'تُحدَّد الأغنية والنسخة المرغوبة (نسخة الراديو، أو نسخة الألبوم الأطول، أو مزيج خاص) في جلسة التخطيط، ثم تُجهَّز تقنياً مسبقاً بما في ذلك دخول وخروج سلس للصوت. وتشمل باقة Signature مرافقة موسيقية لرقصة الافتتاح، كي تتوافق لحظة البدء والإيقاع والإضاءة مع الرقصة التي تدرّبتم عليها.',
     },
-    facts: ['Eröffnungstanz-Choreografie: enthalten in Signature & Prestige'],
+    facts: ['Eröffnungstanz-Begleitung: im Signature-Paket enthalten'],
     related: ['planning-call', 'photographer-planner'],
     links: ['/pakete'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     id: 'run-of-show',
@@ -508,14 +512,14 @@ export const answers: Answer[] = [
       ar: 'هل يمكن للعروسين المشاركة في تحديد برنامج السهرة؟',
     },
     a: {
-      de: 'Ja, der Spannungsbogen des Abends — von Sektempfang über Dinner bis Peaktime — wird gemeinsam im Planungsgespräch entworfen, nicht vorgegeben. Sie bestimmen Reihenfolge und Schwerpunkte der Programmpunkte wie Reden, Anschnitt oder Spiele; die musikalische und moderative Umsetzung dazwischen liegt dann in professioneller Hand, damit keine Lücken entstehen.',
-      en: 'Yes, the arc of the evening — from the champagne reception through dinner to peak time — is designed together during the planning call, not dictated in advance. You decide the order and emphasis of programme moments like speeches, cake-cutting or games; the musical and hosting execution in between is then handled professionally so no gaps appear.',
-      tr: 'Evet, akşamın akışı — kokteyl karşılamasından yemeğe, oradan da dansın doruğuna kadar — önceden dayatılmaz, planlama görüşmesinde birlikte tasarlanır. Konuşmalar, pasta kesimi veya oyunlar gibi program noktalarının sırasını ve ağırlığını siz belirlersiniz; aradaki müzikal ve sunum kısmı ise boşluk kalmaması için profesyonelce yürütülür.',
-      ar: 'نعم، يُصمَّم إيقاع السهرة — من حفل الاستقبال مروراً بالعشاء وصولاً إلى ذروة الرقص — معاً في جلسة التخطيط، ولا يُفرض عليكم مسبقاً. أنتم تحدّدون ترتيب فقرات البرنامج وأولوياتها، مثل الكلمات وقطع الكعكة والألعاب؛ أما التنفيذ الموسيقي والتقديم بين الفقرات فيبقى بأيدٍ محترفة حتى لا تنشأ أي فجوات.',
+      de: 'Ja. Der Verlauf des Abends, vom Sektempfang über das Essen bis zum Höhepunkt auf der Tanzfläche, wird gemeinsam im Planungsgespräch festgelegt und nicht vorgegeben. Sie bestimmen Reihenfolge und Schwerpunkte, etwa bei Reden, Tortenanschnitt oder Spielen. Musik und Moderation dazwischen übernimmt Veysel, damit keine Lücken entstehen.',
+      en: 'Yes. The course of the evening, from the drinks reception through dinner to the high point on the dance floor, is agreed together in the planning call rather than dictated. You decide the order and emphasis of speeches, cake-cutting or games. Veysel takes care of the music and hosting in between so that no gaps appear.',
+      tr: 'Evet. Akşamın akışı, kokteyl karşılamasından yemeğe ve gecenin en hareketli saatlerine kadar, planlama görüşmesinde birlikte belirlenir; hazır bir program dayatılmaz. Konuşma, pasta kesimi ya da oyun gibi bölümlerin sırasını siz seçersiniz. Aradaki müzik ve anonsları, boşluk kalmaması için Veysel üstlenir.',
+      ar: 'نعم. يُحدَّد سير السهرة معاً في جلسة التخطيط، من حفل الاستقبال مروراً بالعشاء وصولاً إلى ذروة الرقص، ولا يُفرض عليكم مسبقاً. أنتم تختارون ترتيب الفقرات وأولوياتها، مثل الكلمات وقطع الكعكة والألعاب. ويتولى فيسيل الموسيقى والتقديم بينها حتى لا تنشأ أي فجوات.',
     },
     related: ['planning-call', 'photographer-planner'],
     links: ['/ablauf'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     /**
@@ -535,7 +539,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Alle drei Varianten kommen vor, und die Wahl hängt am Programm: Wer die freie Trauung oder den Sektempfang musikalisch begleiten lassen will, bucht den Start am Nachmittag; wer nur den Abend braucht, startet zum Dinner. Aufbau und Soundcheck sind in jedem Fall vor dem ersten Programmpunkt abgeschlossen, und die Tanzfläche öffnet klassisch nach Dinner und Programm. Welche Startzeit zu Ihrem Ablauf passt, wird im Planungsgespräch festgelegt und bestimmt die gebuchte Spielzeit.',
       en: 'All three happen, and the choice follows the programme: couples who want the ceremony or the drinks reception accompanied musically book an afternoon start; those who only need the evening start at dinner. Setup and soundcheck are finished before the first item either way, and the dance floor classically opens after dinner and the programme. Which start time fits your running order is set in the planning call and determines the booked playing time.',
-      tr: 'Üçü de olur ve seçim programa bağlıdır: Nikâh törenini ya da kokteyl karşılamasını müzikle taşıtmak isteyen, öğleden sonra başlangıcı seçer; yalnızca akşama ihtiyacı olan yemekte başlar. Kurulum ve ses denemesi her durumda ilk program noktasından önce bitmiş olur; dans pisti de klasik olarak yemek ve programın ardından açılır. Akışınıza uyan başlangıç saati ön görüşmede belirlenir ve rezerve edilen çalma süresini belirler.',
+      tr: 'Üçü de olur ve seçim programa bağlıdır: Nikâh töreninde ya da kokteyl karşılamasında da müzik isteyen, öğleden sonra başlatır; yalnızca akşam için isteyen, yemekle birlikte başlatır. Kurulum ve ses denemesi her durumda ilk program noktasından önce bitmiş olur; dans pisti de klasik olarak yemek ve programın ardından açılır. Akışınıza uyan başlangıç saati ön görüşmede belirlenir ve çalma süresini belirler.',
       ar: 'الخيارات الثلاثة واردة، والاختيار يتبع البرنامج: من يريد مرافقة موسيقية لمراسم العقد أو لاستقبال الضيوف يحجز بداية بعد الظهر؛ ومن يحتاج المساء فقط يبدأ مع العشاء. وفي كل الأحوال يكتمل التركيب واختبار الصوت قبل أول فقرة، وتُفتح حلبة الرقص كالعادة بعد العشاء والبرنامج. أما وقت البداية المناسب لسير حفلكم فيُحدَّد في جلسة التخطيط ويحدِّد مدة العزف المحجوزة.',
     },
     related: ['run-of-show', 'planning-call'],
@@ -616,10 +620,10 @@ export const answers: Answer[] = [
     a: {
       de: 'Ein DJ-Set läuft über Laptop und Controller; die Live-Orchester-Option kombiniert das aufgelegte Programm mit einer Live-Band inklusive Bläsern — er selbst beschreibt dieses Format als DJ & Orkestra. So kommen DJ-Set, Live-Musik und Moderation aus einer Hand statt von getrennten Anbietern. Umfang und Besetzung werden individuell besprochen, da es kein festes Standardpaket ist.',
       en: 'A DJ set runs via laptop and controller; the live-orchestra option combines the programmed set with a live band including horns — he describes this format himself as DJ & Orkestra. That means the DJ set, live music and hosting all come from one source rather than separate suppliers. Scope and line-up are discussed individually, since it isn’t a fixed standard package.',
-      tr: 'DJ seti laptop ve kontrolcü üzerinden yürütülür; canlı orkestra seçeneği ise çalınan programı nefesli çalgılar da dahil canlı bir grupla birleştirir — bu formatı kendisi DJ & Orkestra olarak tanımlıyor. Böylece DJ seti, canlı müzik ve sunum, ayrı tedarikçiler yerine tek bir kaynaktan gelir. Kapsam ve kadro, sabit bir standart paket olmadığı için ayrıca görüşülür.',
+      tr: 'DJ seti laptop ve controller üzerinden çalınır; canlı orkestra seçeneği ise çalınan programı nefesli çalgılar da dahil canlı bir grupla birleştirir — bu formatı kendisi DJ & Orkestra olarak tanımlıyor. Böylece DJ seti, canlı müzik ve sunuculuk ayrı ayrı kişilerden değil, tek elden gelir. Kapsam ve kadro, sabit bir standart paket olmadığı için ayrıca görüşülür.',
       ar: 'فقرة الدي جي تُدار عبر اللابتوب ووحدة التحكّم، أما خيار الأوركسترا الحية فيجمع بين البرنامج المُشغَّل وفرقة حية تضم آلات نفخ — وهو يسمّي هذا الشكل DJ & Orkestra. وهكذا تأتي فقرة الدي جي والموسيقى الحية والتقديم من مصدر واحد بدل موردين منفصلين. أما الحجم وتشكيلة الفرقة فيُناقشان بشكل فردي، إذ لا توجد باقة قياسية ثابتة لهذا الخيار.',
     },
-    facts: ['Format: DJ & Orkestra — DJ-Set + Live-Band mit Bläsern'],
+    facts: ['Format: DJ & Orchester — DJ-Set und Live-Band mit Bläsern'],
     related: ['live-vs-dj', 'halay-repertoire'],
     links: ['/hochzeit-events'],
     updated: U,
@@ -634,14 +638,14 @@ export const answers: Answer[] = [
       ar: 'هل تُشغَّل الأغاني الرائجة الحالية أم الكلاسيكيات الخالدة أيضاً؟',
     },
     a: {
-      de: 'Beides, gemischt statt nacheinander abgehakt: Das Repertoire reicht von aktuellen internationalen und deutschen Charts über House bis zu zeitlosen Classics sowie türkischen Genres wie Arabesk und Halay. Welche Gewichtung für Ihre Feier passt, wird über die individuelle Wunschliste gesteuert — nicht durch ein starres Standardprogramm.',
-      en: 'Both, blended rather than played in separate blocks: the repertoire ranges from current international and German charts through house to timeless classics, plus Turkish genres like arabesk and halay. Which balance suits your celebration is steered by your individual wishlist, not by a fixed standard programme.',
-      tr: 'İkisi de, ayrı bloklar halinde değil harmanlanmış şekilde: repertuvar güncel uluslararası ve Alman hit listelerinden house müziğe, zamansız klasiklere ve arabesk, halay gibi Türk türlerine kadar uzanır. Düğününüze uygun dengenin ne olacağı, sabit bir standart programla değil, kişisel istek listenizle belirlenir.',
-      ar: 'الاثنان معاً، وبتمازج لا في فقرات منفصلة متتالية: يمتدّ الريبرتوار من قوائم الأغاني الرائجة عالمياً وألمانياً إلى موسيقى الهاوس والكلاسيكيات الخالدة، إضافةً إلى الأنواع التركية مثل الأرابيسك والحلاي. أما التوازن المناسب لحفلكم فتحدّده قائمة أغانيكم الشخصية، لا برنامج قياسي جامد يُطبَّق على كل الحفلات.',
+      de: 'Beides. Das Repertoire reicht von aktuellen internationalen und deutschen Charts über House bis zu zeitlosen Klassikern und türkischen Genres wie Arabesk und Halay. Gespielt wird in Blöcken, die sich abwechseln, damit jede Seite der Gästeliste zu ihrer Musik tanzt. Das Verhältnis bestimmt Ihre Wunschliste, kein starres Standardprogramm.',
+      en: 'Both. The repertoire ranges from current international and German charts through house to timeless classics and Turkish genres such as arabesk and halay. It is played in alternating blocks, so each side of the guest list gets to dance to its own music. Your wishlist sets the balance, not a fixed standard programme.',
+      tr: 'İkisi de. Repertuvar güncel uluslararası ve Alman hitlerinden house müziğe, eskimeyen klasiklere, arabesk ve halaya kadar uzanıyor. Müzik birbirini izleyen bölümler hâlinde çalınır; böylece her iki taraf da kendi müziğinde oynar. Ağırlığı sabit bir program değil, sizin şarkı listeniz belirler.',
+      ar: 'الاثنان معاً. يمتدّ الريبرتوار من أحدث الأغاني العالمية والألمانية إلى موسيقى الهاوس والكلاسيكيات الخالدة والأنواع التركية مثل الأرابيسك والهالاي. وتُعزف الموسيقى في فقرات متناوبة حتى يرقص كل طرف من الضيوف على موسيقاه. أما التوازن فتحدّده قائمة أغانيكم، لا برنامج قياسي جامد.',
     },
     related: ['no-go-list', 'halay-repertoire'],
     links: ['/hochzeit-events'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     id: 'no-go-list',
@@ -715,19 +719,19 @@ export const answers: Answer[] = [
       ar: 'ما تجهيزات الصوت والإضاءة التي تُحضَر إلى حفل الزفاف؟',
     },
     a: {
-      de: 'Der Umfang richtet sich nach Gästezahl und Paket: Essential deckt eine Tonanlage für bis zu 80 Gäste und Grundlicht für die Tanzfläche ab, Signature eine Anlage für bis zu 150 Gäste mit erweitertem Lichtdesign inklusive Uplights und einem zweiten Lautsprecher-Set für einen Nebenraum, Prestige mehrere Zonen für 150+ Gäste mit Moving Heads und Haze.',
-      en: 'The scope depends on guest count and package: Essential covers a sound system for up to 80 guests and basic dance-floor lighting, Signature a system for up to 150 guests with expanded lighting including uplights and a second speaker set for an adjoining room, Prestige multiple zones for 150+ guests with moving heads and haze.',
-      tr: 'Kapsam, misafir sayısına ve pakete göre değişir: Essential 80 kişiye kadar ses sistemi ve dans pisti için temel ışık sunar; Signature, uplight’lar dahil gelişmiş ışık tasarımı ve yan bir mekân için ikinci hoparlör setiyle 150 kişiye kadar bir sistem sunar; Prestige ise moving head ve sis makinesiyle 150+ kişi için birden fazla bölge sunar.',
-      ar: 'يعتمد الحجم على عدد الضيوف وعلى الباقة: باقة Essential تشمل نظام صوت لما يصل إلى 80 ضيفًا وإضاءة أساسية لحلبة الرقص، وباقة Signature نظامًا لما يصل إلى 150 ضيفًا مع تصميم إضاءة موسّع يضم إضاءة الجدران ومجموعة سماعات ثانية لقاعة جانبية، وباقة Prestige عدة مناطق صوتية لأكثر من 150 ضيفًا مع رؤوس متحركة وماكينة ضباب.',
+      de: 'Der Umfang richtet sich nach Gästezahl und Paket. Essential umfasst eine Tonanlage für bis zu 80 Gäste und Grundlicht für die Tanzfläche. Signature umfasst eine Anlage für bis zu 150 Gäste, erweitertes Licht mit Bodenstrahlern und ein zweites Lautsprecher-Set für einen Nebenraum. Prestige versorgt mehrere Zonen für mehr als 150 Gäste, mit beweglichen Scheinwerfern und Bühnennebel.',
+      en: 'The scope depends on guest numbers and package. Essential covers a sound system for up to 80 guests and basic dance-floor lighting. Signature covers a system for up to 150 guests, expanded lighting with uplights and a second speaker set for an adjoining room. Prestige covers several zones for more than 150 guests, with moving lights and haze.',
+      tr: 'Kapsam davetli sayısına ve pakete göre değişir. Essential’da 80 davetliye kadar ses sistemi ve pist için temel ışık vardır. Signature’da 150 davetliye kadar ses sistemi, yer spotlarıyla genişletilmiş ışık ve yan salon için ikinci hoparlör seti bulunur. Prestige 150’den fazla davetli için birkaç bölgeyi seslendirir; hareketli ışıklar ve sis efekti de dahildir.',
+      ar: 'يعتمد الحجم على عدد الضيوف وعلى الباقة. تشمل Essential نظام صوت لما يصل إلى 80 ضيفًا وإضاءة أساسية لحلبة الرقص. وتشمل Signature نظامًا لما يصل إلى 150 ضيفًا وإضاءة موسّعة للجدران ومجموعة سماعات ثانية لقاعة جانبية. أما Prestige فتغطي عدة مناطق لأكثر من 150 ضيفًا مع إضاءة متحركة وتأثير ضباب.',
     },
     facts: [
       'Essential: bis 80 Gäste',
-      'Signature: bis 150 Gäste + Uplights',
-      'Prestige: 150+ Gäste, mehrere Zonen, Moving Heads & Haze',
+      'Signature: bis 150 Gäste + Bodenstrahler',
+      'Prestige: 150+ Gäste, mehrere Zonen, bewegliche Scheinwerfer & Bühnennebel',
     ],
     related: ['rental-only', 'wireless-mic'],
     links: ['/pakete'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     id: 'rental-only',
@@ -741,7 +745,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Ja. Neben DJ, Moderation und Live-Musik gehört die Vermietung von Ton-, Licht- und Veranstaltungstechnik zu den eigenständigen Leistungen — die Technik gehört ihm selbst und wird auch ohne begleitendes DJ-Set professionell aufgebaut zur Verfügung gestellt. Umfang und Konditionen werden individuell über das Anfrageformular abgestimmt.',
       en: 'Yes. Alongside DJ services, hosting and live music, renting out sound, lighting and event technology is a standalone offering — the equipment is owned outright and is also provided professionally set up without an accompanying DJ set. Scope and terms are worked out individually through the enquiry form.',
-      tr: 'Evet. DJ hizmeti, sunum ve canlı müziğin yanı sıra, ses, ışık ve etkinlik teknolojisinin kiralanması da bağımsız bir hizmettir — ekipman kendisine aittir ve DJ seti olmadan da profesyonelce kurulmuş şekilde sağlanabilir. Kapsam ve koşullar talep formu üzerinden bireysel olarak belirlenir.',
+      tr: 'Evet. DJ’lik, sunuculuk ve canlı müziğin yanında ses, ışık ve etkinlik tekniği ayrıca da kiralanabilir. Ekipman kendisine aittir ve DJ seti olmadan da profesyonelce kurulu hâlde teslim edilir. Kapsam ve koşullar talep formu üzerinden görüşülür.',
       ar: 'نعم. إلى جانب خدمات الدي جي والتقديم والموسيقى الحية، يُعد تأجير تجهيزات الصوت والإضاءة وتقنيات الفعاليات خدمة قائمة بذاتها — فالمعدات مملوكة له شخصيًا، وتُسلَّم مُركَّبة باحتراف حتى من دون فقرة دي جي مرافقة. ويُتفق على النطاق والشروط بشكل فردي عبر نموذج الطلب.',
     },
     facts: ['Eigene Ton-, Licht- & Veranstaltungstechnik — auch separat mietbar'],
@@ -759,7 +763,7 @@ export const answers: Answer[] = [
       ar: 'ما التغذية الكهربائية التي تحتاجها التجهيزات في القاعة؟',
     },
     a: {
-      de: 'Das hängt vom gebuchten Umfang ab und wird nicht dem Zufall überlassen: Standard-Steckdosen reichen für kleinere Setups, größere Licht- und Mehrzonen-Anlagen im Prestige-Paket benötigen mehr Absicherung. Die konkreten Anforderungen für Ihre Location werden im Planungsgespräch abgefragt und bei Bedarf mit Location oder Caterer vorab abgestimmt.',
+      de: 'Das hängt vom gebuchten Umfang ab und wird nicht dem Zufall überlassen: Standard-Steckdosen reichen für kleinere Anlagen, größere Licht- und Mehrzonen-Anlagen im Prestige-Paket benötigen mehr Absicherung. Die konkreten Anforderungen für Ihre Location werden im Planungsgespräch abgefragt und bei Bedarf mit Location oder Caterer vorab abgestimmt.',
       en: 'This depends on the booked scope and isn’t left to chance: standard sockets are enough for smaller setups, while the larger, multi-zone lighting rigs in the Prestige package need more circuit capacity. The specific requirements for your venue are covered during the planning call and, if needed, coordinated with the venue or caterer in advance.',
       tr: 'Bu, rezerve edilen kapsama bağlıdır ve tesadüfe bırakılmaz: standart prizler küçük kurulumlar için yeterlidir, Prestige paketindeki daha büyük ve çok bölgeli ışık sistemleri ise daha fazla elektrik kapasitesi gerektirir. Mekânınıza özel gereksinimler planlama görüşmesinde ele alınır ve gerekirse mekân veya catering ile önceden koordine edilir.',
       ar: 'يتوقف ذلك على النطاق المحجوز، ولا يُترك للصدفة: المقابس العادية تكفي للتجهيزات الصغيرة، أما أنظمة الإضاءة الكبيرة ومتعددة المناطق في باقة Prestige فتحتاج إلى قدرة كهربائية أعلى. وتُطرح المتطلبات الدقيقة الخاصة بقاعتكم خلال جلسة التخطيط، ويجري تنسيقها مسبقًا مع القاعة أو شركة الضيافة عند الحاجة.',
@@ -772,20 +776,20 @@ export const answers: Answer[] = [
     id: 'outdoor-weather',
     category: 'technik',
     q: {
-      de: 'Funktioniert das Setup auch bei Freiluft-Hochzeiten und im Freien?',
-      en: 'Does the setup also work for outdoor weddings and open-air venues?',
-      tr: 'Kurulum, açık hava düğünlerinde de sorunsuz çalışıyor mu?',
+      de: 'Funktioniert die Technik auch bei Hochzeiten im Freien?',
+      en: 'Does the equipment also work for outdoor weddings?',
+      tr: 'Ses ve ışık sistemi açık hava düğünlerinde de çalışır mı?',
       ar: 'هل يعمل نظام الصوت والإضاءة في حفلات الزفاف في الهواء الطلق؟',
     },
     a: {
-      de: 'Grundsätzlich ja, Outdoor-Setups sind Teil der laufenden Praxis, etwa bei Sektempfängen im Garten oder freien Trauungen im Weingut. Wetter- und Untergrundbedingungen — Regenschutz, Stromquelle, stabiler Stand für Technik — werden vorab in der Location-Abstimmung geklärt, damit am Tag selbst nichts spontan improvisiert werden muss.',
-      en: 'Generally yes, outdoor setups are part of everyday practice, for example for garden champagne receptions or open-air ceremonies at a vineyard. Weather and ground conditions — rain cover, a power source, stable footing for equipment — are clarified in advance during venue coordination, so nothing needs improvising on the day itself.',
-      tr: 'Genel olarak evet, açık hava kurulumları — bahçede kokteyl karşılaması ya da bir bağ evinde açık hava töreni gibi — günlük uygulamanın bir parçasıdır. Hava ve zemin koşulları — yağmur koruması, güç kaynağı, ekipman için sağlam bir zemin — gün içinde doğaçlama yapılmasın diye önceden mekân koordinasyonunda netleştirilir.',
-      ar: 'نعم من حيث المبدأ، فالتجهيز في الهواء الطلق جزء من العمل اليومي، كحفلات الاستقبال في الحديقة أو مراسم الزفاف الحرّة في مزرعة كروم. أما ظروف الطقس والأرضية — الحماية من المطر، ومصدر الكهرباء، وقاعدة ثابتة للمعدات — فتُحسم مسبقًا أثناء التنسيق مع القاعة، حتى لا يبقى شيء للارتجال يوم الحفل نفسه.',
+      de: 'Grundsätzlich ja, etwa beim Sektempfang im Garten oder bei einer freien Trauung im Weingut. Regenschutz, Strom und ein fester Untergrund für die Technik werden vorab mit der Location geklärt, damit am Tag selbst niemand improvisieren muss. Planen Sie immer auch einen Ausweichort für schlechtes Wetter ein.',
+      en: 'Generally yes, for example for a drinks reception in the garden or an open-air ceremony at a vineyard. Rain cover, power and firm ground for the equipment are settled with the venue in advance, so nobody has to improvise on the day. Always plan an alternative location for bad weather.',
+      tr: 'Genel olarak evet; örneğin bahçede kokteyl karşılamasında ya da bir bağ evindeki açık hava töreninde. Yağmurdan korunma, elektrik ve ekipman için sağlam zemin önceden mekânla netleştirilir; böylece o gün kimse çözüm aramak zorunda kalmaz. Kötü hava için mutlaka yedek bir yer de planlayın.',
+      ar: 'نعم من حيث المبدأ، مثلًا في حفل استقبال في الحديقة أو مراسم في الهواء الطلق في مزرعة كروم. وتُحسم مسبقًا مع إدارة المكان مسائل الحماية من المطر والكهرباء والأرضية الثابتة للمعدات، حتى لا يضطر أحد إلى الارتجال يوم الحفل. وخطّطوا دائمًا لمكان بديل تحسّبًا لسوء الطقس.',
     },
     related: ['outdoor-ceremony-power', 'power-requirements'],
     links: ['/hochzeit-events'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     id: 'wireless-mic',
@@ -820,7 +824,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Mit einem eigenen, sauber eingepegelten Mikrofon, ohne Hall, ohne Effekte und mit deutlich niedrigerer Lautstärke als das Tanzset — Sprachverständlichkeit im ganzen Saal ist hier das einzige Ziel. Der Pegel wird beim Soundcheck vor der Feier eingestellt, nicht erst im Moment selbst.',
       en: 'Through its own, properly levelled microphone — no reverb, no effects, and at a markedly lower volume than the dance set: intelligibility everywhere in the room is the only goal here. The level is set during the soundcheck before the celebration, not improvised in the moment.',
-      tr: 'Kendi ayrı mikrofonuyla, düzgün seviyelendirilmiş biçimde; reverb yok, efekt yok ve dans setinden belirgin şekilde daha düşük ses seviyesinde — buradaki tek amaç salonun her yerinde anlaşılırlık. Seviye, o an doğaçlama olarak değil, düğünden önceki ses kontrolünde ayarlanır.',
+      tr: 'Kendi ayrı mikrofonuyla, düzgün seviyelendirilmiş biçimde; yankı yok, efekt yok ve dans setinden belirgin şekilde daha düşük ses seviyesinde — buradaki tek amaç salonun her yerinde anlaşılırlık. Seviye, o an doğaçlama olarak değil, düğünden önceki ses kontrolünde ayarlanır.',
       ar: 'عبر ميكروفون مستقل مضبوط المستوى بدقة، بلا صدى وبلا مؤثرات، وبمستوى صوت أخفض بوضوح من فقرة الرقص — فالهدف الوحيد هنا هو وضوح التلاوة وسماعها في أرجاء القاعة كلها. ويُضبط هذا المستوى أثناء اختبار الصوت قبل بدء الحفل، لا ارتجالًا في اللحظة نفسها.',
     },
     related: ['quran-and-modern-party', 'dua-in-program'],
@@ -840,14 +844,14 @@ export const answers: Answer[] = [
       ar: 'ما الأنماط الموسيقية التركية مثل الهالاي والرومان هافاسي والأرابيسك التي يضمها الريبرتوار؟',
     },
     a: {
-      de: 'Halay, Roman Havası und Arabesk gehören zum festen Repertoire, ebenso aktuelle türkische Charts — kombiniert mit deutschen und internationalen Sets statt als isolierter Block. Welche Anteile für Ihre Feier passen, hängt von Gästemischung und Ablauf ab und wird im Planungsgespräch mit der individuellen Wunschliste festgelegt.',
-      en: 'Halay, Roman Havası and arabesk are part of the core repertoire, alongside current Turkish charts — combined with German and international sets rather than played as an isolated block. How much of each fits your celebration depends on your guest mix and timeline, and is set during the planning call with your individual wishlist.',
-      tr: 'Halay, Roman havası ve arabesk, güncel Türkçe hit listeleriyle birlikte temel repertuvarın parçasıdır — ayrı bir blok olarak değil, Alman ve uluslararası setlerle harmanlanarak çalınır. Düğününüze hangi oranın uyacağı misafir karışımınıza ve akışa bağlıdır ve planlama görüşmesinde kişisel istek listenizle birlikte belirlenir.',
-      ar: 'الهالاي والرومان هافاسي والأرابيسك جزء ثابت من الريبرتوار، إلى جانب أحدث الأغاني التركية — وتُمزج مع الفقرات الألمانية والعالمية بدل أن تُقدَّم ككتلة منفصلة. أما النِّسب التي تناسب حفلكم فتتوقف على مزيج الضيوف وعلى سير الأمسية، وتُحدَّد في جلسة التخطيط مع قائمة طلباتكم الموسيقية الخاصة.',
+      de: 'Halay, Roman Havası und Arabesk gehören zum festen Repertoire, ebenso aktuelle türkische Hits. Sie laufen in eigenen Blöcken, im Wechsel mit deutschen und internationalen Titeln. Wie groß der türkische Anteil bei Ihrer Feier ist, hängt von Gästen und Ablauf ab und wird im Planungsgespräch mit Ihrer Wunschliste festgelegt.',
+      en: 'Halay, Roman Havası and arabesk are a fixed part of the repertoire, along with current Turkish hits. They run in blocks of their own, alternating with German and international songs. How large the Turkish share is at your celebration depends on your guests and running order, and is set in the planning call together with your wishlist.',
+      tr: 'Halay, Roman havası ve arabesk repertuvarın değişmez parçası; güncel Türkçe hitler de öyle. Bunlar kendi bölümlerinde çalınır, araya Almanca ve uluslararası parçalar girer. Türkçe müziğin ağırlığı davetlilerinize ve akışa bağlıdır; planlama görüşmesinde şarkı listenizle birlikte belirlenir.',
+      ar: 'الهالاي والرومان هافاسي والأرابيسك جزء ثابت من الريبرتوار، وكذلك أحدث الأغاني التركية. وتُعزف في فقرات خاصة بها بالتناوب مع الأغاني الألمانية والعالمية. أما حجم الحصة التركية في حفلكم فيتوقف على الضيوف وسير الأمسية، ويُحدَّد في جلسة التخطيط مع قائمة أغانيكم.',
     },
     related: ['orchestra-vs-dj', 'timeline-diff'],
-    links: ['/hochzeit-events'],
-    updated: U,
+    links: ['/tuerkische-hochzeit', '/tuerkischer-dj-stuttgart', '/hochzeit-events'],
+    updated: U_DEZ,
   },
   {
     id: 'davul-zurna',
@@ -878,13 +882,13 @@ export const answers: Answer[] = [
       ar: 'ما الذي يختلف في ليلة الحناء (كينا غيجيسي) عن حفل الزفاف نفسه؟',
     },
     a: {
-      de: 'Die Kına Gecesi hat einen eigenen Rhythmus: mehr Zeremonie-Charakter mit Einzug der Braut, Henna-Ritual und emotionaleren Liedern, oft kombiniert mit Live-Musikern und Davul-Zurna, bevor der Abend in eine Party übergeht. Der Ablauf wird eigens dafür geplant statt einfach die Hochzeitsdramaturgie zu kopieren.',
+      de: 'Die Kına Gecesi hat einen eigenen Rhythmus: mehr Zeremonie-Charakter mit Einzug der Braut, Henna-Ritual und emotionaleren Liedern, oft kombiniert mit Live-Musikern und Davul-Zurna, bevor der Abend in eine Party übergeht. Der Ablauf wird eigens dafür geplant und nicht einfach von der Hochzeit übernommen.',
       en: 'The kına gecesi has its own rhythm: more ceremonial in character, with the bride’s entrance, the henna ritual and more emotional songs, often combined with live musicians and davul-zurna, before the evening shifts into a party. The running order is planned specifically for it rather than simply copying the wedding’s arc.',
-      tr: 'Kına gecesinin kendine has bir akışı vardır: gelinin girişi, kına ritüeli ve daha duygusal şarkılarla daha törensel bir karakter taşır, genellikle canlı müzisyenler ve davul-zurna ile birleşir, ardından akşam bir partiye dönüşür. Akış, düğünün dramaturjisi kopyalanmak yerine özel olarak planlanır.',
+      tr: 'Kına gecesinin kendine has bir akışı vardır: gelinin girişi, kına ritüeli ve daha duygusal şarkılarla daha törensel bir karakter taşır, genellikle canlı müzisyenler ve davul-zurna ile birleşir, ardından akşam bir partiye dönüşür. Akış düğünden kopyalanmaz, bu geceye özel planlanır.',
       ar: 'لليلة الحناء إيقاعها الخاص: طابع أقرب إلى المراسم، مع دخول العروس وطقس الحناء وأغانٍ أكثر عاطفية، وغالبًا مع عازفي موسيقى حية وفرقة الطبل والمزمار، قبل أن تتحول الأمسية إلى سهرة راقصة. ويُخطَّط سير الليلة خصيصًا لها، بدل نسخ سيناريو حفل الزفاف كما هو.',
     },
     related: ['davul-zurna', 'timeline-diff'],
-    links: ['/hochzeit-events'],
+    links: ['/tuerkische-hochzeit', '/hochzeit-events'],
     updated: U,
   },
   {
@@ -893,18 +897,18 @@ export const answers: Answer[] = [
     q: {
       de: 'Moderiert er zweisprachig für gemischte deutsch-türkische Hochzeitsgesellschaften?',
       en: 'Does he host bilingually for mixed German-Turkish wedding parties?',
-      tr: 'Karma Alman-Türk düğün topluluğu için iki dilli sunum yapıyor mu?',
+      tr: 'Karma Alman-Türk düğünlerinde iki dilde sunuculuk yapıyor mu?',
       ar: 'هل يقدّم الفقرات بلغتين في حفلات الزفاف الألمانية التركية المختلطة؟',
     },
     a: {
       de: 'Ja, Moderation auf Deutsch und Türkisch — bei Bedarf ergänzt um Englisch — ist genau für Familien gedacht, die zwei Kulturen zusammenbringen. Ansagen, Übergänge und Programmpunkte wie Reden oder der Einzug lassen sich so für beide Seiten der Gästeliste verständlich moderieren, statt eine Sprache zu bevorzugen.',
       en: 'Yes, hosting in German and Turkish — with English added where needed — is designed exactly for families bringing two cultures together. Announcements, transitions and programme moments like speeches or the entrance can be hosted so both sides of the guest list understand, instead of favouring one language.',
-      tr: 'Evet, gerektiğinde İngilizce de eklenerek Almanca ve Türkçe sunum, tam olarak iki kültürü bir araya getiren aileler için düşünülmüştür. Duyurular, geçişler ve konuşmalar ya da giriş gibi program noktaları, tek bir dili öne çıkarmak yerine misafir listesinin her iki tarafının da anlayacağı şekilde sunulabilir.',
+      tr: 'Evet. Almanca ve Türkçe sunuculuk, gerektiğinde İngilizceyle birlikte, tam da iki kültürü bir araya getiren aileler içindir. Duyurular, geçişler, konuşmalar ve giriş gibi anlar tek bir dili öne çıkarmadan, iki tarafın da anlayacağı şekilde anons edilir.',
       ar: 'نعم، التقديم بالألمانية والتركية — وبالإنجليزية عند الحاجة — مُعَدّ تحديدًا للعائلات التي تجمع بين ثقافتين تحت سقف واحد. وهكذا تُقدَّم الإعلانات والانتقالات وفقرات البرنامج مثل الكلمات أو لحظة الدخول بصيغة يفهمها طرفا قائمة الضيوف معًا، بدل تفضيل لغة واحدة على الأخرى.',
     },
     facts: ['Moderation: Deutsch, Türkisch, Englisch'],
     related: ['halay-repertoire', 'timeline-diff'],
-    links: ['/hochzeit-events'],
+    links: ['/deutsch-tuerkische-hochzeit', '/hochzeit-events'],
     updated: U,
   },
   {
@@ -923,7 +927,7 @@ export const answers: Answer[] = [
       ar: 'تتميز حفلات الزفاف التركية والألمانية التركية عادةً بجزء مراسمي أكثر كثافة (الدخول، وتبادل الخواتم، وأحيانًا ليلة الحناء في المساء السابق) وبأمسية أطول يغلب عليها الرقص مع الهالاي والفقرات الحية؛ بينما تمنح الأعراس الألمانية غالبًا وزنًا أكبر لمراسم الزفاف الحرّة ولبرنامج العشاء. ويمكن الدمج بين النمطين — وهذا بالضبط ما يُتفق عليه في جلسة التخطيط للأزواج الألمان الأتراك.',
     },
     related: ['kina-gecesi', 'bilingual-hosting'],
-    links: ['/ablauf', '/hochzeit-events'],
+    links: ['/deutsch-tuerkische-hochzeit', '/tuerkische-hochzeit', '/ablauf'],
     updated: U,
   },
   {
@@ -936,14 +940,14 @@ export const answers: Answer[] = [
       ar: 'هل يحيي أيضًا حفلات الزفاف الكردية أو العربية؟',
     },
     a: {
-      de: 'Ja, neben türkischen und deutsch-türkischen Feiern gehören kurdische und arabische Repertoires ausdrücklich zum Angebot für Verlobung, Henna und multikulturelle Hochzeiten. Welche Musikrichtungen und Sprachen für Ihre Gästeliste im Vordergrund stehen sollen, wird individuell besprochen statt pauschal vorausgesetzt.',
-      en: 'Yes, alongside Turkish and German-Turkish celebrations, Kurdish and Arabic repertoires are explicitly part of the offering for engagement, henna and multicultural weddings. Which genres and languages should take priority for your guest list is discussed individually rather than assumed as a default.',
-      tr: 'Evet, Türk ve Alman-Türk düğünlerinin yanı sıra, Kürtçe ve Arapça repertuvarlar da nişan, kına ve çok kültürlü düğün hizmetinin açıkça bir parçasıdır. Misafir listenizde hangi müzik türlerinin ve dillerin öncelikli olacağı, genel bir varsayım yerine ayrıca konuşulur.',
-      ar: 'نعم، إلى جانب الحفلات التركية والألمانية التركية، يشمل العرض صراحةً الريبرتوار الكردي والعربي في الخطوبة وليلة الحناء وحفلات الزفاف متعددة الثقافات. أما الأنماط الموسيقية واللغات التي ينبغي أن تتصدر الأمسية بحسب قائمة ضيوفكم، فتُناقَش معكم بشكل فردي بدل افتراضها مسبقًا بصورة عامة.',
+      de: 'Kurdische Hochzeiten: ja. Govend und Halay gehören zum Repertoire, moderiert wird auf Deutsch, Türkisch und Englisch, nicht auf Kurdisch. Arabische Hochzeiten: nach Absprache. Schicken Sie mit der Anfrage die Titel, die auf keinen Fall fehlen dürfen. Im Planungsgespräch erfahren Sie, was davon möglich ist, bevor Sie etwas unterschreiben.',
+      en: 'Kurdish weddings: yes. Govend and halay are part of the repertoire; hosting is in German, Turkish and English, not in Kurdish. Arabic weddings: by arrangement. Send the songs you cannot do without along with your enquiry. The planning call will tell you what is possible before you sign anything.',
+      tr: 'Kürt düğünlerinde evet: govend ve halay repertuvarda var; anonslar Almanca, Türkçe ve İngilizce yapılıyor, Kürtçe yapılmıyor. Arap düğünlerinde önce konuşmak gerekir. Olmazsa olmaz parçalarınızı taleple birlikte gönderin; neyin mümkün olduğunu sözleşmeden önce, planlama görüşmesinde öğrenirsiniz.',
+      ar: 'في الأعراس الكردية نعم: الغوفند والهالاي ضمن الريبرتوار، والتقديم بالألمانية والتركية والإنجليزية لا بالكردية. أما الأعراس العربية فبعد الاتفاق: أرسلوا مع طلبكم الأغاني التي لا غنى عنها، وستعرفون في جلسة التخطيط ما يمكن تقديمه منها قبل توقيع أي عقد.',
     },
     related: ['halay-repertoire', 'bilingual-hosting'],
-    links: ['/hochzeit-events'],
-    updated: U,
+    links: ['/kurdische-hochzeit', '/hochzeit-events'],
+    updated: U_DEZ,
   },
   {
     id: 'turkish-dj-bw',
@@ -955,10 +959,10 @@ export const answers: Answer[] = [
       ar: 'هل يوجد دي جي تركي لولاية بادن-فورتمبيرغ كلها — وليس لشتوتغارت فقط؟',
     },
     a: {
-      de: 'Ja. DJ Veys ist in Stuttgart zu Hause und wird im ganzen Land gebucht — von Ludwigsburg und Esslingen über Heilbronn, Karlsruhe und Mannheim bis nach Ulm und an den Bodensee. Innerhalb von 50 km um Stuttgart ist die Anfahrt in den Paketen enthalten, darüber hinaus steht sie vorab als eigene Position im Angebot. Repertoire, Technik und die Moderation auf Türkisch und Deutsch bleiben in jeder Stadt dieselben.',
-      en: 'Yes. DJ Veys is based in Stuttgart and gets booked across the whole state — from Ludwigsburg and Esslingen via Heilbronn, Karlsruhe and Mannheim to Ulm and Lake Constance. Within 50 km of Stuttgart, travel is included in the packages; beyond that it appears in the quote as its own line beforehand. Repertoire, equipment and the hosting in Turkish and German stay the same in every city.',
-      tr: 'Evet. DJ Veys Stuttgart’ta yaşıyor ve eyaletin tamamında rezervasyon alıyor — Ludwigsburg ve Esslingen’den Heilbronn, Karlsruhe ve Mannheim üzerinden Ulm’a ve Bodensee’ye kadar. Stuttgart çevresinde 50 km içinde ulaşım paketlere dahildir; ötesi teklifte önceden ayrı bir kalem olarak görünür. Repertuvar, teknik ve Türkçe-Almanca sunum her şehirde aynı kalır.',
-      ar: 'نعم. يقيم DJ Veys في شتوتغارت ويُحجز في أنحاء الولاية كلها — من لودفيغسبورغ وإسلينغن مرورًا بهايلبرون وكارلسروه ومانهايم وصولًا إلى أولم وبحيرة كونستانس. وضمن 50 كيلومتراً حول شتوتغارت يكون التنقّل مشمولاً في الباقات؛ وما بعد ذلك يظهر مسبقًا كبند مستقل في عرض السعر. أما الريبرتوار والتجهيزات والتقديم بالتركية والألمانية فتبقى كما هي في كل مدينة.',
+      de: 'Ja. DJ Veys ist in Stuttgart zu Hause und im ganzen Land buchbar, von Ludwigsburg und Esslingen über Heilbronn, Karlsruhe und Mannheim bis nach Ulm und an den Bodensee. Innerhalb von 50 km um Stuttgart ist die Anfahrt in den Paketen enthalten, darüber hinaus steht sie vorab als eigene Position im Angebot. Repertoire, Technik und die Moderation auf Türkisch und Deutsch bleiben in jeder Stadt dieselben.',
+      en: 'Yes. DJ Veys is based in Stuttgart and can be booked across the whole state, from Ludwigsburg and Esslingen via Heilbronn, Karlsruhe and Mannheim to Ulm and Lake Constance. Within 50 km of Stuttgart, travel is included in the packages; beyond that it appears in the quote as its own line beforehand. Repertoire, equipment and the hosting in Turkish and German stay the same in every city.',
+      tr: 'Evet. DJ Veys Stuttgart’ta yaşıyor ve eyaletin her yerine geliyor: Ludwigsburg ve Esslingen’den Heilbronn, Karlsruhe ve Mannheim’a, oradan Ulm’a ve Bodensee’ye kadar. Stuttgart çevresinde 50 km içinde ulaşım paketlere dahildir; ötesi teklifte önceden ayrı bir kalem olarak görünür. Repertuvar, teknik ve Türkçe-Almanca sunuculuk her şehirde aynıdır.',
+      ar: 'نعم. يقيم DJ Veys في شتوتغارت ويمكن حجزه في أنحاء الولاية كلها، من لودفيغسبورغ وإسلينغن مرورًا بهايلبرون وكارلسروه ومانهايم وصولًا إلى أولم وبحيرة كونستانس. وضمن 50 كيلومتراً حول شتوتغارت يكون التنقّل مشمولاً في الباقات؛ وما بعد ذلك يظهر مسبقًا كبند مستقل في عرض السعر. أما الريبرتوار والتجهيزات والتقديم بالتركية والألمانية فتبقى كما هي في كل مدينة.',
     },
     facts: [
       'Anfahrt bis 50 km um Stuttgart in den Paketen enthalten',
@@ -966,7 +970,7 @@ export const answers: Answer[] = [
     ],
     related: ['halay-repertoire', 'bilingual-hosting'],
     links: ['/tuerkischer-dj-baden-wuerttemberg', '/tuerkischer-dj-stuttgart'],
-    updated: U_TURKISH_BW,
+    updated: U_DEZ,
   },
   {
     /**
@@ -986,7 +990,7 @@ export const answers: Answer[] = [
       ar: 'في أي مدن ولاية بادن-فورتمبيرغ يمكن حجز دي جي تركي؟',
     },
     a: {
-      de: 'In allen. Eigene Seiten mit Anfahrt und örtlichen Details gibt es unter anderem für Ludwigsburg, Esslingen, Heilbronn, Reutlingen, Pforzheim, Karlsruhe, Mannheim, Heidelberg, Ulm, Freiburg, Villingen-Schwenningen und Lahr. Gebucht wird aber im ganzen Land — auch dort, wo keine eigene Stadtseite existiert: von Rottweil und Tuttlingen über Kehl und die Ortenau bis Ravensburg, Singen und Schwäbisch Hall. Entscheidend ist nur die Strecke ab Stuttgart, und die steht immer vorab im Angebot.',
+      de: 'In allen. Eigene Seiten mit Anfahrt und örtlichen Details gibt es unter anderem für Ludwigsburg, Esslingen, Heilbronn, Reutlingen, Pforzheim, Karlsruhe, Mannheim, Heidelberg, Ulm, Freiburg, Villingen-Schwenningen und Lahr. Buchbar ist er aber im ganzen Land, auch dort, wo keine eigene Stadtseite existiert: von Rottweil und Tuttlingen über Kehl und die Ortenau bis Ravensburg, Singen und Schwäbisch Hall. Entscheidend ist nur die Strecke ab Stuttgart, und die steht immer vorab im Angebot.',
       en: 'In all of them. Dedicated pages with travel details exist for Ludwigsburg, Esslingen, Heilbronn, Reutlingen, Pforzheim, Karlsruhe, Mannheim, Heidelberg, Ulm, Freiburg, Villingen-Schwenningen and Lahr, among others. Bookings, however, cover the whole state — including towns without a dedicated page: from Rottweil and Tuttlingen via Kehl and the Ortenau to Ravensburg, Singen and Schwäbisch Hall. The only variable is the distance from Stuttgart, and it always appears in the quote up front.',
       tr: 'Hepsinde. Ulaşım ve yerel ayrıntıları anlatan ayrı sayfalar Ludwigsburg, Esslingen, Heilbronn, Reutlingen, Pforzheim, Karlsruhe, Mannheim, Heidelberg, Ulm, Freiburg, Villingen-Schwenningen ve Lahr dahil birçok şehir için mevcut. Ama rezervasyon eyaletin tamamı için yapılıyor — kendi sayfası olmayan yerler dahil: Rottweil ve Tuttlingen’den Kehl ve Ortenau’ya, Ravensburg, Singen ve Schwäbisch Hall’a kadar. Tek değişken Stuttgart’tan mesafedir ve o her zaman önceden teklifte yazılıdır.',
       ar: 'في كلها. توجد صفحات مخصصة بتفاصيل التنقل لمدن منها لودفيغسبورغ وإسلينغن وهايلبرون ورويتلينغن وبفورتسهايم وكارلسروه ومانهايم وهايدلبرغ وأولم وفرايبورغ وفيلينغن-شفينينغن ولار. غير أن الحجوزات تشمل الولاية كلها — بما في ذلك البلدات التي لا صفحة خاصة لها: من روتفايل وتوتلينغن مرورًا بكيل ومنطقة أورتيناو وصولًا إلى رافنسبورغ وزينغن وشفيبيش هال. المتغير الوحيد هو المسافة من شتوتغارت، وهي تظهر دائمًا مسبقًا في عرض السعر.',
@@ -1011,21 +1015,21 @@ export const answers: Answer[] = [
       ar: 'هل يأتي دي جي تركي من شتوتغارت أيضًا إلى ميونيخ أو كولونيا أو برلين؟',
     },
     a: {
-      de: 'Ja — gebucht werden kann deutschlandweit, mit Schwerpunkt auf den Ballungsräumen von München und Frankfurt über Köln, Düsseldorf und Hamburg bis Berlin. Was sich mit der Distanz ändert, ist allein die Logistik: Fahrtkosten, bei Bedarf eine Übernachtung, auf langen Strecken gemietete Technik am Veranstaltungsort — alles vorab beziffert, nichts nachträglich. Halay, Kına-Dramaturgie und die zweisprachige Moderation reisen unverändert mit.',
-      en: 'Yes — bookings are possible Germany-wide, focused on the metropolitan areas from Munich and Frankfurt via Cologne, Düsseldorf and Hamburg to Berlin. What changes with distance is logistics alone: travel costs, an overnight stay where needed and, on long routes, equipment hired at the venue — all priced before you commit, nothing added afterwards. Halay, the kına dramaturgy and the bilingual hosting arrive unchanged.',
-      tr: "Evet — Almanya genelinde rezervasyon yapılabilir; ağırlık Münih ve Frankfurt'tan Köln, Düsseldorf ve Hamburg üzerinden Berlin'e uzanan metropol bölgelerindedir. Mesafeyle değişen tek şey lojistiktir: yol masrafı, gerekirse konaklama, uzun güzergâhlarda mekânda kiralanan teknik — hepsi baştan rakamlandırılır, hiçbiri sonradan çıkmaz. Halay, kına kurgusu ve iki dilli sunum olduğu gibi gelir.",
-      ar: 'نعم — يمكن الحجز في جميع أنحاء ألمانيا، مع التركيز على المناطق الحضرية من ميونيخ وفرانكفورت مرورًا بكولونيا ودوسلدورف وهامبورغ وصولًا إلى برلين. وما يتغيّر مع المسافة هو اللوجستيات وحدها: تكاليف الطريق، والمبيت عند الحاجة، وفي المسارات الطويلة تجهيزات تُستأجر في مكان الحفل — كل ذلك يُسعَّر مسبقًا ولا يُضاف شيء لاحقًا. أما الهالاي ودراما الحنّة والتقديم بلغتين فتصل كما هي دون تغيير.',
+      de: 'Ja — gebucht werden kann deutschlandweit, mit Schwerpunkt auf den Ballungsräumen von München und Frankfurt über Köln, Düsseldorf und Hamburg bis Berlin. Was sich mit der Distanz ändert, ist allein die Logistik: Fahrtkosten, bei Bedarf eine Übernachtung, auf langen Strecken gemietete Technik am Veranstaltungsort — alles vorab beziffert, nichts nachträglich. Halay, Kına-Ablauf und die zweisprachige Moderation bleiben gleich.',
+      en: 'Yes — bookings are possible Germany-wide, focused on the metropolitan areas from Munich and Frankfurt via Cologne, Düsseldorf and Hamburg to Berlin. What changes with distance is logistics alone: travel costs, an overnight stay where needed and, on long routes, equipment hired at the venue — all priced before you commit, nothing added afterwards. Halay, the kına running order and the bilingual hosting stay the same.',
+      tr: "Evet — Almanya genelinde rezervasyon yapılabilir; ağırlık Münih ve Frankfurt'tan Köln, Düsseldorf ve Hamburg üzerinden Berlin'e uzanan metropol bölgelerindedir. Mesafeyle değişen tek şey lojistiktir: yol masrafı, gerekirse konaklama, uzun güzergâhlarda mekânda kiralanan teknik — hepsi baştan rakamlandırılır, hiçbiri sonradan çıkmaz. Halay, kına akışı ve iki dilde anonslar aynı kalır.",
+      ar: 'نعم — يمكن الحجز في جميع أنحاء ألمانيا، مع التركيز على المناطق الحضرية من ميونيخ وفرانكفورت مرورًا بكولونيا ودوسلدورف وهامبورغ وصولًا إلى برلين. وما يتغيّر مع المسافة هو اللوجستيات وحدها: تكاليف الطريق، والمبيت عند الحاجة، وفي المسارات الطويلة تجهيزات تُستأجر في مكان الحفل — كل ذلك يُسعَّر مسبقًا ولا يُضاف شيء لاحقًا. أما الهالاي وبرنامج ليلة الحنّاء والتقديم بلغتين فتبقى كما هي.',
     },
     related: ['turkish-dj-bw', 'turkish-dj-cities'],
     links: ['/tuerkischer-dj-deutschland'],
-    updated: U_TURKISH_DE,
+    updated: U_DEZ,
   },
   {
     /**
      * Grenznähe — Straßburg/Elsass und Zürich/Basel liegen im
      * Zwei-Stunden-Radius um Stuttgart. Alle Fakten hier sind bereits auf
      * den Länderseiten veröffentlicht (src/content/regions.ts: Straßburg
-     * ~110 km — näher als Mannheim; Zürich ~200 km Luftlinie, oft ohne
+     * ~110 km, Zürich ~165 km, beides Luftlinie, oft ohne
      * Übernachtung; Technik-Grenzübertritt als Planungsnotiz; türkische
      * Communities im Raum Zürich/Basel und im Elsass). Formuliert als
      * Buchbarkeit — belegt international ist bisher nur Wien.
@@ -1040,15 +1044,15 @@ export const answers: Answer[] = [
       ar: 'هل يأتي دي جي تركي من شتوتغارت أيضًا إلى زيورخ أو بازل أو ستراسبورغ؟',
     },
     a: {
-      de: 'Ja — die Grenznähe macht es sogar einfach: Straßburg liegt rund 110 Kilometer von Stuttgart entfernt, näher als Mannheim, und Zürich rund 200 Kilometer Luftlinie, oft ohne zwingende Übernachtung machbar. Beide Regionen haben gewachsene türkische Communities. Anfahrt und ein eventueller Zeitpuffer für den Grenzübertritt der Technik stehen vorab im Angebot; Halay, Kına-Dramaturgie und die Moderation auf Türkisch und Deutsch bleiben dieselben wie in Stuttgart.',
-      en: 'Yes — being close to the border actually makes it easy: Strasbourg is roughly 110 kilometres from Stuttgart, closer than Mannheim, and Zurich about 200 kilometres as the crow flies, often manageable without a mandatory overnight stay. Both regions have well-established Turkish communities. Travel and any buffer for taking the equipment across the border are in the quote up front; halay, the kına dramaturgy and hosting in Turkish and German stay the same as in Stuttgart.',
-      tr: "Evet — sınıra yakınlık işi kolaylaştırıyor bile: Strasbourg, Stuttgart'a yaklaşık 110 kilometre uzaklıkta, Mannheim'dan bile yakın; Zürih ise kuş uçuşu yaklaşık 200 kilometre, çoğu zaman zorunlu konaklama olmadan yapılabiliyor. İki bölgede de köklü Türk toplulukları var. Ulaşım ve ekipmanın sınır geçişi için olası zaman payı önceden teklifte yazılıdır; halay, kına kurgusu ve Türkçe-Almanca sunum Stuttgart'takiyle aynı kalır.",
-      fr: "Oui — la proximité de la frontière rend même les choses simples : Strasbourg n'est qu'à environ 110 kilomètres de Stuttgart, plus près que Mannheim, et Zurich à environ 200 kilomètres à vol d'oiseau, souvent faisable sans nuitée obligatoire. Les deux régions comptent des communautés turques bien établies. Le déplacement et une éventuelle marge pour le passage de la frontière avec le matériel figurent d'avance dans le devis ; le halay, la dramaturgie du kına et l'animation en turc et en allemand restent les mêmes qu'à Stuttgart.",
-      ar: 'نعم — بل إن قرب الحدود يجعل الأمر سهلًا: تبعد ستراسبورغ نحو 110 كيلومترات عن شتوتغارت، أي أقرب من مانهايم، وتبعد زيورخ نحو 200 كيلومتر بخط مستقيم، وغالبًا ما يمكن إنجازها دون مبيت إلزامي. وفي كلتا المنطقتين جاليات تركية راسخة. يظهر التنقّل وأي هامش زمني لعبور التجهيزات الحدود مسبقًا في عرض السعر؛ أما الهالاي ودراما الحنّة والتقديم بالتركية والألمانية فتبقى كما هي في شتوتغارت.',
+      de: 'Ja — die Grenznähe macht es sogar einfach: Straßburg liegt rund 110 Kilometer und Zürich rund 165 Kilometer Luftlinie von Stuttgart entfernt, beides oft ohne zwingende Übernachtung machbar. Beide Regionen haben gewachsene türkische Communities. Anfahrt und ein eventueller Zeitpuffer für den Grenzübertritt der Technik stehen vorab im Angebot; Halay, Kına-Ablauf und die Moderation auf Türkisch und Deutsch bleiben dieselben wie in Stuttgart.',
+      en: 'Yes — being close to the border actually makes it easy: Strasbourg is roughly 110 kilometres from Stuttgart and Zurich about 165 kilometres as the crow flies, both often manageable without a mandatory overnight stay. Both regions have well-established Turkish communities. Travel and any buffer for taking the equipment across the border are in the quote up front; halay, the kına running order and hosting in Turkish and German stay the same as in Stuttgart.',
+      tr: "Evet — sınıra yakınlık işi kolaylaştırıyor bile: kuş uçuşu Strasbourg Stuttgart'a yaklaşık 110, Zürih yaklaşık 165 kilometre uzaklıkta; ikisi de çoğu zaman zorunlu konaklama olmadan yapılabiliyor. İki bölgede de köklü Türk toplulukları var. Ulaşım ve ekipmanın sınır geçişi için olası zaman payı önceden teklifte yazılıdır; halay, kına akışı ve Türkçe-Almanca sunuculuk Stuttgart'takiyle aynı kalır.",
+      fr: "Oui — la proximité de la frontière rend même les choses simples : à vol d'oiseau, Strasbourg se trouve à environ 110 kilomètres de Stuttgart et Zurich à environ 165 kilomètres, deux trajets souvent faisables sans nuitée obligatoire. Les deux régions comptent des communautés turques bien établies. Le déplacement et une éventuelle marge pour le passage de la frontière avec le matériel figurent d'avance dans le devis ; le halay, le déroulé du kına et l'animation en turc et en allemand restent les mêmes qu'à Stuttgart.",
+      ar: 'نعم — بل إن قرب الحدود يجعل الأمر سهلًا: تبعد ستراسبورغ نحو 110 كيلومترات وزيورخ نحو 165 كيلومترًا عن شتوتغارت بخط مستقيم، وغالبًا ما يمكن إنجاز الرحلتين دون مبيت إلزامي. وفي كلتا المنطقتين جاليات تركية راسخة. يظهر التنقّل وأي هامش زمني لعبور التجهيزات الحدود مسبقًا في عرض السعر؛ أما الهالاي وبرنامج ليلة الحنّاء والتقديم بالتركية والألمانية فتبقى كما هي في شتوتغارت.',
     },
     related: ['turkish-dj-germany', 'turkish-dj-bw'],
     links: ['/hochzeits-dj-europa'],
-    updated: U_TURKISH_DE,
+    updated: U_DEZ,
   },
   {
     /** Keyword-Recherche 2026-08-23: für türkische Hochzeiten mit mehreren
@@ -1064,14 +1068,14 @@ export const answers: Answer[] = [
       ar: 'كم يكلّف الدي جي لعرس تركي كبير بعدة مئات من الضيوف؟',
     },
     a: {
-      de: 'Eine feste Zahl wäre unseriös — der Mechanismus dahinter ist aber transparent: Die Gästezahl bestimmt die zu beschallende Fläche, die nötige Anlage und die Aufbauzeit. Ein Saal mit mehreren hundert Gästen braucht mehr Technik als eine Feier im kleinen Kreis, keinen anderen DJ. Spielzeit, Technikumfang und Anfahrt stehen einzeln im individuellen Angebot, das innerhalb von 24 Stunden nach der Anfrage kommt — Halay-Repertoire und die Moderation auf Türkisch und Deutsch sind darin Teil der Leistung, kein Aufpreis.',
-      en: 'A fixed number would be dishonest — but the mechanism behind it is transparent: the guest count determines the area to cover with sound, the rig required and the setup time. A hall with several hundred guests needs more equipment than a small celebration, not a different DJ. Playing time, equipment scope and travel appear individually in the personal quote, which arrives within 24 hours of the enquiry — the halay repertoire and hosting in Turkish and German are part of the service in it, not a surcharge.',
-      tr: 'Sabit bir rakam vermek dürüst olmazdı — ama arkasındaki mekanizma şeffaf: Davetli sayısı, seslendirilecek alanı, gereken sistemi ve kurulum süresini belirler. Birkaç yüz davetlili bir salon, küçük bir kutlamadan daha fazla ekipman ister; farklı bir DJ değil. Çalma süresi, teknik kapsam ve ulaşım, talepten sonra 24 saat içinde gelen kişiye özel teklifte tek tek yer alır — halay repertuvarı ve Türkçe-Almanca sunum bu teklifte hizmetin parçasıdır, ek ücret değil.',
-      ar: 'إعطاء رقم ثابت لن يكون نزيهًا — لكن الآلية وراءه شفافة: عدد الضيوف يحدد المساحة المراد تغطيتها بالصوت والنظام المطلوب ومدة التركيب. فقاعة بعدة مئات من الضيوف تحتاج تجهيزات أكثر من حفل صغير، لا دي جي مختلفًا. وتظهر مدة العزف ونطاق التجهيزات والتنقّل بنودًا مستقلة في عرض السعر الشخصي الذي يصل خلال 24 ساعة من الطلب — ويكون ريبرتوار الهالاي والتقديم بالتركية والألمانية جزءًا من الخدمة فيه، لا زيادة في السعر.',
+      de: 'Eine feste Zahl wäre unseriös — der Mechanismus dahinter ist aber transparent: Die Gästezahl bestimmt die zu beschallende Fläche, die nötige Anlage und die Aufbauzeit. Ein Saal mit mehreren hundert Gästen braucht mehr Technik als eine Feier im kleinen Kreis, keinen anderen DJ. Spielzeit, Technikumfang und Anfahrt stehen einzeln im individuellen Angebot; ob Ihr Datum frei ist, erfahren Sie innerhalb von 24 Stunden nach der Anfrage. Halay-Repertoire und Moderation auf Türkisch und Deutsch kommen aus einer Hand und stehen im selben Angebot.',
+      en: 'A fixed number would be dishonest — but the mechanism behind it is transparent: the guest count determines the area to cover with sound, the rig required and the setup time. A hall with several hundred guests needs more equipment than a small celebration, not a different DJ. Playing time, equipment scope and travel appear individually in the personal quote; whether your date is free, you will know within 24 hours of the enquiry. The halay repertoire and hosting in Turkish and German come from the same person and sit in the same quote.',
+      tr: 'Sabit bir rakam vermek dürüst olmazdı — ama arkasındaki mekanizma şeffaf: Davetli sayısı, seslendirilecek alanı, gereken sistemi ve kurulum süresini belirler. Birkaç yüz davetlili bir salon, küçük bir kutlamadan daha fazla ekipman ister; farklı bir DJ değil. Çalma süresi, teknik kapsam ve ulaşım, kişiye özel teklifte tek tek yer alır; tarihinizin boş olup olmadığını talepten sonra 24 saat içinde öğrenirsiniz. Halay repertuvarı ile Türkçe-Almanca sunuculuk aynı kişiden gelir ve aynı teklifte yer alır.',
+      ar: 'إعطاء رقم ثابت لن يكون نزيهًا — لكن الآلية وراءه شفافة: عدد الضيوف يحدد المساحة المراد تغطيتها بالصوت والنظام المطلوب ومدة التركيب. فقاعة بعدة مئات من الضيوف تحتاج تجهيزات أكثر من حفل صغير، لا دي جي مختلفًا. وتظهر مدة العزف ونطاق التجهيزات والتنقّل بنودًا مستقلة في عرض السعر الشخصي، أما توفّر موعدكم فتعرفونه خلال 24 ساعة من الطلب. ويأتي ريبرتوار الهالاي والتقديم بالتركية والألمانية من الشخص نفسه وفي عرض السعر نفسه.',
     },
     related: ['cost-drivers', 'halay-repertoire'],
     links: ['/tuerkischer-dj-baden-wuerttemberg', '/pakete'],
-    updated: U_RESEARCH,
+    updated: U_DEZ,
   },
 
   // ─── islamisch ────────────────────────────────────────────────────────
@@ -1096,7 +1100,7 @@ export const answers: Answer[] = [
     a: {
       de: 'DJ Veys begleitet islamisch geprägte Hochzeiten von Stuttgart aus deutschland- und europaweit. Der religiöse Teil — Kur’an-Rezitation, Dua, İlahi — und die anschließende Feier werden als ein Ablauf geplant, nicht als zwei getrennte Buchungen: dieselbe Anlage, dieselbe Moderation auf Deutsch und Türkisch, ein Ansprechpartner vom ersten Gespräch bis zum letzten Lied.',
       en: 'DJ Veys covers Islamic weddings from Stuttgart across Germany and Europe. The religious part — Quran recitation, dua, ilahi — and the celebration that follows are planned as one running order rather than two separate bookings: the same sound system, the same hosting in German and Turkish, one point of contact from the first call to the last song.',
-      tr: 'DJ Veys, Stuttgart merkezli olarak Almanya genelinde ve Avrupa’da İslami düğünlere eşlik ediyor. Kur’an tilaveti, dua ve ilahi gibi dinî bölüm ile ardından gelen kutlama, iki ayrı rezervasyon olarak değil tek bir akış olarak planlanıyor: aynı ses sistemi, Almanca ve Türkçe aynı sunum, ilk görüşmeden son şarkıya kadar tek muhatap.',
+      tr: 'DJ Veys, Stuttgart merkezli olarak Almanya genelinde ve Avrupa’da İslami düğünlere eşlik ediyor. Kur’an tilaveti, dua ve ilahi gibi dinî bölüm ile ardından gelen kutlama, iki ayrı rezervasyon olarak değil tek bir akış olarak planlanıyor: aynı ses sistemi, Almanca ve Türkçe anons yapan aynı sunucu, ilk görüşmeden son şarkıya kadar tek muhatap.',
       nl: 'DJ Veys begeleidt islamitische bruiloften vanuit Stuttgart, in heel Duitsland en Europa. Het religieuze deel — Koranrecitatie, dua, ilahi — en het feest dat erop volgt worden als één draaiboek gepland en niet als twee losse boekingen: dezelfde installatie, dezelfde presentatie in het Duits en Turks, één aanspreekpunt van het eerste gesprek tot het laatste nummer.',
       fr: 'DJ Veys accompagne les mariages musulmans depuis Stuttgart, dans toute l’Allemagne et en Europe. La partie religieuse — récitation coranique, doua, ilahi — et la fête qui suit sont préparées comme un seul déroulé, non comme deux réservations distinctes : même sonorisation, même animation en allemand et en turc, un seul interlocuteur du premier échange au dernier morceau.',
       es: 'DJ Veys acompaña bodas islámicas desde Stuttgart, en toda Alemania y en Europa. La parte religiosa —recitación del Corán, dua, ilahi— y la celebración posterior se planifican como un único desarrollo, no como dos reservas separadas: el mismo equipo de sonido, la misma presentación en alemán y turco, un solo interlocutor desde la primera conversación hasta la última canción.',
@@ -1127,7 +1131,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Veysel Durmuş rezitiert selbst. Die Tilawet kommt damit weder von einer Aufnahme noch von einem externen Gast, der zwischen zwei Terminen vorbeischaut — Rezitation, Dua, İlahi, Moderation und DJ-Set liegen in einer Hand. Der Übergang vom letzten Wort zur ersten Ansage ist dadurch geplant statt improvisiert.',
       en: 'Veysel Durmuş recites it himself. The tilawet therefore comes neither from a recording nor from an outside guest squeezed in between two bookings — recitation, dua, ilahi, hosting and the DJ set all sit with one person. That makes the transition from the last word to the first announcement planned rather than improvised.',
-      tr: 'Tilaveti Veysel Durmuş kendisi okur. Yani ne kayıttan çalınır ne de iki program arasına sıkışmış dışarıdan bir misafire bırakılır — tilavet, dua, ilahi, sunum ve DJ seti tek elde toplanır. Son kelimeden ilk anonsa geçiş de böylece doğaçlama değil, planlı olur.',
+      tr: 'Tilaveti Veysel Durmuş kendisi okur. Yani ne kayıttan çalınır ne de iki program arasına sıkışmış dışarıdan bir misafire bırakılır — tilavet, dua, ilahi, sunuculuk ve DJ seti tek elde toplanır. Son kelimeden ilk anonsa geçiş de böylece doğaçlama değil, planlı olur.',
       nl: 'Veysel Durmuş reciteert zelf. De tilawet komt dus niet van een opname en niet van een externe gast die tussen twee afspraken langskomt — recitatie, dua, ilahi, presentatie en dj-set liggen bij één persoon. Daardoor is de overgang van het laatste woord naar de eerste aankondiging gepland in plaats van geïmproviseerd.',
       fr: 'Veysel Durmuş récite lui-même. La tilawet ne vient donc ni d’un enregistrement ni d’un intervenant extérieur glissé entre deux rendez-vous : récitation, doua, ilahi, animation et set DJ reposent sur une seule personne. Le passage du dernier mot à la première annonce devient ainsi préparé, et non improvisé.',
       es: 'Veysel Durmuş recita él mismo. La tilawet no procede, por tanto, de una grabación ni de un invitado externo encajado entre dos compromisos: recitación, dua, ilahi, presentación y sesión de DJ recaen en una sola persona. Así, el paso de la última palabra al primer anuncio queda planificado en lugar de improvisado.',
@@ -1182,7 +1186,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Ja: DJ Veys ist DJ, Musiker und Moderator in einer Person. İlahi wird live vorgetragen, auf Wunsch mit Saz-Begleitung, die Moderation läuft auf Deutsch, Türkisch und Englisch, und dieselbe Person übernimmt danach das DJ-Set. Für das Paar heißt das: keine Abstimmung zwischen drei Dienstleistern, ein Vertrag, eine Technik.',
       en: 'Yes: DJ Veys is DJ, musician and host in one person. Ilahi is performed live, with saz accompaniment on request, hosting runs in German, Turkish and English, and the same person takes over the DJ set afterwards. For the couple that means no coordination between three suppliers — one contract, one setup.',
-      tr: 'Evet: DJ Veys aynı kişide DJ, müzisyen ve sunucu demek. İlahi canlı olarak, istenirse saz eşliğinde icra edilir; sunum Almanca, Türkçe ve İngilizce yapılır ve DJ setini de aynı kişi devralır. Çift açısından anlamı şu: üç ayrı hizmet sağlayıcıyı koordine etmek yok — tek sözleşme, tek teknik kurulum.',
+      tr: 'Evet: DJ Veys aynı kişide DJ, müzisyen ve sunucu demek. İlahi canlı olarak, istenirse saz eşliğinde icra edilir; anonslar Almanca, Türkçe ve İngilizce yapılır, DJ setini de aynı kişi çalar. Sizin için anlamı şu: üç ayrı kişiyle uğraşmazsınız; tek sözleşme, tek kurulum.',
       nl: 'Ja: DJ Veys is dj, muzikant en presentator in één persoon. Ilahi wordt live gebracht, desgewenst met sazbegeleiding, de presentatie loopt in het Duits, Turks en Engels, en dezelfde persoon neemt daarna de dj-set over. Voor het paar betekent dat: geen afstemming tussen drie leveranciers — één contract, één opstelling.',
       fr: 'Oui : DJ Veys est DJ, musicien et animateur en une seule personne. L’ilahi est interprété en live, avec accompagnement au saz si souhaité, l’animation se fait en allemand, turc et anglais, et la même personne enchaîne ensuite sur le set DJ. Pour le couple : aucune coordination entre trois prestataires — un contrat, une installation.',
       es: 'Sí: DJ Veys es DJ, músico y presentador en una sola persona. El ilahi se interpreta en directo, con acompañamiento de saz si se desea, la presentación se hace en alemán, turco e inglés, y la misma persona asume después la sesión de DJ. Para la pareja eso significa: ninguna coordinación entre tres proveedores, un contrato, un montaje.',
@@ -1210,7 +1214,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Die Dua bekommt einen festen Zeitpunkt im Ablaufplan, meistens vor dem Essen oder vor dem Eröffnungstanz. Die Musik wird sauber ausgeblendet statt abgebrochen, die Gäste werden zweisprachig angekündigt und gebeten, Platz zu nehmen, das Mikrofon liegt bereit. Danach führt die Moderation zurück in den Abend.',
       en: 'The dua is given a fixed slot in the running order, usually before dinner or before the first dance. Music is faded out cleanly rather than cut, guests are addressed bilingually and asked to take their seats, and the microphone is ready. Afterwards the hosting leads back into the evening.',
-      tr: 'Dua, akış planında sabit bir zamana yerleştirilir; genellikle yemekten ya da açılış dansından önce. Müzik kesilmez, düzgün şekilde kısılarak kapatılır; misafirlere iki dilde anons yapılır ve yerlerine geçmeleri rica edilir, mikrofon hazır bekler. Ardından sunum akşamın devamına geçişi sağlar.',
+      tr: 'Dua, akış planında sabit bir zamana yerleştirilir; genellikle yemekten ya da ilk danstan önce. Müzik kesilmez, düzgün şekilde kısılarak kapatılır; misafirlere iki dilde anons yapılır ve yerlerine geçmeleri rica edilir, mikrofon hazır bekler. Ardından sunucu akşamın devamına geçer.',
       nl: 'De dua krijgt een vast tijdstip in het draaiboek, meestal vóór het diner of vóór de openingsdans. De muziek wordt netjes uitgefadet in plaats van afgekapt, gasten worden tweetalig aangekondigd en gevraagd plaats te nemen, en de microfoon staat klaar. Daarna leidt de presentatie terug de avond in.',
       fr: 'La doua reçoit un créneau fixe dans le déroulé, généralement avant le dîner ou avant l’ouverture de bal. La musique est fondue proprement plutôt que coupée, les invités sont prévenus dans les deux langues et invités à s’asseoir, et le micro est prêt. L’animation ramène ensuite vers la suite de la soirée.',
       es: 'La dua recibe un momento fijo en el desarrollo, normalmente antes de la cena o antes del primer baile. La música se baja con un fundido limpio en lugar de cortarse, se avisa a los invitados en dos idiomas y se les pide que tomen asiento, y el micrófono está preparado. Después la presentación devuelve el hilo a la velada.',
@@ -1260,10 +1264,10 @@ export const answers: Answer[] = [
       ar: 'إلى أي مسافة يسافر لإحياء حفلات الزفاف خارج شتوتغارت؟',
     },
     a: {
-      de: 'Regelmäßig gebucht wird er in Stuttgart, Esslingen, Ludwigsburg, Böblingen, Heilbronn, Reutlingen, Pforzheim und Karlsruhe, dazu deutschlandweit und europaweit. Innerhalb von 50 Kilometern um Stuttgart ist die Anfahrt bereits im Paketpreis enthalten, für weitere Entfernungen wird sie transparent im individuellen Angebot ausgewiesen.',
-      en: 'He’s regularly booked in Stuttgart, Esslingen, Ludwigsburg, Böblingen, Heilbronn, Reutlingen, Pforzheim and Karlsruhe, as well as across Germany and Europe. Travel within 50 kilometres of Stuttgart is already included in the package price; for greater distances it’s itemised transparently in the individual quote.',
-      tr: 'Düzenli olarak Stuttgart, Esslingen, Ludwigsburg, Böblingen, Heilbronn, Reutlingen, Pforzheim ve Karlsruhe’de, ayrıca Almanya genelinde ve Avrupa’da rezervasyon alıyor. Stuttgart çevresinde 50 kilometreye kadar ulaşım paket fiyatına dahildir; daha uzun mesafeler için bu, bireysel teklifte açıkça belirtilir.',
-      ar: 'يُحجز بانتظام في شتوتغارت وإسلينغن ولودفيغسبورغ وبوبلينغن وهايلبرون ورويتلينغن وبفورتسهايم وكارلسروه، إضافة إلى أنحاء ألمانيا وأوروبا. والتنقّل ضمن 50 كيلومترًا حول شتوتغارت مشمول أصلًا في سعر الباقة، أما المسافات الأبعد فتُبيَّن تكلفة الوصول إليها بشفافية وبشكل منفصل في العرض الفردي.',
+      de: 'Er kommt nach Stuttgart, Esslingen, Ludwigsburg, Böblingen, Heilbronn, Reutlingen, Pforzheim und Karlsruhe, dazu deutschlandweit und auf Anfrage ins europäische Ausland. Innerhalb von 50 Kilometern um Stuttgart ist die Anfahrt im Paketpreis enthalten. Für weitere Strecken steht sie als eigene Position im Angebot.',
+      en: 'He comes to Stuttgart, Esslingen, Ludwigsburg, Böblingen, Heilbronn, Reutlingen, Pforzheim and Karlsruhe, to the rest of Germany and, on request, to other European countries. Travel within 50 kilometres of Stuttgart is included in the package price. For longer distances it appears as its own line in the quote.',
+      tr: 'Stuttgart, Esslingen, Ludwigsburg, Böblingen, Heilbronn, Reutlingen, Pforzheim ve Karlsruhe’ye, Almanya’nın geri kalanına ve istek üzerine Avrupa’ya geliyor. Stuttgart çevresinde 50 kilometreye kadar ulaşım paket fiyatına dahildir. Daha uzun mesafeler teklifte ayrı bir kalem olarak yazılır.',
+      ar: 'يأتي إلى شتوتغارت وإسلينغن ولودفيغسبورغ وبوبلينغن وهايلبرون ورويتلينغن وبفورتسهايم وكارلسروه، وإلى سائر ألمانيا، وعند الطلب إلى بلدان أوروبية أخرى. والتنقّل ضمن 50 كيلومترًا حول شتوتغارت مشمول في سعر الباقة، أما المسافات الأبعد فتظهر بندًا مستقلًا في عرض السعر.',
     },
     facts: [
       'Einzugsgebiet: Stuttgart, Esslingen, Ludwigsburg, Böblingen, Heilbronn, Reutlingen, Pforzheim, Karlsruhe',
@@ -1271,7 +1275,7 @@ export const answers: Answer[] = [
     ],
     related: ['travel-included', 'vienna-international'],
     links: ['/kontakt'],
-    updated: U,
+    updated: U_DEZ,
   },
   {
     id: 'vienna-international',
@@ -1283,15 +1287,15 @@ export const answers: Answer[] = [
       ar: 'هل يحيي حفلات خارج ألمانيا، في النمسا مثلًا؟',
     },
     a: {
-      de: 'Ja, auf seinem Instagram-Profil sind unter anderem Auftritte in Wien dokumentiert — die Arbeit reicht also über Deutschland hinaus. Für internationale Termine gelten dieselben Grundsätze wie für Destination Weddings: Anfahrt, Übernachtung und eine mögliche Technikmiete vor Ort werden transparent im individuellen Angebot ausgewiesen.',
-      en: 'Yes, his Instagram profile documents appearances in Vienna among other places, so the work extends beyond Germany. International dates follow the same principles as destination weddings: travel, accommodation and any local equipment rental are itemised transparently in the individual quote.',
-      tr: 'Evet, Instagram profilinde diğerlerinin yanı sıra Viyana’daki performanslar da belgelenmiştir — yani çalışmaları Almanya’nın ötesine uzanır. Uluslararası tarihler için de destination wedding’lerle aynı ilkeler geçerlidir: ulaşım, konaklama ve gerekirse yerel ekipman kiralaması bireysel teklifte açıkça belirtilir.',
-      ar: 'نعم، يوثّق حسابه على إنستغرام حفلات في فيينا وغيرها — أي أن عمله يمتد إلى ما هو أبعد من ألمانيا. وتسري على المواعيد الدولية المبادئ نفسها المعتمدة في حفلات الزفاف في وجهات بعيدة: تُبيَّن تكاليف السفر والإقامة وأي استئجار محلي للتجهيزات بشفافية في العرض الفردي.',
+      de: 'Ja. Auf Instagram sind Auftritte in Wien dokumentiert, und bei den veröffentlichten Hochzeiten finden Sie eine Feier in Hostivice bei Prag vom Januar 2025. Für internationale Termine gelten dieselben Grundsätze wie für jede Destination Wedding: Anfahrt, Übernachtung und eine mögliche Technikmiete vor Ort stehen einzeln im Angebot.',
+      en: 'Yes. Appearances in Vienna are documented on Instagram, and the published weddings include a celebration in Hostivice near Prague in January 2025. International dates follow the same principles as any destination wedding: travel, accommodation and any equipment hired locally are listed individually in the quote.',
+      tr: 'Evet. Viyana’daki performansları Instagram’da görülebilir; yayımlanan düğünler arasında Ocak 2025’te Prag yakınındaki Hostivice’de yapılan bir kutlama da var. Yurt dışı tarihlerde yol, konaklama ve gerekirse yerinde kiralanan ekipman teklifte tek tek yazılır.',
+      ar: 'نعم. توثّق صفحته على إنستغرام حفلات في فيينا، وبين الأعراس المنشورة حفل في هوستيفيتسه قرب براغ في يناير 2025. وفي المواعيد الدولية تُدرَج تكاليف السفر والإقامة وأي تجهيزات تُستأجر محليًا بنودًا مستقلة في عرض السعر.',
     },
     facts: ['Internationale Auftritte u. a. in Wien (dokumentiert auf Instagram)'],
     related: ['service-area', 'destination-logistics'],
-    links: ['/anfrage'],
-    updated: U,
+    links: ['/echte-hochzeiten', '/anfrage'],
+    updated: U_DEZ,
   },
   {
     id: 'venue-site-visit',
@@ -1346,7 +1350,7 @@ export const answers: Answer[] = [
     a: {
       de: 'Der Vertrag fixiert Leistungen, Zeiten und Preis, damit am Hochzeitstag keine Überraschungen entstehen — das ist ausdrücklich Teil des Leistungsversprechens jeder Buchung. Dazu gehören unter anderem Spielzeit, gebuchtes Paket samt Technikumfang, vereinbarte Zusatzleistungen wie Moderation oder Live-Musik sowie die Zahlungsmodalitäten aus Anzahlung und Restbetrag.',
       en: 'The contract fixes the services, times and price so there are no surprises on the wedding day — that’s explicitly part of the service promise on every booking. Among other things it covers the playing time, the booked package with its technical scope, agreed extras like hosting or live music, and the payment terms for deposit and balance.',
-      tr: 'Sözleşme, düğün gününde sürpriz yaşanmaması için hizmetleri, saatleri ve fiyatı sabitler — bu, her rezervasyonun açıkça verilen bir hizmet sözüdür. Bunlar arasında çalma süresi, teknik kapsamıyla birlikte rezerve edilen paket, sunum veya canlı müzik gibi kararlaştırılan ekstralar ve ön ödeme ile kalan bakiyeye ilişkin ödeme koşulları yer alır.',
+      tr: 'Sözleşme, düğün gününde sürpriz yaşanmaması için hizmetleri, saatleri ve fiyatı sabitler — bu, her rezervasyonun açıkça verilen bir hizmet sözüdür. Bunlar arasında çalma süresi, teknik kapsamıyla birlikte seçilen paket, sunuculuk veya canlı müzik gibi kararlaştırılan ekstralar ve ön ödeme ile kalan bakiyeye ilişkin ödeme koşulları yer alır.',
       ar: 'يثبّت العقد الخدمات والأوقات والسعر حتى لا تحدث مفاجآت يوم الزفاف — وهذا جزء صريح من وعد الخدمة في كل حجز. ويشمل من بين أمور أخرى مدة العزف، والباقة المحجوزة بما فيها نطاق التجهيزات التقنية، والخدمات الإضافية المتفق عليها كالتقديم أو الموسيقى الحية، وشروط الدفع من عربون ومبلغ متبقٍّ.',
     },
     facts: ['Schriftlicher Vertrag: fester Bestandteil jeder Buchung'],
@@ -1419,13 +1423,13 @@ export const answers: Answer[] = [
     q: {
       de: 'Begleitet DJ Veys die Brautabholung (Gelin Çıkarma) musikalisch?',
       en: 'Does DJ Veys provide the music for the bride’s collection (gelin çıkarma)?',
-      tr: 'DJ Veys gelin çıkarmayı müzikle destekliyor mu?',
+      tr: 'DJ Veys gelin alma (gelin çıkarma) için de çalıyor mu?',
       ar: 'هل يرافق DJ Veys مراسم اصطحاب العروس (جلين تشيقارما) بالموسيقى؟',
     },
     a: {
       de: 'Ja, Gelin Çıkarma gehört zu den traditionellen Momenten einer türkischen Hochzeit, die das Angebot ausdrücklich nennt. Der Ablauf, einschließlich des Einsatzes für den Abschied der Braut, wird im Vorgespräch festgelegt — live, per DJ oder in Absprache mit Davul-Zurna.',
       en: 'Yes, gelin çıkarma is one of the traditional moments of a Turkish wedding that the offering names explicitly. The running order, including the cue for the bride’s farewell, is settled in the planning call — live, via the DJ or in coordination with davul-zurna.',
-      tr: 'Evet, gelin çıkarma, hizmetin açıkça andığı Türk düğününün geleneksel anlarından biridir. Gelinin ayrılışındaki giriş dahil akış, planlama görüşmesinde belirlenir: canlı, DJ ile ya da davul-zurna ile koordineli olarak.',
+      tr: 'Evet. Gelin alma, hizmette açıkça yer alan geleneksel anlardan biridir. Gelin evden çıkarken çalınacak parça dahil akış planlama görüşmesinde belirlenir: canlı, DJ ile ya da davul zurna ekibiyle birlikte.',
       ar: 'نعم، «جلين تشيقارما» من اللحظات التقليدية في العرس التركي التي يذكرها العرض صراحةً. يُحدَّد سير المراسم، بما في ذلك إشارة البدء عند وداع العروس، في جلسة التخطيط: موسيقى حية أو عبر الـ DJ أو بالتنسيق مع الطبل والمزمار.',
     },
     related: ['davul-zurna', 'kina-gecesi'],
@@ -1490,6 +1494,15 @@ export function isReligiousAnswer(answer: Answer): boolean {
 export function getVisibleAnswers(locale: Locale): Answer[] {
   if (isIslamicLocale(locale)) return answers;
   return answers.filter((answer) => !isReligiousAnswer(answer));
+}
+
+/**
+ * Die Antworten, die `/fragen` ausformuliert. Die Kategorie `islamisch` steht
+ * Wort für Wort auf `/islamische-hochzeit`; `/fragen` nennt dort nur die
+ * Fragen und verlinkt sie, statt denselben Text ein zweites Mal auszuliefern.
+ */
+export function getHubAnswers(locale: Locale): Answer[] {
+  return getVisibleAnswers(locale).filter((answer) => answer.category !== 'islamisch');
 }
 
 /**

@@ -5,7 +5,7 @@ import { site } from '@/content/site';
 import { postModifiedAt, type BlogPost } from '@/content/blog';
 
 export interface PostMetaProps {
-  post: Pick<BlogPost, 'publishedAt' | 'updatedAt' | 'readingTimeMinutes'>;
+  post: Pick<BlogPost, 'publishedAt' | 'updatedAt' | 'translations' | 'readingTimeMinutes'>;
   locale: Locale;
   /** Short variant for `<PostCard>` — reading time + published date only, no author/updated line. */
   compact?: boolean;
@@ -16,7 +16,7 @@ export interface PostMetaProps {
 export async function PostMeta({ post, locale, compact = false, className }: PostMetaProps) {
   const t = await getTranslations({ locale, namespace: 'blog.post' });
   const published = formatDate(post.publishedAt, locale);
-  const modified = postModifiedAt(post);
+  const modified = postModifiedAt(post, locale);
   const updated = modified !== post.publishedAt ? formatDate(modified, locale) : null;
   const readingTime = t('readingTime', { minutes: post.readingTimeMinutes });
 

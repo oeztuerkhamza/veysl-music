@@ -5,6 +5,7 @@ import type { Locale } from '@/i18n/routing';
 import { Link, getPathname } from '@/i18n/navigation';
 import { absoluteUrl } from '@/lib/seo';
 import { JsonLd } from '@/lib/json-ld';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { Eyebrow } from '@/components/ui/eyebrow';
@@ -17,11 +18,18 @@ import {
   resolveBlogLocale,
   getReadyLocalesForPost,
 } from '@/content/blog';
-import { buildRatgeberPostMetadata, ratgeberIndexUrl, ratgeberPostUrl } from '@/components/blog/blog-seo';
+import {
+  buildRatgeberPostMetadata,
+  postCoverUrl,
+  postParamsByLocale,
+  ratgeberIndexUrl,
+  ratgeberPostUrl,
+} from '@/components/blog/blog-seo';
 import { buildPostJsonLd } from '@/components/blog/blog-json-ld';
 import { PostCover } from '@/components/blog/post-cover';
 import { PostMeta } from '@/components/blog/post-meta';
 import { PostBody } from '@/components/blog/post-body';
+import { PostSources } from '@/components/blog/post-sources';
 import { RelatedPosts } from '@/components/blog/related-posts';
 import { BlogCta } from '@/components/blog/blog-cta';
 import { BlogCtaInline } from '@/components/blog/blog-cta-inline';
@@ -108,7 +116,16 @@ export default async function RatgeberPostPage({ params }: PageProps) {
   const pageUrl = ratgeberPostUrl(locale, post);
   const indexUrl = ratgeberIndexUrl(locale);
   const homeUrl = absoluteUrl('/', locale);
-  const jsonLd = buildPostJsonLd({ post, content, locale, pageUrl, indexUrl, indexLabel: t('index.eyebrow'), homeUrl });
+  const jsonLd = buildPostJsonLd({
+    post,
+    content,
+    locale,
+    pageUrl,
+    indexUrl,
+    indexLabel: t('index.eyebrow'),
+    homeUrl,
+    imageUrl: await postCoverUrl(post, locale),
+  });
 
   return (
     <>
@@ -139,6 +156,7 @@ export default async function RatgeberPostPage({ params }: PageProps) {
       <Section className="pt-0">
         <Container size="narrow">
           <PostBody body={content.body} midCta={<BlogCtaInline />} />
+          <PostSources sources={content.sources} locale={locale} />
 
           <FurtherReadingLinks links={post.links} locale={locale} title={t('post.furtherReadingTitle')} />
           <RelatedAnswerLinks ids={post.relatedAnswers} locale={locale} title={t('post.relatedAnswersTitle')} />
@@ -149,6 +167,12 @@ export default async function RatgeberPostPage({ params }: PageProps) {
       <RelatedPosts post={post} locale={locale} />
 
       <BlogCta />
+      <PageLanguages
+        locale={locale}
+        pathname="/ratgeber/[slug]"
+        paramsByLocale={postParamsByLocale(post, getReadyLocalesForPost(post))}
+        availableLocales={getReadyLocalesForPost(post)}
+      />
     </>
   );
 }

@@ -4,11 +4,13 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/seo';
 import { getSite } from '@/content/get-site';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
+import { ProseSections } from '@/components/pages/prose-sections';
 import { FinalCta } from '@/components/pages/final-cta';
 import { ContactForm } from '@/components/contact/contact-form';
 import { WhatsappCtaCard } from '@/components/whatsapp/whatsapp-cta-card';
@@ -142,6 +144,8 @@ export default async function KontaktPage({ params }: PageProps) {
         </Container>
       </Section>
 
+      <ProseSections namespace="contact" locale={locale} />
+
       {/*
         Hier stand ein eigener Abschnitt, der nichts enthielt als einen
         einzelnen Button nach /anfrage — über 300 px Höhe, ohne Überschrift,
@@ -171,6 +175,7 @@ export default async function KontaktPage({ params }: PageProps) {
       </Section>
 
       <FinalCta compact />
+      <PageLanguages locale={locale} pathname="/kontakt" />
     </>
   );
 }

@@ -1,7 +1,9 @@
 /**
  * TODO(kunde): Presse-Fotos (ZIP), Technical Rider (PDF) und das vollständige
- * EPK-PDF existieren noch nicht als Dateien — Downloads bleiben `href: null`
- * und werden im UI als "in Vorbereitung" dargestellt (epk.downloadPending).
+ * EPK-PDF existieren noch nicht als Dateien — Downloads bleiben `href: null`.
+ * Solange alle drei fehlen, blendet /epk den ganzen Abschnitt aus; sobald eine
+ * Datei vorliegt, erscheinen die übrigen als "in Vorbereitung"
+ * (epk.downloadPending).
  * Partner-Logos und Presseerwähnungen sind unverifiziert und bleiben leer,
  * bis der Kunde sie freigibt.
  *
@@ -19,11 +21,14 @@
  * Die Maße unten sind die echten Pixelmaße der Dateien — `next/image` braucht
  * sie für die Reservierung des Platzes; ein falscher Wert erzeugt genau das
  * Layout-Springen, das der Rest des Projekts sorgfältig vermeidet.
+ *
+ * Die Alt-Texte stehen übersetzt in messages/*.json (`epk.personalStoryAlt`,
+ * `epk.setupDetailAlt`), damit nicht jede Sprachversion deutsche Bildtexte
+ * ausliefert.
  */
 
 export interface EpkImage {
   src: string;
-  alt: string;
   width: number;
   height: number;
 }
@@ -31,18 +36,16 @@ export interface EpkImage {
 export const epkImages: {
   /** Persönliches Bild neben der Bio (Bergwandern/Auftanken-Kontext). */
   personalStory: EpkImage | null;
-  /** Kleines Detailbild "Setup & Soundcheck" — bewusst nicht als Hero. */
+  /** Veysel am Pult, neben „Was er auf Ihrer Feier macht" — bewusst nicht als Hero. */
   setupDetail: EpkImage | null;
 } = {
   personalStory: {
     src: '/images/veys/saz-bank-4x5.jpg',
-    alt: 'Veysel Durmuş spielt Bağlama auf einer Bank im Freien, Weinberge und Ortschaft im Hintergrund',
     width: 1278,
     height: 1597,
   },
   setupDetail: {
     src: '/images/veys/setup-licht-4x5.jpg',
-    alt: 'Veysel Durmuş an seinem beleuchteten DJ-Pult, Bodennebel und Lichtstimmung im Saal',
     width: 959,
     height: 1199,
   },

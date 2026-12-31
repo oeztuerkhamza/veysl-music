@@ -2,597 +2,538 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "hochzeitslocation akustik checkliste". */
 export const akustikDe = `
-## Akustik entscheidet mehr über den Abend als die Deko
+Klatschen Sie bei der Besichtigung einmal kräftig in die Hände. Ist es sofort wieder still, lässt
+sich in dem Raum gut reden und feiern. Klingt der Schlag lange nach, versteht man Reden schlecht.
+Dagegen lässt sich etwas tun, wenn der DJ es vorher weiß.
 
-Bei der Locationbesichtigung fällt der Blick meist zuerst auf Deko-Potenzial, Lichtstimmung
-und Fotomotive — die Akustik des Raums wird selten aktiv geprüft, obwohl sie direkt
-darüber entscheidet, wie gut Musik, Reden und Moderation im Raum ankommen. Ein
-optisch perfekter Saal mit schlechter Akustik kann einen Abend akustisch anstrengend
-machen, ganz unabhängig von der Qualität der eingesetzten Technik.
+## So geht der Klatschtest
 
-## Warum Akustik technisch nicht "einfach reparierbar" ist
+1. Stellen Sie sich in die Mitte, klatschen Sie einmal, und zählen Sie, bis es still ist.
+2. Wiederholen Sie das auf der Tanzfläche und am hintersten Tisch.
+3. Eine Person sagt vorn einen Satz in normaler Lautstärke. Versteht man hinten jedes Wort?
+4. Nehmen Sie alles kurz mit dem Handy auf.
 
-Ein verbreiteter Irrglaube: "Das gleicht die Technik schon aus." Richtig ist, dass gute
-Technik viel ausgleichen kann — aber ein Raum mit extremem Hall, etwa durch hohe
-Steinwände, Glasflächen und harte Böden ohne textile Elemente, bleibt auch mit
-hochwertiger Anlage akustisch herausfordernd. Je früher solche Eigenschaften bekannt
-sind, desto gezielter lässt sich die Technik darauf einstellen.
+Ein leerer Raum hallt stärker als ein voller, denn Gäste, Kleidung und Tischdecken schlucken Schall.
+Ein kurzer Nachklang ist am Hochzeitstag oft weg. Zählen Sie mehrere Sekunden, bleibt das Problem
+auch mit Gästen bestehen.
 
-## Worauf bei der Besichtigung konkret zu achten ist
+## Worauf achten Sie bei Decke, Wand und Boden?
 
-| Merkmal | Warum relevant |
-|---|---|
-| Deckenhöhe | Hohe Decken erzeugen oft mehr Nachhall, besonders in großen, leeren Räumen |
-| Oberflächen | Stein, Glas und harte Böden reflektieren Schall stärker als Holz, Stoff oder Teppich |
-| Raumform | Lange, schmale Räume verteilen Schall anders als quadratische oder runde |
-| Vorhandene Textilien | Vorhänge, Tischdecken, Teppiche dämpfen Nachhall spürbar |
-| Anzahl der Gäste im Raum | Ein voller Raum klingt akustisch oft deutlich anders als ein leerer bei der Besichtigung |
-| Nebenräume | Wird gleichzeitig in einem zweiten Raum gefeiert, beeinflusst das die Beschallungsplanung |
+| Merkmal | Günstig | Schwieriger |
+|---|---|---|
+| Decke | niedrig, abgehängt oder aus Holz | sehr hoch, Beton oder Kuppel |
+| Wände | Vorhänge, Stoff, Holz | nackter Stein, große Fenster |
+| Boden | Holz oder Teppich | Fliesen oder Stein |
+| Form | fast quadratisch | lang und schmal, mit Säulen |
+| Tanzfläche | in der Mitte vor der Bühne | in einer Ecke oder im Nebenraum |
+| Tische | einige Meter neben den Lautsprechern | direkt davor |
 
-## Warum sich Akustik nicht "irgendwie" mit mehr Lautstärke lösen lässt
+Zwei oder drei schwierige Punkte sind kein Grund abzusagen. Kommen alle zusammen, sollte der DJ den
+Raum vorher sehen.
 
-Ein verbreiteter Reflex bei akustischen Problemen ist, einfach lauter zu drehen. In
-einem hallenden Raum verschärft das den Effekt meist eher, statt ihn zu beheben — mehr
-Lautstärke bedeutet auch mehr reflektierten Schall. Die eigentliche Lösung liegt fast
-immer in gezielter Positionierung der Lautsprecher, angepasster Klangregelung und den
-oben genannten dämpfenden Elementen, nicht in einer höheren Ausgangslautstärke.
+## Warum hilft lauter drehen nicht?
 
-## Der Trick mit der Klatsch-Probe
+Mit der Lautstärke wächst auch der Schall, der von den Wänden zurückkommt. Die Musik verschwimmt,
+und Sprache versteht man noch schlechter. Beim Tanzen fällt das wenig auf. Bei einer Rede oder beim
+Aufrufen der Tische zur Takı strengt es alle an.
 
-Ein einfacher, sofort durchführbarer Test bei der Besichtigung: einmal laut in die Hände
-klatschen und auf den Nachklang hören. Verklingt der Ton schnell, ist der Raum eher
-"trocken" und akustisch unkompliziert. Hallt er spürbar nach, deutet das auf einen
-Raum hin, der bei Musik und Sprache zu einem verwaschenen Klangbild neigen kann — hier
-lohnt sich eine gezielte technische Vorbereitung.
+Besser ist es, die Lautsprecher auf die Gäste zu richten statt auf eine Wand. In langen Räumen
+klingen mehrere kleine besser als zwei große.
 
-## Warum ein leerer Raum irreführend klingt
+## Was können Sie selbst gegen Hall tun?
 
-Ein entscheidender, oft übersehener Punkt: Ein leerer Saal bei der Besichtigung klingt
-akustisch fast immer "härter" als derselbe Raum voller Gäste. Menschen, Kleidung und
-gedeckte Tische schlucken Schall spürbar. Wer bei der Besichtigung einen sehr hallenden
-leeren Raum erlebt, muss also nicht zwingend an der Location zweifeln — aber die
-Beobachtung sollte trotzdem an den DJ oder Techniker weitergegeben werden.
+- Vorhänge vor den Fenstern zuziehen
+- Tischdecken nehmen, die bis zum Boden reichen
+- Stoff hinter Bühne oder Brauttisch hängen
+- Blumen und Deko im ganzen Raum verteilen
+- ungenutzte Teile des Saals abtrennen lassen
 
-## Akustik und Moderation: warum Sprache anders reagiert als Musik
+Vieles davon gehört ohnehin zur Dekoration. Sagen Sie nur früh Bescheid, damit es eingeplant wird.
 
-Ein Aspekt, der bei der Akustikprüfung oft übersehen wird: Gesprochene Sprache reagiert
-anders auf Nachhall als Musik. Während Musik einen gewissen Hall oft sogar als
-angenehm "füllend" empfindet, wird Sprache in einem stark hallenden Raum schnell
-unverständlich — einzelne Silben verschwimmen ineinander. Das bedeutet: Ein Raum, der
-für die Tanzmusik völlig ausreichend klingt, kann für Reden und Moderation trotzdem eine
-gesonderte technische Lösung brauchen, etwa eine gezielter ausgerichtete
-Sprachbeschallung.
+## Und im Zelt oder im Garten?
 
-## Fragen, die sich bei der Besichtigung stellen lassen
+Dort hallt nichts, dafür wird der Ton schnell leiser. Vorn ist es dann zu laut und hinten zu leise.
+Zusätzliche kleine Lautsprecher an den Seiten gleichen das aus. Zeltwände halten kaum Schall zurück,
+deshalb hören die Nachbarn mit. Fragen Sie früh nach dem Musikende.
 
-1. Wie viele Gäste haben bei vergangenen Feiern in diesem Raum getanzt, und wie war
-   dabei der Klangeindruck?
-2. Gibt es feste Einschränkungen bei der Lautstärke, etwa durch Nachbarschaft oder
-   Bauweise?
-3. Ist ein zweiter Raum für Sektempfang oder Ausklang vorgesehen, und wie ist dessen
-   Akustik?
-4. Wo befinden sich Stromanschlüsse, und passt das zur geplanten Position der Anlage?
+## Welche Fragen stellen Sie dem Haus?
 
-## Zelt- und Outdoor-Locations: eine andere Akustik-Logik
+- Wie viele Gäste hatte die größte Hochzeit mit Tanz in diesem Raum?
+- Gibt es ein Gerät, das die Lautstärke misst oder begrenzt, und ab welchem Wert?
+- Welche Steckdosen liegen nah an der Tanzfläche?
+- Findet am selben Abend nebenan noch etwas statt?
+- Sind die eingebauten Lautsprecher für Tanzmusik gedacht oder für leise Musik beim Essen?
 
-Bei Feiern im Zelt oder komplett im Freien gelten andere Regeln als in einem
-geschlossenen Saal. Hier gibt es kaum Nachhall, da Schall ungehindert nach oben und zur
-Seite entweicht — die Herausforderung liegt stattdessen darin, überhaupt ausreichend
-Lautstärke am hinteren Ende des Bereichs anzukommen, ohne die vorderen Reihen zu
-übersteuern. Wind kann zusätzlich Schall in unerwartete Richtungen tragen. Beide
-Szenarien — zu viel Nachhall drinnen, zu wenig Kontrolle draußen — verlangen eine
-unterschiedliche technische Herangehensweise, weshalb die Locationart früh mit dem DJ
-besprochen werden sollte.
+Schicken Sie die Antworten mit Fotos und dem Klatschvideo an Ihren DJ. DJ Veys fragt die Location
+auch selbst nach Musikende und Lautstärke. Ein Besuch vor Ort gehört zum Prestige-Paket.
 
-## Was, wenn sich zwei Locations technisch widersprechen?
+## Häufige Fragen
 
-Bei manchen Hochzeiten liegt die Zeremonie in einem akustisch unkomplizierten Raum, die
-Feier selbst aber in einem stark hallenden Saal, oder umgekehrt. In diesem Fall lohnt
-sich eine getrennte technische Planung für beide Orte, statt eine einzige
-Anlagenkonfiguration für beide Räume zu verwenden. Ein Setup, das für einen trockenen
-Raum kalibriert ist, klingt in einem hallenden Saal überzogen scharf; ein Setup für
-einen hallenden Raum klingt in einem trockenen Raum dünn.
+### Sollten wir auf einen halligen Saal verzichten?
 
-## Kleine, kostengünstige Maßnahmen mit großer Wirkung
+Nicht sofort. Stoff, richtig aufgestellte Lautsprecher und ein Funkmikrofon helfen viel. Verstehen
+Sie sich im leeren Raum schon am Nachbartisch kaum, sehen Sie sich einen weiteren Saal an.
 
-Nicht jede akustische Herausforderung erfordert teure bauliche Maßnahmen. Schon
-einfache Elemente wirken spürbar:
+### Reicht die Anlage des Hauses?
 
-- **Lange Vorhänge** vor großen Glas- oder Steinflächen.
-- **Teppiche oder Läufer** auf hartem Boden, zumindest im Bereich der Tanzfläche.
-- **Bestuhlung und gedeckte Tische**, die während der Feier ohnehin vorhanden sind und
-  bereits einen Teil des Nachhalls schlucken.
-- **Blumengestecke und Dekoelemente aus Stoff** statt ausschließlich Glas und Metall.
+Für leise Musik beim Essen oft. Für einen Halay mit hundert Gästen sind kleine Lautsprecher in der
+Decke zu schwach.
 
-Diese Maßnahmen ersetzen keine professionelle technische Abstimmung, reduzieren aber
-den Ausgangs-Nachhall spürbar, bevor die Anlage überhaupt eingeschaltet wird.
+### Wann testen wir am besten?
 
-## Fazit
+Wenn der Raum eingerichtet ist wie bei einer Feier, also kurz vor oder nach einer anderen
+Veranstaltung. Fragen Sie das Haus nach so einem Termin.
 
-Akustik lässt sich nicht wegdekorieren, aber mit Vorlauf gezielt einplanen. Wer bei der
-Besichtigung auf Deckenhöhe, Oberflächen und den einfachen Klatsch-Test achtet und diese
-Beobachtungen an den DJ weitergibt, sorgt dafür, dass die Technik von Anfang an auf den
-Raum abgestimmt wird, statt am Hochzeitstag selbst zu improvisieren. Eine
-Location-Begehung vorab lässt sich außerdem gezielt vereinbaren — Details dazu gibt es
-auf der Seite zu Hochzeit und Events.
+### Muss der DJ zur Besichtigung mitkommen?
+
+Bei vielen Gästen oder einem schwierigen Raum ist das sinnvoll. Sonst genügen Maße, Fotos und das
+Video.
 `.trim();
 
 export const akustikTr = `
-## Akustik, akşam hakkında dekordan daha çok şey belirler
+Salon gezerken herkes avizeye ve sahneye bakar. Oysa anonsun duyulup duyulmayacağını tavan, duvar ve
+zemin belirler. Bir dakikalık test ve kısa bir liste, sözleşmeden önce işin çoğunu gösterir.
 
-Mekân keşiflerinde bakışlar önce genellikle dekor potansiyeline, ışık atmosferine ve
-fotoğraf açılarına kayar — mekânın akustiği nadiren aktif olarak kontrol edilir, oysa
-müziğin, konuşmaların ve sunumun mekânda nasıl algılanacağını doğrudan belirleyen odur.
+## El çırpma testi nasıl yapılır?
 
-## Neden akustik teknik olarak "kolayca telafi edilemez"
+1. Salonun ortasında durun, bir kez güçlü el çırpın.
+2. Ses hemen kesiliyor mu, yoksa uzuyor mu, dinleyin.
+3. Aynı şeyi pistin olacağı yerde ve en arka masada yapın.
+4. Yanınızdaki kişi sahneden normal sesle bir cümle söylesin. Arkadan anlaşılıyor mu?
 
-Yaygın bir yanılgı: "Zaten teknik telafi eder." Doğru olan, iyi bir teknik ekipmanın
-çoğunu telafi edebileceğidir — ama yüksek taş duvarlar, cam yüzeyler ve tekstil
-elemanları olmayan sert zeminler gibi aşırı yankı yaratan bir mekân, kaliteli bir
-sistemle bile akustik olarak zorlu kalır.
+Boş salon her zaman daha yankılı gelir. İnsanlar, kıyafetler ve örtülü masalar sesi emer. Boşken
+biraz uzayan ses dolu salonda çoğu zaman düzelir, uzun uzun çınlayan salon ise dolu hâlde de zorlar.
 
-## Keşif sırasında somut olarak nelere bakılmalı
+## Neye bakmalı?
 
-| Özellik | Neden önemli |
-|---|---|
-| Tavan yüksekliği | Yüksek tavanlar, özellikle büyük, boş mekânlarda daha fazla yankı yaratır |
-| Yüzeyler | Taş, cam ve sert zeminler, ahşap, kumaş ya da halıya göre sesi daha çok yansıtır |
-| Mekân şekli | Uzun, dar mekânlar sesi kare ya da yuvarlak mekânlardan farklı dağıtır |
-| Mevcut tekstiller | Perdeler, masa örtüleri, halılar yankıyı belirgin şekilde azaltır |
-| Mekândaki davetli sayısı | Dolu bir mekân, keşif sırasındaki boş halinden akustik olarak çok farklı ses verir |
-| Yan odalar | Aynı anda ikinci bir odada kutlama varsa, bu ses düzeni planlamasını etkiler |
+| Bakılacak yer | İyi işaret | Dikkat |
+|---|---|---|
+| Tavan | alçak, asma ya da ahşap | çok yüksek, beton ya da kubbeli |
+| Duvar | perde, kumaş, ahşap | çıplak taş, büyük cam |
+| Zemin | ahşap, halı | taş, seramik |
+| Salonun şekli | kareye yakın | uzun ve dar, sütunlu |
+| Pistin yeri | sahnenin önünde, ortada | köşede ya da ayrı bölümde |
+| Masalar | hoparlörden birkaç metre uzakta | hoparlörün tam önünde |
 
-## Alkış testi hilesi
+## Yankılı salonda sesi açmak neden işe yaramaz?
 
-Keşif sırasında hemen uygulanabilecek basit bir test: bir kez yüksek sesle el çırpmak
-ve yankıyı dinlemek. Ses hızla kesiliyorsa, mekân daha "kuru" ve akustik olarak
-sorunsuzdur. Belirgin şekilde yankılanıyorsa, bu mekânın müzik ve konuşmada bulanık bir
-ses görüntüsüne eğilimli olabileceğine işaret eder.
+Ses yükseldikçe duvarlardan dönen ses de yükselir. Müzik kalabalıklaşır, anons hiç anlaşılmaz. En
+çok konuşma zarar görür, çünkü heceler birbirine karışır. Halayda fark edilmeyen yankı, takıda isim
+okunurken herkesi yorar.
 
-## Neden boş bir mekân yanıltıcı bir ses verir
+İşe yarayan, hoparlörün yerini ve yönünü değiştirmek ya da bir büyük çift yerine salona dağıtılmış
+birkaç küçük hoparlör kullanmaktır. Bunu DJ salonun fotoğraflarına bakarak önceden planlayabilir.
 
-Sık gözden kaçan, belirleyici bir nokta: keşif sırasındaki boş bir salon, aynı mekân
-davetlilerle dolduğunda neredeyse her zaman daha "sert" ses verir. İnsanlar, kıyafetler
-ve hazırlanmış masalar sesi belirgin şekilde yutar.
+## Yankıyı azaltmak için siz ne yapabilirsiniz?
 
-## Keşif sırasında sorulabilecek sorular
+- Büyük camların perdelerini kapatın.
+- Masalara yere kadar inen kumaş örtü serin.
+- Sahne arkasına kumaş fon asın.
+- Çiçeği ve süslemeyi pistin çevresine yayın.
+- Salon çok büyükse kullanılmayan bölümü ayırtın.
 
-1. Geçmiş kutlamalarda bu mekânda kaç davetli dans etti, ses izlenimi nasıldı?
-2. Komşuluk ya da yapı nedeniyle ses seviyesine dair sabit kısıtlamalar var mı?
-3. Kokteyl karşılaması ya da kapanış için ikinci bir oda öngörülmüş mü, akustiği nasıl?
-4. Elektrik bağlantıları nerede, bu planlanan sistem konumuna uygun mu?
+Süslemeci zaten kumaş getirecekse bunları konuşmak yeter, ek masraf çıkmayabilir.
 
-## Akustiğin sadece ses seviyesini artırarak "bir şekilde" çözülemeyeceği
+## Çadırda ve açık havada durum nasıl?
 
-Akustik sorunlarında yaygın bir refleks, sesi basitçe daha yüksek açmaktır. Yankılı bir
-mekânda bu genellikle sorunu çözmek yerine daha da kötüleştirir — daha yüksek ses,
-daha fazla yansıyan ses demektir. Gerçek çözüm neredeyse her zaman hoparlörlerin hedefli
-konumlandırılmasında, uyarlanmış ses ayarında ve yukarıda belirtilen sesi yutan
-unsurlarda yatar, daha yüksek bir çıkış seviyesinde değil.
+Yankı neredeyse yoktur, ama ses dağılıp gider. Arka masalar duysun diye öndekilerin kulağını
+yormamak gerekir. Yan taraflara küçük hoparlör koymak yardımcı olur. Çadır sesi dışarı da geçirir.
+Komşu varsa bitiş saatini baştan sorun.
 
-## Çadır ve açık hava mekânları: farklı bir akustik mantık
+## Salon sahibine sorulacaklar
 
-Çadırda ya da tamamen açık havada yapılan kutlamalarda, kapalı bir salondan farklı
-kurallar geçerlidir. Burada neredeyse hiç yankı yoktur, çünkü ses engelsizce yukarı ve
-yana kaçar — zorluk bunun yerine, ön sıraları bastırmadan alanın arka ucuna yeterli ses
-seviyesinin ulaşmasındadır. Rüzgar da sesi beklenmedik yönlere taşıyabilir.
+- Bu salonda en çok kaç kişilik müzikli düğün yaptınız?
+- Ses ölçen ya da kesen bir cihaz var mı? Hangi seviyede devreye giriyor?
+- Hoparlör ve ışık için hangi prizler var, pistten ne kadar uzakta?
+- Müzik kaçta susmalı?
+- Aynı akşam yan salonda başka düğün olacak mı?
+- DJ kurulum için kaçta girebilir?
 
-## İki mekân teknik olarak birbiriyle çelişirse ne olur
+Cevapları, birkaç fotoğrafı ve kısa bir el çırpma videosunu DJ’e gönderin. Çoğu soru böylece keşfe
+gerek kalmadan çözülür. DJ Veys salona bitiş saatini ve ses sınırını kendisi de sorar. Prestige
+paketinde salon keşfi vardır.
 
-Bazı düğünlerde tören akustik olarak sorunsuz bir mekânda, kutlamanın kendisi ise
-oldukça yankılı bir salonda yapılır ya da tam tersi. Bu durumda, her iki mekân için tek
-bir sistem yapılandırması kullanmak yerine, ikisi için ayrı teknik planlama yapmakta
-fayda var.
+## Sık sorulanlar
 
-## Küçük, düşük maliyetli önlemlerin büyük etkisi
+### Yankılı salondan vazgeçmeli mi?
 
-Her akustik zorluk pahalı yapısal önlemler gerektirmez. Basit unsurlar bile belirgin
-şekilde işe yarar:
+Hemen değil. Kumaş, doğru yerleştirilmiş hoparlör ve telsiz mikrofon çok şey düzeltir. Boş salonda
+konuşma yan masadan bile anlaşılmıyorsa başka salon da gezin.
 
-- Büyük cam ya da taş yüzeylerin önünde **uzun perdeler**.
-- En azından dans pisti bölgesinde, sert zemin üzerinde **halı ya da yolluk**.
-- Kutlama sırasında zaten mevcut olan ve yankının bir kısmını yutan **oturma düzeni ve
-  hazırlanmış masalar**.
-- Sadece cam ve metal yerine **kumaştan çiçek düzenlemeleri ve dekor unsurları**.
+### Salonun kendi ses sistemi yeter mi?
 
-## Akustik ve sunum: neden konuşma müzikten farklı tepki verir
+Arka plan müziği için kurulmuş tavan hoparlörleri halaya yetmez. Sistemin dans için mi, fon müziği
+için mi olduğunu sorun.
 
-Akustik kontrolünde sıkça gözden kaçan bir nokta: konuşulan dil, yankıya müzikten farklı
-tepki verir. Müzik belirli bir yankıyı çoğu zaman hoş, "dolgunlaştırıcı" bulurken,
-oldukça yankılı bir mekânda konuşma hızla anlaşılmaz hâle gelir — heceler birbirine
-karışır. Bu, dans müziği için tamamen yeterli sesli bir mekânın, konuşmalar ve sunum için
-yine de ayrı bir teknik çözüme ihtiyaç duyabileceği anlamına gelir.
+### Keşfe DJ de gelmeli mi?
 
-## Sonuç
-
-Akustik dekorla gizlenemez, ama zaman payıyla bilinçli planlanabilir. Keşif sırasında
-tavan yüksekliğine, yüzeylere ve basit alkış testine dikkat eden ve bu gözlemleri DJ'e
-aktaran çiftler, tekniğin baştan itibaren mekâna göre ayarlanmasını sağlar.
+Salonu tanımıyorsa ve misafir sayısı yüksekse iyi olur. Fotoğraf, ölçü ve video çoğu durumda yeter.
 `.trim();
 
 export const akustikEn = `
-## Acoustics shape the evening more than decor does
+At the viewing, clap your hands once, hard. If the room is quiet again at once, it is good for
+talking and celebrating. If the clap rings on, speeches will be hard to follow. Something can be
+done about that if the DJ knows in advance.
 
-At a venue visit, attention usually goes first to decor potential, lighting mood and
-photo spots — the room's acoustics are rarely actively checked, even though they
-directly decide how well music, speeches and hosting come across in the room.
+## How do you do the clap test?
 
-## Why acoustics can't simply be "fixed with equipment"
+1. Stand in the middle, clap once and count until it is quiet.
+2. Repeat on the dance floor and at the table furthest back.
+3. One person says a sentence at the front in a normal voice. Can you catch every word at the back?
+4. Record it all briefly on your phone.
 
-A common misconception: "the sound system will make up for it." Good equipment can
-compensate for a lot — but a room with extreme reverberation, from high stone walls,
-glass surfaces and hard floors with no soft furnishings, stays acoustically challenging
-even with high-quality gear.
+An empty room echoes more than a full one, because guests, clothes and tablecloths soak up sound. A
+short ring is often gone on the wedding day. If you can count several seconds, the problem will
+remain with guests in the room.
 
-## What to actually check during the visit
+## What should you look for in ceiling, walls and floor?
 
-| Feature | Why it matters |
-|---|---|
-| Ceiling height | High ceilings often create more reverberation, especially in large, empty rooms |
-| Surfaces | Stone, glass and hard floors reflect sound more than wood, fabric or carpet |
-| Room shape | Long, narrow rooms distribute sound differently than square or round ones |
-| Existing soft furnishings | Curtains, tablecloths, carpets noticeably reduce reverberation |
-| Number of guests in the room | A full room sounds noticeably different acoustically than an empty one at the viewing |
-| Adjoining rooms | If a second room is used simultaneously, it affects the sound plan |
+| Feature | Helpful | Harder |
+|---|---|---|
+| Ceiling | low, suspended or wooden | very high, concrete or domed |
+| Walls | curtains, fabric, wood | bare stone, large windows |
+| Floor | wood or carpet | tiles or stone |
+| Shape | nearly square | long and narrow, with pillars |
+| Dance floor | in the middle before the stage | in a corner or side room |
+| Tables | a few metres to the side of the speakers | right in front of them |
 
-## The clap test
+Two or three difficult points are no reason to turn a room down. If they all come together, the DJ
+should see the room first.
 
-A simple test you can do on the spot: clap loudly once and listen to the decay. If the
-sound cuts off quickly, the room is relatively "dry" and acoustically straightforward.
-If it rings on noticeably, that suggests a room prone to a blurred sound picture for
-music and speech.
+## Why does turning it up not help?
 
-## Why an empty room sounds misleading
+More volume also means more sound bouncing back off the walls. The music turns muddy and speech gets
+even harder to understand. While dancing you hardly notice. During a speech, or when tables are
+called up for the takı, the giving of gifts, it tires everyone.
 
-A key, often-overlooked point: an empty hall at a viewing almost always sounds
-"harder" acoustically than the same room full of guests. People, clothing and dressed
-tables noticeably absorb sound.
+It is better to aim speakers at the guests, not at a wall. In long rooms several small speakers
+sound better than two large ones.
 
-## Questions worth asking at the viewing
+## What can you do about echo yourselves?
 
-1. How many guests danced in this room at past celebrations, and how did the sound
-   come across?
-2. Are there fixed volume restrictions, e.g. from neighbours or the building itself?
-3. Is a second room planned for the reception or wind-down, and what's its acoustic
-   character?
-4. Where are the power connections, and do they fit the planned equipment position?
+- Draw the curtains
+- Use tablecloths that reach the floor
+- Hang fabric behind the stage or top table
+- Spread flowers and decoration around the room
+- Have unused parts of the hall closed off
 
-## Why acoustics can't be "solved" by simply turning up the volume
+Much of this is decoration anyway. Just mention it early so it gets planned.
 
-A common reflex when facing acoustic problems is to just turn things up. In a
-reverberant room, that usually makes the effect worse rather than fixing it — more
-volume also means more reflected sound. The real solution almost always lies in
-deliberate speaker positioning, adjusted EQ, and the sound-absorbing elements described
-above, not a higher output level.
+## What about a marquee or a garden?
 
-## Tent and outdoor venues: a different acoustic logic
+There is no echo there, but sound fades quickly. It ends up too loud at the front and too quiet at
+the back. Extra small speakers at the sides even this out. Marquee walls hold back very little
+sound, so the neighbours hear it too. Ask early when the music has to end.
 
-At celebrations in a tent or fully outdoors, different rules apply than in an enclosed
-hall. There's almost no reverberation here, since sound escapes freely upward and
-sideways — the challenge instead is getting enough volume to the back of the area
-without overwhelming the front rows. Wind can also carry sound in unexpected
-directions.
+## Which questions should you put to the venue?
 
-## What if two venues technically contradict each other?
+- How many guests did the largest wedding with dancing in this room have?
+- Is there a device that measures or limits volume, and at what level?
+- Which sockets are close to the dance floor?
+- Is anything else happening next door that evening?
+- Are the built-in speakers meant for dance music or for quiet music over dinner?
 
-At some weddings, the ceremony happens in an acoustically simple room while the
-reception itself is in a heavily reverberant hall, or the other way round. In that
-case, it's worth planning the sound separately for each location rather than using one
-system configuration for both spaces.
+Send the answers with photos and your clap video to your DJ. DJ Veys also asks the venue himself
+about the music curfew and volume. A site visit is part of the Prestige package.
 
-## Small, low-cost measures with a big effect
+## Frequently asked questions
 
-Not every acoustic challenge needs expensive structural work. Even simple elements make
-a noticeable difference:
+### Should we avoid a hall with an echo?
 
-- **Long curtains** in front of large glass or stone surfaces.
-- **Carpets or runners** on hard floors, at least around the dance floor.
-- **Seating and dressed tables**, already present during the celebration anyway,
-  which absorb some reverberation on their own.
-- **Fabric flower arrangements and decor** instead of only glass and metal.
+Not straight away. Fabric, well-placed speakers and a wireless microphone help a lot. If you can
+barely understand people at the next table in the empty room, look at another hall too.
 
-## Acoustics and hosting: why speech reacts differently than music
+### Is the venue’s own system enough?
 
-A point often overlooked in acoustic checks: spoken language reacts differently to
-reverberation than music does. While music often experiences some reverb as pleasantly
-"full", speech in a heavily reverberant room quickly becomes hard to understand —
-syllables blur together. That means a room that sounds perfectly fine for dance music
-may still need a separate technical solution for speeches and hosting.
+Often for quiet music during dinner. For a halay, the line dance, with a hundred guests, small
+ceiling speakers are too weak.
 
-## Conclusion
+### When is the best time to test?
 
-Acoustics can't be decorated away, but they can be planned for with enough lead time.
-Couples who check ceiling height, surfaces and the clap test at the viewing, and pass
-those observations on to the DJ, make sure the equipment is tuned to the room from the
-start.
+When the room is laid out as for a party, so shortly before or after another event. Ask the venue
+for such a time.
+
+### Does the DJ have to come to the viewing?
+
+With many guests or a tricky room it makes sense. Otherwise measurements, photos and the video are
+enough.
 `.trim();
 
 export const akustikEs = `
-## La acústica da forma a la noche más que la decoración
+En la visita, den una palmada fuerte. Si vuelve el silencio enseguida, en esa sala se hablará y se
+celebrará bien. Si el golpe resuena mucho, los discursos se entenderán mal. Tiene remedio si el DJ
+lo sabe
+de antemano.
 
-En una visita a un lugar, la atención suele ir primero al potencial decorativo, al ambiente de
-la iluminación y a los rincones para fotos; la acústica de la sala rara vez se comprueba de forma
-activa, aunque decide directamente lo bien que llegan la música, los discursos y la presentación
-en la sala.
+## ¿Cómo se hace la prueba de la palmada?
 
-## Por qué la acústica no puede «arreglarse con equipo» sin más
+1. Pónganse en el centro, den una palmada y cuenten hasta que haya silencio.
+2. Repitan en la pista y junto a la mesa más alejada.
+3. Una persona dice delante una frase con voz normal. ¿Se entiende cada palabra al fondo?
+4. Graben todo brevemente con el móvil.
 
-Un error frecuente: «el sistema de sonido ya lo compensará». Un buen equipo puede compensar
-mucho, pero una sala con una reverberación extrema, por altos muros de piedra, superficies de
-cristal y suelos duros sin elementos blandos, sigue siendo acústicamente complicada incluso con
-material de alta calidad.
+Una sala vacía tiene más eco que una llena, porque los invitados, la ropa y los manteles absorben
+sonido. Un eco corto suele desaparecer el día de la boda. Si cuentan varios segundos, el problema
+seguirá aunque haya invitados.
 
-## Qué comprobar realmente durante la visita
+## ¿En qué fijarse en techo, paredes y suelo?
 
-| Característica | Por qué importa |
-|---|---|
-| Altura del techo | Los techos altos suelen generar más reverberación, sobre todo en salas grandes y vacías |
-| Superficies | La piedra, el cristal y los suelos duros reflejan el sonido más que la madera, la tela o la alfombra |
-| Forma de la sala | Las salas largas y estrechas distribuyen el sonido de otra manera que las cuadradas o redondas |
-| Elementos blandos existentes | Las cortinas, los manteles y las alfombras reducen notablemente la reverberación |
-| Número de invitados en la sala | Una sala llena suena acústicamente muy distinta de una vacía en la visita |
-| Salas contiguas | Si se usa una segunda sala al mismo tiempo, afecta al plan de sonido |
+| Rasgo | Favorable | Más difícil |
+|---|---|---|
+| Techo | bajo, falso techo o madera | muy alto, hormigón o cúpula |
+| Paredes | cortinas, tela, madera | piedra desnuda, grandes ventanales |
+| Suelo | madera o moqueta | baldosa o piedra |
+| Forma | casi cuadrada | larga y estrecha, con columnas |
+| Pista | en el centro, ante el escenario | en un rincón o en otra sala |
+| Mesas | a varios metros de los altavoces | justo delante |
 
-## La prueba de la palmada
+Dos o tres puntos difíciles no son motivo para renunciar. Si coinciden todos, el DJ debería ver la
+sala
+antes.
 
-Una prueba sencilla que puede hacer en el momento: dé una palmada fuerte y escuche cómo se
-apaga. Si el sonido se corta rápido, la sala es relativamente «seca» y acústicamente sencilla. Si
-resuena de forma notable, indica una sala propensa a una imagen sonora borrosa para la música y
-la voz.
+## ¿Por qué no sirve subir el volumen?
 
-## Por qué una sala vacía suena de forma engañosa
+Con el volumen crece también el sonido que rebota en las paredes. La música se emborrona y la voz se
+entiende aún peor. Bailando apenas se nota. En un discurso o al llamar a las mesas para el takı, la
+entrega de regalos, cansa a todos.
 
-Un punto clave y a menudo pasado por alto: un salón vacío en una visita casi siempre suena
-acústicamente más «duro» que la misma sala llena de invitados. Las personas, la ropa y las mesas
-vestidas absorben notablemente el sonido.
+Es mejor orientar los altavoces hacia los invitados y no hacia una pared. En salas largas suenan
+mejor
+varios altavoces pequeños que dos grandes.
 
-## Preguntas que conviene hacer en la visita
+## ¿Qué pueden hacer ustedes contra el eco?
 
-1. ¿Cuántos invitados bailaron en esta sala en celebraciones anteriores y cómo llegaba el sonido?
-2. ¿Hay restricciones de volumen fijas, por ejemplo por los vecinos o por el propio edificio?
-3. ¿Está prevista una segunda sala para el aperitivo o para el final de la noche, y qué carácter
-   acústico tiene?
-4. ¿Dónde están las conexiones eléctricas y encajan con la posición prevista del equipo?
+- Correr las cortinas de las ventanas
+- Poner manteles hasta el suelo
+- Colgar tela detrás del escenario o de la mesa nupcial
+- Repartir flores y decoración por toda la sala
+- Pedir que cierren las zonas sin uso
 
-## Por qué la acústica no se «resuelve» simplemente subiendo el volumen
+Mucho de esto forma parte de la decoración de todos modos. Avisen pronto para que se incluya.
 
-Un reflejo habitual ante problemas acústicos es subir el volumen. En una sala con reverberación,
-eso suele empeorar el efecto en lugar de corregirlo: más volumen también significa más sonido
-reflejado. La verdadera solución casi siempre está en una colocación deliberada de los
-altavoces, una ecualización ajustada y los elementos absorbentes descritos arriba, no en una
-mayor potencia de salida.
+## ¿Y en una carpa o en el jardín?
 
-## Carpas y lugares al aire libre: otra lógica acústica
+Allí no hay eco, pero el sonido se debilita rápido. Delante queda demasiado fuerte y detrás
+demasiado
+flojo. Unos altavoces pequeños adicionales a los lados lo compensan. Las paredes de la carpa apenas
+retienen el
+sonido, así que los vecinos lo oyen. Pregunten pronto a qué hora debe parar la música.
 
-En celebraciones en una carpa o completamente al aire libre rigen otras reglas que en un salón
-cerrado. Aquí casi no hay reverberación, porque el sonido escapa libremente hacia arriba y hacia
-los lados; el reto consiste más bien en llevar suficiente volumen al fondo de la zona sin abrumar
-a las primeras filas. El viento también puede desviar el sonido en direcciones inesperadas.
+## ¿Qué preguntar al local?
 
-## ¿Qué pasa si dos lugares se contradicen técnicamente?
+- ¿Cuántos invitados tuvo la boda más grande con baile en esta sala?
+- ¿Hay un aparato que mida o limite el volumen, y a partir de qué valor?
+- ¿Qué enchufes están cerca de la pista?
+- ¿Habrá otra cosa al lado esa misma noche?
+- ¿Los altavoces instalados sirven para bailar o solo para música suave durante la cena?
 
-En algunas bodas, la ceremonia se celebra en una sala acústicamente sencilla mientras que el
-banquete tiene lugar en un salón con mucha reverberación, o al revés. En ese caso conviene
-planificar el sonido por separado para cada lugar, en lugar de usar una única configuración del
-sistema para ambos espacios.
+Envíen a su DJ las respuestas con las fotos y el vídeo de la palmada. DJ Veys también pregunta él
+mismo
+al local por el fin de la música y el volumen. Una visita al lugar está incluida en el paquete
+Prestige.
 
-## Medidas pequeñas y baratas con un gran efecto
+## Preguntas frecuentes
 
-No todos los retos acústicos requieren costosas obras. Incluso elementos sencillos marcan una
-diferencia notable:
+### ¿Debemos descartar una sala con eco?
 
-- **Cortinas largas** delante de grandes superficies de cristal o piedra.
-- **Alfombras o pasillos** sobre suelos duros, al menos alrededor de la pista de baile.
-- **Asientos y mesas vestidas**, que de todos modos estarán durante la celebración y absorben por
-  sí solos parte de la reverberación.
-- **Arreglos florales y decoración de tela** en lugar de solo cristal y metal.
+No enseguida. La tela, unos altavoces bien colocados y un micrófono inalámbrico ayudan mucho. Si en
+la
+sala vacía apenas se entienden con la mesa de al lado, visiten otra más.
 
-## Acústica y presentación: por qué la voz reacciona distinto que la música
+### ¿Basta el equipo de la casa?
 
-Un punto que a menudo se pasa por alto en las comprobaciones acústicas: la palabra hablada
-reacciona a la reverberación de forma distinta que la música. Mientras que en la música algo de
-reverberación suele percibirse como agradablemente «llena», la voz en una sala con mucha
-reverberación se vuelve enseguida difícil de entender: las sílabas se mezclan. Eso significa que
-una sala que suena perfectamente bien para música de baile puede necesitar aun así una solución
-técnica aparte para los discursos y la presentación.
+Para música suave en la cena, a menudo sí. Para un halay, baile en fila, con cien invitados, los
+altavoces pequeños del techo se quedan cortos.
 
-## Conclusión
+### ¿Cuándo conviene hacer la prueba?
 
-La acústica no se puede tapar con decoración, pero sí puede planificarse con suficiente
-antelación. Las parejas que comprueban en la visita la altura del techo, las superficies y la
-prueba de la palmada, y transmiten esas observaciones al DJ, se aseguran de que el equipo esté
-ajustado a la sala desde el principio.
+Cuando la sala esté montada como para una fiesta, poco antes o después de otro acto. Pidan al local
+una
+visita en esas condiciones.
+
+### ¿Tiene que venir el DJ a la visita?
+
+Con muchos invitados o una sala difícil, tiene sentido. En los demás casos bastan las medidas, fotos
+y el
+vídeo.
 `.trim();
 
 export const akustikFr = `
-## L'acoustique façonne la soirée plus que la décoration
+Pendant la visite, tapez une fois vivement dans vos mains. Si le silence revient aussitôt, la salle
+se prête bien aux discours et à la fête. Si le claquement traîne, les discours seront mal compris.
+On peut y remédier si le DJ le sait à l’avance.
 
-Lors de la visite d'un lieu, l'attention se porte généralement d'abord sur le potentiel de
-décoration, l'ambiance lumineuse et les coins photo ; l'acoustique de la salle est rarement vérifiée
-activement, alors qu'elle détermine directement la façon dont la musique, les discours et l'animation
-passent dans la salle.
+## Comment faire le test du clap ?
 
-## Pourquoi l'acoustique ne se « corrige » pas simplement avec du matériel
+1. Placez-vous au milieu, tapez une fois et comptez jusqu’au silence.
+2. Recommencez sur la piste de danse et à la table la plus éloignée.
+3. Quelqu’un prononce une phrase devant, d’une voix normale. Comprend-on chaque mot au fond ?
+4. Enregistrez le tout brièvement avec votre téléphone.
 
-Une idée reçue courante : « la sono compensera ». Un bon matériel peut compenser beaucoup de choses,
-mais une salle à la réverbération extrême, due à de hauts murs de pierre, des surfaces vitrées et des
-sols durs sans éléments souples, reste acoustiquement difficile même avec un équipement de grande
-qualité.
+Une salle vide résonne plus qu’une salle pleine, car les invités, les vêtements et les nappes
+absorbent le son. Une courte résonance disparaît souvent le jour du mariage. Si vous comptez
+plusieurs secondes, le problème restera même avec du monde.
 
-## Ce qu'il faut réellement vérifier lors de la visite
+## Que regarder au plafond, aux murs et au sol ?
 
-| Caractéristique | Pourquoi c'est important |
-|---|---|
-| Hauteur sous plafond | Les plafonds hauts créent souvent plus de réverbération, surtout dans les grandes salles vides |
-| Surfaces | La pierre, le verre et les sols durs réfléchissent le son plus que le bois, le tissu ou la moquette |
-| Forme de la salle | Les salles longues et étroites répartissent le son différemment des salles carrées ou rondes |
-| Éléments souples existants | Les rideaux, les nappes et les tapis réduisent sensiblement la réverbération |
-| Nombre d'invités dans la salle | Une salle pleine sonne acoustiquement très différemment d'une salle vide lors de la visite |
-| Salles attenantes | Si une deuxième salle est utilisée en même temps, cela influe sur le plan de sonorisation |
+| Élément | Favorable | Plus difficile |
+|---|---|---|
+| Plafond | bas, suspendu ou en bois | très haut, béton ou coupole |
+| Murs | rideaux, tissu, bois | pierre nue, grandes fenêtres |
+| Sol | bois ou moquette | carrelage ou pierre |
+| Forme | presque carrée | longue et étroite, avec des piliers |
+| Piste | au centre devant la scène | dans un coin ou une pièce voisine |
+| Tables | à quelques mètres à côté des enceintes | juste devant |
 
-## Le test du claquement de mains
+Deux ou trois points difficiles ne sont pas une raison de renoncer. S’ils sont tous réunis, mieux
+vaut que le DJ voie la salle avant.
 
-Un test simple à faire sur place : frappez fort une fois dans vos mains et écoutez comment le son
-s'éteint. S'il s'arrête rapidement, la salle est relativement « sèche » et acoustiquement simple.
-S'il résonne nettement, cela indique une salle propice à une image sonore brouillée pour la musique et
-la parole.
+## Pourquoi monter le volume n’aide-t-il pas ?
 
-## Pourquoi une salle vide sonne de façon trompeuse
+Plus le volume monte, plus les murs renvoient de son. La musique devient floue et la parole encore
+moins claire. On le remarque peu en dansant. Pendant un discours ou à l’appel des tables pour la
+takı, la remise des cadeaux, tout le monde fatigue.
 
-Un point essentiel et souvent négligé : une salle vide lors d'une visite sonne presque toujours plus «
-dure » acoustiquement que la même salle remplie d'invités. Les personnes, les vêtements et les tables
-dressées absorbent sensiblement le son.
+Il vaut mieux diriger les enceintes vers les invités plutôt que vers un mur. Dans une salle longue,
+plusieurs petites sonnent mieux que deux grandes.
 
-## Questions à poser lors de la visite
+## Que pouvez-vous faire contre la résonance ?
 
-1. Combien d'invités ont dansé dans cette salle lors de fêtes précédentes, et comment le son
-   passait-il ?
-2. Existe-t-il des restrictions de volume fixes, par exemple à cause des voisins ou du bâtiment
-   lui-même ?
-3. Une deuxième salle est-elle prévue pour le vin d'honneur ou la fin de soirée, et quel est son
-   caractère acoustique ?
-4. Où se trouvent les branchements électriques, et correspondent-ils à l'emplacement prévu du
-   matériel ?
+- tirer les rideaux devant les fenêtres
+- choisir des nappes qui tombent jusqu’au sol
+- suspendre du tissu derrière la scène ou la table des mariés
+- répartir fleurs et décoration dans toute la salle
+- faire cloisonner les parties inutilisées
 
-## Pourquoi on ne « règle » pas l'acoustique en montant simplement le volume
+Une bonne part relève de toute façon de la décoration. Prévenez tôt pour que ce soit prévu.
 
-Un réflexe courant face aux problèmes acoustiques consiste à monter le son. Dans une salle
-réverbérante, cela aggrave généralement l'effet au lieu de le corriger : plus de volume signifie aussi
-plus de son réfléchi. La vraie solution réside presque toujours dans un placement réfléchi des
-enceintes, un égaliseur ajusté et les éléments absorbants décrits plus haut, et non dans un niveau de
-sortie plus élevé.
+## Et sous une tente ou au jardin ?
 
-## Tentes et lieux en plein air : une autre logique acoustique
+Rien ne résonne, mais le son faiblit vite. Il est trop fort devant et trop faible derrière. De
+petites enceintes en plus sur les côtés compensent. Les parois d’une tente retiennent à peine le
+son, les voisins entendent donc tout. Demandez tôt à quelle heure la musique doit s’arrêter.
 
-Lors de fêtes sous une tente ou entièrement en plein air, d'autres règles s'appliquent que dans une
-salle fermée. Il n'y a presque pas de réverbération, car le son s'échappe librement vers le haut et
-sur les côtés ; le défi consiste plutôt à apporter assez de volume au fond de l'espace sans submerger
-les premiers rangs. Le vent peut aussi porter le son dans des directions inattendues.
+## Quelles questions poser à la salle ?
 
-## Et si deux lieux se contredisent techniquement ?
+- Combien d’invités comptait le plus grand mariage avec danse dans cet espace ?
+- Un appareil mesure-t-il ou limite-t-il le volume, et à partir de quel niveau ?
+- Quelles prises sont proches de la piste ?
+- Y a-t-il autre chose à côté le même soir ?
+- Les haut-parleurs intégrés sont-ils prévus pour danser ou pour un fond pendant le repas ?
 
-Dans certains mariages, la cérémonie a lieu dans une salle acoustiquement simple tandis que la
-réception se tient dans une salle très réverbérante, ou l'inverse. Dans ce cas, il vaut la peine de
-planifier la sonorisation séparément pour chaque lieu plutôt que d'utiliser une seule configuration
-du système pour les deux espaces.
+Envoyez les réponses, des photos et la vidéo du clap à votre DJ. DJ Veys interroge aussi lui-même le
+lieu sur l’heure de fin et le volume. Une visite sur place fait partie de la formule Prestige.
 
-## De petites mesures peu coûteuses à grand effet
+## Questions fréquentes
 
-Tous les défis acoustiques ne nécessitent pas de coûteux travaux. Même des éléments simples font une
-différence sensible :
+### Faut-il renoncer à une salle qui résonne ?
 
-- **De longs rideaux** devant les grandes surfaces vitrées ou en pierre.
-- **Des tapis ou des chemins** sur les sols durs, au moins autour de la piste de danse.
-- **Les places assises et les tables dressées**, présentes de toute façon pendant la fête, qui
-  absorbent à elles seules une partie de la réverbération.
-- **Des compositions florales et une décoration en tissu** plutôt que du verre et du métal seulement.
+Pas tout de suite. Du tissu, des enceintes bien placées et un micro sans fil aident beaucoup. Si,
+salle vide, on se comprend à peine d’une table à l’autre, visitez-en une autre.
 
-## Acoustique et animation : pourquoi la parole réagit autrement que la musique
+### La sono de la salle suffit-elle ?
 
-Un point souvent oublié lors des vérifications acoustiques : la parole réagit différemment de la
-musique à la réverbération. Alors qu'en musique un peu de réverbération est souvent perçue comme
-agréablement « pleine », la parole dans une salle très réverbérante devient vite difficile à
-comprendre : les syllabes se mélangent. Une salle qui sonne parfaitement bien pour la musique de danse
-peut donc avoir besoin d'une solution technique distincte pour les discours et l'animation.
+Pour un fond pendant le repas, souvent. Pour un halay, la danse en ligne, avec cent personnes, de
+petits haut-parleurs au plafond sont trop faibles.
 
-## Conclusion
+### Quand faire le test ?
 
-On ne peut pas masquer l'acoustique avec de la décoration, mais on peut la prévoir avec suffisamment
-d'avance. Les couples qui vérifient lors de la visite la hauteur sous plafond, les surfaces et le test
-du claquement de mains, et qui transmettent ces observations au DJ, s'assurent que le matériel est
-réglé sur la salle dès le départ.
+Quand la salle est installée comme pour une fête, donc juste avant ou après un autre événement.
+Demandez au lieu un tel créneau.
+
+### Le DJ doit-il venir à la visite ?
+
+Avec beaucoup d’invités ou une salle difficile, c’est utile. Sinon, les dimensions, des photos et la
+vidéo suffisent.
 `.trim();
 
 export const akustikNl = `
-## Akoestiek bepaalt de avond meer dan decoratie
+Klap bij de bezichtiging één keer stevig in uw handen. Is het meteen weer stil, dan kunt u er goed
+praten en feesten. Klinkt de klap lang na, dan zijn toespraken slecht te verstaan. Daaraan is iets
+te doen als de dj het vooraf weet.
 
-Bij een locatiebezoek gaat de aandacht meestal eerst naar decoratiemogelijkheden, lichtsfeer en
-fotoplekken; de akoestiek van de ruimte wordt zelden actief gecontroleerd, terwijl die direct bepaalt hoe
-goed muziek, speeches en presentatie in de ruimte overkomen.
+## Zo doet u de klaptest
 
-## Waarom akoestiek niet zomaar «met apparatuur te verhelpen» is
+1. Ga in het midden staan, klap één keer en tel tot het stil is.
+2. Herhaal dat op de dansvloer en bij de achterste tafel.
+3. Iemand zegt vooraan een zin op normale sterkte. Verstaat u achterin elk woord?
+4. Neem alles kort op met uw telefoon.
 
-Een veelvoorkomend misverstand: «de geluidsinstallatie maakt het wel goed». Goede apparatuur kan veel
-compenseren, maar een ruimte met extreme nagalm, door hoge stenen muren, glazen oppervlakken en harde
-vloeren zonder zachte stoffering, blijft akoestisch lastig, ook met hoogwaardige apparatuur.
+Een lege ruimte galmt meer dan een volle, want gasten, kleding en tafelkleden dempen het geluid. Een
+korte nagalm is op de trouwdag vaak weg. Telt u meerdere seconden, dan blijft het probleem ook met
+gasten bestaan.
 
-## Wat u tijdens het bezoek echt controleert
+## Waar let u op bij plafond, muren en vloer?
 
-| Kenmerk | Waarom het belangrijk is |
-|---|---|
-| Plafondhoogte | Hoge plafonds veroorzaken vaak meer nagalm, vooral in grote, lege ruimtes |
-| Oppervlakken | Steen, glas en harde vloeren weerkaatsen geluid meer dan hout, stof of tapijt |
-| Vorm van de ruimte | Lange, smalle ruimtes verdelen geluid anders dan vierkante of ronde |
-| Aanwezige zachte stoffering | Gordijnen, tafelkleden en tapijten verminderen nagalm merkbaar |
-| Aantal gasten in de ruimte | Een volle zaal klinkt akoestisch merkbaar anders dan een lege bij de bezichtiging |
-| Aangrenzende ruimtes | Als er tegelijk een tweede ruimte wordt gebruikt, beïnvloedt dat het geluidsplan |
+| Kenmerk | Gunstig | Lastiger |
+|---|---|---|
+| Plafond | laag, verlaagd of van hout | heel hoog, beton of koepel |
+| Muren | gordijnen, stof, hout | kale steen, grote ramen |
+| Vloer | hout of tapijt | tegels of steen |
+| Vorm | bijna vierkant | lang en smal, met pilaren |
+| Dansvloer | in het midden voor het podium | in een hoek of in een zijzaal |
+| Tafels | enkele meters naast de speakers | er pal voor |
 
-## De klaptest
+Twee of drie lastige punten zijn geen reden om af te haken. Komt alles samen, dan hoort de dj de
+ruimte vooraf te zien.
 
-Een eenvoudige test die u ter plekke kunt doen: klap één keer hard in uw handen en luister naar het
-uitsterven. Als het geluid snel wegvalt, is de ruimte relatief «droog» en akoestisch ongecompliceerd. Als
-het merkbaar naklinkt, wijst dat op een ruimte die vatbaar is voor een wazig geluidsbeeld bij muziek en
-spraak.
+## Waarom helpt harder zetten niet?
 
-## Waarom een lege ruimte misleidend klinkt
+Met het volume groeit ook het geluid dat van de muren terugkomt. De muziek wordt wazig en spraak nog
+slechter verstaanbaar. Bij het dansen valt dat weinig op. Bij een toespraak of bij het oproepen van
+de tafels voor de takı, het geven van goud of geld, vermoeit het iedereen.
 
-Een belangrijk, vaak over het hoofd gezien punt: een lege zaal klinkt bij een bezichtiging akoestisch
-bijna altijd «harder» dan dezelfde ruimte vol gasten. Mensen, kleding en gedekte tafels absorberen
-geluid merkbaar.
+Richt de speakers liever op de gasten dan op een muur. In lange ruimtes klinken meerdere kleine
+speakers beter dan twee grote.
 
-## Vragen die het waard zijn om bij de bezichtiging te stellen
+## Wat kunt u zelf tegen galm doen?
 
-1. Hoeveel gasten hebben bij eerdere feesten in deze ruimte gedanst, en hoe kwam het geluid over?
-2. Zijn er vaste volumebeperkingen, bijvoorbeeld door buren of door het gebouw zelf?
-3. Is er een tweede ruimte gepland voor de receptie of het afsluiten, en welk akoestisch karakter heeft
-   die?
-4. Waar zitten de stroomaansluitingen, en passen die bij de geplande plek van de apparatuur?
+- de gordijnen voor de ramen dichtdoen
+- tafelkleden kiezen die tot de grond reiken
+- stof achter het podium of de bruidstafel hangen
+- bloemen en decoratie over de hele zaal verdelen
+- ongebruikte delen van de zaal laten afschermen
 
-## Waarom akoestiek niet «op te lossen» is door simpelweg het volume op te schroeven
+Veel daarvan hoort toch al bij de aankleding. Geef het wel vroeg door, dan wordt het ingepland.
 
-Een veelvoorkomende reflex bij akoestische problemen is het volume hoger zetten. In een galmende ruimte
-maakt dat het effect meestal erger in plaats van het op te lossen: meer volume betekent ook meer
-weerkaatst geluid. De echte oplossing ligt bijna altijd in een bewuste plaatsing van de speakers, een
-aangepaste equalizer en de hierboven beschreven geluidsabsorberende elementen, niet in een hoger
-uitgangsniveau.
+## En in een tent of tuin?
 
-## Tent- en buitenlocaties: een andere akoestische logica
+Daar galmt niets, maar het geluid wordt snel zachter. Vooraan is het dan te luid en achteraan te
+zacht. Extra kleine speakers aan de zijkanten maken dat gelijk. Tentwanden houden nauwelijks geluid
+tegen, dus de buren luisteren mee. Vraag vroeg tot hoe laat er muziek mag klinken.
 
-Bij feesten in een tent of volledig buiten gelden andere regels dan in een gesloten zaal. Er is hier
-nauwelijks nagalm, omdat het geluid vrij naar boven en opzij ontsnapt; de uitdaging is juist om genoeg
-volume tot achter in het gebied te krijgen zonder de voorste rijen te overweldigen. Wind kan het geluid
-bovendien in onverwachte richtingen meenemen.
+## Welke vragen stelt u aan de zaal?
 
-## Wat als twee locaties elkaar technisch tegenspreken?
+- Hoeveel gasten had de grootste bruiloft met dans in deze ruimte?
+- Is er een apparaat dat het volume meet of begrenst, en vanaf welke waarde?
+- Welke stopcontacten zitten dicht bij de dansvloer?
+- Is er dezelfde avond ernaast nog iets anders?
+- Zijn de ingebouwde speakers bedoeld voor dansmuziek of voor zachte muziek bij het eten?
 
-Bij sommige bruiloften vindt de ceremonie plaats in een akoestisch eenvoudige ruimte, terwijl het feest
-zelf in een sterk galmende zaal wordt gehouden, of andersom. In dat geval loont het om het geluid per
-locatie apart te plannen in plaats van één systeemconfiguratie voor beide ruimtes te gebruiken.
+Stuur de antwoorden met foto’s en de klapvideo naar uw dj. DJ Veys vraagt de locatie ook zelf naar
+muziekstop en volume. Een bezoek ter plaatse hoort bij het Prestige-pakket.
 
-## Kleine, goedkope maatregelen met groot effect
+## Veelgestelde vragen
 
-Niet elke akoestische uitdaging vraagt om dure verbouwingen. Zelfs eenvoudige elementen maken een
-merkbaar verschil:
+### Moeten wij een galmende zaal laten vallen?
 
-- **Lange gordijnen** voor grote glazen of stenen oppervlakken.
-- **Tapijten of lopers** op harde vloeren, op zijn minst rond de dansvloer.
-- **Zitplaatsen en gedekte tafels**, die tijdens het feest toch al aanwezig zijn en zelf een deel van de
-  nagalm absorberen.
-- **Bloemstukken en decoratie van stof** in plaats van alleen glas en metaal.
+Niet meteen. Stof, goed geplaatste speakers en een draadloze microfoon helpen veel. Verstaat u
+elkaar in de lege ruimte al aan de tafel ernaast nauwelijks, bekijk dan ook een andere zaal.
 
-## Akoestiek en presentatie: waarom spraak anders reageert dan muziek
+### Is de installatie van de zaal genoeg?
 
-Een punt dat bij akoestische controles vaak over het hoofd wordt gezien: gesproken taal reageert anders
-op nagalm dan muziek. Terwijl muziek wat nagalm vaak als aangenaam «vol» ervaart, wordt spraak in een
-sterk galmende ruimte al snel moeilijk verstaanbaar: lettergrepen lopen in elkaar over. Dat betekent dat
-een ruimte die voor dansmuziek prima klinkt, toch een aparte technische oplossing nodig kan hebben voor
-speeches en presentatie.
+Voor zachte muziek bij het eten vaak wel. Voor een halay, de Turkse rijdans, met honderd gasten zijn
+kleine plafondspeakers te zwak.
 
-## Conclusie
+### Wanneer test u het best?
 
-Akoestiek laat zich niet wegdecoreren, maar wel met genoeg voorbereidingstijd inplannen. Bruidsparen die
-bij de bezichtiging plafondhoogte, oppervlakken en de klaptest controleren en die observaties aan de dj
-doorgeven, zorgen ervoor dat de apparatuur vanaf het begin op de ruimte is afgestemd.
+Als de ruimte is ingericht als bij een feest, dus kort voor of na een ander evenement. Vraag de zaal
+om zo’n moment.
+
+### Moet de dj mee naar de bezichtiging?
+
+Bij veel gasten of een lastige ruimte is dat zinvol. Anders zijn afmetingen, foto’s en de video
+genoeg.
 `.trim();
 
 export const akustikPost: BlogPost = {
@@ -604,81 +545,87 @@ export const akustikPost: BlogPost = {
   publishedAt: '2026-09-15',
   updatedAt: '2026-07-25',
   tags: ['technik', 'location', 'akustik', 'besichtigung'],
-  readingTimeMinutes: 6,
+  readingTimeMinutes: 3,
   links: ['/hochzeit-events', '/pakete'],
   relatedAnswers: ['venue-site-visit', 'equipment-brought', 'power-requirements'],
   relatedCities: ['karlsruhe', 'mannheim'],
   relatedPosts: ['freie-trauung-beschallung-mikrofone-wetter', 'laermschutz-sperrzeiten-baden-wuerttemberg'],
   translations: {
     de: {
-      title: 'Location-Akustik: worauf man bei der Besichtigung achtet',
+      title: 'Akustik im Hochzeitssaal testen: Klatschtest und Checkliste',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Akustik entscheidet mehr über den Klang des Abends als jede Technik allein — und wird bei Locationbesichtigungen fast nie aktiv geprüft. Dieser Guide zeigt eine Checkliste, den einfachen Klatsch-Test und warum ein leerer Raum irreführend klingt.',
+        'Klatschen Sie einmal laut, und hören Sie, wie lange der Raum nachklingt. Je länger, desto schlechter versteht man Reden. Mit Tabelle, einfachen Mitteln gegen Hall und Fragen an das Haus.',
       body: akustikDe,
       seo: {
-        metaTitle: 'Location-Akustik: Checkliste zur Besichtigung | DJ Veys',
+        metaTitle: 'Hochzeitssaal: Akustik testen mit Checkliste | DJ Veys',
         metaDescription:
-          'Worauf sollte man bei der Akustik einer Hochzeitslocation achten? Checkliste, der Klatsch-Test und warum leere Räume irreführend klingen.',
+          'Akustik in der Hochzeitslocation prüfen: der Klatschtest, eine Tabelle für Decke, Wand und Boden, Mittel gegen Hall und Fragen an das Haus.',
       },
     },
     tr: {
       slug: 'mekan-akustigi-kontrol-listesi',
-      title: 'Mekân akustiği: keşifte nelere dikkat edilmeli',
+      title: 'Düğün salonu gezerken akustik: el çırpma testi ve kontrol listesi',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Akustik, akşamın sesini herhangi bir teknik ekipmandan çok daha fazla belirler — ve mekân keşiflerinde neredeyse hiç aktif olarak kontrol edilmez. Bu rehber bir kontrol listesi, basit alkış testini ve boş bir mekânın neden yanıltıcı ses verdiğini gösteriyor.',
+        'Salonun ortasında bir kez el çırpın. Ses hemen kesiliyorsa müzik ve anons net duyulur, uzayıp gidiyorsa salon yankılıdır. Yankı taşıyla, camıyla gelir ve hoparlör sesini açarak düzelmez.',
       body: akustikTr,
       seo: {
-        metaTitle: 'Mekân Akustiği: Keşif Kontrol Listesi | DJ Veys',
+        metaTitle: 'Düğün Salonu Gezerken Akustik Kontrolü | DJ Veys',
         metaDescription:
-          'Bir düğün mekânının akustiğinde nelere dikkat edilmeli? Kontrol listesi, alkış testi ve boş mekânların neden yanıltıcı ses verdiği.',
+          'Salon gezerken sesi nasıl anlarsınız? El çırpma testi, tavan ve duvar için kontrol listesi, yankıyı azaltan kolay önlemler ve salona sorular.',
       },
     },
     en: {
       slug: 'venue-acoustics-checklist',
-      title: 'Venue acoustics: what to check during a viewing',
+      title: 'Wedding venue acoustics: the clap test and a viewing checklist',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Acoustics shape the sound of the evening far more than any equipment alone — and are almost never actively checked during venue viewings. This guide offers a checklist, the simple clap test, and why an empty room sounds misleading.',
+        'Clap once, loudly, and listen to how long the room rings. The longer it does, the harder speeches are to follow. With a table, simple fixes and questions to ask.',
       body: akustikEn,
       seo: {
-        metaTitle: 'Venue Acoustics: A Viewing Checklist | DJ Veys',
+        metaTitle: 'Venue Acoustics: Clap Test and Checklist | DJ Veys',
         metaDescription:
-          'What should you check about a wedding venue\'s acoustics? A checklist, the clap test, and why empty rooms sound misleading.',
+          'Check the acoustics of a wedding venue: the clap test, a table for ceiling, walls and floor, simple fixes for echo and questions for the venue.',
       },
     },
     es: {
       slug: 'acustica-del-lugar-de-boda-lista',
-      title: 'Acústica del lugar: qué comprobar en una visita',
+      title: 'Acústica del salón de boda: prueba de la palmada y lista',
+      updatedAt: '2026-12-31',
       excerpt:
-        'La acústica da forma al sonido de la noche mucho más que cualquier equipo por sí solo, y casi nunca se comprueba de forma activa en las visitas a los lugares. Esta guía ofrece una lista de comprobación, la sencilla prueba de la palmada y explica por qué una sala vacía suena de forma engañosa.',
+        'Den una palmada fuerte y escuchen cuánto resuena la sala. Cuanto más tarda en callar, peor se entienden los discursos. Con tabla, remedios sencillos y preguntas.',
       body: akustikEs,
       seo: {
-        metaTitle: 'Acústica del lugar de boda: lista de comprobación | DJ Veys',
+        metaTitle: 'Acústica del salón de boda: cómo probarla | DJ Veys',
         metaDescription:
-          'Qué comprobar de la acústica al visitar un lugar de boda: techo, superficies, prueba de la palmada y medidas sencillas.',
+          'Comprobar la acústica en la visita: la prueba de la palmada, tabla de techo, paredes y suelo, remedios contra el eco y preguntas para el local.',
       },
     },
     fr: {
       slug: 'acoustique-lieu-de-mariage-check-list',
-      title: 'Acoustique du lieu : que vérifier lors d\'une visite',
+      title: 'Acoustique d’une salle de mariage : le test du clap et la liste',
+      updatedAt: '2026-12-31',
       excerpt:
-        'L\'acoustique façonne le son de la soirée bien plus que n\'importe quel matériel seul, et elle n\'est presque jamais vérifiée activement lors des visites de lieux. Ce guide propose une check-list, le simple test du claquement de mains et explique pourquoi une salle vide sonne de façon trompeuse.',
+        'Tapez une fois fort dans vos mains et écoutez combien de temps la salle résonne. Plus c’est long, moins on comprend les discours. Avec un tableau, des remèdes simples et des questions.',
       body: akustikFr,
       seo: {
-        metaTitle: 'Acoustique du lieu de mariage : check-list | DJ Veys',
+        metaTitle: 'Acoustique d’une salle de mariage : le test | DJ Veys',
         metaDescription:
-          'Que vérifier de l\'acoustique lors de la visite d\'un lieu de mariage : plafond, surfaces, test du claquement de mains et mesures simples.',
+          'Vérifier l’acoustique d’une salle de mariage : test du clap, tableau plafond, murs et sol, solutions contre la résonance et questions à la salle.',
       },
     },
     nl: {
       slug: 'akoestiek-trouwlocatie-checklist',
-      title: 'Akoestiek van de locatie: wat u bij een bezichtiging controleert',
+      title: 'Akoestiek van de trouwzaal testen: klaptest en checklist',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Akoestiek bepaalt het geluid van de avond veel meer dan welke apparatuur alleen ook, en wordt bij locatiebezichtigingen bijna nooit actief gecontroleerd. Deze gids biedt een checklist, de eenvoudige klaptest en legt uit waarom een lege ruimte misleidend klinkt.',
+        'Klap één keer hard in uw handen en luister hoe lang de ruimte naklinkt. Hoe langer, hoe slechter men toespraken verstaat. Met tabel, middelen tegen galm en vragen aan de zaal.',
       body: akustikNl,
       seo: {
-        metaTitle: 'Akoestiek van de trouwlocatie: checklist | DJ Veys',
+        metaTitle: 'Akoestiek trouwzaal: testen met checklist | DJ Veys',
         metaDescription:
-          'Wat u aan de akoestiek controleert bij de bezichtiging van een trouwlocatie: plafond, oppervlakken, klaptest en eenvoudige maatregelen.',
+          'Akoestiek van de trouwlocatie controleren: de klaptest, een tabel voor plafond, muren en vloer, middelen tegen galm en vragen aan de zaal.',
       },
     },
   },

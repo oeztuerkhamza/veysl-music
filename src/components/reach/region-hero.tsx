@@ -5,7 +5,7 @@ import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { site } from '@/content/site';
-import { resolveLocalized, type PublishedRegion } from '@/content/regions';
+import { countryValues, resolveLocalized, type PublishedRegion } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 import { RegionBreadcrumbs } from './region-breadcrumbs';
 import { RegionAvailabilityBadge } from './region-availability-badge';
@@ -14,7 +14,7 @@ export function RegionHero({ region, locale }: { region: PublishedRegion; locale
   const t = useTranslations('regions.country');
   const tCta = useTranslations('cta');
   const tStats = useTranslations('home.stats');
-  const countryName = resolveLocalized(region.name, locale) ?? region.name.de;
+  const values = countryValues(region, locale);
   const intro = resolveLocalized(region.intro, locale) ?? region.intro.de;
 
   return (
@@ -26,7 +26,7 @@ export function RegionHero({ region, locale }: { region: PublishedRegion; locale
             as="h1"
             className="mt-6 max-w-3xl"
             eyebrow={t('eyebrow')}
-            title={t('hero.title', { country: countryName })}
+            title={t('hero.title', values)}
             lead={intro}
           />
 

@@ -18,12 +18,13 @@
     "guide": "Ratgeber",
     "europe": "DJ in Europa",
     "gallery": "Galerie",
-    "epk": "EPK",
+    "epk": "Über Veysel",
     "contact": "Kontakt",
     "booking": "Termin anfragen",
     "menu": "Menü",
     "close": "Schließen",
-    "language": "Sprache"
+    "language": "Sprache",
+    "alsoIn": "Diese Seite in anderen Sprachen"
   },
   "cta": {
     "primary": "Termin prüfen & Angebot erhalten",
@@ -62,11 +63,11 @@
     },
     "packages": {
       "title": "Hochzeits-DJ Preise & Pakete Stuttgart | DJ Veys",
-      "description": "Was kostet ein Hochzeits-DJ in Stuttgart? Drei Pakete mit Umfang, Stunden und Technik im Überblick. Individuelles Angebot in 24 Stunden."
+      "description": "Hochzeits-DJ Pakete Stuttgart: drei Pakete mit Spielzeit, Gästezahl und Technik im Vergleich. Das Angebot folgt nach dem Planungsgespräch."
     },
     "weddings": {
       "title": "Echte Hochzeiten — Referenzen & Locations | DJ Veys",
-      "description": "Echte Hochzeiten, echte Tanzflächen: Referenzclips, Stimmen von Paaren und Planern sowie unsere Partner-Locations."
+      "description": "Echte Hochzeiten von DJ Veys mit Datum, Location, Gästezahl, Videos und Fotos. Feiern von 40 bis 350 Gästen."
     },
     "music": {
       "title": "Musik & Sets — Hochzeits-DJ Mixe | DJ Veys",
@@ -78,19 +79,19 @@
     },
     "booking": {
       "title": "Hochzeits-DJ buchen – Termin prüfen & Angebot | DJ Veys",
-      "description": "DJ für die Hochzeit buchen: Datum eingeben, Verfügbarkeit prüfen, unverbindliches Angebot erhalten — Antwort innerhalb von 24 Stunden."
+      "description": "DJ für die Hochzeit buchen: Datum wählen und anfragen. Innerhalb von 24 Stunden erfahren Sie, ob Ihr Termin frei ist. Unverbindlich."
     },
     "gallery": {
-      "title": "Galerie & Videos — Hochzeits-DJ | DJ Veys",
-      "description": "Fotos, Aftermovies und Reels von Hochzeiten und Events mit DJ Veys – DJ-Sets, Live-Musik an Saz und Gitarre und Moderation in Aktion."
+      "title": "Galerie: Fotos vom Hochzeits-DJ | DJ Veys",
+      "description": "Fotos von Hochzeiten und Events mit DJ Veys aus Stuttgart: DJ-Pult im Saal, Live-Musiker, Saz, Moderation und Technik."
     },
     "epk": {
-      "title": "EPK & Partner — Presskit | DJ Veys",
-      "description": "Biografie, Pressefotos, Technical Rider und Partner-Locations von DJ Veys, Hochzeits-DJ, Musiker und Moderator aus Stuttgart — zum Download."
+      "title": "Veysel Durmuş – DJ & Musiker aus Stuttgart | DJ Veys",
+      "description": "Wer hinter DJ Veys steht: Veysel Durmuş aus Stuttgart, DJ, Live-Musiker an Saz und Gitarre, Moderation auf Deutsch, Türkisch und Englisch."
     },
     "contact": {
       "title": "Kontakt — Hochzeits-DJ Stuttgart | DJ Veys",
-      "description": "Hochzeits-DJ Stuttgart direkt erreichen: per WhatsApp, Telefon oder E-Mail. Wir melden uns innerhalb von 24 Stunden mit einer Antwort zu Ihrem Termin."
+      "description": "Hochzeits-DJ Stuttgart direkt erreichen: per WhatsApp, Telefon oder E-Mail. Ob Ihr Datum frei ist, erfahren Sie innerhalb von 24 Stunden."
     },
     "imprint": {
       "title": "Impressum | DJ Veys",
@@ -107,20 +108,20 @@
       "eyebrow": "Hochzeits-DJ · Live-Musik · Moderation",
       "title": "Hochzeits-DJ Stuttgart —",
       "titleAccent": "der Sound, an den sich alle erinnern.",
-      "subtitle": "Vom ersten Ton beim Sektempfang bis zum letzten Song um vier Uhr morgens — ein Abend mit Dramaturgie und eine Tanzfläche, die nicht leer wird.",
-      "availability": "Termine für {year} werden knapp — Verfügbarkeit direkt prüfen."
+      "subtitle": "Musik, Live-Saz und Moderation auf Deutsch, Türkisch und Englisch: für deutsche, türkische und deutsch-türkische Hochzeiten, vom Sektempfang bis zum letzten Song.",
+      "availability": "Jetzt für {year} anfragen — Antwort zur Verfügbarkeit innerhalb von 24 Stunden."
     },
-    "intro": "{name} ist seit über {years} Jahren Hochzeits-DJ, Live-Musiker an Saz und Gitarre sowie Moderator aus {city}. Er begleitet Hochzeiten und Events in ganz Baden-Württemberg, deutschlandweit und europaweit — moderiert live auf Deutsch, Türkisch und Englisch und hat sich auf deutsch-türkische und multikulturelle Hochzeiten spezialisiert.",
+    "intro": "<person>{name}</person> ist seit über {years} Jahren Hochzeits-DJ, Live-Musiker an Saz und Gitarre sowie Moderator aus {city}. Er begleitet Hochzeiten und Events in ganz Baden-Württemberg, deutschlandweit und europaweit — moderiert live auf Deutsch, Türkisch und Englisch und hat sich auf deutsch-türkische und multikulturelle Hochzeiten spezialisiert.",
     "trust": {
       "title": "Worauf Sie sich am Hochzeitstag verlassen können",
       "items": {
         "planning": {
           "title": "Persönliches Vorgespräch",
-          "text": "Vor jeder Hochzeit ein ausführliches Gespräch zu Ablauf, Musikgeschmack, No-Gos und Timing."
+          "text": "Vor jeder Hochzeit ein ausführliches Gespräch: Ablauf, Musikgeschmack, Tabu-Lieder und Zeitplan."
         },
         "tech": {
           "title": "Eigene Ton- & Lichtanlage",
-          "text": "Professionelle Technik, sauber verkabelt, dezent aufgebaut — inklusive Backup-Gerät vor Ort."
+          "text": "Professionelle Technik, sauber verkabelt und dezent aufgebaut. Ein Ersatzgerät steht vor Ort bereit."
         },
         "contract": {
           "title": "Schriftlicher Vertrag",
@@ -159,7 +160,8 @@
       "eyebrow": "Pakete",
       "title": "Transparent kalkuliert",
       "subtitle": "Drei klare Pakete als Ausgangspunkt — der finale Umfang wird immer individuell abgestimmt.",
-      "cta": "Details & Preise"
+      "cta": "Details & Preise",
+      "details": "Paket {name} ansehen"
     },
     "music": {
       "eyebrow": "Musik",
@@ -197,7 +199,7 @@
     "serviceAreas": {
       "eyebrow": "Einzugsgebiet",
       "title": "Hochzeits-DJ für Stuttgart und Umgebung",
-      "subtitle": "Regelmäßig gebucht in diesen Städten rund um Stuttgart — und überall dort, wo gefeiert wird.",
+      "subtitle": "DJ Veys kommt in diese Städte rund um Stuttgart. Feiern Sie woanders, kommt er auch dorthin.",
       "coreTitle": "Kernregion — Stuttgart & Baden-Württemberg",
       "bwLink": "Hochzeits-DJ Baden-Württemberg: alle Städte im Überblick",
       "germanyTitle": "Deutschlandweit buchbar",
@@ -211,32 +213,55 @@
     "finalCta": {
       "eyebrow": "Nächster Schritt",
       "title": "Ist Ihr Datum noch frei?",
-      "subtitle": "Prüfen Sie in unter zwei Minuten die Verfügbarkeit und erhalten Sie ein unverbindliches Angebot — Antwort innerhalb von 24 Stunden.",
+      "subtitle": "Datum und Ort eingeben dauert keine zwei Minuten. Innerhalb von 24 Stunden erfahren Sie, ob der Termin frei ist. Das Angebot folgt nach dem Planungsgespräch.",
       "reassurance": "Unverbindlich · Keine versteckten Kosten · Antwort in 24 h"
+    },
+    "cultures": {
+      "eyebrow": "Türkisch, kurdisch, gemischt, religiös",
+      "title": "Welche Hochzeit feiern Sie?",
+      "lead": "Bräuche, Musik und Moderation unterscheiden sich. Auf diesen Seiten steht, wie Veysel den Abend jeweils plant.",
+      "items": {
+        "turkish": {
+          "title": "Türkische Hochzeit",
+          "text": "Gelin Alma, Einzug, Takı und viel Halay. Auf Wunsch mit Live-Saz oder mit Davul und Zurna."
+        },
+        "germanTurkish": {
+          "title": "Deutsch-türkische Hochzeit",
+          "text": "Ansagen in beiden Sprachen und Musik für beide Familien: ein Halay-Block, dann deutsche Hits und Charts."
+        },
+        "kurdish": {
+          "title": "Kurdische Hochzeit",
+          "text": "Kurdisches Repertoire und lange Govend-Runden. Moderiert wird auf Deutsch, Türkisch und Englisch."
+        },
+        "islamic": {
+          "title": "Islamische Hochzeit",
+          "text": "Kur’an-Rezitation, Dua und İlahi trägt Veysel selbst vor. Ob danach getanzt wird, entscheiden Sie."
+        }
+      }
     }
   },
   "services": {
     "hero": {
       "eyebrow": "Hochzeit & Events",
       "title": "DJ für Hochzeit & Events — vier Anlässe, ein Anspruch",
-      "subtitle": "Ob freie Trauung im Weingut oder Firmengala im Ballsaal — die Vorbereitung ist immer dieselbe: gründlich."
+      "subtitle": "Hochzeits- und Event-DJ aus Stuttgart für Hochzeit, Verlobung, After-Party und Firmenfeier."
     },
     "items": {
       "wedding": {
         "title": "Hochzeit",
         "tagline": "Der ganze Tag aus einer Hand",
-        "text": "Freie Trauung, Sektempfang, Dinner-Untermalung, Eröffnungstanz und Party — ein durchdachter Spannungsbogen über den kompletten Tag, abgestimmt mit Ihnen und Ihrer Planerin.",
+        "text": "Freie Trauung, Sektempfang, Essen, Eröffnungstanz und Party: Die Musik für jeden Teil legen Sie vorher gemeinsam fest, auf Wunsch mit Ihrer Hochzeitsplanung.",
         "features": [
           "Musik zur Trauung inkl. Funkmikrofon",
           "Dinner- und Sektempfang-Untermalung",
-          "Choreografie für den Eröffnungstanz",
+          "Musikalische Abstimmung des Eröffnungstanzes",
           "Abstimmung mit Fotograf, Caterer und Location"
         ]
       },
       "engagement": {
         "title": "Verlobung & Henna",
         "tagline": "Zwei Kulturen, ein Abend",
-        "text": "Nişan, Kına Gecesi und Verlobungsfeiern mit dem richtigen Gespür für Tradition und Timing — türkische, kurdische, arabische und internationale Repertoires sicher kombiniert.",
+        "text": "Nişan, Kına Gecesi und Verlobungsfeier mit türkischer, kurdischer und internationaler Musik. Einzug und Zeremonien werden vorher abgesprochen.",
         "features": [
           "Halay, Roman Havası & internationale Sets",
           "Live-Moderation auf Deutsch und Türkisch",
@@ -247,9 +272,9 @@
       "afterparty": {
         "title": "After-Party",
         "tagline": "Wenn der eigentliche Abend beginnt",
-        "text": "Nach dem Dinner wechselt der Abend den Charakter. Genau dafür gibt es ein eigenes Konzept: Lichtstimmung, Lautstärke und Kurve über die letzten Stunden.",
+        "text": "Nach dem Essen wird getanzt. Dafür ändern sich Licht und Lautstärke, und die Musik wird schrittweise schneller.",
         "features": [
-          "Peaktime-Set mit eigener Dramaturgie",
+          "Eigenes DJ-Set für den Höhepunkt des Abends",
           "Lichtdesign für den Tanzflächenwechsel",
           "Verlängerung stundenweise buchbar",
           "Abstimmung auf Lärmschutz-Auflagen der Location"
@@ -258,11 +283,11 @@
       "corporate": {
         "title": "Firmenevent",
         "tagline": "Professionell, diskret, pünktlich",
-        "text": "Sommerfest, Weihnachtsfeier, Gala oder Produktlaunch: klare Absprachen, saubere Technik, verlässliche Zeiten — und Musik, die zur Marke passt statt zum Zufall.",
+        "text": "Sommerfest, Weihnachtsfeier, Gala oder Produktvorstellung: Zeiten und Technik werden vorab festgelegt. Sie bekommen Musik, die zu Ihrem Unternehmen passt.",
         "features": [
           "Technik für Reden, Preisverleihungen und Panels",
           "Dezenter Aufbau in repräsentativen Räumen",
-          "Rechnung mit ausgewiesener USt.",
+          "Ordentliche Rechnung für Ihre Buchhaltung",
           "Ansprechpartner bis zum Veranstaltungsende"
         ]
       }
@@ -272,16 +297,16 @@
       "items": [
         "Unverbindliches Erstgespräch",
         "Persönliches Planungsgespräch vor dem Termin",
-        "Individuelle Musikwunschliste inkl. No-Go-Liste",
+        "Persönliche Wunschliste mit Tabu-Liedern",
         "Auf- und Abbau außerhalb der Spielzeit",
-        "Backup-Equipment vor Ort",
+        "Ersatzgeräte vor Ort",
         "Haftpflichtversichert & schriftlicher Vertrag"
       ]
     },
     "capabilitiesStrip": {
       "eyebrow": "Mehr als DJing",
       "title": "Ein Ansprechpartner für Musik, Moderation und Technik",
-      "subtitle": "DJ, Musiker und Moderator in einer Person — abgestimmt statt zusammengekauft.",
+      "subtitle": "DJ, Musiker und Moderator in einer Person. Sie sprechen alles mit ihm ab.",
       "items": {
         "wedding-dj": {
           "label": "Hochzeits-DJ",
@@ -301,24 +326,62 @@
         },
         "orchestra": {
           "label": "DJ & Orchester",
-          "text": "Live-Band inklusive Bläsern für den großen Auftritt — alles aus einer Hand."
+          "text": "Auf Wunsch spielt zum DJ-Set ein Live-Orchester mit Bläsern."
         },
         "traditional-turkish": {
           "label": "Türkische Traditionen",
-          "text": "Gelin Çıkarma, Bando und Davul-Zurna — die traditionellen Momente einer türkischen Hochzeit, mit dem richtigen Timing begleitet."
+          "text": "Gelin Çıkarma, Bando (Blaskapelle) und auf Wunsch Davul und Zurna, abgestimmt auf den Ablauf Ihres Tages."
         },
         "av-rental": {
           "label": "Ton-, Licht- & Veranstaltungstechnik",
           "text": "Eigene Technik, professionell aufgebaut und auch zur Miete verfügbar."
         }
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Türkische Live-Musik und Orchester zur Hochzeit",
+        "paragraphs": [
+          "DJ Veys spielt selbst Saz und Gitarre. Mit der Saz ist auch Türk Sanat Müziği live möglich, etwa beim Essen.",
+          "Auf Wunsch kommt ein Live-Orchester mit Bläsern dazu. Die Besetzung wird für Ihre Feier besprochen, ein festes Paket gibt es dafür nicht.",
+          "Der Ratgeber <guideBand>DJ, Live-Band oder beides</guideBand> hilft bei der Wahl. Mehr zum Repertoire finden Sie beim <turkishDj>türkischen DJ in Stuttgart</turkishDj>. Für religiöse Feiern gibt es ein eigenes <islamicWedding>Programm mit Kur’an, Dua und İlahi</islamicWedding>."
+        ]
+      },
+      {
+        "title": "DJ für Kına, Nişan und Verlobung",
+        "paragraphs": [
+          "Beim Nişan stehen meist Einzug, Ringe und Takı am Anfang. Danach wird getanzt. In der Kına-Nacht laufen zum Henna-Ritual ruhige Lieder, später wird oft gefeiert.",
+          "Ansagen und Musik werden vorher abgestimmt, auf Wunsch auf Deutsch und Türkisch. Zur Planung gibt es Beiträge zum <guideKina>Henna-Abend</guideKina> und zur <guideNisan>Verlobungsfeier</guideNisan>. Kurdisches Repertoire gehört dazu, mehr unter <kurdishWedding>kurdische Hochzeit</kurdishWedding>. Moderiert wird nicht auf Kurdisch."
+        ]
+      },
+      {
+        "title": "Party-DJ für Geburtstag, Jubiläum und private Feier",
+        "paragraphs": [
+          "Auch ein runder Geburtstag oder ein Jubiläum braucht Musik für mehrere Generationen. Sie sagen vorher, was laufen soll und was auf keinen Fall. Auch die Sprache der Ansagen wird abgesprochen.",
+          "Die Technik richtet sich nach Raum und Gästezahl. Geben Sie beides in der <booking>Anfrage</booking> an, dazu Datum, Ort und gewünschtes Ende. Wie DJ Veys am Pult und an der Saz arbeitet, sehen Sie in der <gallery>Galerie</gallery>."
+        ]
+      },
+      {
+        "title": "DJ für die Firmenfeier",
+        "paragraphs": [
+          "Bei einer Firmenfeier müssen Reden und Ehrungen gut zu verstehen sein. Dafür gibt es Funkmikrofon und Beschallung. Die Moderation ist auf Deutsch, Türkisch und Englisch möglich.",
+          "Fragen Sie beim Veranstaltungsort früh nach Lautstärke und Ende. Der Beitrag zu <guideNoise>Lärmschutz und Sperrzeiten</guideNoise> erklärt den Rahmen in Baden-Württemberg. Termin und Programm nennen Sie in der <booking>Anfrage</booking>. Sagen Sie dazu, ob Gäste nach dem offiziellen Teil noch tanzen sollen."
+        ]
+      },
+      {
+        "title": "Ton- und Lichttechnik mieten in Stuttgart",
+        "paragraphs": [
+          "DJ Veys vermietet Ton-, Licht- und Veranstaltungstechnik auch ohne DJ-Buchung. Es ist seine eigene Technik, und sie wird fachgerecht aufgebaut.",
+          "Nennen Sie Datum, Ort, Gästezahl und Art des Raums. Sagen Sie auch, ob Sie Mikrofone für Reden oder Licht für die Tanzfläche brauchen. Umfang und Bedingungen werden über die <booking>Anfrage</booking> abgestimmt. Antworten zu Technik und Ausfall finden Sie bei den <questions>häufigen Fragen</questions>."
+        ]
+      }
+    ]
   },
   "packages": {
     "hero": {
       "eyebrow": "Pakete & Preise",
       "title": "Pakete & Preise für Ihren Hochzeits-DJ",
-      "subtitle": "Diese drei Pakete decken die meisten Hochzeiten ab. Alles darüber hinaus wird individuell kalkuliert — ohne Aufschlag für Beratung."
+      "subtitle": "Drei Pakete: bis 6 Stunden und 80 Gäste, bis 10 Stunden und 150 Gäste, oder ohne feste Grenze. Die Anfahrt ist bis 50 km um Stuttgart enthalten."
     },
     "hours": "Spielzeit",
     "hoursValue": "{hours} Std.",
@@ -329,9 +392,9 @@
     "includes": "Enthalten",
     "cta": "Dieses Paket anfragen",
     "customTitle": "Nichts passt genau?",
-    "customText": "Destination Wedding, mehrtägige Feier, zusätzliche Floor oder Live-Musiker — erzählen Sie uns von Ihrem Tag, wir kalkulieren individuell.",
+    "customText": "Hochzeit im Ausland, Feier über mehrere Tage, zweite Tanzfläche oder Live-Musiker: Beschreiben Sie uns Ihre Feier. Sie bekommen dafür ein eigenes Angebot.",
     "customCta": "Individuelles Angebot anfragen",
-    "note": "Alle Preise verstehen sich inkl. Anfahrt innerhalb von 50 km. Endgültige Konditionen im schriftlichen Angebot.",
+    "note": "Die Anfahrt ist bis 50 km um Stuttgart enthalten. Die verbindlichen Bedingungen stehen im schriftlichen Angebot.",
     "items": {
       "essential": {
         "name": "Essential",
@@ -353,7 +416,7 @@
           "Bis zu 10 Stunden Spielzeit",
           "Musik zur freien Trauung & Sektempfang",
           "Tonanlage für bis zu 150 Gäste",
-          "Erweitertes Lichtdesign inkl. Uplights",
+          "Erweitertes Licht mit Bodenstrahlern",
           "Zweites Lautsprecher-Set für Nebenraum",
           "Eröffnungstanz-Begleitung",
           "Zwei Planungsgespräche"
@@ -361,19 +424,76 @@
       },
       "prestige": {
         "name": "Prestige",
-        "tagline": "Ohne Kompromisse",
-        "description": "Für große Feiern, besondere Locations und Abende, die niemand vergessen soll.",
+        "tagline": "Für große Feiern",
+        "description": "Für Feiern ab 150 Gästen, Säle mit mehreren Bereichen und lange Abende.",
         "features": [
           "Spielzeit ohne feste Obergrenze",
           "Tonanlage für 150+ Gäste, mehrere Zonen",
-          "Moving Heads, Haze & individuelles Lichtkonzept",
+          "Bewegliche Scheinwerfer, Bühnennebel und eigenes Lichtkonzept",
           "Techniker vor Ort während der gesamten Feier",
-          "Individueller Einzug & Sound-Design für Schlüsselmomente",
+          "Eigene Musik und Klänge für Einzug und besondere Momente",
           "Location-Begehung vorab",
           "Unbegrenzte Planungsgespräche"
         ]
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Welches Paket passt zu Ihrer Hochzeit?",
+        "paragraphs": [
+          "Entscheidend sind Gästezahl, Spielzeit und die Zahl der Räume. Die drei Feiern unten sind Beispiele zur Orientierung.",
+          "Rechnen Sie die Spielzeit vom ersten Musikeinsatz bis zum letzten Lied. Ein <guideTimeline>Musterablauf nach Uhrzeit</guideTimeline> hilft dabei. Für <turkishWedding>türkische Hochzeiten</turkishWedding> zählen auch Einzug und Takı-Zeremonie dazu."
+        ],
+        "points": [
+          "Abendfeier mit 70 Gästen, Essen und Tanz: Essential",
+          "Freie Trauung, Sektempfang und Party mit 130 Gästen: Signature",
+          "250 Gäste, mehrere Bereiche und großer Einzug: Prestige"
+        ]
+      },
+      {
+        "title": "Was ist in jedem Paket enthalten?",
+        "paragraphs": [
+          "Die Pakete unterscheiden sich vor allem bei Spielzeit, Gästezahl und Licht. Vor der Feier sprechen Sie mit DJ Veys per Video oder Telefon über Ablauf und Musik. Wie die Vorbereitung abläuft, lesen Sie unter <process>Ablauf in vier Schritten</process>. Weitere Antworten finden Sie bei den <questions>häufigen Fragen</questions>."
+        ],
+        "points": [
+          "Planungsgespräch vor dem Termin",
+          "Wunschliste und Liste der Tabu-Lieder",
+          "Funkmikrofon für Reden",
+          "Aufbau und Abbau außerhalb der Spielzeit",
+          "Ersatzgeräte vor Ort",
+          "Schriftlicher Vertrag"
+        ]
+      },
+      {
+        "title": "Was kostet extra?",
+        "paragraphs": [
+          "Manche Wünsche gehen über ein Paket hinaus. Sie stehen dann als eigene Posten im Angebot, und Sie entscheiden vor der Buchung.",
+          "Ob Sie ein <guideBand>DJ-Set, eine Live-Band oder beides</guideBand> möchten, klären Sie am besten früh. Mehr zu den Trommeln steht im Beitrag über <guideDavulZurna>Davul, Zurna und Halay</guideDavulZurna>."
+        ],
+        "points": [
+          "Zusätzliche Spielzeit, stundenweise",
+          "Anfahrt über 50 km, bei Bedarf mit Übernachtung",
+          "Live-Orchester mit Bläsern",
+          "Davul und Zurna auf Wunsch",
+          "Eine zweite Tanzfläche"
+        ]
+      },
+      {
+        "title": "Kına, Nişan und Hochzeit zusammen planen",
+        "paragraphs": [
+          "Viele Familien feiern an mehreren Abenden. Jeder Abend hat eigene Gäste, einen eigenen Saal und einen eigenen Ablauf. Deshalb kann für jeden ein anderer Umfang sinnvoll sein.",
+          "Nennen Sie alle Termine in einer <booking>Anfrage</booking>. Dann können Sie Musik, Sprache und Technik gemeinsam besprechen. Zur Vorbereitung helfen die Beiträge zum <guideKina>Kına-Abend</guideKina> und zur <guideNisan>Verlobung</guideNisan>. Sagen Sie auch, an welchem Abend Davul und Zurna spielen sollen."
+        ]
+      },
+      {
+        "title": "Preise: So kommen Sie zu Ihrem Angebot",
+        "paragraphs": [
+          "Der Preis richtet sich nach Spielzeit, Gästezahl, Technik und Anfahrt. Deshalb steht hier keine Zahl.",
+          "Sie nennen Datum und Ort. Innerhalb von 24 Stunden erfahren Sie, ob der Termin frei ist. Im Planungsgespräch klären Sie die Einzelheiten. Danach erhalten Sie das schriftliche Angebot.",
+          "Was in Deutschland üblich ist, zeigt der Ratgeber zu den <guideCost>Kosten eines Hochzeits-DJs</guideCost>. Die weiteren Schritte stehen im <process>Ablauf</process>."
+        ]
+      }
+    ]
   },
   "upload":   {
     "metaTitle": "Fotos hochladen — DJ Veys",
@@ -445,16 +565,39 @@
     "hero": {
       "eyebrow": "Referenzen",
       "title": "Echte Hochzeiten",
-      "subtitle": "Keine Stockfotos, keine geliehenen Clips — Momente von Abenden, die tatsächlich stattgefunden haben."
+      "subtitle": "Feiern von DJ Veys mit Datum, Ort und Gästezahl, dazu Videos und Fotos."
     },
-    "venuesTitle": "Locations & Partner",
-    "venuesSubtitle": "Häufig gebuchte Häuser, in denen Technik, Wege und Akustik bereits bekannt sind.",
-    "empty": "Die Referenz-Galerie wird gerade befüllt. Fragen Sie gerne nach Beispielen zu Ihrer Location.",
+    "venuesTitle": "Locations, in denen DJ Veys aufgelegt hat",
+    "venuesSubtitle": "Diese Häuser haben der Nennung zugestimmt.",
+    "empty": "Hier sind noch keine Hochzeiten veröffentlicht. Fragen Sie uns gern nach Fotos und Videos.",
     "guests": "Gäste",
     "venue": "Location",
     "story": "Über diesen Abend",
     "photos": "Fotos",
-    "videos": "Videos"
+    "videos": "Videos",
+    "sections": [
+      {
+        "title": "Hochzeiten mit {minGuests} bis {maxGuests} Gästen",
+        "paragraphs": [
+          "Die kleinste hier gezeigte Hochzeit hatte {minGuests} Gäste ({minCity}), die größte {maxGuests} ({maxCity}).",
+          "Mit der Gästezahl wachsen Fläche, Anlage und Aufbauzeit. Auch der Ablauf ändert sich: Gratulationen und Takı dauern bei vielen Gästen länger. Planen Sie diese Zeit vor dem ersten langen Tanzblock ein. Für wie viele Gäste welche Anlage reicht, zeigen die <packages>drei Pakete</packages>. Zum Zeitplan hilft der <guideSchedule>Ablauf einer türkischen Hochzeit</guideSchedule>."
+        ]
+      },
+      {
+        "title": "Was wurde getanzt?",
+        "paragraphs": [
+          "In den veröffentlichten Beiträgen kommen Halay, Zeybek und Çiftetelli vor. Dazu gab es Davul und Zurna und eine After-Party. In Aalen tanzte die ganze Familie gemeinsam Zeybek. Zum Repertoire gehört außerdem Roman Havası.",
+          "Sagen Sie vorher, aus welcher Region Ihre Familien kommen und welche Tänze ihnen wichtig sind. Mehr dazu steht unter <guideDavulZurna>Davul, Zurna und Halay</guideDavulZurna>, zur <turkishWedding>türkischen Hochzeit</turkishWedding> und zur <germanTurkishWedding>deutsch-türkischen Hochzeit</germanTurkishWedding>."
+        ]
+      },
+      {
+        "title": "Und wie wird Ihre Hochzeit?",
+        "paragraphs": [
+          "Ihre Feier muss keiner dieser Hochzeiten gleichen. Notieren Sie Lieder für den Einzug und den ersten Tanz, Tänze für beide Familien und Ihre Tabu-Lieder.",
+          "Ideen liefert der Beitrag über <guideSongs>Lieder für die Hochzeit</guideSongs>. Wie die Vorbereitung abläuft, steht unter <process>vier Schritte</process>. Ob Ihr Datum frei ist, fragen Sie über die <booking>Anfrage</booking>. Nennen Sie dort auch die Sprachen für die Moderation."
+        ]
+      }
+    ]
   },
   "music": {
     "hero": {
@@ -508,8 +651,8 @@
   "process": {
     "hero": {
       "eyebrow": "Ablauf",
-      "title": "So arbeiten wir zusammen",
-      "subtitle": "Transparent von der ersten Nachricht bis zum Abbau — damit Sie am Hochzeitstag an nichts denken müssen."
+      "title": "Ablauf einer DJ-begleiteten Hochzeit: vier Schritte",
+      "subtitle": "So buchen und planen Sie mit DJ Veys, von der ersten Nachricht bis zum Abbau. Einen Zeitplan für den Tag selbst finden Sie unten im Ratgeber."
     },
     "steps": {
       "one": {
@@ -518,15 +661,15 @@
       },
       "two": {
         "title": "Kennenlernen & Angebot",
-        "text": "In einem Video- oder Vor-Ort-Gespräch klären wir Ablauf, Musikgeschmack und Technik. Danach folgt ein schriftliches Angebot."
+        "text": "Per Video oder Telefon klären wir Ablauf, Musikgeschmack und Technik. Danach erhalten Sie das schriftliche Angebot."
       },
       "three": {
         "title": "Buchung & Feinplanung",
-        "text": "Nach Vertragsabschluss gehen wir Timing, Wunschliste, No-Gos und Schlüsselmomente im Detail durch — abgestimmt mit Location und Planerin."
+        "text": "Nach dem Vertrag gehen wir Zeiten, Wunschliste, Tabu-Lieder und wichtige Momente durch, abgestimmt mit Saal und Hochzeitsplanung."
       },
       "four": {
         "title": "Der Tag selbst",
-        "text": "Frühzeitiger Aufbau, Soundcheck vor Ankunft der Gäste, dezente Präsenz, volle Tanzfläche. Abbau nach der letzten Runde."
+        "text": "Aufbau und Tontest sind fertig, bevor die Gäste kommen. Dann folgen Musik und Ansagen nach Ihrem Plan. Abgebaut wird nach dem letzten Lied."
       }
     },
     "faqTitle": "Häufige Fragen",
@@ -538,11 +681,11 @@
       },
       {
         "q": "Was kostet ein Hochzeits-DJ?",
-        "a": "Der Preis richtet sich nach Spielzeit, Gästezahl, Technikbedarf und Anfahrt. Die drei Pakete auf dieser Seite zeigen den üblichen Rahmen; das verbindliche Angebot erhalten Sie nach dem Planungsgespräch."
+        "a": "Der Preis richtet sich nach Spielzeit, Gästezahl, Technik und Anfahrt. Die drei Pakete auf der Paketseite zeigen, was jeweils enthalten ist. Das verbindliche Angebot erhalten Sie nach dem Planungsgespräch."
       },
       {
         "q": "Können wir Musikwünsche vorgeben?",
-        "a": "Ja. Sie erhalten eine strukturierte Wunschliste für Muss-Songs, Wunschsongs und ausdrückliche No-Gos. Gästewünsche am Abend werden nur gespielt, wenn sie zu Ihrem Rahmen passen."
+        "a": "Ja. Sie erhalten eine Liste für Pflichtlieder, Wunschlieder und Tabu-Lieder. Wünsche der Gäste am Abend werden nur gespielt, wenn sie zu Ihren Vorgaben passen."
       },
       {
         "q": "Übernehmen Sie auch die Musik zur freien Trauung?",
@@ -550,11 +693,11 @@
       },
       {
         "q": "Spielen Sie auch türkische Hochzeiten?",
-        "a": "Ja. Halay, Roman Havası, Arabesk und aktuelle türkische Charts gehören zum festen Repertoire — kombiniert mit deutschen und internationalen Sets. Moderation auf Deutsch und Türkisch ist möglich."
+        "a": "Ja. Halay, Roman Havası, Arabesk und aktuelle türkische Charts gehören zum festen Repertoire, zusammen mit deutscher und internationaler Musik. Moderiert wird auf Deutsch, Türkisch und Englisch."
       },
       {
         "q": "Was passiert, wenn die Technik ausfällt?",
-        "a": "Es ist grundsätzlich Backup-Equipment vor Ort: zweiter Laptop, Ersatz-Controller und Reserve-Endstufe. Der Ausfall eines Geräts unterbricht den Abend nicht."
+        "a": "Es sind immer Ersatzgeräte vor Ort: ein zweiter Laptop, ein Ersatz-Controller und eine Reserve-Endstufe. Fällt ein Gerät aus, läuft der Abend weiter."
       },
       {
         "q": "Wie lange dauern Aufbau und Abbau?",
@@ -577,39 +720,39 @@
   "islamic": {
     "meta": {
       "title": "Islamische Hochzeit mit DJ — Dua, İlahi & Feier | DJ Veys",
-      "description": "Kur’an-Rezitation, Dua und İlahi live — und danach eine volle Tanzfläche. Ein Ablaufplan, eine Anlage, ein Ansprechpartner. Stuttgart & deutschlandweit."
+      "description": "Kur’an-Rezitation, Dua und İlahi live, danach auf Wunsch Musik zum Tanzen. Ein Ablaufplan, eine Anlage, ein Ansprechpartner. Stuttgart & deutschlandweit."
     },
     "hero": {
       "eyebrow": "Islamische & religiös geprägte Hochzeiten",
-      "title": "Dua und Tanzfläche am selben Abend",
-      "subtitle": "Kur’an-Rezitation, Dua und İlahi gehören hier in den Ablaufplan, nicht in einen separaten Termin. Danach beginnt die Feier — beides aus einer Hand, moderiert auf Deutsch, Türkisch und Englisch."
+      "title": "Islamische Hochzeit mit DJ: Dua und Tanzfläche am selben Abend",
+      "subtitle": "Veysel rezitiert selbst aus dem Koran, spricht die Dua und legt danach auf, wenn Sie das möchten. Er moderiert auf Deutsch, Türkisch und Englisch und kommt aus Stuttgart."
     },
     "intro": {
       "eyebrow": "Die eigentliche Frage",
-      "title": "Geht das überhaupt zusammen?",
-      "body": "Fast jedes Paar bekommt an dieser Stelle zwei getrennte Angebote — eines für den religiösen Teil, eines für die Party — und muss die Übergänge selbst organisieren. Genau dort kippt der Abend: Die Musik wird mitten im Stück abgewürgt, niemand weiß, wann die Gäste sitzen sollen, und nach der Dua steht der Saal still. Hier ist beides ein einziger Ablaufplan, geschrieben von der Person, die ihn am Abend auch durchführt."
+      "title": "Geht das zusammen?",
+      "body": "Ja, wenn der Übergang geplant ist. Heikel wird es, wenn die Musik mitten im Lied abbricht, niemand weiß, wann er sitzen soll, oder der Saal nach der Dua still bleibt. Deshalb stehen Rezitation, Dua, İlahi und Feier in einem Ablaufplan. Den schreibt die Person, die ihn am Abend auch durchführt."
     },
     "verse": {
       "eyebrow": "Worauf der Abend gründet",
-      "title": "Ein Vers und ein Dua, die zu diesem Abend gehören",
+      "title": "Ein Vers und eine Dua zur Hochzeit",
       "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
       "source": "Koran, Sure ar-Rūm 30:21",
-      "duaLead": "Und das Dua, das dem Brautpaar traditionell zugesprochen wird:",
+      "duaLead": "Und die Dua, die dem Brautpaar traditionell zugesprochen wird:",
       "duaArabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
-      "duaTranslit": "Bârakallâhu leke, ve bâreke aleyke, ve cemea beynekumâ fî hayr.",
+      "duaTranslit": "Bārakallāhu laka wa bāraka ʿalaika wa dschamaʿa bainakumā fī chair.",
       "duaSource": "Überliefert bei Abū Dāwūd und at-Tirmidhī",
       "text": "Und es gehört zu Seinen Zeichen, dass Er euch aus euch selbst Gattinnen erschaffen hat, damit ihr bei ihnen Ruhe findet; und Er hat Zuneigung und Barmherzigkeit zwischen euch gesetzt. Darin sind wahrlich Zeichen für Leute, die nachdenken.",
       "duaText": "Möge Allah dich segnen, Seinen Segen auf dich herabsenden und euch beide in Gutem vereinen."
     },
     "recitation": {
       "eyebrow": "Der Unterschied",
-      "title": "Die Tilawet lese ich selbst",
-      "body": "Die Kur’an-Rezitation kommt nicht von einer Aufnahme und nicht von einem externen Gast, der zwischen zwei Terminen vorbeischaut: Veysel Durmuş rezitiert selbst. Praktisch heißt das, dass Rezitation, Dua, İlahi, Moderation und DJ-Set in einer Hand liegen — der Übergang vom letzten Wort zur ersten Ansage ist damit kein Risiko mehr, sondern geplant."
+      "title": "Die Tilawet trägt Veysel selbst vor",
+      "body": "Die Rezitation kommt weder von einer Aufnahme noch von einem zusätzlichen Gast: Veysel Durmuş rezitiert selbst. Dua, İlahi, Moderation und DJ-Set übernimmt er ebenfalls. Sie sprechen alles mit einer Person ab, und der Übergang zur ersten Ansage ist geplant."
     },
     "program": {
       "eyebrow": "Bausteine",
       "title": "Woraus der Abend besteht",
-      "lead": "Frei kombinierbar. Im Planungsgespräch legen wir fest, was davon zu eurer Feier gehört — und was ausdrücklich nicht.",
+      "lead": "Frei kombinierbar. Im Planungsgespräch legen Sie fest, was zu Ihrer Feier gehört und was nicht.",
       "optionalLabel": "Optional",
       "items": {
         "tilawet": {
@@ -630,7 +773,7 @@
         },
         "djset": {
           "title": "DJ-Set & Moderation",
-          "text": "Türkisch, deutsch und international gemischt statt in getrennten Blöcken. Moderation live auf Deutsch, Türkisch und Englisch."
+          "text": "Halay, türkische, deutsche und internationale Titel, in Blöcken, die zu Ihren Gästen passen. Moderiert wird auf Deutsch, Türkisch und Englisch."
         },
         "afterparty": {
           "title": "After-Wedding-Party",
@@ -641,8 +784,8 @@
     "timeline": {
       "eyebrow": "Beispielablauf",
       "title": "Wie so ein Abend tatsächlich läuft",
-      "lead": "Ein Muster aus der Praxis. Uhrzeiten, Reihenfolge und Länge jedes Blocks verschieben sich mit eurer Location und eurer Gästezahl.",
-      "note": "Dieser Ablauf ist ein Beispiel, kein Angebot. Euer echter Ablaufplan entsteht im Planungsgespräch und steht danach schriftlich im Vertrag.",
+      "lead": "Ein Beispiel. Uhrzeiten, Reihenfolge und Länge jedes Blocks richten sich nach Ihrer Location und Ihrer Gästezahl.",
+      "note": "Dieser Ablauf ist ein Beispiel, kein Angebot. Ihr eigener Ablaufplan entsteht im Planungsgespräch.",
       "steps": {
         "welcome": {
           "title": "Empfang",
@@ -666,11 +809,11 @@
         },
         "entrance": {
           "title": "Einzug des Paares",
-          "text": "Ansage auf Deutsch und Türkisch, Licht auf das Paar, Musik nach eurer Wahl."
+          "text": "Ansage auf Deutsch und Türkisch, Licht auf das Paar, Musik nach Ihrer Wahl."
         },
         "dance": {
           "title": "Tanzfläche",
-          "text": "Halay, Roman Havası, aktuelle türkische und internationale Sets — gemischt, nicht in Blöcken."
+          "text": "Halay, Roman Havası, aktuelle türkische und internationale Titel in wechselnden Blöcken. Möchten Sie keine Tanzmusik, entfällt dieser Teil."
         },
         "close": {
           "title": "Abschluss",
@@ -685,79 +828,153 @@
     },
     "cta": {
       "eyebrow": "Termin",
-      "title": "Ist euer Datum noch frei?",
-      "subtitle": "Schickt uns Datum, Ort und ungefähre Gästezahl. Die Rückmeldung zur Verfügbarkeit kommt in der Regel innerhalb von 24 Stunden.",
+      "title": "Ist Ihr Datum noch frei?",
+      "subtitle": "Schicken Sie Datum, Ort und ungefähre Gästezahl und ob Sie Tanzmusik möchten. Zur Verfügbarkeit hören Sie innerhalb von 24 Stunden.",
       "button": "Termin anfragen"
-    }
+    },
+    "sections": [
+      {
+        "title": "Ablauf mit Kur’an-Tilaveti, Dua und İlahi",
+        "paragraphs": [
+          "Der religiöse Teil liegt oft früh am Abend, vor dem Essen. Die Gäste sind dann da und aufmerksam, und die Lautstärke ist noch niedrig. Vorher erklärt eine kurze Ansage in beiden Sprachen, was folgt.",
+          "Für die Rezitation gibt es ein eigenes Mikrofon ohne Hall und Effekte. Die Musik wird ausgeblendet, nicht abgeschnitten. İlahi, live vorgetragen, führt danach in den festlichen Teil. Mehr zur Vorbereitung steht im <guideIslamic>Ratgeber zur islamischen Hochzeit</guideIslamic>."
+        ],
+        "points": [
+          "Wer soll rezitieren: <about>Veysel Durmuş</about> oder auch jemand aus Ihrer Familie?",
+          "An welcher Stelle kommt die Dua?",
+          "Sollen Gäste dafür sitzen?"
+        ]
+      },
+      {
+        "title": "Mit oder ohne Tanz: was Sie festlegen",
+        "paragraphs": [
+          "Manche Paare wünschen nach dem religiösen Teil eine volle Tanzfläche. Andere möchten einen ruhigen Abend ohne Tanzmusik. Beides können Sie buchen. Sagen Sie es schon bei der Anfrage, damit die Planung dazu passt.",
+          "Ohne Tanz tragen İlahi, Türk Sanat Müziği mit Saz und ruhige Instrumentalstücke den Abend. Mit Tanz folgen Halay, Roman Havası und internationale Titel. Auch eine After-Wedding-Party im kleinen Kreis ist möglich. Klären Sie mit beiden Familien, was für sie passt."
+        ],
+        "points": [
+          "Instrumentalmusik beim Essen: ja oder nein?",
+          "Tanzmusik: gar nicht, ab einer Uhrzeit oder den ganzen Abend nach der Dua?",
+          "Welche Lieder und Texte sollen nicht laufen?"
+        ]
+      },
+      {
+        "title": "Nikâh und Feier am selben Tag",
+        "paragraphs": [
+          "Manche Familien verbinden das Nikâh und die Feier an einem Tag. Wer das Nikâh leitet und wo es stattfindet, legen Ihre Familien fest. Für die Planung zählen Uhrzeit, Raum und der Weg zum Saal.",
+          "Findet es im Saal statt, braucht es Ruhe und ein Mikrofon, das jeder versteht. Findet es vorher an einem anderen Ort statt, planen wir Zeitpuffer bis zum Empfang. Die standesamtliche Trauung ist davon unabhängig. Spielzeit und Technik vergleichen Sie bei den <packages>Paketen</packages>. Wie die Buchung abläuft, steht unter <process>Ablauf</process>.",
+          "Halten Sie auch fest, wer die Gäste nach dem Nikâh wieder zum Essen oder zur Feier bittet."
+        ]
+      }
+    ]
   },
   "bw": {
     "meta": {
       "title": "Hochzeits-DJ Baden-Württemberg – DJ & Live-Musik | DJ Veys",
-      "description": "Hochzeits-DJ für ganz Baden-Württemberg: Stuttgart, Ludwigsburg, Karlsruhe, Mannheim und mehr. Deutsch, Türkisch, Englisch moderiert, Anfahrt transparent."
+      "description": "Hochzeits-DJ in Baden-Württemberg mit eigener Ton- und Lichtanlage. Anfahrt bis 50 km ab Stuttgart enthalten, Moderation auf Deutsch, Türkisch, Englisch."
     },
     "hero": {
       "eyebrow": "Baden-Württemberg",
       "title": "Hochzeits-DJ in ganz Baden-Württemberg",
-      "subtitle": "Von Mannheim bis Reutlingen, von Karlsruhe bis Heilbronn — mit eigener Ton- und Lichttechnik, Moderation auf Deutsch, Türkisch und Englisch und einer Anfahrt, die vorher im Angebot steht statt hinterher auf der Rechnung."
+      "subtitle": "DJ Veys kommt aus Stuttgart mit eigener Ton- und Lichtanlage zu Ihrer Location, von Mannheim bis zum Bodensee. Bis 50 km ist die Anfahrt im Paket enthalten."
     },
     "intro": {
-      "eyebrow": "Warum das eine eigene Frage ist",
-      "title": "Ein Land, sehr verschiedene Feiern",
-      "body": "Eine Hochzeit in der Stuttgarter Innenstadt und eine im Kraichgau haben wenig gemeinsam außer dem Bundesland: andere Locations, andere Sperrzeiten, andere Anfahrt, oft eine ganz andere Gästemischung. Was gleich bleiben muss, ist der Standard — dieselbe Anlage, dieselbe Vorbereitung, derselbe Ansprechpartner. Genau darum geht es auf dieser Seite: nicht darum, überall zu behaupten, sondern darum, zu erklären, was über Distanz konkret gleich bleibt und was sich ändert."
+      "eyebrow": "Für wen es passt",
+      "title": "Kleine Feier, großer Saal, zwei Familien",
+      "body": "Sie planen ein Essen mit 60 Gästen, eine freie Trauung mit Party oder einen Saal für 300 Personen? Dafür gibt es drei Pakete. DJ Veys legt deutsche, türkische und internationale Musik auf und spielt auf Wunsch Saz oder Gitarre live. Kommen die Familien aus verschiedenen Ländern, moderiert er auf Deutsch, Türkisch und Englisch."
     },
     "pillars": {
-      "eyebrow": "Über Distanz",
-      "title": "Was sich mit den Kilometern ändert — und was nicht",
+      "eyebrow": "Auf einen Blick",
+      "title": "Anfahrt, Technik und Ansprechpartner",
       "items": {
         "travel": {
-          "title": "Anfahrt vorher, nicht nachher",
-          "text": "Innerhalb von 50 km um Stuttgart ist die Anfahrt in den Paketen enthalten. Darüber hinaus wird sie im Angebot als eigene Position ausgewiesen, bevor unterschrieben wird. Was nicht passiert: eine Pauschale, die am Ende „doch noch\" wächst."
+          "title": "Fahrtkosten vor der Unterschrift",
+          "text": "Liegt Ihre Location weiter als 50 km von Stuttgart entfernt, steht die Strecke als eigener Posten im Angebot. Näher dran zahlen Sie dafür nichts extra."
         },
         "equipment": {
-          "title": "Dieselbe Technik, egal wo",
-          "text": "Die Anlage fährt mit — sie wird nicht vor Ort zusammengemietet. Das heißt eingespielte Geräte und bekannte Fehlerquellen statt einer Blackbox am Hochzeitstag, und es ist der Grund, warum eine Feier in Mannheim technisch genauso läuft wie eine in Esslingen."
+          "title": "Technik ist dabei",
+          "text": "Lautsprecher, Funkmikrofon und Licht gehören zu jedem Paket. Sie müssen vor Ort nichts mieten. Ersatzgeräte fahren immer mit."
         },
         "oneContact": {
-          "title": "Ein Ansprechpartner, kein Subunternehmer",
-          "text": "Wer das Vorgespräch führt, steht am Abend auch am Pult. Bei überregional arbeitenden Agenturen ist das oft nicht so — dort bucht man eine Marke und bekommt einen freien Mitarbeiter, den man vorher nie gesprochen hat."
+          "title": "Eine Person von Anfang bis Ende",
+          "text": "Wer das Planungsgespräch mit Ihnen führt, steht am Hochzeitstag auch am Pult. Ihre Wünsche erklären Sie nur einmal."
         }
       }
     },
     "cities": {
       "eyebrow": "Städte",
-      "title": "Ausführliche Seiten für die Kernregion",
-      "lead": "Für diese Städte gibt es eine eigene Seite mit Locations, Anfahrt und Fragen, die dort konkret aufkommen — keine Textbausteine mit ausgetauschtem Ortsnamen.",
-      "note": "Ihre Stadt ist nicht dabei? Das heißt nicht, dass sie zu weit weg ist — nur, dass es dafür noch keine eigene Seite gibt. Fragen Sie den Termin einfach an.",
-      "turkishLink": "Türkischer DJ für ganz Baden-Württemberg — zur eigenen Seite"
+      "title": "Hochzeits-DJ in Ihrer Stadt",
+      "lead": "Jede dieser Städte hat eine eigene Seite mit Locations, Anfahrt und Antworten für den Ort. Die Kilometer sind Luftlinie ab Stuttgart.",
+      "note": "Ihr Ort fehlt? Fragen Sie Ihr Datum trotzdem an. Buchen können Sie im ganzen Land.",
+      "turkishLink": "Türkische Hochzeit geplant? Zur Seite „Türkischer DJ in Baden-Württemberg“"
     },
     "faq": {
       "eyebrow": "Häufige Fragen",
       "title": "Was Paare außerhalb von Stuttgart fragen",
       "items": [
         {
-          "q": "Kostet eine Feier weiter weg automatisch mehr?",
-          "a": "Nicht automatisch. Innerhalb von 50 km um Stuttgart ist die Anfahrt in den Paketen enthalten; darüber hinaus kommt sie als eigene, vorher sichtbare Position dazu. Der DJ-Teil selbst — Spielzeit, Technik, Moderation — ändert sich mit der Entfernung nicht."
+          "q": "Was kostet die Anfahrt, wenn wir weiter als 50 km entfernt feiern?",
+          "a": "Das hängt von der Strecke ab. Den Betrag sehen Sie als eigenen Posten im Angebot, bevor Sie buchen. Spielzeit, Technik und Moderation werden durch die Entfernung nicht teurer."
         },
         {
-          "q": "Kennen Sie die Locations bei uns in der Region?",
-          "a": "Nicht jede, und das wird auch nicht behauptet. Was stattdessen passiert: Vor der Feier wird die Location technisch abgeklärt — Strom, Zufahrt, Raumaufteilung, Sperrzeiten. Bei größeren Feiern gehört im Prestige-Paket eine Begehung vorab dazu."
+          "q": "Kennt DJ Veys unsere Location?",
+          "a": "Nicht jede. Vor der Feier werden Strom, Zufahrt, Raumaufteilung und Ruhezeiten mit dem Haus geklärt. Im Paket Prestige gehört eine Besichtigung dazu."
         },
         {
-          "q": "Ist bei weiter Anfahrt eine Übernachtung nötig?",
-          "a": "Bei Feiern, die bis in die Nacht gehen, und größerer Entfernung ist das die ehrlichere Lösung als eine Rückfahrt um vier Uhr morgens. Ob es nötig ist und was es kostet, steht im Angebot — nicht als Überraschung danach."
+          "q": "Müssen wir für die Planung nach Stuttgart kommen?",
+          "a": "Nein. Das Planungsgespräch läuft per Video oder Telefon. Für die erste Anfrage genügen Datum, Ort und ungefähre Gästezahl."
         },
         {
-          "q": "Gilt die mehrsprachige Moderation überall?",
-          "a": "Ja. Deutsch, Türkisch und Englisch sind kein Zusatzpaket, sondern Teil der Leistung — in Mannheim genauso wie in Stuttgart."
+          "q": "Braucht der DJ eine Übernachtung?",
+          "a": "Bei einer langen Strecke und einem späten Ende kann sie sinnvoll sein. Ob sie nötig ist und was sie kostet, steht vorher im Angebot."
+        },
+        {
+          "q": "Gilt die Moderation in drei Sprachen in jeder Stadt?",
+          "a": "Ja. Deutsch, Türkisch und Englisch gehören zur Leistung. Kurdische Lieder spielt DJ Veys auch, auf Kurdisch moderiert er aber nicht."
         }
       ]
     },
     "cta": {
       "eyebrow": "Termin",
-      "title": "Ist Ihr Datum noch frei?",
-      "subtitle": "Datum, Ort und ungefähre Gästezahl genügen. Rückmeldung zur Verfügbarkeit in der Regel innerhalb von 24 Stunden.",
+      "title": "Ist Ihr Hochzeitstermin noch frei?",
+      "subtitle": "Datum, Ort und ungefähre Gästezahl reichen. Innerhalb von 24 Stunden erfahren Sie, ob DJ Veys an diesem Tag Zeit hat.",
       "button": "Termin anfragen"
-    }
+    },
+    "sections": [
+      {
+        "title": "Was kostet ein Hochzeits-DJ in Baden-Württemberg?",
+        "paragraphs": [
+          "Eine verlässliche Zahl nur für Baden-Württemberg gibt es nicht. Deutschlandweit liegen die meisten veröffentlichten Preise für acht Stunden mit Ton und Licht zwischen 1.000 und 2.000 Euro. Das sind Marktwerte und nicht die Preise von DJ Veys. Quellen und ein Rechenbeispiel stehen im Ratgeber zu den <guideCost>Kosten eines Hochzeits-DJs</guideCost>.",
+          "Sein Angebot hängt von Spielzeit, Gästezahl, Technik und Strecke ab. Sie bekommen es schriftlich nach dem Planungsgespräch. Was in den drei Paketen steckt, sehen Sie unter <packages>Pakete</packages>."
+        ]
+      },
+      {
+        "title": "Fünf Fragen an Ihre Location, bevor Sie einen DJ buchen",
+        "paragraphs": [
+          "Mit diesen Antworten kann ein DJ auch ein Haus einschätzen, in dem er noch nie war. Eine längere Liste finden Sie im Ratgeber zur <guideVenues>Besichtigung der Hochzeitslocation</guideVenues>."
+        ],
+        "points": [
+          "Wann muss die Musik aus sein, und gilt das auch am Samstag?",
+          "Gibt es einen Lautstärkebegrenzer oder eine Hausanlage, die Sie nutzen müssen?",
+          "Ab wann darf aufgebaut werden? Üblich sind zwei bis drei Stunden vor den ersten Gästen.",
+          "Kommt ein Transporter bis an die Tür, und wie viele Stufen sind es zum Saal?",
+          "Müssen Fenster und Türen ab 22 Uhr zu bleiben? Den Rahmen erklärt der Ratgeber zu <guideNoise>Sperrstunde und Lärmschutz</guideNoise>."
+        ]
+      },
+      {
+        "title": "Trauung, Sektempfang und Party an verschiedenen Orten",
+        "paragraphs": [
+          "Findet die Trauung im Garten statt und die Party im Saal, braucht die Technik Zeit für Abbau, Fahrt und Aufbau. Planen Sie dafür eine Pause ein, zum Beispiel für Fotos und Sektempfang.",
+          "Das Paket Signature umfasst Musik zur freien Trauung und zum Sektempfang. Für einen Nebenraum gibt es ein zweites Lautsprecher-Set. Worauf es draußen ankommt, lesen Sie im Ratgeber zu <guideCeremony>Ton und Mikrofon bei der freien Trauung</guideCeremony>. Für die Uhrzeiten können Sie den <guideTimeline>Musterablauf</guideTimeline> als Vorlage nehmen."
+        ]
+      },
+      {
+        "title": "DJ für Firmenfeier, Geburtstag und andere Events",
+        "paragraphs": [
+          "Sie suchen einen DJ für eine Firmenfeier, einen runden Geburtstag oder ein Jubiläum in Baden-Württemberg? Auch dafür können Sie DJ Veys buchen. Für Reden gibt es ein Funkmikrofon, und auf Wunsch moderiert er den Abend.",
+          "Was dazugehört, steht unter <services>Leistungen</services>. Nennen Sie in der <booking>Anfrage</booking> Datum, Ort, Gästezahl und das geplante Ende."
+        ]
+      }
+    ]
   },
   "weddingCulture": {
     "germanTurkish": {
@@ -769,55 +986,55 @@
       "hero": {
         "eyebrow": "Deutsch-türkische Hochzeit · Stuttgart & deutschlandweit",
         "title": "Hochzeits-DJ für deutsch-türkische Hochzeiten",
-        "subtitle": "Zwei Familien, zwei Sprachen, zwei Musikwelten — und eine Tanzfläche, auf der sich alle wiederfinden. Seit über {years} Jahren im Einsatz, auf mehr als {events} Hochzeiten und Events insgesamt."
+        "subtitle": "Türkische und deutsche Musik im Wechsel, Moderation in beiden Sprachen. DJ Veys aus Stuttgart spielt auf deutsch-türkischen Hochzeiten in ganz Deutschland."
       },
       "intro": {
-        "eyebrow": "Zwei Welten, ein Abend",
-        "title": "Was eine deutsch-türkische Hochzeit ausmacht",
-        "body": "Bei einer deutsch-türkischen Hochzeit sitzen Gäste an einem Tisch, die unterschiedliche Feiertraditionen mitbringen: Die einen erwarten einen klassischen Eröffnungstanz und Charts, die anderen Halay, Davul Zurna und einen Einzug mit Gelin Çıkarma. Beides zu bedienen ist kein Kompromiss, sondern Dramaturgie. Veysel lebt in Stuttgart, ist in beiden Welten zu Hause und legt seit über {years} Jahren auf Feiern auf, bei denen beide Seiten zusammenkommen — als DJ, als Live-Musiker an Saz und Gitarre und auf Wunsch mit Live-Orchester inklusive Bläsern."
+        "eyebrow": "Zwei Familien, ein Saal",
+        "title": "Was sich bei einer deutsch-türkischen Hochzeit mischt",
+        "body": "Die eine Familie wartet auf den Eröffnungstanz, die andere auf den ersten Halay. Die einen kennen die Takı, die anderen fragen am Tisch, was gerade passiert. Als DJ für deutsch-türkische Hochzeiten plant Veysel deshalb beides vorher: welche Musik wann läuft und was angesagt wird. Er moderiert auf Deutsch und Türkisch, auf Wunsch auch auf Englisch."
       },
       "pillars": {
         "eyebrow": "Was den Unterschied macht",
-        "title": "Beide Seiten im Blick",
+        "title": "Zwei Familien, zwei Sprachen, ein Programm",
         "items": [
           {
-            "title": "Zwei Musikwelten, eine Tanzfläche",
-            "text": "Türkischer Pop und Halay stehen gleichberechtigt neben deutschen und internationalen Charts. Die Tanzfläche wird in beide Richtungen gelesen, damit keine Familie auf „ihre“ Musik warten muss."
+            "title": "Wechsel in Blöcken",
+            "text": "Ein Halay-Block, dann ein deutscher Block, dann zurück. Jede Seite weiß, dass ihre Musik wiederkommt."
           },
           {
-            "title": "Zwei Familien zusammenbringen",
-            "text": "Großeltern, Eltern, Freunde: Wer wann tanzt, hängt von der Musik ab. Im Vorgespräch klären wir, welche Momente für welche Familie wichtig sind, und bauen den Abend so auf, dass sich niemand als Gast zweiter Klasse fühlt."
+            "title": "Lieder als Brücke",
+            "text": "Türkischer Pop wie Tarkan funktioniert oft in beiden Familien. Solche Titel tragen den Übergang."
           },
           {
-            "title": "Moderation auf Deutsch & Türkisch",
-            "text": "Die Moderation wechselt fließend zwischen Deutsch und Türkisch, auf Wunsch auch Englisch — damit beide Familien jeden Programmpunkt verstehen."
+            "title": "Beide Sprachen am Mikrofon",
+            "text": "Vor jedem Brauch ein kurzer Satz auf Deutsch und Türkisch. Wer ihn nicht kennt, kann trotzdem mitmachen."
           }
         ]
       },
       "customs": {
         "eyebrow": "Typischer Ablauf",
-        "title": "Was bei deutsch-türkischen Hochzeiten häufig vorkommt",
-        "lead": "Jede Feier ist anders. Diese Punkte tauchen aber oft auf und sollten vorab geklärt sein — Reihenfolge und Gewichtung legen Sie fest.",
+        "title": "Wenn nur eine Seite den Brauch kennt",
+        "lead": "Für diese Momente planen wir eine kurze Erklärung oder eine Einladung zum Mitmachen ein.",
         "items": [
           {
-            "title": "Kına Gecesi (Henna-Abend)",
-            "text": "Oft ein eigener Abend vor der Hochzeit, mit Henna-Zeremonie und emotionaler Musik. Wie stark er gewichtet wird, unterscheidet sich von Familie zu Familie."
-          },
-          {
-            "title": "Nişan (Verlobung)",
-            "text": "Die türkische Verlobung kann mit Ringtausch und Familienfeier ein eigenes Fest sein — neben der standesamtlichen oder freien Trauung."
-          },
-          {
-            "title": "Gelin Çıkarma (Brautabholung)",
-            "text": "Das Abholen der Braut aus dem Elternhaus, auf Wunsch mit Musik und Davul Zurna. Es lässt sich mit dem Einzug des Brautpaars in den Saal verbinden."
+            "title": "Brautabholung (gelin alma)",
+            "text": "Die deutsche Familie ist vielleicht zum ersten Mal dabei. Sagen Sie ihr vorher, wo sie stehen und wann sie kommen soll."
           },
           {
             "title": "Eröffnungstanz",
-            "text": "Ein Eröffnungstanz nach deutscher Tradition kann mit einer türkischen Einlage oder einem Halay-Einstieg verbunden werden."
+            "text": "Er ist für viele deutsche Gäste der Start der Tanzfläche. Danach kann direkt ein Halay folgen."
           },
           {
-            "title": "Halay und Charts im Wechsel",
-            "text": "Halay-Runden holen mehrere Generationen auf die Tanzfläche; danach wechselt die Musik wieder, damit auch Gäste ohne Halay-Erfahrung mitfeiern."
+            "title": "Takı",
+            "text": "Ein Satz auf Deutsch erklärt, wann und wie Geschenke überreicht werden. So steht niemand ratlos in der Reihe."
+          },
+          {
+            "title": "Halay",
+            "text": "Die Ansage lädt ausdrücklich alle ein. Wer die Schritte nicht kennt, hängt sich hinten an."
+          },
+          {
+            "title": "Anschnitt und Brautstrauß",
+            "text": "Manche türkischen Gäste kennen den Brautstraußwurf so nicht. Eine kurze Ansage ruft die Richtigen nach vorne."
           }
         ]
       },
@@ -826,37 +1043,84 @@
         "title": "Was Paare vor der Buchung wissen wollen",
         "items": [
           {
-            "q": "Spielen Sie auf deutsch-türkischen Hochzeiten beide Musikrichtungen?",
-            "a": "Ja — genau das ist der Kern einer deutsch-türkischen Hochzeit. Das Repertoire deckt türkischen Pop, Halay und Roman Havası genauso ab wie deutsche und internationale Charts. Wie die Mischung gewichtet wird, legen wir im Vorgespräch gemeinsam fest."
+            "q": "Spielt DJ Veys türkische und deutsche Musik an einem Abend?",
+            "a": "Ja. Halay, Roman Havası und türkischer Pop wechseln mit deutschen und internationalen Titeln. Wie viel jede Seite bekommt, legen Sie im Vorgespräch fest."
           },
           {
-            "q": "Wird zweisprachig moderiert?",
-            "a": "Ja. Die Moderation wechselt zwischen Deutsch und Türkisch, auf Wunsch auch Englisch, damit beide Familien jeden Programmpunkt verstehen."
+            "q": "Wird jede Ansage doppelt gesprochen?",
+            "a": "Nein, lange Wiederholungen ermüden. Wichtiges kommt kurz in beiden Sprachen. Bei Reden reicht oft eine Zusammenfassung in der anderen Sprache."
           },
           {
-            "q": "Können Kına Gecesi, Verlobung und Hochzeit zusammen gebucht werden?",
-            "a": "Ja. Kına Gecesi, Verlobung (Nişan) und Hochzeit haben jeweils eine eigene Dramaturgie und gehören fest zum Angebot — einzeln oder in Kombination."
+            "q": "Unsere deutschen Gäste kennen keinen Halay. Ist das ein Problem?",
+            "a": "Nein. Eine Ansage erklärt vor dem ersten Halay, wie man sich einreiht. Am Ende der Reihe kann jeder dazukommen."
           },
           {
-            "q": "Was kostet ein Hochzeits-DJ für eine deutsch-türkische Hochzeit?",
-            "a": "Es gelten dieselben drei Pakete wie für jede Hochzeit, mit Spielzeit, Technik und Extras auf der Paketseite. Innerhalb von 50 km um Stuttgart ist die Anfahrt enthalten; das individuelle Angebot kommt innerhalb von 24 Stunden."
+            "q": "Welches Paket passt, wenn Trauung und Party am selben Tag sind?",
+            "a": "Signature reicht bis 10 Stunden und 150 Gäste und enthält Musik zu Trauung und Empfang. Darüber passt Prestige. Essential deckt bis 6 Stunden und 80 Gäste ab."
           },
           {
-            "q": "Wie läuft die Planung ab?",
-            "a": "Im Vorgespräch klären wir Sprachen, Traditionen, Ablauf, Musikwünsche und eine mögliche No-Go-Liste. So steht der Abend, bevor er beginnt, und beide Familien wissen, was sie erwartet."
+            "q": "Wie bringen wir die Musikwünsche beider Familien zusammen?",
+            "a": "Sammeln Sie je eine kurze Liste pro Familie und eine gemeinsame Liste mit Tabu-Liedern. Veysel plant daraus die Blöcke. Das letzte Wort haben Sie als Paar."
           }
         ]
       },
       "related": {
         "eyebrow": "Weitere Seiten",
-        "title": "Auch interessant"
+        "title": "Weitere Hochzeitsarten"
       },
       "cta": {
         "eyebrow": "Termin",
         "title": "Ist Ihr Datum noch frei?",
-        "subtitle": "Datum, Location und ungefähre Gästezahl genügen für den ersten Schritt. Das Vorgespräch klärt dann Sprachen, Traditionen und Ablauf.",
+        "subtitle": "Schreiben Sie Datum, Ort, Gästezahl und wie viele Gäste welche Sprache sprechen. Zur Verfügbarkeit hören Sie innerhalb von 24 Stunden.",
         "button": "Termin anfragen"
-      }
+      },
+      "sections": [
+        {
+          "title": "Wann welche Musik läuft",
+          "paragraphs": [
+            "Gemischt wird in Blöcken, damit keine Tanzfläche nach einem einzelnen Lied leer wird. Am Anfang steht meist der ruhigere Teil: Trauung, Empfang, Essen. Sobald getanzt wird, werden die Halay-Runden länger.",
+            "Die Reihenfolge unten ist ein Beispiel. Das Essen verschiebt alles, ein Menü mit mehreren Gängen besonders. Zeiten zum Anpassen finden Sie im <guideTimeline>Musterzeitplan</guideTimeline>.",
+            "Nach einem Halay-Block steigt die deutsche Seite oft leichter wieder ein, wenn ein bekanntes Lied folgt."
+          ],
+          "points": [
+            "Empfang: ruhige Musik in beiden Sprachen",
+            "Essen: leise, Gespräche gehen vor",
+            "Eröffnungstanz, danach der erste Halay",
+            "Abend: Halay, deutsche Hits und Charts in Blöcken",
+            "Spät: was die Freunde des Paares hören wollen"
+          ]
+        },
+        {
+          "title": "Moderation in zwei Sprachen, ohne alles doppelt zu sagen",
+          "paragraphs": [
+            "Eine Moderation in nur einer Sprache lässt die halbe Gästeliste warten. Eine doppelte Übersetzung jedes Satzes kostet Zeit. <about>Veysel Durmuş</about> sagt das Nötige kurz in beiden Sprachen: was jetzt passiert und wer gebraucht wird.",
+            "Überlegen Sie, wer Reden hält und in welcher Sprache. Ein Freund des Paares kann wenige Sätze übersetzen. Vor dem ersten Halay genügt: Alle tanzen mit, auch wer es noch nie gemacht hat. Weitere Antworten stehen unter <questions>Häufige Fragen</questions>.",
+            "Sagen Sie uns auch, wie Namen ausgesprochen werden. Ein richtig gesprochener Name zählt für beide Familien. Fotograf und Saalteam sollten den Ablaufplan auch kennen."
+          ]
+        },
+        {
+          "title": "Was die deutsche Seite vorher wissen sollte",
+          "paragraphs": [
+            "Ein paar Zeilen auf der Einladung oder ein Gespräch nehmen Unsicherheit. Niemand muss Bräuche auswendig kennen. Es hilft aber, wenn Trauzeugen und Eltern wissen, was auf sie zukommt. Der <guideGuest>Ratgeber für Gäste einer türkischen Hochzeit</guideGuest> lässt sich gut weiterschicken.",
+            "Trauzeugen können den ersten Halay mittanzen. Dann trauen sich andere schneller. Gemischte Tische bringen beide Seiten außerdem früh ins Gespräch."
+          ],
+          "points": [
+            "Die Feier kann lauter und länger werden, als sie es kennen.",
+            "Getanzt wird oft schon vor dem späten Abend.",
+            "Bei der Takı werden Gold oder Geld überreicht.",
+            "Zum Halay darf jeder dazukommen.",
+            "Die Gästeliste ist oft größer als gewohnt."
+          ]
+        },
+        {
+          "title": "Was die türkische Seite erwartet",
+          "paragraphs": [
+            "Eltern und Großeltern haben oft klare Vorstellungen: wer beim Einzug wo steht, wann die Takı kommt und welche Lieder nicht fehlen dürfen. Fragen Sie danach, bevor der Ablaufplan steht.",
+            "Die deutsche Seite erwartet häufig einen pünktlichen Beginn und ein klares Programm. Beides geht an einem Abend, wenn jeder Punkt ein festes Zeitfenster hat. Wo die Erwartungen typisch auseinandergehen, zeigt der <guideTwoFamilies>Ratgeber für zwei Familien</guideTwoFamilies>. Für die Verlobung oder die Henna-Nacht davor lesen Sie, was bei einer <turkishWedding>türkischen Hochzeit</turkishWedding> dazugehört.",
+            "Ein kurzes gemeinsames Gespräch mit beiden Elternpaaren klärt, was unverzichtbar ist und was verhandelbar bleibt."
+          ]
+        }
+      ]
     },
     "turkish": {
       "meta": {
@@ -867,59 +1131,59 @@
       "hero": {
         "eyebrow": "Türkische Hochzeit (Düğün) · Stuttgart & deutschlandweit",
         "title": "Hochzeits-DJ für türkische Hochzeiten",
-        "subtitle": "Gelin Çıkarma, Davul Zurna, Halay und ein Abend, der auf Türkisch moderiert wird — mit Technik, Live-Musik und einem Ansprechpartner. Seit über {years} Jahren im Einsatz, auf mehr als {events} Hochzeiten und Events insgesamt."
+        "subtitle": "DJ, Live-Musik und Moderation auf Türkisch für Kına, Nişan und Düğün, aus Stuttgart und deutschlandweit. Veysel spielt Saz und Gitarre selbst, Davul und Zurna werden auf Wunsch eingeplant."
       },
       "intro": {
-        "eyebrow": "Düğün mit Dramaturgie",
-        "title": "Was eine türkische Hochzeit vom DJ verlangt",
-        "body": "Eine türkische Hochzeit (Düğün) ist selten nur ein einzelner Abend: Kına Gecesi, Nişan und die eigentliche Feier haben jeweils eigene Abläufe, und die Gästeliste kann groß sein. Dazu kommen Momente, die Timing und ein Mikrofon brauchen — der Einzug, die Brautabholung, die Geschenkübergabe. Veysel legt seit über {years} Jahren auf türkischen und deutsch-türkischen Feiern auf, spielt Saz und Gitarre live und moderiert auf Türkisch, Deutsch und Englisch."
+        "eyebrow": "Vom Nişan bis zum letzten Halay",
+        "title": "Was der DJ bei einer türkischen Hochzeit macht",
+        "body": "Der DJ führt die Gäste mit Musik und Mikrofon von einem Brauch zum nächsten. Bei einer türkischen Hochzeit sind das oft die Brautabholung, der Einzug, die Takı und viele Halay-Runden. Kına Gecesi und Nişan haben häufig einen eigenen Abend. Veysel moderiert auf Türkisch, bei gemischten Gästen auch auf Deutsch oder Englisch. Er spielt Saz und Gitarre live, auf Wunsch kommt ein Live-Orchester mit Bläsern dazu."
       },
       "pillars": {
         "eyebrow": "Was den Unterschied macht",
-        "title": "Türkische Feier, ein Ansprechpartner",
+        "title": "Musik, Moderation und Technik aus einer Hand",
         "items": [
           {
-            "title": "Von türkischem Pop bis Halay",
-            "text": "Türkischer Pop, Halay-Klassiker und Roman Havası; auf Wunsch Türk Sanat Müziği live an der Saz. Dazu internationale Titel, damit auch Gäste ohne türkische Wurzeln mittanzen."
+            "title": "Halay, Roman Havası, Arabesk",
+            "text": "Dazu türkischer Pop und auf Wunsch Türk Sanat Müziği live mit Saz. Ihre Wunschlieder und Tabu-Lieder stehen vor der Feier fest."
           },
           {
-            "title": "Gelin Çıkarma, Bando & Davul Zurna",
-            "text": "Traditionen brauchen Timing: Brautabholung, Davul-Zurna-Momente, Bando und der Einzug des Brautpaars werden im Vorgespräch geplant — auf Wunsch mit Live-Orchester und Bläsern."
+            "title": "Davul Zurna und Bando",
+            "text": "Auf Wunsch mit Davul und Zurna oder Bando (Blaskapelle). Uhrzeit, Platz und Übergang zum DJ werden vorher festgelegt."
           },
           {
-            "title": "Moderation auf Türkisch",
-            "text": "Ansagen, Programmpunkte und Übergänge auf Türkisch, bei gemischten Gästen zusätzlich auf Deutsch oder Englisch. So bleibt der Saal beieinander."
+            "title": "Ansagen auf Türkisch",
+            "text": "Einzug, Takı und Torte bekommen eine klare Ansage. So wissen auch die hinteren Tische, was gerade passiert."
           }
         ]
       },
       "customs": {
         "eyebrow": "Typischer Ablauf",
-        "title": "Bausteine einer türkischen Hochzeit",
-        "lead": "Reihenfolge und Gewichtung unterscheiden sich je nach Region und Familie. Diese Bausteine kommen häufig vor und werden im Vorgespräch abgestimmt.",
+        "title": "Die Bräuche einer türkischen Hochzeit",
+        "lead": "Region und Familie bestimmen, was dazugehört. Streichen Sie, was bei Ihnen nicht üblich ist.",
         "items": [
           {
             "title": "Nişan (Verlobung)",
-            "text": "Die Verlobung mit Ringtausch und Familienfeier ist oft ein eigenes Fest mit eigener Musik und eigenem Programm."
+            "text": "Beide Familien kommen offiziell zusammen, oft mit Ringzeremonie. Die Musik ist meist etwas ruhiger als bei der Hochzeit."
           },
           {
             "title": "Kına Gecesi (Henna-Abend)",
-            "text": "Die Henna-Zeremonie mit emotionaler Musik, meist im Kreis der Familien und Freundinnen. Sie hat eine ganz andere Stimmung als die Hochzeitsfeier."
+            "text": "Die Braut zieht meist unter einem roten Schleier ein und bekommt Henna in die Hand. Nach den emotionalen Liedern wird getanzt."
           },
           {
-            "title": "Gelin Çıkarma (Brautabholung)",
-            "text": "Die Braut wird aus dem Elternhaus abgeholt, auf Wunsch mit Davul Zurna oder Bando. Ein Moment, der durch Musik und Timing seine Wirkung bekommt."
+            "title": "Gelin alma (Brautabholung)",
+            "text": "Die Familie des Bräutigams holt die Braut zu Hause ab. Häufig wird ihr ein rotes Band um die Taille gebunden."
           },
           {
-            "title": "Einzug und Eröffnung",
-            "text": "Der Einzug des Brautpaars und der erste Tanz geben den Ton für den Abend an. Song, Lichtstimmung und Moderation werden aufeinander abgestimmt."
+            "title": "Einzug und erster Tanz",
+            "text": "Das Paar kommt zu seinem Lied in den Saal. Danach tanzt es zuerst allein oder eröffnet gleich mit Halay."
           },
           {
-            "title": "Takı-Zeremonie",
-            "text": "Gäste überreichen dem Brautpaar Geschenke. Der Moment braucht Ruhe, ein Mikrofon und eine klare Ansage, damit er würdevoll bleibt."
+            "title": "Takı merasimi",
+            "text": "Die Gäste legen dem Paar Gold und Geld an. Oft wird per Mikrofon angesagt, wer an der Reihe ist."
           },
           {
-            "title": "Halay und Tanzprogramm",
-            "text": "Halay-Runden verbinden mehrere Generationen. Das Tanzprogramm wechselt zwischen türkischer und internationaler Musik, damit alle Gäste einen Platz auf der Tanzfläche finden."
+            "title": "Halay und Oyun Havası",
+            "text": "Halay wird in der Reihe oder im Kreis getanzt. Wer neu ist, reiht sich am Ende ein."
           }
         ]
       },
@@ -928,96 +1192,163 @@
         "title": "Was Paare vor der Buchung wissen wollen",
         "items": [
           {
-            "q": "Übernehmen Sie Gelin Çıkarma und Davul Zurna?",
-            "a": "Ja. Gelin Çıkarma, Bando und Davul Zurna gehören zum Angebot und werden im Vorgespräch zeitlich eingeplant — auf Wunsch mit Live-Orchester und Bläsern."
+            "q": "Können wir Kına Gecesi und Hochzeit zusammen buchen?",
+            "a": "Ja. Beide Abende lassen sich zusammen oder einzeln buchen. Nennen Sie bei der Anfrage beide Daten, dann prüft Veysel beide."
           },
           {
-            "q": "Wird auf Türkisch moderiert?",
-            "a": "Ja. Die Moderation läuft auf Türkisch und bei gemischten Gästen im Wechsel mit Deutsch, auf Wunsch auch Englisch."
+            "q": "Kommen Davul und Zurna zur Brautabholung?",
+            "a": "Auf Wunsch wird die Brautabholung mit Davul und Zurna geplant. Sagen Sie uns Adresse und Uhrzeit. Fragen Sie vorab beim Ordnungsamt, was vor der Haustür möglich ist."
           },
           {
-            "q": "Spielen Sie auch Kına Gecesi und Nişan?",
-            "a": "Ja. Kına Gecesi, Verlobung (Nişan) und Hochzeit haben jeweils eine eigene Dramaturgie und werden einzeln oder in Kombination übernommen."
+            "q": "Wer moderiert die Takı?",
+            "a": "Veysel kann die Takı am Mikrofon begleiten, auf Türkisch und bei Bedarf auf Deutsch. Ob Namen und Geschenke angesagt werden, entscheiden Ihre Familien."
+          },
+          {
+            "q": "Spielt Veysel Türk Sanat Müziği live?",
+            "a": "Ja. Er begleitet Türk Sanat Müziği live mit der Saz, zum Beispiel während des Essens. Welche Stücke Ihre Eltern hören möchten, besprechen wir vorher."
           },
           {
             "q": "Was kostet ein DJ für eine türkische Hochzeit?",
-            "a": "Es gelten dieselben drei Pakete wie für jede Hochzeit, mit Spielzeit, Technik und Extras auf der Paketseite. Innerhalb von 50 km um Stuttgart ist die Anfahrt enthalten; das individuelle Angebot kommt innerhalb von 24 Stunden."
-          },
-          {
-            "q": "Sind Sie nur in Stuttgart oder auch in anderen Städten buchbar?",
-            "a": "Gebucht wird in ganz Baden-Württemberg und darüber hinaus deutschlandweit. Für viele Städte der Region gibt es eigene Seiten mit Locations und Anfahrt."
+            "a": "Der Preis richtet sich nach Paket, Spielzeit, Gästezahl und Ort. Bis 50 km um Stuttgart ist die Anfahrt enthalten. Die Rückmeldung zur Verfügbarkeit kommt innerhalb von 24 Stunden. Das Angebot folgt nach dem Vorgespräch."
           }
         ]
       },
       "related": {
         "eyebrow": "Weitere Seiten",
-        "title": "Auch interessant"
+        "title": "Weitere Hochzeitsarten"
       },
       "cta": {
         "eyebrow": "Termin",
         "title": "Ist Ihr Datum noch frei?",
-        "subtitle": "Datum, Location und ungefähre Gästezahl genügen für den ersten Schritt. Das Vorgespräch klärt dann Sprachen, Traditionen und Ablauf.",
+        "subtitle": "Schreiben Sie Datum, Ort und Gästezahl, bei einer Kına Gecesi auch deren Datum. Zur Verfügbarkeit hören Sie innerhalb von 24 Stunden.",
         "button": "Termin anfragen"
-      }
+      },
+      "sections": [
+        {
+          "title": "Was der DJ in jedem Moment tut",
+          "paragraphs": [
+            "Heikel ist bei der <guideGelinAlma>Brautabholung</guideGelinAlma> der Abschied aus dem Elternhaus. Vorher steht fest, welches Lied läuft und wer das Zeichen gibt. Im Saal hat dann jeder Programmpunkt seine eigene Aufgabe für den DJ.",
+            "Den ganzen Tag als Zeitplan zeigt der <guideSchedule>Ratgeber zum Ablauf einer türkischen Hochzeit</guideSchedule>."
+          ],
+          "points": [
+            "Ankunft der Gäste: leise Musik, damit man sich begrüßen kann.",
+            "Einzug: Ansage, dann das Lied des Paares in der vereinbarten Version.",
+            "Essen: ruhige Stücke, gern Türk Sanat Müziği.",
+            "Takı: Musik zurücknehmen und ansagen.",
+            "Halay: lange Blöcke ohne Pause zwischen den Titeln.",
+            "Letzter Halay: rechtzeitig ankündigen, damit alle noch einmal aufstehen."
+          ]
+        },
+        {
+          "title": "Kına Gecesi und Hochzeit: zwei Abende",
+          "paragraphs": [
+            "Die Kına Gecesi braucht eine eigene Musikliste. Sie beginnt ruhig: Empfang, Einzug der Braut, dann das Henna-Ritual. Viele Familien wünschen dazu „Yüksek Yüksek Tepelere“. Danach kippt die Stimmung in die Party, und dieser Übergang muss angesagt sein.",
+            "Heute feiern in vielen Familien Frauen und Männer gemeinsam. Klären Sie früh mit beiden Seiten, wie Sie es halten. Die Schritte des Abends erklärt der <guideKina>Ratgeber zur Kına Gecesi</guideKina>. Für die Verlobung gibt es den <guideNisan>Ratgeber zum Nişan</guideNisan>. Für alle Abende haben Sie denselben Ansprechpartner.",
+            "Planen Sie zwischen Ritual und Party keine lange Pause ein. Sonst weiß niemand, ob schon getanzt werden darf."
+          ]
+        },
+        {
+          "title": "Takı merasimi: Ruhe, Mikrofon, Reihenfolge",
+          "paragraphs": [
+            "Während der Takı soll der Saal wissen, wer gerade vorne ist. Dafür läuft die Musik leise oder pausiert. Eine Person aus der Familie steht am besten neben dem Mikrofon und nennt die Namen.",
+            "Die Takı dauert bei vielen Gästen lange. Planen Sie sie so, dass niemand hungrig wartet und der erste große Halay nicht erst spät in der Nacht beginnt.",
+            "Sagen Sie uns vorher auch, ob beide Familien nacheinander oder gemischt aufgerufen werden. Dann gibt es am Abend keine Diskussion am Mikrofon."
+          ],
+          "points": [
+            "Wer wird zuerst aufgerufen?",
+            "Werden Namen und Geschenke laut angesagt?",
+            "Wer verwahrt Gold und Umschläge?",
+            "Welche Musik läuft im Hintergrund?"
+          ]
+        },
+        {
+          "title": "Musik von Halay bis Türk Sanat Müziği",
+          "paragraphs": [
+            "Halay ist ein Tanz, Roman Havası ein Musikstil und Davul Zurna ein Instrumentenpaar. Den Unterschied erklärt der <guideDavulZurna>Ratgeber zu Halay und Davul Zurna</guideDavulZurna>. Dazu kommen Oyun Havası wie „Erik Dalı“ oder „Misket“, Arabesk und türkischer Pop.",
+            "Familien vom Schwarzen Meer, aus Zentralanatolien oder dem Südosten tanzen unterschiedlich. Sagen Sie uns deshalb, woher Ihre Eltern stammen. Klassiker zum Ankreuzen stehen in der <guideSongs>Liederliste für die Hochzeit</guideSongs>. Für ruhige Phasen spielt <about>Veysel Durmuş</about> Saz live.",
+            "Planen Sie mehrere Halay-Blöcke über den Abend verteilt statt eines einzigen langen. So haben auch ältere Gäste zwischendurch Zeit zum Sitzen."
+          ]
+        },
+        {
+          "title": "Was Sie vorab klären sollten",
+          "paragraphs": [
+            "Je früher diese Punkte feststehen, desto ruhiger wird der Tag für Sie. Fragen Sie beide Elternpaare, denn sie haben oft eigene Erwartungen an Einzug, Takı und Lieder.",
+            "Umfang und Spielzeit vergleichen Sie bei den <packages>drei Paketen</packages>.",
+            "Zur Uhrzeit fragen Sie den Saalbetreiber, denn sein Vertrag entscheidet. Das gilt besonders, wenn Davul und Zurna spät am Abend spielen sollen."
+          ],
+          "points": [
+            "Daten von Nişan, Kına und Düğün",
+            "Ort und ungefähre Gästezahl",
+            "Davul Zurna: ja oder nein, und an welcher Stelle",
+            "Lied für Einzug und Abschied",
+            "Tabu-Lieder",
+            "Wie lange der Saal laut sein darf"
+          ]
+        }
+      ]
     },
     "kurdish": {
       "meta": {
-        "title": "DJ für kurdische Hochzeit: Govend & Repertoire | DJ Veys",
+        "title": "DJ für kurdische Hochzeit Stuttgart: Govend | DJ Veys",
         "description": "Hochzeits-DJ für kurdische Hochzeiten: kurdisches Repertoire, Govend, Verlobung und Henna-Abend. Moderation auf Deutsch, Türkisch & Englisch. Termin anfragen."
       },
       "serviceType": "Hochzeits-DJ für kurdische Hochzeiten",
       "hero": {
         "eyebrow": "Kurdische Hochzeit · Stuttgart & deutschlandweit",
         "title": "Hochzeits-DJ für kurdische Hochzeiten",
-        "subtitle": "Kurdisches Repertoire, Govend-Runden und ein Abend, der Ihre Familie ernst nimmt — mit Technik, Live-Musik und einem Ansprechpartner. Seit über {years} Jahren im Einsatz, auf mehr als {events} Hochzeiten und Events insgesamt."
+        "subtitle": "Kurdisches Repertoire und Govend für Verlobung, Henna-Abend und Hochzeit. Moderiert wird auf Deutsch, Türkisch und Englisch, nicht auf Kurdisch."
       },
       "intro": {
-        "eyebrow": "Ihre Feier, Ihre Musik",
-        "title": "Was bei einer kurdischen Hochzeit zählt",
-        "body": "Kurdische Hochzeiten sind lebendig, laut und tanzintensiv — und je nach Region und Familie sehr unterschiedlich. Deshalb gilt hier: Veysel setzt nichts voraus, sondern fragt nach. Kurdisches Repertoire gehört ausdrücklich zum Angebot für Verlobung, Henna-Abend und Hochzeit; welche Lieder, Tänze und Abläufe für Ihre Familie wichtig sind, klären wir im Vorgespräch. Seit über {years} Jahren legt Veysel in Stuttgart auf Feiern auf, bei denen mehrere Musikwelten zusammenkommen."
+        "eyebrow": "Aus Stuttgart und deutschlandweit",
+        "title": "DJ für kurdische Hochzeiten in Stuttgart",
+        "body": "Govend aus Amed klingt anders als aus Serhat oder Behdinan. Deshalb fragt Veysel zuerst, woher Ihre Familien kommen und welche Lieder nicht fehlen dürfen. Daraus entsteht die Musikliste für Verlobung, Henna-Abend oder Hochzeit. Er spielt Saz und Gitarre live, auf Wunsch kommt ein Live-Orchester mit Bläsern dazu."
       },
       "pillars": {
         "eyebrow": "Was den Unterschied macht",
-        "title": "Absprache statt Annahmen",
+        "title": "Govend und Repertoire mit der Familie abgestimmt",
         "items": [
           {
             "title": "Kurdisches Repertoire",
-            "text": "Kurdische Musik gehört zum Repertoire — neben türkischen, deutschen und internationalen Titeln für gemischte Gästelisten. Ihre Wunschlieder und No-Gos halten wir vorab fest."
+            "text": "Neben türkischen, deutschen und internationalen Titeln. Wunschlieder und Tabu-Lieder halten wir vorab fest."
           },
           {
-            "title": "Govend und Tanzfläche",
-            "text": "Govend, der gemeinsame Reigentanz, trägt viele kurdische Feiern. Wir planen genug Fläche und die passende Musik ein und lassen die Tanzfläche nicht leerlaufen."
+            "title": "Lange Govend-Runden",
+            "text": "Govend braucht Platz und Musik, die nicht abreißt. Die Titel folgen ohne Pause aufeinander."
           },
           {
-            "title": "Moderation auf Deutsch, Türkisch & Englisch",
-            "text": "Moderiert wird auf Deutsch, Türkisch und Englisch. Was Ihnen an Ansagen wichtig ist, besprechen wir vorher, damit klar ist, was sich umsetzen lässt."
+            "title": "Saz live",
+            "text": "Für ruhige Momente und auf Wunsch zum Essen. Welche Stücke Veysel live spielen soll, fragen Sie vorab an."
           }
         ]
       },
       "customs": {
         "eyebrow": "Typischer Ablauf",
-        "title": "Bausteine einer kurdischen Hochzeit",
-        "lead": "Bräuche unterscheiden sich je nach Region und Familie. Diese Bausteine kommen häufig vor — was davon zu Ihrer Feier gehört, entscheiden Sie.",
+        "title": "Die Teile einer kurdischen Hochzeit",
+        "lead": "Jede Familie hält es anders. Sie sagen uns, was bei Ihnen dazugehört.",
         "items": [
           {
-            "title": "Verlobung und Henna-Abend",
-            "text": "Verlobung und Henna-Abend sind oft eigene Feiern mit eigener Musik und eigener Stimmung. Beides gehört fest zum Angebot, einzeln oder kombiniert mit der Hochzeit."
+            "title": "Verlobung",
+            "text": "Oft ein eigenes Fest für beide Familien. Gesprächslautstärke am Anfang, Govend später."
           },
           {
-            "title": "Begleitung des Brautpaars",
-            "text": "Die Abholung der Braut und der Einzug des Brautpaars werden in vielen Familien musikalisch begleitet — auf Wunsch mit Davul Zurna."
+            "title": "Henna-Abend",
+            "text": "Der Abend beginnt häufig ruhig mit dem Henna-Ritual. Danach wird getanzt."
           },
           {
-            "title": "Govend",
-            "text": "Der gemeinsame Tanz im Kreis oder in der Reihe verbindet Generationen. Dafür brauchen Musik und Raum genügend Reserve."
+            "title": "Abholung der Braut",
+            "text": "In vielen Familien mit Musik vor dem Haus, auf Wunsch mit Davul und Zurna."
           },
           {
-            "title": "Gemischte Gäste",
-            "text": "Wenn Gäste mit unterschiedlichen Sprachen und Musikgeschmäckern feiern, wechselt das Programm zwischen kurdischer, türkischer und internationaler Musik."
+            "title": "Einzug des Paares",
+            "text": "Ein Lied, das Sie auswählen, etwa ein kurdisches Hochzeitslied. Die Ansage kommt auf Deutsch und Türkisch."
           },
           {
-            "title": "Wunschlieder der Familie",
-            "text": "Lieder mit besonderer Bedeutung für die Familien werden vorab gesammelt und an den passenden Stellen des Abends eingeplant."
+            "title": "Erster Govend",
+            "text": "Er öffnet die Tanzfläche. Sagen Sie uns, wer die Reihe anführt."
+          },
+          {
+            "title": "Geschenke an das Paar",
+            "text": "Wenn bei Ihnen Gold und Geld öffentlich überreicht werden, bekommt das ein eigenes Zeitfenster."
           }
         ]
       },
@@ -1026,37 +1357,83 @@
         "title": "Was Paare vor der Buchung wissen wollen",
         "items": [
           {
-            "q": "Spielen Sie kurdische Musik?",
-            "a": "Ja. Kurdische Repertoires gehören ausdrücklich zum Angebot für Verlobung, Henna-Abend und Hochzeit. Welche Musikrichtungen im Vordergrund stehen sollen, wird individuell besprochen statt pauschal vorausgesetzt."
+            "q": "Spielen Sie kurdische Musik auf unserer Hochzeit?",
+            "a": "Ja. Kurdisches Repertoire gehört zum Angebot für Verlobung, Henna-Abend und Hochzeit. Schicken Sie vorab Ihre wichtigsten Lieder."
           },
           {
             "q": "Wird auf Kurdisch moderiert?",
-            "a": "Moderiert wird auf Deutsch, Türkisch und Englisch. Wenn Ihnen kurdische Ansagen wichtig sind, besprechen wir im Vorgespräch offen, was sich umsetzen lässt."
+            "a": "Nein. Veysel moderiert auf Deutsch, Türkisch und Englisch. Kurdische Begrüßungen oder Reden kann jemand aus Ihrer Familie am Mikrofon übernehmen."
           },
           {
-            "q": "Gibt es Davul Zurna und Govend-Runden?",
-            "a": "Davul Zurna lässt sich auf Wunsch einplanen. Govend-Runden werden mit passender Musik und ausreichend Tanzfläche geplant; die Gestaltung stimmen wir mit Ihnen ab."
+            "q": "Wir kommen aus verschiedenen Regionen. Wie planen Sie das?",
+            "a": "Jede Familie nennt ihre Region und ihre Lieder. Daraus entstehen eigene Govend-Blöcke, die sich abwechseln. So kommt keine Seite zu kurz."
           },
           {
-            "q": "Übernehmen Sie auch Verlobung und Henna-Abend?",
-            "a": "Ja. Verlobung, Henna-Abend und Hochzeit gehören zum Angebot — einzeln oder in Kombination."
+            "q": "Wir erwarten sehr viele Gäste. Reicht die Anlage?",
+            "a": "Ab 150 Gästen ist das Paket Prestige gedacht, mit Techniker vor Ort und Besichtigung der Location. Nennen Sie Saal und Gästezahl schon bei der Anfrage."
           },
           {
-            "q": "Was kostet ein Hochzeits-DJ und wo sind Sie buchbar?",
-            "a": "Es gelten dieselben drei Pakete wie für jede Hochzeit, einsehbar auf der Paketseite. Innerhalb von 50 km um Stuttgart ist die Anfahrt enthalten, gebucht wird in ganz Baden-Württemberg und deutschlandweit; das individuelle Angebot kommt innerhalb von 24 Stunden."
+            "q": "Kommen Sie auch zu Hochzeiten außerhalb von Stuttgart?",
+            "a": "Ja, Veysel ist deutschlandweit buchbar. Bis 50 km um Stuttgart ist die Anfahrt enthalten. Weiter entfernt stehen Strecke und Übernachtung einzeln im Angebot."
           }
         ]
       },
       "related": {
         "eyebrow": "Weitere Seiten",
-        "title": "Auch interessant"
+        "title": "Weitere Hochzeitsarten"
       },
       "cta": {
         "eyebrow": "Termin",
         "title": "Ist Ihr Datum noch frei?",
-        "subtitle": "Datum, Location und ungefähre Gästezahl genügen für den ersten Schritt. Das Vorgespräch klärt dann Sprachen, Traditionen und Ablauf.",
+        "subtitle": "Schreiben Sie Datum, Ort, Gästezahl und die Region Ihrer Familien. Zur Verfügbarkeit hören Sie innerhalb von 24 Stunden.",
         "button": "Termin anfragen"
-      }
+      },
+      "sections": [
+        {
+          "title": "Govend und Repertoire",
+          "paragraphs": [
+            "Govend trägt den Abend. Getanzt wird in der Reihe oder im Kreis, vom Kind bis zur Großmutter. Der DJ hält das Tempo und reiht die Titel ohne Lücke aneinander. Bricht die Musik ab, löst sich die Reihe auf.",
+            "Die <guideSongs>Liederliste mit kurdischen Klassikern</guideSongs> nennt acht Titel, die auf solchen Hochzeiten oft laufen. Kreuzen Sie an, was bei Ihnen passt, und ergänzen Sie den Rest."
+          ],
+          "points": [
+            "„Delilo“ öffnet häufig den ersten Govend.",
+            "„Şemame“ steht für einen schnellen Govend.",
+            "„Le Buke“ von Rojda passt zum Einzug oder zum Govend.",
+            "„Zer Mircan“ von Agire Jiyan ist ein weiterer Govend-Titel."
+          ]
+        },
+        {
+          "title": "Nach der Region fragen wir zuerst",
+          "paragraphs": [
+            "Amed, Serhat und Behdinan klingen verschieden. Eine allgemeine Hitliste trifft deshalb oft keine der beiden Familien. Beantworten Sie vor der Hochzeit diese Fragen, gern zusammen mit den Eltern.",
+            "Alte Aufnahmen aus Familienfeiern helfen mehr als eine Beschreibung. Ein Link oder ein kurzes Video genügt.",
+            "Schicken Sie die Antworten ein paar Wochen vor der Feier. Dann bleibt Zeit, fehlende Titel zu besorgen."
+          ],
+          "points": [
+            "Aus welcher Region stammen die beiden Familien?",
+            "Welche Sänger hören die Eltern?",
+            "Welcher Tanz darf nicht fehlen?",
+            "Welche Lieder sollen auf keinen Fall laufen?",
+            "Wer führt den ersten Govend an?"
+          ]
+        },
+        {
+          "title": "Sprache der Moderation",
+          "paragraphs": [
+            "<about>Veysel Durmuş</about> moderiert auf Deutsch, Türkisch und Englisch. Auf Kurdisch moderiert er nicht. Das sollten Sie vor der Buchung wissen, besonders wenn ältere Verwandte vor allem Kurdisch sprechen.",
+            "Eine gute Lösung ist eine Person aus der Familie, die einzelne Sätze auf Kurdisch spricht: die Begrüßung, die Reden, den Aufruf zu den Geschenken. Das Mikrofon und das Stichwort bekommt sie vom DJ. So bleibt der Ablauf in einer Hand. Wie die Buchung Schritt für Schritt läuft, steht unter <process>Ablauf</process>.",
+            "Legen Sie vorher fest, wer diese Person ist, und geben Sie ihr den Ablaufplan."
+          ]
+        },
+        {
+          "title": "Gemischte Gäste",
+          "paragraphs": [
+            "Viele Hochzeiten bringen kurdische, türkische und deutsche Gäste zusammen. Dann wechseln die Blöcke: Govend, Halay mit türkischen Titeln, danach Pop und Charts. Welche Anteile richtig sind, hängt von Ihrer Gästeliste ab.",
+            "Klären Sie vorher, ob bestimmte Lieder oder Ansagen für eine Seite heikel sind. Eine kurze Liste reicht. Für die türkische Seite lohnt ein Blick auf die <turkishWedding>Bräuche der türkischen Hochzeit</turkishWedding>. Zu Davul und Zurna gibt der <guideDavulZurna>Ratgeber zu Davul Zurna und Halay</guideDavulZurna> Auskunft.",
+            "Bestimmen Sie in jeder Familie eine Person für Musikwünsche und nennen Sie uns beide vorab. So muss niemand während der Feier am DJ-Pult verhandeln."
+          ]
+        }
+      ]
     }
   },
   "turkishDj": {
@@ -1067,28 +1444,28 @@
     "hero": {
       "eyebrow": "Türkischer DJ · Stuttgart & Baden-Württemberg",
       "title": "Türkischer DJ in Stuttgart – für türkische und deutsch-türkische Hochzeiten",
-      "subtitle": "Halay neben den aktuellen Charts, Gelin Çıkarma vor dem Eröffnungstanz und eine Moderation, die zwischen Türkisch und Deutsch wechselt, ohne eine Hälfte des Saals zu verlieren. Seit über {years} Jahren im Einsatz, auf mehr als {events} Hochzeiten und Events insgesamt."
+      "subtitle": "DJ Veys ist türkischer DJ aus Stuttgart-Obertürkheim. Er moderiert auf Türkisch und Deutsch und spielt Saz und Gitarre live. Im Umkreis von 50 km ist die Anfahrt enthalten."
     },
     "intro": {
       "eyebrow": "Zwei Kulturen, ein Abend",
-      "title": "Warum eine türkische Hochzeit einen eigenen DJ-Ansatz braucht",
-      "body": "Eine türkische oder deutsch-türkische Hochzeit folgt einer eigenen Dramaturgie: der große Einzug, Halay-Runden, in denen drei Generationen gleichzeitig tanzen, Kına-Momente mit Gänsehaut — und dazwischen Gäste, die deutsche und internationale Musik erwarten. Veysel lebt in Stuttgart, ist in genau dieser Mischung zu Hause und legt seit über {years} Jahren auf Feiern auf, bei denen beide Musikwelten zusammenkommen — als DJ, als Live-Musiker an Saz und Gitarre und mit Live-Orchester inklusive Bläsern."
+      "title": "DJ, Musiker und Moderator für Ihre Feier in Stuttgart",
+      "body": "Als türkischer Hochzeits-DJ in Stuttgart übernimmt Veysel Musik, Mikrofon und Technik. Seit über {years} Jahren legt er auf, inzwischen waren es mehr als {events} Hochzeiten und Events. Halay, Takı, Eröffnungstanz und die Lieder für Ihre deutschen Gäste planen Sie mit einem Ansprechpartner."
     },
     "pillars": {
       "eyebrow": "Was den Unterschied macht",
-      "title": "Beide Musikwelten, ein Standard",
+      "title": "Repertoire, Live-Musik und Moderation",
       "items": {
         "repertoire": {
-          "title": "Halay bis Charts",
-          "text": "Türkischer Pop, Halay-Klassiker und Roman Havası stehen gleichberechtigt neben deutschen und internationalen Charts. Die Tanzfläche wird in beide Richtungen gelesen — keine Hälfte des Saals wartet auf „ihre\" Musik."
+          "title": "Türkische und deutsche Musik",
+          "text": "Türkischer Pop, Halay, Roman Havası und Arabesk laufen neben deutschen und internationalen Charts. Kurdisches Repertoire gehört ebenfalls dazu."
         },
         "traditions": {
-          "title": "Gelin Çıkarma, Davul Zurna & Kına",
-          "text": "Traditionen brauchen Timing: der Einzug des Brautpaars, Davul-Zurna-Momente, die Kına-Zeremonie. Ablauf und Übergänge werden im Vorgespräch minutengenau geplant — auf Wunsch mit Live-Orchester und Bläsern."
+          "title": "Saz und Gitarre live",
+          "text": "Veysel spielt beide Instrumente selbst, auch Türk Sanat Müziği. Wer mehr Bühne möchte, bucht dazu ein Live-Orchester mit Bläsern."
         },
         "hosting": {
-          "title": "Moderation auf Türkisch & Deutsch",
-          "text": "Beide Familien sollen jeden Programmpunkt verstehen. Die Moderation wechselt fließend zwischen Türkisch und Deutsch — auf Wunsch auch Englisch —, damit sich niemand als Gast zweiter Klasse fühlt."
+          "title": "Moderation in drei Sprachen",
+          "text": "Er sagt Einzug, Takı und Torte auf Türkisch und Deutsch an. Englisch kommt dazu, wenn Ihre Gäste es brauchen."
         }
       }
     },
@@ -1101,7 +1478,7 @@
     "cities": {
       "eyebrow": "Einsatzgebiet",
       "title": "Türkischer DJ für Stuttgart und die Region",
-      "lead": "Stuttgart ist Wohn- und Arbeitsort — dazu kommen die Städte der Region, viele mit eigener Seite samt Locations und Anfahrt.",
+      "lead": "Stuttgart ist Wohn- und Arbeitsort. Die Städte der Region haben eigene Seiten mit Locations und Anfahrt. Die Kilometer sind Luftlinie ab Stuttgart.",
       "bwLink": "Türkischer DJ für ganz Baden-Württemberg — zur Landesseite",
       "deLink": "Türkischer Hochzeits-DJ deutschlandweit — zur Deutschland-Seite",
       "germanTurkishLink": "DJ für deutsch-türkische Hochzeiten — zur eigenen Seite"
@@ -1111,67 +1488,122 @@
       "title": "Was Paare vor der Buchung wissen wollen",
       "items": [
         {
-          "q": "Spielt ein türkischer DJ auch deutsche und internationale Musik?",
-          "a": "Ja — genau das ist der Kern einer deutsch-türkischen Hochzeit. Das Repertoire deckt türkischen Pop, Halay und Roman Havası genauso ab wie deutsche und internationale Charts. Wie die Mischung gewichtet wird, legen wir gemeinsam im Vorgespräch fest."
+          "q": "Wann passt Davul Zurna, und worauf ist zu achten?",
+          "a": "Davul und Zurna passen zum Gelin Alma, zum Einzug in den Saal und zu den Zeremonien bei Nişan oder Kına. Draußen zählen die Nachbarn und die Nachtruhe, häufig ab 22 Uhr. Im Saal gelten die Vorgaben des Hauses."
         },
         {
-          "q": "Übernehmen Sie auch Kına Gecesi und Verlobung?",
-          "a": "Ja. Kına Gecesi, Verlobung (Nişan) und Hochzeit haben jeweils eine eigene Dramaturgie — von der Musik für die Henna-Zeremonie bis zum Programm des Abends. Alle drei gehören fest zum Angebot, einzeln oder in Kombination."
+          "q": "Was ist im Preis für einen türkischen DJ in Stuttgart enthalten?",
+          "a": "Essential umfasst bis zu 6 Stunden für bis zu 80 Gäste, Signature bis zu 10 Stunden für bis zu 150 Gäste. Prestige hat keine feste Zeitgrenze. Alle drei bringen Tonanlage und Licht mit, die Anfahrt ist bis 50 km enthalten."
         },
         {
-          "q": "Was kostet ein türkischer DJ in Stuttgart?",
-          "a": "Die Pakete sind dieselben wie für jede Hochzeit: drei klare Pakete mit Spielzeit, Technik und Extras, einsehbar auf der Paketseite. Innerhalb von 50 km um Stuttgart ist die Anfahrt enthalten; das individuelle Angebot kommt innerhalb von 24 Stunden."
+          "q": "Übernehmen Sie auch Kına Gecesi und Nişan?",
+          "a": "Ja, einzeln oder zusammen mit der Hochzeit. Für die Kına stimmen Sie die Lieder zum Henna und den Ablauf mit den Familien vorher ab. Beim Nişan geht es meist um Ringe, Reden und Tanz."
         },
         {
-          "q": "Sind Sie nur in Stuttgart oder auch in anderen Städten buchbar?",
-          "a": "Gebucht wird in ganz Baden-Württemberg — von Ludwigsburg und Esslingen bis Karlsruhe und Mannheim — und darüber hinaus deutschlandweit. Für viele Städte der Region gibt es eigene Seiten mit Locations und Anfahrt."
+          "q": "Kann Veysel beim Gelin Alma dabei sein?",
+          "a": "Gelin Alma und Gelin Çıkarma können auf Wunsch Teil des Programms sein, auch mit Davul und Zurna. Nennen Sie in der Anfrage die Uhrzeit und beide Adressen. So lässt sich prüfen, wie der Vormittag zum Abend passt."
+        },
+        {
+          "q": "Wie schnell erfahren wir, ob unser Datum frei ist?",
+          "a": "Die Rückmeldung zur Verfügbarkeit kommt innerhalb von 24 Stunden. Das Angebot folgt nach dem Planungsgespräch. Gebucht ist der Termin mit dem schriftlichen Vertrag."
         }
       ]
     },
     "cta": {
       "eyebrow": "Termin",
-      "title": "Düğün, Kına oder Nişan — ist Ihr Datum noch frei?",
+      "title": "Hochzeit, Kına oder Nişan: Ist Ihr Datum noch frei?",
       "subtitle": "Datum, Location und ungefähre Gästezahl genügen für den ersten Schritt. Das Vorgespräch klärt dann Sprachen, Traditionen und Ablauf.",
       "button": "Termin anfragen"
-    }
+    },
+    "sections": [
+      {
+        "title": "Türkische Live-Musik in Stuttgart: Saz, Gitarre und Orchester",
+        "paragraphs": [
+          "<about>Veysel Durmuş</about> spielt seit seiner Kindheit Saz und Gitarre. Auf Ihrer Feier wechselt er zwischen Pult und Instrument. So kann ein Türkü am Familientisch beginnen und als Halay auf der Tanzfläche weitergehen.",
+          "Ruhige Programmpunkte eignen sich gut für Live-Musik: der Empfang, das Essen oder der Henna-Abend. Türk Sanat Müziği spielt er dafür an der Saz.",
+          "Für große Säle gibt es auf Wunsch ein Live-Orchester mit Bläsern. Sagen Sie früh Bescheid, denn das Orchester braucht Platz auf der Bühne. Welche <services>Leistungen zur Hochzeit</services> Sie kombinieren, entscheiden Sie selbst. Ob eine Band oder ein DJ besser zu Ihnen passt, erklärt der Ratgeber <guideBand>DJ, Live-Band oder beides</guideBand>. Eindrücke von Bühne und Technik sehen Sie in der <gallery>Galerie</gallery>."
+        ]
+      },
+      {
+        "title": "Davul Zurna in Stuttgart",
+        "paragraphs": [
+          "Davul Zurna ist laut und gehört an wenige, klar geplante Stellen. Üblich sind Gelin Alma, der Einzug und der Beginn eines Halay. Auf Wunsch plant Veysel diese Momente in Ihren Ablauf ein.",
+          "Draußen ist Vorsicht sinnvoll. Die Stadt Stuttgart lässt Trommeln in der Fußgängerzone der Innenstadt nicht als Straßenmusik zu. Ob das für ein kurzes Gelin Alma vor der Haustür gilt, ist nicht festgelegt. Fragen Sie vorher beim Ordnungsamt nach. Zu den Nachtzeiten hilft der Ratgeber über <guideNoise>Sperrzeit und Nachtruhe</guideNoise>.",
+          "Mehr zum Brauch lesen Sie unter <guideDavulZurna>Davul Zurna, Halay und Roman Havası</guideDavulZurna>. Den Vormittag bei der Braut beschreibt der Ratgeber zum <guideGelinAlma>Gelin Alma</guideGelinAlma>."
+        ]
+      },
+      {
+        "title": "Halay, Roman Havası, Arabesk und Charts",
+        "paragraphs": [
+          "Auf vielen Feiern sitzen Großeltern, Cousins und Kollegen im selben Saal. Deshalb läuft die Musik in Blöcken. Ein Halay bekommt genug Zeit, danach folgen Pop oder deutsche Klassiker.",
+          "Vor dem Fest nennen Sie Ihre Wunschlieder und Ihre Tabu-Lieder. Wichtig ist auch, aus welcher Region die Familien kommen. Davon hängt ab, welche Tänze die Gäste auf die Fläche holen. Anregungen für beide Seiten gibt die <guideSongs>Liederliste zur Hochzeit</guideSongs>.",
+          "Bei gemischten Familien lohnt ein Blick auf die <germanTurkishWedding>deutsch-türkische Hochzeit</germanTurkishWedding>. Die Bräuche und ihre Reihenfolge stehen auf der Seite zur <turkishWedding>türkischen Hochzeit</turkishWedding>. Kurdische Stücke lassen sich in diese Blöcke einbauen."
+        ]
+      },
+      {
+        "title": "Was die Buchung kostet und was enthalten ist",
+        "paragraphs": [
+          "Der Preis hängt von Spielzeit, Gästezahl und Technik ab. Die <packages>drei Pakete</packages> zeigen, was jeweils dazugehört. Marktübliche Spannen, also nicht die Preise von DJ Veys, erklärt der Ratgeber <guideCost>Was kostet ein Hochzeits-DJ</guideCost>. Ihr eigenes Angebot erhalten Sie nach dem Planungsgespräch."
+        ],
+        "points": [
+          "Essential: bis 6 Stunden, bis 80 Gäste, Grundlicht und Funkmikrofon",
+          "Signature: bis 10 Stunden, bis 150 Gäste, Bodenstrahler, zweites Lautsprecher-Set, Musik zu Trauung und Empfang",
+          "Prestige: ohne feste Grenze, ab 150 Gästen, bewegliche Scheinwerfer, Bühnennebel, Techniker vor Ort und Saalbesichtigung",
+          "Anfahrt: im Umkreis von 50 km um Stuttgart enthalten, Ersatzgeräte sind immer dabei",
+          "Live-Orchester und Davul Zurna: auf Wunsch, im Angebot aufgeführt"
+        ]
+      },
+      {
+        "title": "Säle und Endzeiten in Stuttgart und Umgebung",
+        "paragraphs": [
+          "Die Gästezahl entscheidet über den Saal. Diese Angaben stammen von den Häusern selbst und dienen nur zur Orientierung. Keines ist damit empfohlen.",
+          "Fragen Sie jeden Saal nach dem Musikende. Für Gaststätten gilt in Baden-Württemberg eine Sperrzeit, doch Ihr Mietvertrag kann früher enden. Die Regeln erklärt der Ratgeber zu <guideNoise>Sperrzeit und Lärmschutz</guideNoise>. Wie Sie den Klang im Saal selbst testen, zeigt der Ratgeber zur <guideAcoustics>Akustik im Hochzeitssaal</guideAcoustics>."
+        ],
+        "points": [
+          "Mahrem Eventlocation, Stuttgart-Ost: laut eigener Angabe 150 Gäste sitzend oder 300 stehend, mit Bühne und Beschallung",
+          "Masaal Eventlocation, Filderstadt: laut eigener Angabe Palace bis 1.000 und Suite bis 400 Gäste",
+          "White Event Palast, Kirchheim unter Teck: laut eigener Angabe 100 bis 1.000 Gäste und 165 Parkplätze"
+        ]
+      }
+    ]
   },
   "turkishDjBw": {
     "meta": {
       "title": "Türkischer DJ Baden-Württemberg: Hochzeit & Kına | DJ Veys",
-      "description": "Türkischer Hochzeits-DJ für Baden-Württemberg: Hochzeit, Kına & Nişan von Stuttgart bis Mannheim & Ulm. Moderation auf Türkisch & Deutsch, Anfahrt transparent."
+      "description": "Türkischer Hochzeits-DJ für Baden-Württemberg: Hochzeit, Kına & Nişan von Stuttgart bis Mannheim & Ulm. Moderation auf Türkisch & Deutsch."
     },
     "hero": {
       "eyebrow": "Türkischer DJ · Baden-Württemberg",
       "title": "Türkischer DJ für ganz Baden-Württemberg",
-      "subtitle": "Halay in Karlsruhe, Kına Gecesi in Heilbronn, deutsch-türkische Hochzeit am Bodensee: dasselbe Repertoire, dieselbe Technik und eine Moderation, die zwischen Türkisch und Deutsch wechselt — in jeder Stadt des Landes. Seit über {years} Jahren, auf mehr als {events} Feiern."
+      "subtitle": "Türkischer Hochzeits-DJ aus Stuttgart für ganz Baden-Württemberg. Bis 50 km ist die Anfahrt enthalten, darüber steht sie vorab im Angebot."
     },
     "intro": {
       "eyebrow": "Landesweit zu Hause",
-      "title": "Warum türkische Hochzeiten hier keine Frage der Stadt sind",
-      "body": "In Baden-Württemberg leben türkischstämmige Familien nicht nur in Stuttgart — gefeiert wird in Mannheim und Karlsruhe genauso wie in Heilbronn, Reutlingen oder Pforzheim. Was sich mit der Stadt ändert, sind Location und Anfahrt; was gleich bleibt, ist der Anspruch: der große Einzug, Halay-Runden über drei Generationen, ein Kına-Moment mit Gänsehaut und Gäste, die daneben deutsche und internationale Musik erwarten. Veysel fährt dafür von Stuttgart aus ins ganze Land — als DJ, Live-Musiker an Saz und Gitarre und mit Live-Orchester inklusive Bläsern, seit über {years} Jahren."
+      "title": "Was sich ändert, wenn Sie außerhalb von Stuttgart feiern",
+      "body": "Halay, Kına und Moderation auf Türkisch und Deutsch buchen Sie in Ulm so wie in Heilbronn. Anders sind der Weg, der Saal und die Regeln der Stadt. Diese drei Punkte sollten Sie vor der Zusage klären."
     },
     "pillars": {
       "eyebrow": "Was landesweit gilt",
-      "title": "Dasselbe türkische Programm, egal in welcher Stadt",
+      "title": "Weg, Programm und Saal",
       "items": {
         "reach": {
-          "title": "Anfahrt im ganzen Land",
-          "text": "Innerhalb von 50 km um Stuttgart ist die Anfahrt in den Paketen enthalten, darüber hinaus steht sie vorab als eigene Position im Angebot. Gebucht wird von Ludwigsburg bis an den Bodensee — die Zusage gilt für das ganze Bundesland, nicht nur für die Nachbarstädte."
+          "title": "Anfahrt vorab schriftlich",
+          "text": "Liegt Ihr Saal weiter als 50 km entfernt, nennt das Angebot die Strecke und eine nötige Übernachtung als eigene Posten."
         },
         "program": {
-          "title": "Traditionen reisen mit",
-          "text": "Gelin Çıkarma, Davul-Zurna-Momente, die Kına-Zeremonie: Die Dramaturgie einer türkischen Feier hängt nicht an der Stadt, sondern an der Vorbereitung. Der Ablauf wird im Vorgespräch minutengenau geplant — in Mannheim genauso wie in Esslingen, auf Wunsch mit Live-Orchester."
+          "title": "Nişan, Kına und Düğün",
+          "text": "Sie buchen einen Abend oder mehrere. Für jeden Termin legen Sie Musik, Zeremonien und Ansagen getrennt fest."
         },
         "families": {
-          "title": "Beide Familien, ein Abend",
-          "text": "Wenn eine Familie aus der Region Stuttgart kommt und die andere aus Karlsruhe, tanzt am Ende trotzdem ein Saal gemeinsam. Die Moderation wechselt fließend zwischen Türkisch und Deutsch — auf Wunsch Englisch — und nimmt beide Hälften durch jeden Programmpunkt mit."
+          "title": "Eigene Anlage für den Saal",
+          "text": "Die große Ton- und Lichtanlage kommt im Transporter mit. Ein zweiter Laptop, ein Ersatz-Controller und eine Reserve-Endstufe sind dabei."
         }
       }
     },
     "cities": {
       "eyebrow": "Städte",
       "title": "Türkischer DJ in Ihrer Stadt",
-      "lead": "Jede dieser Städte hat eine eigene Hochzeits-Seite mit Locations, Anfahrt und Fragen von dort — und für Stuttgart gibt es die ausführliche Seite zum türkischen Angebot.",
+      "lead": "Jede dieser Städte hat eine eigene Hochzeits-Seite mit Locations, Anfahrt und Fragen von dort. Für Stuttgart gibt es die ausführliche Seite zum türkischen Angebot. Die Kilometer sind Luftlinie ab Stuttgart.",
       "stuttgartLink": "Türkischer DJ Stuttgart — zur ausführlichen Seite",
       "note": "Ihre Stadt fehlt in der Liste? Zu weit weg ist sie deshalb nicht — fragen Sie das Datum einfach direkt an."
     },
@@ -1205,7 +1637,7 @@
           "towns": "Ravensburg, Singen, Radolfzell, Überlingen, Weingarten"
         }
       ],
-      "note": "Ihr Ort ist nicht genannt? Die Liste sind Beispiele, keine Grenze — entscheidend ist die Strecke, und die steht immer vorab im Angebot.",
+      "note": "Ihr Ort fehlt? Die Liste nennt nur Beispiele. Entscheidend ist die Strecke, und sie steht vorab im Angebot.",
       "deLink": "Auch außerhalb Baden-Württembergs — zur Deutschland-Seite"
     },
     "faq": {
@@ -1213,20 +1645,20 @@
       "title": "Türkischer DJ im ganzen Land — was Paare wissen wollen",
       "items": [
         {
-          "q": "Was macht einen türkischen DJ aus — reicht nicht ein normaler Hochzeits-DJ?",
-          "a": "Der Unterschied liegt im Repertoire und in der Dramaturgie: Halay-Runden, Gelin Çıkarma und Kına-Momente verlangen eigenes Musikwissen und eigenes Timing, und die Moderation muss zwischen Türkisch und Deutsch wechseln können. Ein DJ, der beides mitbringt, muss am Abend nichts improvisieren — deshalb steht dieses Angebot als eigene Seite neben dem klassischen Hochzeits-DJ."
+          "q": "Sehen Sie sich unseren Saal vorher an?",
+          "a": "Im Paket Prestige gehört die Besichtigung dazu. Bei den anderen Paketen helfen Fotos, ein Grundriss und der Kontakt zum Hausmeister. Fragen Sie den Saal auch nach Stromanschlüssen und Ladeweg."
         },
         {
-          "q": "Kına Gecesi und Hochzeit finden in verschiedenen Städten statt — geht das?",
-          "a": "Ja. Die Henna-Nacht in der einen Stadt, die Hochzeit in der anderen — für die Planung sind das zwei Termine mit zwei Anfahrten, und beide stehen vorab im Angebot. Musik, Technik und Moderation bleiben an beiden Abenden in einer Hand, geplant im selben Vorgespräch."
+          "q": "Müssen wir im Saal eigene Technik mieten?",
+          "a": "Nein, Tonanlage und Licht gehören zu den Paketen. Hat Ihr Haus eine fest eingebaute Anlage mit Pflicht zur Nutzung, sagen Sie das bitte in der Anfrage. Dann wird der Anschluss vorher geprüft."
         },
         {
-          "q": "Unsere Stadt hat keine eigene Seite auf dieser Website — liegt sie außerhalb des Einsatzgebiets?",
-          "a": "Nein. Eigene Seiten gibt es für die größten Städte; gebucht wird im ganzen Land. Ohne eigene Seite fehlen nur die örtlichen Detailinfos — Ablauf und Angebot funktionieren genauso: Ort nennen, und die genaue Strecke steht im schriftlichen Angebot."
+          "q": "Reicht die Anlage für 300 Gäste oder mehr?",
+          "a": "Für mehr als 150 Gäste ist das Paket Prestige gedacht. Es umfasst eine Anlage für mehrere Zonen und einen Techniker während der ganzen Feier. Nennen Sie Gästezahl und Saal, damit die Planung stimmt."
         },
         {
-          "q": "Wie früh sollte man einen türkischen DJ in Baden-Württemberg anfragen?",
-          "a": "Beliebte Sommer-Samstage sind früh vergeben — je früher das Datum steht, desto besser. Für die Anfrage genügen Datum, Stadt und ungefähre Gästezahl; die Rückmeldung zur Verfügbarkeit kommt in der Regel innerhalb von 24 Stunden."
+          "q": "Wann sollten wir für unseren Termin in Baden-Württemberg anfragen?",
+          "a": "Fragen Sie an, sobald Datum und Saal feststehen, für Sommer-Samstage am besten ein Jahr oder früher. Für den ersten Schritt genügen Datum, Ort und ungefähre Gästezahl."
         }
       ]
     },
@@ -1235,38 +1667,86 @@
       "title": "Von Stuttgart bis zum Bodensee — ist Ihr Datum noch frei?",
       "subtitle": "Datum, Stadt und ungefähre Gästezahl genügen für den ersten Schritt. Sprachen, Traditionen und Ablauf klärt das Vorgespräch.",
       "button": "Termin anfragen"
-    }
+    },
+    "sections": [
+      {
+        "title": "Anfahrt: was bis 50 km gilt und was danach",
+        "paragraphs": [
+          "Ausgangspunkt ist Stuttgart-Obertürkheim. Bis 50 km ist die Anfahrt in den <packages>Paketen</packages> enthalten. Darüber weist das Angebot die Strecke aus, bevor Sie zusagen. Die folgenden Werte sind Straßenkilometer bis zur Stadtmitte, ohne Stau gerechnet. Ihr Saal kann näher oder weiter liegen."
+        ],
+        "points": [
+          "Esslingen: rund 5 km, also innerhalb der enthaltenen Anfahrt",
+          "Ludwigsburg: rund 20 km, ebenfalls enthalten",
+          "Reutlingen: rund 46 km, noch unter der Grenze",
+          "Karlsruhe: rund 90 km, die Anfahrt steht im Angebot",
+          "Mannheim: rund 138 km, eine nötige Übernachtung wird vorab geklärt. Mehr zum Ablauf unter <process>So läuft die Buchung</process>"
+        ]
+      },
+      {
+        "title": "Sperrzeit und Nachtruhe in Baden-Württemberg",
+        "paragraphs": [
+          "Für Gaststätten beginnt die Sperrzeit unter der Woche um 3 Uhr. In den Nächten zum Samstag und Sonntag beginnt sie um 5 Uhr. Sie endet jeweils um 6 Uhr. Das ist nur der Rahmen, denn der Vertrag mit dem Saal entscheidet. Länger geht es nur, wenn der Betrieb bei der Stadt eine Sperrzeitverkürzung beantragt. Antworten zu Buchung und Technik stehen bei den <questions>häufigen Fragen</questions>.",
+          "Dazu kommen Regeln der Städte. Sie können schon am Abend geschlossene Fenster oder leisere Musik verlangen:"
+        ],
+        "points": [
+          "Heilbronn: Nachtruhe von April bis September ab 23 Uhr, sonst ab 22 Uhr",
+          "Pforzheim: Musik in Räumen darf draußen nicht stören, besonders ab 22 Uhr, freitags und samstags ab 23 Uhr",
+          "Karlsruhe: In Wohngebieten bleiben Fenster und Türen ab 22 Uhr zu, wenn Musik nach außen dringt",
+          "Ausführlich: Ratgeber zu <guideNoise>Sperrzeit und Lärmschutz</guideNoise>"
+        ]
+      },
+      {
+        "title": "Große Säle außerhalb von Stuttgart",
+        "paragraphs": [
+          "Türkische Hochzeiten haben oft lange Gästelisten. Diese Häuser nennen selbst, wie viele Personen hineinpassen. Die Auswahl ist nur eine Orientierung und keine Empfehlung."
+        ],
+        "points": [
+          "Harmonie Heilbronn, Theodor-Heuss-Saal: laut eigener Angabe 1.000 Plätze beim Bankett, Teilsaal 500",
+          "Osterfeldhalle Esslingen-Berkheim: laut eigener Angabe 500 Plätze beim Bankett, mit Erweiterung 669",
+          "Achalm Hof, Reutlingen: laut eigener Angabe rund 280 Plätze an Tischen, Ende um 3 Uhr, Konfetti verboten",
+          "Bei mehr als 150 Gästen ist <packages>Prestige mit Saalbesichtigung</packages> vorgesehen. Fragen dazu klärt Ihre <booking>Anfrage</booking>"
+        ]
+      },
+      {
+        "title": "Kına in der einen Stadt, Hochzeit in der anderen",
+        "paragraphs": [
+          "Ein Beispiel: Die Braut lebt in Karlsruhe, die Hochzeit ist in Stuttgart. Solche Pläne sind gut machbar. Für die Buchung sind es zwei Termine mit zwei Strecken. Beide stehen im Angebot, jede mit ihrer eigenen Anfahrt.",
+          "Klären Sie für jeden Abend, wer ihn organisiert und welche Lieder wichtig sind. Zur Kına gehören oft die Henna-Zeremonie und Musik für die Frauen beider Familien. Wie man das vorbereitet, zeigt der Ratgeber zur <guideKina>Kına Gecesi</guideKina>.",
+          "Kommt eine Familie aus einem deutschen Umfeld, erklärt die Moderation die Bräuche kurz. Ideen dazu stehen unter <guideTwoFamilies>zwei Familien, eine Hochzeit</guideTwoFamilies>. Wer nur in Stuttgart feiert, findet Säle und Details auf der Seite <turkishDj>türkischer DJ Stuttgart</turkishDj>."
+        ]
+      }
+    ]
   },
   "turkishDjDe": {
     "meta": {
-      "title": "Türkischer Hochzeits-DJ Deutschland – Kına & Nişan | DJ Veys",
-      "description": "Türkischer Hochzeits-DJ, bundesweit buchbar: Hochzeit, Kına und Nişan mit Halay, Davul Zurna und Moderation auf Türkisch & Deutsch. Jetzt Termin anfragen."
+      "title": "Türkischer DJ Deutschland: Hochzeit, Kına & Nişan | DJ Veys",
+      "description": "Türkischer DJ für Hochzeit, Kına und Nişan in Deutschland: Halay, Davul Zurna, Moderation auf Türkisch & Deutsch. Anfahrt aus Stuttgart. Jetzt anfragen."
     },
     "hero": {
       "eyebrow": "Türkischer DJ · deutschlandweit",
-      "title": "Türkischer Hochzeits-DJ für ganz Deutschland",
-      "subtitle": "Ob München oder Berlin, Frankfurt oder Hamburg: Halay, Gelin Çıkarma und eine Moderation auf Türkisch und Deutsch reisen komplett mit — aus Stuttgart, mit über {years} Jahren Erfahrung und mehr als {events} Feiern im Rücken."
+      "title": "Türkischer DJ für ganz Deutschland: Hochzeit, Kına & Nişan",
+      "subtitle": "DJ Veys ist bundesweit buchbar. Anfahrt und, wenn nötig, Übernachtung stehen vor Ihrer Zusage im Angebot."
     },
     "intro": {
       "eyebrow": "Eine Nische, ein ganzes Land",
-      "title": "Warum für einen türkischen DJ überregional gebucht wird",
-      "body": "Türkische und deutsch-türkische Hochzeiten werden überall in Deutschland gefeiert — von Berlin über Köln und das Ruhrgebiet bis nach Frankfurt und München. Wer dafür einen DJ sucht, sucht selten „irgendeinen aus der Stadt“, sondern jemanden, der Halay-Runden lesen kann, die Kına-Dramaturgie kennt und eine Moderation liefert, die zwischen Türkisch und Deutsch wechselt. Genau dafür wird auch über Stadtgrenzen hinweg gebucht: Veysel lebt in Stuttgart und ist deutschlandweit buchbar — als DJ, Live-Musiker an Saz und Gitarre und mit Live-Orchester, seit über {years} Jahren."
+      "title": "Türkischer Hochzeits-DJ, auch weit weg von Stuttgart",
+      "body": "Sie feiern in Bayern, am Rhein oder an der Küste. Veysel reist aus Stuttgart an, legt auf, spielt Saz und Gitarre und moderiert auf Türkisch und Deutsch. Vorher wissen Sie, welche Technik er mitbringt und welche vor Ort gemietet wird."
     },
     "pillars": {
       "eyebrow": "Über große Distanz",
-      "title": "Was eine überregionale Buchung praktikabel macht",
+      "title": "Angebot, Technik und Ansprechpartner",
       "items": {
         "logistics": {
-          "title": "Anfahrt und Übernachtung stehen im Angebot",
-          "text": "Ob München oder Berlin: Die Strecke steht als eigene Position im schriftlichen Angebot, bei Feiern bis in die Nacht zusammen mit der Übernachtung. Auf sehr langen Strecken kann Technik vor Ort gemietet werden, statt die eigene Anlage quer durchs Land zu fahren — auch das entscheidet sich vor der Zusage, nicht danach."
+          "title": "Reisekosten als eigene Posten",
+          "text": "Die Strecke und eine Übernachtung stehen getrennt vom Paket. So sehen Sie, was die Entfernung ausmacht."
         },
         "program": {
-          "title": "Das Programm schrumpft nicht mit der Entfernung",
-          "text": "Halay neben den Charts, Gelin Çıkarma vor dem Eröffnungstanz, die Kına-Zeremonie mit eigener Dramaturgie: Der Ablauf wird im Vorgespräch minutengenau geplant und ist in Hamburg derselbe wie in Stuttgart — auf Wunsch mit Live-Orchester und Bläsern."
+          "title": "Eigene Anlage oder Miete",
+          "text": "Je nach Strecke fährt die Technik im Transporter mit oder kommt von einem Verleih in Ihrer Nähe. Das legen Sie vor der Buchung fest."
         },
         "oneSupplier": {
-          "title": "Ein Anbieter statt drei Gewerke",
-          "text": "DJ, Live-Musik an Saz und Gitarre, Moderation auf Deutsch, Türkisch und Englisch und die Veranstaltungstechnik kommen aus einer Hand. Für eine Feier fern der eigenen Stadt heißt das: ein Vorgespräch, ein Vertrag, ein Ansprechpartner — statt drei Gewerke über Distanz zu koordinieren."
+          "title": "Ein Vertrag für alles",
+          "text": "DJ-Set, Live-Musik an Saz und Gitarre, Moderation und Technik vereinbaren Sie mit einer Person."
         }
       }
     },
@@ -1304,7 +1784,7 @@
           "towns": "Straßburg, Colmar, Basel, Zürich"
         }
       ],
-      "note": "Ihre Stadt ist nicht genannt? Die Liste sind Beispiele — entscheidend ist der Termin, nicht die Postleitzahl.",
+      "note": "Ihre Stadt fehlt? Genannt sind nur einige Orte. Fragen Sie mit Datum und Saal an.",
       "bwLink": "Baden-Württemberg mit allen Stadtseiten — zur Landesseite",
       "stuttgartLink": "Türkischer DJ Stuttgart — zur Seite der Heimatstadt",
       "germanTurkishLink": "DJ für deutsch-türkische Hochzeiten — zur eigenen Seite"
@@ -1314,16 +1794,24 @@
       "title": "Überregional buchen — was Paare wissen wollen",
       "items": [
         {
-          "q": "Wie läuft eine Buchung in München oder Berlin ab, wenn der DJ in Stuttgart sitzt?",
-          "a": "Genauso wie eine in Stuttgart — nur die Logistik kommt dazu. Das Vorgespräch läuft ohnehin per Video oder Telefon; Anfahrt, gegebenenfalls Übernachtung und bei sehr weiten Strecken eine Technikmiete vor Ort stehen als eigene Positionen im schriftlichen Angebot, bevor Sie zusagen."
+          "q": "Wie weit reist DJ Veys an?",
+          "a": "Deutschlandweit und darüber hinaus in Europa. Zur Einordnung: Von Stuttgart nach München sind es rund 220 Straßenkilometer, nach Köln rund 370 und nach Hamburg rund 670."
         },
         {
-          "q": "Gibt es das volle türkische Programm auch in Hamburg oder Köln?",
-          "a": "Ja — das ist der Sinn einer überregionalen Buchung. Halay, Gelin Çıkarma, Kına-Dramaturgie und die Moderation auf Türkisch und Deutsch hängen an der Vorbereitung, nicht an der Stadt. Was wo gespielt wird, legt das Vorgespräch fest; die Entfernung ändert daran nichts."
+          "q": "Wie lange darf die Feier gehen?",
+          "a": "Das legt zuerst Ihr Saalvertrag fest, danach das Landesrecht und die Gemeinde. Bei Essential sind bis zu 6 Stunden Spielzeit enthalten, bei Signature bis zu 10. Prestige hat keine feste Grenze."
         },
         {
-          "q": "Warum einen DJ aus Stuttgart buchen statt einen aus der eigenen Stadt?",
-          "a": "Wenn ein lokaler DJ das Programm abdeckt, das Sie wollen, ist das eine gute Wahl. Überregional gebucht wird, wenn die Kombination zählt: türkisches und internationales Repertoire, Live-Musik an Saz und Gitarre, Live-Orchester und dreisprachige Moderation aus einer Hand — mit einer Anfahrt, die transparent im Angebot steht."
+          "q": "Was kommt bei großer Entfernung zum Paket dazu?",
+          "a": "Die Anfahrt über 50 km und, falls nötig, eine Übernachtung. Wird Ton oder Licht vor Ort gemietet, erscheint auch das im Angebot. Sie entscheiden erst danach."
+        },
+        {
+          "q": "Müssen wir uns vorher in Stuttgart treffen?",
+          "a": "Nein, die Planung geht per Video oder Telefon. Schicken Sie Fotos des Saals, den Zeitplan und Ihre Wunschlieder. Offene Punkte klären Sie im Gespräch."
+        },
+        {
+          "q": "Was passiert, wenn weit weg ein Gerät ausfällt?",
+          "a": "Ersatztechnik reist immer mit: ein zweiter Laptop, ein Ersatz-Controller und eine Reserve-Endstufe. Bei gemieteter Anlage wird vorher geklärt, wen Sie beim Verleih erreichen."
         }
       ]
     },
@@ -1332,7 +1820,59 @@
       "title": "Von Stuttgart bis in Ihre Stadt — ist Ihr Datum noch frei?",
       "subtitle": "Datum, Stadt und ungefähre Gästezahl genügen für den ersten Schritt. Logistik, Sprachen und Ablauf klärt das Vorgespräch.",
       "button": "Termin anfragen"
-    }
+    },
+    "sections": [
+      {
+        "title": "So läuft eine Buchung außerhalb der Region",
+        "paragraphs": [
+          "Sie schicken Datum, Stadt, Saal und ungefähre Gästezahl über das <booking>Anfrageformular</booking>. Innerhalb von 24 Stunden hören Sie, ob der Tag frei ist.",
+          "Dann folgt ein Gespräch per Video oder Telefon. Es geht um Ablauf, Musik, Sprachen und den Saal. Danach erhalten Sie das schriftliche Angebot mit allen Posten. Mit dem Vertrag ist der Termin fest.",
+          "Wie die vier Schritte zusammenhängen, zeigt die Seite zum <process>Ablauf der Buchung</process>. Welche Spielzeit zu Ihrem Tag passt, sehen Sie bei den <packages>Paketen</packages>. Stimmen Sie bei weiter Anreise den Aufbau mit dem Saal ab. Er liegt zwei bis drei Stunden vor den ersten Gästen und zählt nicht zur Spielzeit."
+        ]
+      },
+      {
+        "title": "Wie lange Sie feiern dürfen",
+        "paragraphs": [
+          "Die Sperrzeit gilt für Gaststätten und unterscheidet sich je nach Bundesland. Gemeinden dürfen abweichen. Ob Ihr Saal so lange öffnet, steht im Mietvertrag. Für Feiern in <guideNoise>Baden-Württemberg</guideNoise> gibt es einen eigenen Ratgeber."
+        ],
+        "points": [
+          "Baden-Württemberg: ab 3 Uhr, in den Nächten zum Samstag und Sonntag ab 5 Uhr, jeweils bis 6 Uhr",
+          "Bayern: von 5 bis 6 Uhr, in der Nacht zum 1. Januar gar nicht",
+          "Nordrhein-Westfalen: ohne örtliche Regelung von 5 bis 6 Uhr",
+          "Hamburg: in den Nächten von Sonntag bis Donnerstag von 5 bis 6 Uhr, freitags und samstags keine",
+          "Für andere Länder fragen Sie beim Saal oder Ordnungsamt nach. Weitere Antworten finden Sie bei den <questions>häufigen Fragen</questions>"
+        ]
+      },
+      {
+        "title": "Eigene Anlage oder Miete vor Ort",
+        "paragraphs": [
+          "Die große Anlage von DJ Veys wird im Transporter gefahren. Bei Zielen mit dem Auto kann sie mitkommen. Auf sehr langen Strecken kann eine Miete am Ort sinnvoller sein. Das Angebot nennt, welcher Weg gilt.",
+          "Fliegt Veysel, nimmt er das Nötigste mit. Ton und Licht werden dann vor Ort gemietet. Fragen Sie Ihren Saal deshalb früh, was fest eingebaut ist.",
+          "Veysel vermietet selbst Ton- und Lichttechnik, die Übersicht steht bei den <services>Leistungen</services>. Feiern Sie jenseits der Grenze, hilft die Seite <europe>Hochzeits-DJ in Europa</europe>. Was bei Anreise und Unterkunft zu bedenken ist, beschreibt der Ratgeber <guideTravel>DJ für eine Destination Wedding buchen</guideTravel>."
+        ]
+      },
+      {
+        "title": "Planung aus der Ferne",
+        "paragraphs": [
+          "Auch ohne Treffen lässt sich der Abend genau vorbereiten. Sie bekommen eine Liste für Pflichtlieder, Wünsche und Tabu-Lieder. Dazu kommt der Zeitplan mit Einzug, Essen, Takı und Torte.",
+          "Nennen Sie außerdem die Personen, die am Tag entscheiden dürfen. Das kann eine Trauzeugin oder ein Onkel sein. So müssen Sie als Brautpaar keine Rückfragen beantworten.",
+          "Eine Vorlage bietet der <guideTimeline>Musterablauf für Hochzeiten</guideTimeline>. Für die Bräuche hilft der Ratgeber <guideSchedule>türkische Hochzeit: Ablauf und Musik</guideSchedule>. Planen Sie eine Verlobung voraus, lesen Sie über den <guideNisan>Nişan</guideNisan>. Ändert sich etwas, melden Sie es kurz schriftlich. So hat am Abend jede Seite denselben Stand."
+        ]
+      },
+      {
+        "title": "Wo DJ Veys schon gespielt hat",
+        "paragraphs": [
+          "Hier stehen vier Beispiele mit Datum, Ort und Gästezahl. Bilder und weitere Angaben finden Sie bei den <weddings>echten Hochzeiten</weddings>. Für Ihre Stadt fragen Sie mit Datum und Saal an."
+        ],
+        "points": [
+          "Aalen, Ostertag: 70 Gäste, 12. Dezember 2026",
+          "Stuttgart, Masaal: 200 Gäste, 7. November 2026",
+          "Ludwigsburg, Hochberg Location: 350 Gäste, 8. November 2025",
+          "Hostivice bei Prag: 40 Gäste, 25. Januar 2025",
+          "Weitere Fotos und Videos zeigt die <gallery>Galerie</gallery>. Wer am Pult steht, lesen Sie auf der Seite über <about>Veysel Durmuş</about>"
+        ]
+      }
+    ]
   },
   "answers": {
     "hero": {
@@ -1342,8 +1882,8 @@
     },
     "entity": "DJ Veys ist der Hochzeits-DJ-, Live-Musik- und Moderationsservice von {owner} mit Sitz in {city}. Seit über {years} Jahren begleitet er Hochzeiten und Events in Baden-Württemberg, deutschlandweit und europaweit, moderiert live auf Deutsch, Türkisch und Englisch und hat sich auf deutsch-türkische, türkische und multikulturelle Hochzeiten spezialisiert. Über {events}+ Feiern hat er bereits begleitet — als DJ, Live-Musiker an Saz und Gitarre und mit einer Live-Band inklusive Bläsern.",
     "meta": {
-      "title": "Hochzeits-DJ: Fragen zu Preis, Ablauf & Buchung | DJ Veys",
-      "description": "{count} Antworten zum Hochzeits-DJ: Was er kostet, wie der Abend abläuft, welche Musik und Technik dazugehört – auch für türkische Hochzeiten."
+      "title": "Hochzeits-DJ: {count} Fragen & Antworten | DJ Veys",
+      "description": "{count} kurze Antworten zum Hochzeits-DJ: Buchung, Vertrag, Technik, Musikwünsche, Anreise, dazu türkische und kurdische Hochzeiten."
     },
     "updated": "Zuletzt aktualisiert: {date}",
     "seeAlso": "Zehn weitere, kürzere Fragen rund um den Ablauf beantworten wir auf der Seite",
@@ -1365,8 +1905,8 @@
       "event-dj": "Event-DJ",
       "host": "Moderation",
       "live-music": "Live-Musik",
-      "orchestra": "DJ & Orkestra",
-      "traditional-turkish": "DJ & Orkestra · Gelin Çıkarma, Bando, Davul-Zurna",
+      "orchestra": "DJ & Orchester",
+      "traditional-turkish": "DJ & Orchester · Gelin Çıkarma, Bando, Davul-Zurna",
       "av-rental": "Ton-, Licht- & Technik"
     },
     "keyFacts": {
@@ -1381,7 +1921,7 @@
     "hero": {
       "eyebrow": "Hochzeits-DJ buchen",
       "title": "Ist Ihr Datum noch frei?",
-      "subtitle": "Drei kurze Schritte, unter zwei Minuten. Sie erhalten innerhalb von 24 Stunden eine persönliche Rückmeldung — unverbindlich."
+      "subtitle": "Drei kurze Schritte, unter zwei Minuten. Innerhalb von 24 Stunden erfahren Sie, ob Ihr Datum frei ist. Unverbindlich."
     },
     "stepLabel": "Schritt {current} von {total}",
     "steps": {
@@ -1508,27 +2048,79 @@
       "title": "Lieber direkt sprechen?",
       "text": "Für kurzfristige Termine und offene Fragen ist WhatsApp der schnellste Weg.",
       "responseTime": "Antwortzeit in der Regel unter 24 Stunden."
-    }
+    },
+    "sections": [
+      {
+        "title": "DJ für die Hochzeit buchen: Was sollten Sie bereithalten?",
+        "paragraphs": [
+          "Je genauer Ihre Angaben sind, desto kürzer werden die Rückfragen. Was noch offen ist, lassen Sie einfach offen. Die <packages>Pakete</packages> zeigen, welche Spielzeit und Gästezahl zusammenpassen. Für die Besichtigung des Saals gibt es eine <guideVenues>Liste mit 15 Fragen</guideVenues>. Auch Ihre Tabu-Lieder können Sie schon notieren."
+        ],
+        "points": [
+          "Datum der Feier",
+          "Stadt und Saal, falls bekannt",
+          "Ungefähre Gästezahl",
+          "Welche Abende: Kına, Nişan, Hochzeit",
+          "Sprachen für die Moderation"
+        ]
+      },
+      {
+        "title": "Was passiert nach dem Absenden?",
+        "paragraphs": [
+          "Sie bekommen eine Bestätigung per E-Mail. Innerhalb von 24 Stunden erfahren Sie, ob Ihr Datum frei ist.",
+          "Dann folgt das Planungsgespräch per Video oder Telefon. Es geht um Ablauf, Musik und Saal. Danach erhalten Sie das schriftliche Angebot. Gebucht ist der Termin erst mit dem Vertrag.",
+          "Die Schritte bis zum Hochzeitstag stehen unter <process>Ablauf</process>. Weitere Fragen beantworten wir bei den <questions>häufigen Fragen</questions>."
+        ]
+      },
+      {
+        "title": "Noch kein festes Datum oder zwei Abende?",
+        "paragraphs": [
+          "Das Formular braucht ein Datum. Steht Ihres noch nicht fest, schreiben Sie uns per WhatsApp mit den Tagen, die infrage kommen.",
+          "Feiern Sie zwei Abende, wählen Sie im Formular den ersten Termin. Den zweiten nennen Sie im Nachrichtenfeld, mit Ort und Gästezahl. Dann lassen sich beide Abende zusammen besprechen. Zur Vorbereitung hilft der Beitrag zum <guideKina>Kına-Abend</guideKina>. Weitere Antworten stehen bei den <questions>häufigen Fragen</questions>."
+        ]
+      }
+    ]
   },
   "gallery": {
     "hero": {
       "eyebrow": "Galerie",
-      "title": "Bilder & Bewegtbild",
-      "subtitle": "Aftermovies, Reels und Fotos von Hochzeiten und Events."
+      "title": "Fotos vom Hochzeits-DJ",
+      "subtitle": "Fotos von Hochzeiten und Events: DJ-Pult im Saal, Live-Musiker, Saz, Moderation und Technik."
     },
     "filterAll": "Alle",
     "filterPhoto": "Fotos",
     "filterVideo": "Videos",
-    "empty": "Hier entsteht gerade die Galerie."
+    "empty": "Hier entsteht gerade die Galerie.",
+    "sections": [
+      {
+        "title": "Was zeigen die Bilder?",
+        "paragraphs": [
+          "Die Bilder zeigen die Arbeit von DJ Veys im Saal. So sehen Sie, wie Pult, Licht und Lautsprecher bei einer Feier stehen können.",
+          "Welche Leistungen dahinterstehen, lesen Sie unter <services>Hochzeit und Events</services>. Mehr über ihn steht auf der <about>Seite über DJ Veys</about>."
+        ],
+        "points": [
+          "DJ-Pult in Festsälen",
+          "Saz, live gespielt",
+          "Moderation mit Mikrofon und Live-Besetzung",
+          "Lichteffekte und Bodennebel",
+          "Aufgebaute Technik vor der Feier"
+        ]
+      },
+      {
+        "title": "Gibt es Videos von echten Hochzeiten?",
+        "paragraphs": [
+          "Ja. Videos von gefeierten Hochzeiten stehen bei den <weddings>echten Hochzeiten</weddings>. Dort finden Sie zu jeder Feier auch Datum, Stadt, Saal und Gästezahl.",
+          "Achten Sie beim Ansehen auf die Ansagen und auf die Übergänge in der Musik. Überlegen Sie, welche Teile Sie für Ihre Feier möchten. Diese Punkte können Sie in Ihrer <booking>Anfrage</booking> nennen, dann werden sie im Planungsgespräch besprochen."
+        ]
+      }
+    ]
   },
   "epk": {
     "hero": {
-      "eyebrow": "Press Kit",
-      "title": "EPK & Partner",
-      "subtitle": "Material für Locations, Planerinnen, Agenturen und Presse — direkt zum Download."
+      "eyebrow": "Über DJ Veys",
+      "title": "Veysel Durmuş: DJ, Musiker und Moderator",
+      "subtitle": "Wer am Abend Ihrer Feier am Pult steht, die Saz in die Hand nimmt und das Mikrofon führt."
     },
-    "bioShort": "Kurzbiografie",
-    "bioLong": "Langfassung",
+    "bioShort": "Auf einen Blick",
     "bio": {
       "short": "Veysel Durmuş ist seit über 12 Jahren DJ, Musiker und Moderator für deutsch-türkische, türkische und multikulturelle Hochzeiten und Events. Über 200 Feiern hat er begleitet, live an Saz und Gitarre gespielt und dreisprachig moderiert: Deutsch, Türkisch, Englisch.",
       "long": [
@@ -1536,12 +2128,13 @@
         "Hauptberuflich arbeitet er als Informatiker — die Präzision und Planungsdisziplin aus diesem Beruf überträgt er direkt auf jedes Event: durchdachter Ablauf, saubere Technik, keine Überraschungen.",
         "Privat ist er Marathonläufer und Triathlet. Nicht selten läuft er am Morgen einer Hochzeit noch 10 Kilometer, um abends mit voller Energie auf der Tanzfläche zu stehen. Nach der Hochzeitssaison zieht es ihn zum Auftanken in die Berge, zum Camping in den Alpen.",
         "Seine eigenen Worte bringen es auf den Punkt: „Mein Ziel ist nicht nur Musik abzuspielen. Mein Ziel ist es, Emotionen zu schaffen.“ Und: „Nur wer selbst voller Energie ist, kann diese Energie auch an andere weitergeben.“"
+      ],
+      "headings": [
+        "Musiker seit der Kindheit",
+        "Informatiker im Hauptberuf",
+        "Zehn Kilometer am Hochzeitsmorgen",
+        "In seinen eigenen Worten"
       ]
-    },
-    "stats": {
-      "years": "{years}+ Jahre Erfahrung als DJ & Musiker",
-      "events": "{events}+ begleitete Hochzeiten & Events",
-      "languages": "Moderation auf Deutsch, Türkisch & Englisch"
     },
     "downloads": "Downloads",
     "downloadPress": "Pressefotos (ZIP)",
@@ -1550,7 +2143,31 @@
     "downloadPending": "In Vorbereitung",
     "partnersTitle": "Locations & Partner",
     "pressTitle": "Presse & Erwähnungen",
-    "contactTitle": "Booking-Kontakt"
+    "contactTitle": "Direkter Kontakt",
+    "personalStoryAlt": "Veysel Durmuş spielt Bağlama auf einer Bank im Freien, Weinberge und Ortschaft im Hintergrund",
+    "roles": {
+      "title": "Was er auf Ihrer Feier macht",
+      "items": [
+        {
+          "title": "DJ",
+          "text": "Halay, Roman Havası und türkischer Pop neben deutschen und internationalen Charts. Gemischt wird nach Ihren Gästen, nicht nach einer fertigen Liste."
+        },
+        {
+          "title": "Live-Musik",
+          "text": "Saz und Gitarre spielt er selbst, auf Wunsch kommt das Live-Orchester mit Bläsern dazu."
+        },
+        {
+          "title": "Moderation",
+          "text": "Auf Deutsch, Türkisch und Englisch, damit beide Familien jeden Programmpunkt verstehen."
+        },
+        {
+          "title": "Religiöser Teil",
+          "text": "Bei islamischen Hochzeiten rezitiert er selbst aus dem Koran und leitet danach zur Feier über."
+        }
+      ]
+    },
+    "contactText": "Fragen von Locations, Planerinnen oder der Presse gehen an dieselbe Adresse wie Hochzeitsanfragen.",
+    "setupDetailAlt": "Veysel Durmuş an seinem beleuchteten DJ-Pult, Bodennebel und Lichtstimmung im Saal"
   },
   "city": {
     "eyebrow": "Hochzeits-DJ vor Ort",
@@ -1592,13 +2209,14 @@
       "weddingsTitle": "Echte Hochzeiten in {city}",
       "venuesTitle": "Locations in {city}, in denen DJ Veys gespielt hat",
       "viewWedding": "Zur Hochzeit",
-      "allWeddings": "Alle echten Hochzeiten"
+      "allWeddings": "Alle echten Hochzeiten",
+      "recentTitle": "Echte Hochzeiten mit DJ Veys"
     },
     "venues": {
       "eyebrow": "Locations",
       "title": "Bekannte Hochzeitslocations in und um {city}",
       "note": "Hinweis: Keine dieser Locations ist ein offizieller Partner – es handelt sich um bekannte Orte in der Stadt und ihrer Umgebung, die zur Orientierung dienen. Wo eine Location außerhalb liegt, steht es dabei.",
-      "empty": "Diese Liste wird für {city} sorgfältig recherchiert, statt sie mit unbestätigten Namen zu füllen. Erzählen Sie uns gern von Ihrer Wunsch-Location – das Setup wird darauf abgestimmt."
+      "empty": "Für {city} nennen wir noch keine Säle, weil wir nur Häuser aufführen, deren Angaben wir geprüft haben. Schreiben Sie uns, wo Sie feiern: Danach richten sich Anlage, Licht und Aufbau."
     },
     "venueKind": {
       "saal": "Saal",
@@ -1625,6 +2243,12 @@
       "title": "Ist Ihr Termin in {city} noch frei?",
       "subtitle": "Prüfen Sie in unter zwei Minuten die Verfügbarkeit für {city} und erhalten Sie ein unverbindliches Angebot.",
       "button": "Termin für {city} anfragen"
+    },
+    "local": {
+      "eyebrow": "Vor Ort",
+      "title": "Gut zu wissen für Ihre Feier in {city}",
+      "source": "Quelle: {label}",
+      "note": "Geprüft im Dezember 2026. Bitte bestätigen Sie Zeiten und Regeln vor der Buchung direkt beim Saal oder bei der Stadt. Säle nennen wir zur Orientierung, sie sind weder Partner noch Referenz."
     }
   },
   "contact": {
@@ -1637,12 +2261,39 @@
     "emailText": "Für ausführliche Anfragen und Unterlagen",
     "phoneText": "Mo – Fr, 10 – 18 Uhr",
     "areaTitle": "Einzugsgebiet",
-    "areaText": "Regelmäßig gebucht in {areas} — und überall dort, wo gefeiert wird.",
+    "areaText": "DJ Veys kommt für Ihre Feier nach {areas} und auch in andere Orte. Bis 50 km um Stuttgart ist die Anfahrt enthalten.",
     "formCta": "Zum Anfrageformular",
     "formSectionEyebrow": "Nachricht schreiben",
     "socialTitle": "Folgen",
     "instagramCta": "Instagram folgen",
-    "youtubeCta": "YouTube abonnieren"
+    "youtubeCta": "YouTube abonnieren",
+    "sections": [
+      {
+        "title": "WhatsApp, Telefon oder E-Mail?",
+        "paragraphs": [
+          "Für eine Terminanfrage ist das <booking>Anfrageformular</booking> am übersichtlichsten, weil Datum, Ort und Gästezahl gleich dabei sind. Viele Antworten finden Sie auch bei den <questions>häufigen Fragen</questions>. Nennen Sie in jeder Nachricht am besten gleich Datum und Ort."
+        ],
+        "points": [
+          "WhatsApp: kurze Fragen und kurzfristige Termine",
+          "Telefon: Montag bis Freitag, 10 bis 18 Uhr",
+          "E-Mail: längere Anfragen und Unterlagen wie ein Ablaufplan oder ein Saalplan"
+        ]
+      },
+      {
+        "title": "Von Stuttgart-Obertürkheim zu Ihrem Saal",
+        "paragraphs": [
+          "DJ Veys sitzt in Stuttgart-Obertürkheim. Er ist in ganz Baden-Württemberg, Deutschland und Europa buchbar. Außerhalb von 50 km um Stuttgart steht die Anfahrt als eigener Posten im Angebot. Nennen Sie deshalb den Ort Ihres Saals schon in der Anfrage.",
+          "Sie können auf Deutsch, Türkisch oder Englisch schreiben und sprechen. Mehr zur Region steht beim <turkishDjBw>türkischen DJ in Baden-Württemberg</turkishDjBw>. Für Feiern im Ausland gibt es die Seite <europe>Hochzeits-DJ in Europa</europe>."
+        ]
+      },
+      {
+        "title": "Locations, Planer, Presse und Technikverleih",
+        "paragraphs": [
+          "Sie planen für ein Paar, betreiben einen Saal oder schreiben über Hochzeiten? Nutzen Sie das Formular auf dieser Seite und wählen Sie das passende Thema. So kommt Ihre Frage richtig an.",
+          "Angaben zur Person finden Sie auf der <about>Seite über DJ Veys</about>. Wenn Sie nur Technik mieten möchten, lesen Sie zuerst den Abschnitt bei <services>Hochzeit und Events</services>. Nennen Sie dann Datum, Ort und Raumgröße."
+        ]
+      }
+    ]
   },
   "contactForm": {
     "title": "Eine andere Frage?",
@@ -1720,7 +2371,7 @@
         "question": "Gewünschte Leistung (optional)",
         "options": {
           "dj": "DJ",
-          "djOrchestra": "DJ & Orkestra",
+          "djOrchestra": "DJ & Orchester",
           "hosting": "+ Moderation",
           "technik": "+ Technik"
         }
@@ -1947,8 +2598,7 @@
     "youtubeStrip": {
       "eyebrow": "YouTube",
       "title": "Neueste Videos",
-      "cta": "Kanal abonnieren",
-      "empty": "Neue Videos folgen in Kürze. Schon jetzt abonnieren."
+      "cta": "Kanal abonnieren"
     }
   },
   "regions": {
@@ -1960,44 +2610,44 @@
       },
       "hero": {
         "title": "Hochzeits-DJ für Destination Weddings in Europa",
-        "subtitle": "Deutsch-türkisch, mehrsprachig moderiert und mit transparent kalkulierter Anreise – buchbar über Baden-Württemberg hinaus, ohne Kompromiss beim Standard aus Stuttgart."
+        "subtitle": "DJ Veys kommt aus Stuttgart zu deutsch-türkischen und internationalen Hochzeiten in ganz Europa. Moderiert wird auf Deutsch, Türkisch und Englisch, die Anreise steht einzeln im Angebot."
       },
       "intent": {
         "eyebrow": "Häufig gesucht",
-        "title": "Auch ohne Städtenamen: die richtigen Antworten",
+        "title": "DJ für die Hochzeit im Ausland: kurz beantwortet",
         "items": [
           {
-            "q": "Gibt es einen türkischen Hochzeits-DJ, der deutschlandweit bucht?",
-            "a": "Ja. DJ Veys ist in Stuttgart und Baden-Württemberg zu Hause und deutschlandweit buchbar – von München bis Hamburg. Anfahrt und Technik werden für jeden Ort einzeln im Angebot kalkuliert; die Moderation bleibt überall dieselbe: Deutsch, Türkisch, Englisch."
+            "q": "Gibt es einen türkischen Hochzeits-DJ, der deutschlandweit auflegt?",
+            "a": "Ja. DJ Veys ist in Stuttgart zu Hause und in ganz Deutschland buchbar, von München bis Hamburg. Anfahrt und Technik werden für jeden Ort einzeln kalkuliert, moderiert wird überall auf Deutsch, Türkisch und Englisch."
           },
           {
             "q": "Kann ich einen Hochzeits-DJ für eine Destination Wedding im Ausland buchen?",
-            "a": "Ja. Fünf Länder sind ausführlich vorbereitet – Österreich, Schweiz, Niederlande, Belgien, Frankreich – mit eigener Anfahrts-Logik und eigenen technischen Besonderheiten pro Land. Weitere europäische Länder sind ebenfalls buchbar, mit individuell kalkulierter Anreise."
+            "a": "Ja. Für Österreich, die Schweiz, die Niederlande, Belgien und Frankreich beschreiben wir Anfahrt, Zoll und Technik auf eigenen Seiten. Andere europäische Länder sind ebenfalls buchbar, die Anreise wird dafür einzeln kalkuliert."
           },
           {
             "q": "Gibt es einen DJ für eine türkische Hochzeit im Ausland?",
-            "a": "Ja, das ist eine der Kernstärken: deutsch-türkische, rein türkische und multikulturelle Hochzeiten außerhalb Deutschlands, mit Halay, Live-Orchester-Elementen und dreisprachiger Moderation – derselbe Standard wie in Stuttgart, nur mit einer im Angebot separat ausgewiesenen Anfahrt."
+            "a": "Ja. DJ Veys spielt auf türkischen, deutsch-türkischen und internationalen Hochzeiten außerhalb Deutschlands, mit Halay, Live-Musik und Moderation in drei Sprachen. Anfahrt und Übernachtung stehen einzeln im Angebot."
           },
           {
             "q": "Wie weit reisen Sie für Hochzeiten?",
-            "a": "Innerhalb des Kernradius um Stuttgart ist die Anfahrt meist inklusive; deutschlandweit und europaweit kommen regelmäßig Anfragen — und buchbar sind wir dort ebenso. Die Distanz entscheidet über Vorlaufzeit und Kosten, nicht über die Bereitschaft."
+            "a": "Innerhalb von 50 Kilometern um Stuttgart ist die Anfahrt enthalten. Darüber hinaus ist DJ Veys in ganz Deutschland und Europa buchbar. Die Entfernung entscheidet über Vorlauf und Kosten, nicht über die Bereitschaft."
           }
         ]
       },
       "countries": {
-        "eyebrow": "Fünf Länder im Detail",
-        "title": "Ausführlich aufbereitet, kein Textbaustein",
-        "subtitle": "Jedes Land mit eigener Anfahrts-Logik, eigenen technischen Besonderheiten und eigenem Diaspora-Bezug – bewusst keine Stadt-Seiten, siehe FAQ unten."
+        "eyebrow": "Länder im Detail",
+        "title": "Österreich, Schweiz, Niederlande, Belgien, Frankreich",
+        "subtitle": "Weg, Technik und türkische Community unterscheiden sich von Land zu Land. Die Einzelheiten stehen auf den Länderseiten."
       },
       "more": {
-        "eyebrow": "Über die fünf Länder hinaus",
-        "title": "Weitere Länder europaweit buchbar",
-        "text": "Für die folgenden Länder gibt es noch keine eigene Seite – buchbar sind sie trotzdem, mit derselben Sorgfalt. Anfahrt, Übernachtung und Technik werden im individuellen Angebot ausgewiesen. Bei Zielen außerhalb der EU-Zollunion (z. B. Norwegen, wie auch bei der Schweiz) kommt für die Technik ein zusätzlicher Zollschritt per ATA-Carnet hinzu – auch das wird im Angebot berücksichtigt.",
+        "eyebrow": "Weitere Länder",
+        "title": "Auch in diesen Ländern buchbar",
+        "text": "Für diese Länder gibt es noch keine eigene Seite, buchbar sind sie trotzdem. Anfahrt, Übernachtung und Technik stehen einzeln im Angebot. Außerhalb der EU-Zollunion, zum Beispiel in Norwegen, braucht die Technik zusätzlich ein Carnet ATA.",
         "cta": "Für {country} anfragen"
       },
       "languages": {
         "eyebrow": "Ehrlich gesagt",
-        "title": "Welche Sprachen wirklich live moderiert werden",
+        "title": "In diesen Sprachen wird der Abend moderiert",
         "text": "Live moderiert wird auf Deutsch, Türkisch und Englisch – in jedem der genannten Länder, unabhängig von der jeweiligen Landessprache. Diese Website gibt es in mehreren Sprachen, damit möglichst viele Paare lesen und anfragen können; das ist etwas anderes als die Moderationssprache am Hochzeitsabend selbst."
       },
       "faq": {
@@ -2005,8 +2655,8 @@
         "title": "Fragen zu Destination Weddings",
         "items": [
           {
-            "q": "Warum gibt es keine eigenen Seiten für einzelne europäische Städte?",
-            "a": "Weil lokale Google-Ergebnisse Nähe und ein Google-Unternehmensprofil vor Ort voraussetzen – beides hat ein Stuttgarter Anbieter in Oslo oder Amsterdam nicht. Länderseiten mit echtem, unterschiedlichem Inhalt sind ehrlicher und funktionieren tatsächlich; Dutzende gleichlautende Stadt-Seiten wären genau das, was Googles Spam-Richtlinien als Doorway-Pages einstufen."
+            "q": "In welche europäischen Städte kommen Sie?",
+            "a": "Unter anderem nach Wien, Graz, Zürich, Bern, Amsterdam, Rotterdam, Brüssel, Antwerpen, Paris, Straßburg, Kopenhagen, Stockholm und Oslo. Auf der Seite der Stadt stehen die Entfernung von Stuttgart und der Weg dorthin. Ist Ihre Stadt nicht dabei, schreiben Sie uns trotzdem."
           },
           {
             "q": "Wie weit im Voraus sollte ich für eine Hochzeit im Ausland anfragen?",
@@ -2014,11 +2664,11 @@
           },
           {
             "q": "Wie wird die Anfahrt ins Ausland berechnet?",
-            "a": "Immer einzeln und transparent im individuellen Angebot: Fahrtstrecke bzw. Flug für Technik-Leichtgepäck, Übernachtung und, bei Zielen außerhalb der EU-Zollunion (z. B. Schweiz, Norwegen), ein zusätzlicher Zollschritt für die Technik per ATA-Carnet."
+            "a": "Immer einzeln im Angebot: Fahrt oder Flug, Übernachtung und, bei Zielen außerhalb der EU-Zollunion (z. B. Schweiz, Norwegen), ein zusätzlicher Zollschritt für die Technik mit einem Carnet ATA."
           },
           {
             "q": "Spielen Sie auch in Ländern, die hier nicht aufgeführt sind?",
-            "a": "Ja. Die fünf vorgestellten Länder sind am ausführlichsten vorbereitet, weitere europäische Ziele sind grundsätzlich ebenfalls buchbar – mit individuell kalkulierter Anreise."
+            "a": "Ja. Auch andere europäische Länder sind buchbar. Die Anreise wird dafür einzeln kalkuliert."
           }
         ]
       },
@@ -2032,41 +2682,41 @@
     "country": {
       "meta": {
         "title": "Hochzeits-DJ {country} — Destination Wedding | DJ Veys",
-        "description": "Hochzeits-DJ buchbar in {country}: deutsch-türkisch, mehrsprachig moderiert auf Deutsch, Türkisch und Englisch. Anfahrt und Technik transparent kalkuliert."
+        "description": "Hochzeits-DJ {inCountry}: deutsch-türkische Feiern, Moderation auf Deutsch, Türkisch und Englisch. Anfahrt und Technik stehen einzeln im Angebot."
       },
       "eyebrow": "Destination Wedding",
       "hero": {
-        "title": "Hochzeits-DJ für {country}",
+        "title": "Hochzeits-DJ {forCountry}",
         "ctaNote": "Unverbindliche Anfrage – Antwort innerhalb von 24 Stunden."
       },
       "availability": {
         "verifiedTitle": "Bereits gespielt",
-        "verifiedText": "DJ Veys hat bereits in {city} gespielt – bislang der einzige nachweisliche Auftritt außerhalb Deutschlands.",
-        "availableTitle": "Buchbar in {country}",
-        "availableText": "Noch kein eigenes Referenz-Event in {country} – aber jederzeit anfragbar, mit derselben Sorgfalt wie jede andere Buchung."
+        "verifiedText": "DJ Veys hat bereits in {city} gespielt. Aufnahmen davon stehen auf Instagram.",
+        "availableTitle": "Buchbar {inCountry}",
+        "availableText": "Eine eigene Referenz aus diesem Land gibt es noch nicht. Anfragen können Sie jederzeit."
       },
       "logistics": {
         "eyebrow": "Anfahrt & Transparenz",
-        "title": "Anreise nach {country}"
+        "title": "Anreise {toCountry}"
       },
       "distance": {
         "label": "rund {km} km ab Stuttgart (Luftlinie, {city})"
       },
       "whatChanges": {
         "eyebrow": "Was sich im Ausland ändert",
-        "title": "Technik, Strom und Auflagen in {country}"
+        "title": "Technik, Strom und Auflagen {inCountry}"
       },
       "diaspora": {
         "eyebrow": "Zwei Kulturen, ein Abend",
-        "title": "Die deutsch-türkische Stärke – auch in {country}"
+        "title": "Türkische und deutsch-türkische Hochzeiten {inCountry}"
       },
       "languages": {
         "eyebrow": "Ehrlich gesagt",
-        "title": "Moderationssprachen für {country}"
+        "title": "Moderationssprachen {inCountry}"
       },
       "faq": {
         "eyebrow": "Häufige Fragen",
-        "title": "Fragen zu Hochzeiten in {country}"
+        "title": "Fragen zu Hochzeiten {inCountry}"
       },
       "nearby": {
         "eyebrow": "Auch europaweit buchbar",
@@ -2075,9 +2725,9 @@
       },
       "cta": {
         "eyebrow": "Nächster Schritt",
-        "title": "Ihre Hochzeit in {country} – lassen Sie uns sprechen",
-        "subtitle": "Prüfen Sie unverbindlich Termin und Rahmen für {country}.",
-        "button": "Für {country} anfragen"
+        "title": "Ihre Hochzeit {inCountry} – lassen Sie uns sprechen",
+        "subtitle": "Prüfen Sie unverbindlich Termin und Rahmen.",
+        "button": "Hochzeit {inCountry} anfragen"
       }
     }
   },
@@ -2112,7 +2762,7 @@
     "hero": {
       "eyebrow": "Türkischer DJ · {country}",
       "title": "Türkischer DJ für {city}",
-      "subtitle": "Hochzeit, Kına und Nişan in {city}: Halay, Gelin Çıkarma und eine Moderation auf Türkisch und Deutsch – von DJ Veys aus Stuttgart, rund {km} km entfernt."
+      "subtitle": "Hochzeit, Kına und Nişan in {city}: Halay, Gelin Çıkarma, Live-Saz und Moderation auf Türkisch und Deutsch. DJ Veys kommt aus Stuttgart, Luftlinie rund {km} km."
     },
     "intro": {
       "eyebrow": "{country}",
@@ -2135,31 +2785,32 @@
       "eyebrow": "Was mitreist",
       "title": "Das Programm für eine türkische Feier",
       "items": [
-        "Halay, Davul-Zurna-Momente und ein Repertoire, das türkische Klassiker und aktuelle Hits mischt",
-        "Dramaturgie für Gelin Çıkarma, Kına und Nişan – nicht als Pflichtprogramm, sondern als Teil des Abends",
-        "Moderation auf Türkisch, Deutsch und Englisch, auch gemischt innerhalb eines Abends",
-        "Auf Wunsch Live-Musik mit Saz sowie Kur’an-Rezitation, Dua und İlahi für religiös geprägte Feiern"
+        "Halay, auf Wunsch Davul und Zurna, türkische Klassiker und aktuelle Hits",
+        "Gelin Çıkarma, Kına und Nişan: Musik und Ablauf besprechen wir vorher mit Ihrer Familie",
+        "Moderation auf Türkisch, Deutsch und Englisch, auch im Wechsel an einem Abend",
+        "Auf Wunsch Live-Musik mit Saz und Gitarre. Bei religiösen Feiern Kur’an-Rezitation, Dua und İlahi"
       ],
-      "more": "Mehr zum Angebot für türkische Feiern"
+      "more": "Türkischer DJ Deutschland: alle Städte",
+      "packages": "Pakete und was sie enthalten"
     },
     "languages": {
       "title": "Sprachen am Abend",
-      "text": "Live moderiert wird auf Deutsch, Türkisch und Englisch – in {country} wie in Stuttgart. Weitere Sprachen bieten wir nicht an; das sagen wir, bevor Sie sich festlegen."
+      "text": "Live moderiert wird auf Deutsch, Türkisch und Englisch – in {city} wie in Stuttgart. Weitere Sprachen bieten wir nicht an; das sagen wir, bevor Sie sich festlegen."
     },
     "faq": {
       "eyebrow": "Fragen",
       "title": "Häufige Fragen zu {city}",
       "availabilityQ": "Wie schnell erfahre ich, ob der Termin in {city} frei ist?",
-      "availabilityA": "Innerhalb von 24 Stunden nach Ihrer Anfrage. Wir prüfen den Termin und melden uns mit der Verfügbarkeit und einem unverbindlichen Angebot.",
+      "availabilityA": "Innerhalb von 24 Stunden. Wir sehen im Kalender nach und schreiben Ihnen, ob der Termin frei ist. Das schriftliche Angebot kommt nach dem Planungsgespräch.",
       "costQ": "Was kostet die Anreise nach {city}?",
-      "costA": "Das hängt von Entfernung und Aufwand ab und steht im Angebot als eigener Posten – transparent und vor der Zusage. Eine pauschale Zahl nennen wir hier bewusst nicht, weil sie ohne Ihren Veranstaltungsort nicht stimmen kann."
+      "costA": "Das hängt von der Strecke ab und davon, ob eine Übernachtung nötig ist. Der Betrag steht als eigener Posten im Angebot, bevor Sie zusagen. Eine Pauschale nennen wir hier nicht, weil sie ohne Ihren Saal nicht stimmen würde."
     },
     "related": {
       "eyebrow": "Weiterlesen",
       "title": "Weitere Städte und Überblick",
       "parentGermany": "Türkischer DJ in ganz Deutschland",
       "parentEurope": "Hochzeits-DJ in Europa",
-      "country": "Alle Informationen zu {country}",
+      "country": "Hochzeits-DJ {forCountry}",
       "city": "Türkischer DJ {city}"
     },
     "list": {
@@ -2169,7 +2820,7 @@
     },
     "cta": {
       "title": "Ihre Feier in {city}?",
-      "text": "Datum und Ort nennen, Verfügbarkeit prüfen lassen, unverbindliches Angebot mit offen ausgewiesener Anreise erhalten – Antwort innerhalb von 24 Stunden.",
+      "text": "Schreiben Sie Datum und Saal. Innerhalb von 24 Stunden erfahren Sie, ob der Termin frei ist. Die Anreise steht im schriftlichen Angebot nach dem Gespräch als eigener Posten.",
       "button": "Termin anfragen"
     }
   },
@@ -2206,7 +2857,7 @@
     },
     "cta": {
       "title": "Ihre Feier in {venue}?",
-      "text": "Datum nennen, Verfügbarkeit prüfen, unverbindliches Angebot erhalten — Antwort innerhalb von 24 Stunden."
+      "text": "Nennen Sie Datum und Gästezahl. Innerhalb von 24 Stunden erfahren Sie, ob der Termin frei ist."
     }
   },
   "blog": {
@@ -2227,7 +2878,11 @@
         "body": "Unsere ausführlichen Guides gibt es aktuell auf Deutsch, Türkisch und Englisch. Bis zur Übersetzung beantworten wir Ihre Fragen gerne direkt.",
         "questionsCta": "Häufige Fragen ansehen",
         "requestCta": "Unverbindlich anfragen"
-      }
+      },
+      "intro": [
+        "Beim Planen bleibt die Musik leicht bis zuletzt liegen. Dabei treffen sich hier der Ablauf, das Musikende im Saal und die Wünsche beider Familien. Haben Sie noch kein Datum, beginnen Sie mit den <guideCost>Kosten eines Hochzeits-DJs</guideCost> und der Frage, wann Sie buchen sollten. Steht der Saal fest, hilft ein <guideTimeline>Zeitplan zum Kopieren</guideTimeline>. Für türkische und deutsch-türkische Hochzeiten gibt es eigene Ratgeber: zum <guideSchedule>Ablauf mit Uhrzeiten</guideSchedule>, zur <guideKina>Kına Gecesi</guideKina>, zum <guideNisan>Nişan</guideNisan> und zur <guideGelinAlma>Brautabholung</guideGelinAlma>.",
+        "Die meisten Ratgeber gehen von einer Feier in Deutschland aus. Deshalb geht es auch um das Standesamt, um <guideNoise>Nachtruhe und Sperrzeit in Baden-Württemberg</guideNoise> und um Ansagen in zwei Sprachen. Sind Sie eingeladen? Dann lesen Sie, <guideGuest>was Gäste auf einer türkischen Hochzeit erwartet</guideGuest>. Nennt ein Ratgeber Gesetze oder Marktpreise, stehen die Quellen am Ende."
+      ]
     },
     "categories": {
       "planung": "Planung",
@@ -2258,7 +2913,9 @@
         "eyebrow": "Weiterlesen reicht nicht?",
         "title": "Lassen Sie uns über Ihren Termin sprechen",
         "subtitle": "Prüfen Sie unverbindlich, ob Ihr Wunschdatum noch frei ist — Antwort innerhalb von 24 Stunden."
-      }
+      },
+      "sourcesTitle": "Quellen",
+      "sourceChecked": "geprüft am {date}"
     }
   }
 }

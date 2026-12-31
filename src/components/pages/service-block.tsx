@@ -60,7 +60,7 @@ export function ServiceBlock({ icon, title, tagline, text, features, reversed = 
                 </div>
               ) : null}
               <p className="text-xs uppercase tracking-[0.2em] text-gold">{tagline}</p>
-              <h3 className="mt-2 font-display text-2xl text-ink sm:text-3xl">{title}</h3>
+              <h2 className="mt-2 font-display text-2xl text-ink sm:text-3xl">{title}</h2>
               <p className="mt-4 max-w-2xl leading-relaxed text-ink-muted">{text}</p>
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                 {features.map((feature) => (

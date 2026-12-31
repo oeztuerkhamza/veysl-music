@@ -15,12 +15,15 @@ import {
 import { getAnswersByCategory, isAnswerAuthoredIn, resolveAnswerText } from '@/content/answers';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
+import { ProseSections } from '@/components/pages/prose-sections';
+import { HeroProof } from '@/components/cro/hero-proof';
 import { AnswerBlock } from '@/components/geo/answer-block';
 import { ROUTE_LABEL_KEY } from '../fragen/route-labels';
 import { GuideLinks, GUIDE_LINKS_BY_PAGE } from '@/components/blog/guide-links';
@@ -146,7 +149,14 @@ export default async function IslamischeHochzeitPage({ params }: PageProps) {
     <>
       <JsonLd data={jsonLd} />
 
-      <PageHero eyebrow={t('hero.eyebrow')} title={t('hero.title')} subtitle={t('hero.subtitle')} />
+      <PageHero
+        eyebrow={t('hero.eyebrow')}
+        title={t('hero.title')}
+        subtitle={t('hero.subtitle')}
+        imageSlot="epk.portrait"
+      >
+        <HeroProof locale={locale} />
+      </PageHero>
 
       <Section>
         <Container size="narrow">
@@ -198,9 +208,11 @@ export default async function IslamischeHochzeitPage({ params }: PageProps) {
                 <p dir="rtl" lang="ar" className="font-display text-xl leading-[2] text-ink sm:text-2xl">
                   {t('verse.duaArabic')}
                 </p>
-                <p className="mt-3 text-sm italic text-ink-faint">{t('verse.duaTranslit')}</p>
                 {locale === 'ar' ? null : (
-                  <p className="mt-4 leading-relaxed text-ink-muted">{t('verse.duaText')}</p>
+                  <>
+                    <p className="mt-3 text-sm italic text-ink-faint">{t('verse.duaTranslit')}</p>
+                    <p className="mt-4 leading-relaxed text-ink-muted">{t('verse.duaText')}</p>
+                  </>
                 )}
               </blockquote>
               <figcaption className="mt-4 text-sm text-ink-faint">{t('verse.duaSource')}</figcaption>
@@ -276,6 +288,8 @@ export default async function IslamischeHochzeitPage({ params }: PageProps) {
         </Container>
       </Section>
 
+      <ProseSections namespace="islamic" locale={locale} />
+
       {answers.length > 0 ? (
         <Section id="fragen" className="scroll-mt-24">
           <Container size="narrow">
@@ -289,7 +303,7 @@ export default async function IslamischeHochzeitPage({ params }: PageProps) {
                   id={answer.id}
                   question={resolveAnswerText(answer.q, locale)}
                   answer={resolveAnswerText(answer.a, locale)}
-                  facts={answer.facts}
+                  facts={locale === 'de' ? answer.facts : undefined}
                   links={
                     selfLessLinks(answer.links).length > 0 ? (
                       <>
@@ -355,6 +369,7 @@ export default async function IslamischeHochzeitPage({ params }: PageProps) {
           </Reveal>
         </Container>
       </Section>
+      <PageLanguages locale={locale} pathname="/islamische-hochzeit" availableLocales={ISLAMIC_SUPPORTED_LOCALES} />
     </>
   );
 }

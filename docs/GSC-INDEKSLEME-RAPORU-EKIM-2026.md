@@ -37,6 +37,11 @@ Her adresi sorguladım ve rota ailesine ayırdım:
 | Eski build'in yazı tipi dosyası | 1 | `/_next/static/media/….woff2`, deploy'dan sonra hash değişir |
 | **Artık 404 değil / sayfa değil** | 6 | 3'ü şimdi 308, 2'si 200 (`/tr/dugun-dj-avrupa…`), 1'i `mta-sts.dj-veys.de` alt alan adı |
 
+> **Düzeltme, 31.12.2026:** Dil değiştirici asıl kaynak değildi. next-intl her sayfada bir HTTP `Link`
+> başlığı gönderiyordu ve bu başlık sekiz dilin hepsini, o anki sayfanın slug'ıyla listeliyordu. Dil
+> değiştirici düzeltildikten sonra da sayı bu yüzden arttı. Başlık artık kapalı:
+> `alternateLinks: false`, `src/i18n/routing.ts`. `npm run seo:check` geri gelirse hata verir.
+
 ### Asıl neden: dil değiştirici (🔧 düzeltildi)
 
 42 yanlış-slug adresinin hepsi tek bir şeyin ürünü: **dil değiştiricinin hedef adresi, mevcut sayfanın

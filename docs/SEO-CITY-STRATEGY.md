@@ -68,14 +68,14 @@ legitimacy risk and the strongest existing internal-linking logic (link from `/`
   - Regional character: gateway to the Schwäbische Alb, historic textile-industry ("Deutschlands Nadelöhr") character.
 
 ### Pforzheim
-- **Distance:** ~57 km (straight-line, luftlinie.org)
+- **Distance:** 38 km straight-line, about 60 km by road from Obertürkheim (corrected 2026-12-31; the earlier ~57 km was wrong)
 - **Population:** ~135,087 ([Statistisches Landesamt BW](https://www.statistik-bw.de/))
 - **Competition:** Medium — several solo DJs (Domi N., Mike Hoffmann, Stefan Kietz, Andy Brix, DJ Celvin X, Bastian van Rider) run Pforzheim pages. No Turkish-specific competitor found.
 - **Turkish community:** Medium qualitatively — **needs client input** for a real figure.
 - **Local hooks:** No specific bookable venue verified — **needs client input**. Regional character that's safe to use: "Goldstadt" (historic jewelry/watchmaking industry), Nagoldtal.
 
 ### Esslingen (am Neckar)
-- **Distance:** ~15 km, general-knowledge estimate — **verify via luftlinie.org before publishing**
+- **Distance:** 10 km straight-line, about 5 km by road from Obertürkheim (calculated 2026-12-31; replaces the earlier ~15 km estimate)
 - **Population:** ~96,182 (2024-12-31, [Stadt Esslingen](https://www.esslingen.de/start/buergerservice/statistik.html))
 - **Competition:** Medium — many DJs list Esslingen as a secondary service area (djxter.de, event-dj-stuttgart.de, DJ Schale, Kögel und Pöbel, eindj.de) rather than a true dedicated page; genuinely thin real competition for a standalone Esslingen page.
 - **Turkish community:** Medium-high qualitatively (industrial Neckar-valley city) — **needs client input**.

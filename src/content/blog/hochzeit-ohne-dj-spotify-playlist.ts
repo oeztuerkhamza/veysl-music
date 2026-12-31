@@ -19,814 +19,720 @@ import type { BlogPost } from './types';
  * attributed market ranges the cost article carries.
  */
 export const hochzeitOhneDjDe = `
-## Die ehrliche Antwort vorweg
+Für ein Essen im kleinen Kreis reicht eine Playlist völlig. Soll der Abend auf der Tanzfläche
+stattfinden, reicht sie meist nicht. Der Unterschied liegt selten an den Liedern. Er liegt daran,
+dass eine Playlist nicht merkt, was im Raum passiert.
 
-Es gibt Hochzeiten, bei denen eine sorgfältig vorbereitete Playlist vollkommen ausreicht.
-Und es gibt Hochzeiten, bei denen sie den Abend spürbar kostet. Wer diese Frage stellt,
-sucht in der Regel keine Verkaufsargumente, sondern eine belastbare Einschätzung — und die
-lässt sich geben, wenn drei Dinge sauber getrennt werden: was eine Playlist gut kann, was
-sie prinzipiell nicht kann, und um welche Art von Feier es überhaupt geht.
+## DJ oder Playlist: die Entscheidung in einer Tabelle
 
-## Wann eine Playlist tatsächlich genügt
+Zählen Sie, welche Spalte öfter auf Ihre Feier zutrifft.
 
-Eine Playlist ist kein Notbehelf. Für bestimmte Formate ist sie die passende Lösung, und
-ein gebuchter DJ wäre schlicht überdimensioniert. Sie trägt einen Abend, wenn mehrere
-dieser Punkte zusammenkommen:
+| Frage | Playlist | DJ |
+|---|---|---|
+| Was machen die Gäste vor allem? | essen und reden | tanzen |
+| Wie viele kommen? | eine oder zwei Tafeln | ein ganzer Saal |
+| Gibt es Einzug, ersten Tanz, Reden, Torte? | kaum etwas davon | mehrere Punkte mit Musik |
+| Wer feiert mit? | ein Freundeskreis | drei Generationen oder zwei Kulturen |
+| Hat die Location eine passende Anlage? | ja, und Sie haben sie getestet | nein oder unklar |
+| Wer kümmert sich den Abend über? | eine Person, die es gern macht | niemand möchte das übernehmen |
 
-- **Die Feier bleibt klein und überschaubar**, im engen Familien- oder Freundeskreis.
-- **Der Abend ist auf Gespräche ausgelegt**, nicht auf eine durchgehende Tanzfläche. Musik
-  läuft im Hintergrund und soll dort auch bleiben.
-- **Es gibt kaum Programmpunkte**, die exakt sitzen müssen — kein aufwendiger Einzug, keine
-  Rede mit Musikeinsatz, keine Überraschung, deren Wirkung am Timing hängt.
-- **Die Location stellt eine funktionierende Anlage**, an die sich ein Zuspielgerät
-  zuverlässig anschließen lässt.
-- **Es ist vorab geklärt, wer sich kümmert** — eine Person, die nicht das Brautpaar ist und
-  die den ganzen Abend über ansprechbar bleibt.
+Bei drei oder mehr Treffern rechts wird eine Playlist den Abend wahrscheinlich nicht tragen.
+Überwiegt die linke Spalte, können Sie sich das Geld für den DJ sparen.
 
-Ein Empfang am Mittag nach dem Standesamt, ein Dinner im kleinen Kreis, eine Gartenfeier
-mit Hintergrundmusik: Für solche Feiern ist ein DJ selten nötig. Wer hier eine Playlist
-plant, spart an einer Stelle, an der es nicht wehtut. Interessant wird die Frage erst,
-wenn wirklich getanzt werden soll.
+## Hochzeit ohne DJ: Für welche Feiern passt das?
 
-## Was eine Playlist nicht leisten kann
+- Mittagessen oder Kaffee nach dem Standesamt
+- Abendessen mit der engsten Familie
+- Gartenfeier, bei der Musik nur im Hintergrund läuft
+- Sektempfang, wenn die große Feier an einem anderen Tag stattfindet
 
-### Auf den Raum reagieren
+In diesen Fällen wäre ein DJ zu viel. Eine gute Playlist und ein ordentlicher Lautsprecher genügen.
 
-Eine Playlist ist in dem Moment fertig, in dem sie erstellt wird. Sie merkt nicht, dass
-die Tanzfläche nach dem dritten Song leer ist, dass die ältere Generation gerade
-geschlossen aufsteht oder dass ein Titel, der auf dem Papier perfekt wirkte, die Stimmung
-kippen lässt. Genau dieses Nachsteuern in Echtzeit — anderer Song, anderes Tempo, anderes
-Jahrzehnt — ist der eigentliche Kern der DJ-Arbeit. Alles andere lässt sich vorbereiten,
-das nicht.
+## Was macht ein DJ, was eine Playlist nicht kann?
 
-### Übergänge und Lautstärke
+**Er sieht die Tanzfläche.** Gehen nach dem dritten Lied alle zurück an die Tische, spielt die
+Playlist trotzdem das vierte aus derselben Reihe. Ein DJ wechselt.
 
-Zwischen zwei Titeln einer Playlist entsteht eine Lücke, und in dieser Lücke sinkt die
-Energie im Raum. Dazu kommen Lautstärkeunterschiede: Songs aus verschiedenen Jahrzehnten
-und von verschiedenen Labels sind unterschiedlich laut ausgesteuert, was auf einer großen
-Anlage deutlich hörbar ist und eine Person am Regler verlangt.
+**Er gleicht die Lautstärke aus.** Alte und neue Aufnahmen sind unterschiedlich laut. Auf einer
+großen Anlage hört man das deutlich.
 
-### Ansagen und Programmmomente
+**Er sagt an.** Jemand muss die Gäste zum ersten Tanz bitten, die Torte ankündigen und das Mikrofon
+für die Rede bereithalten. Ohne DJ landet das bei den Trauzeugen.
 
-Wer bittet zum Eröffnungstanz? Wer sorgt dafür, dass beim Anschneiden der Torte alle im
-Raum sind und die Musik im richtigen Moment leiser wird? Diese Aufgaben verschwinden nicht,
-wenn kein DJ da ist — sie wandern zu jemandem aus dem Gästekreis, meist ungeplant und meist
-zu den Trauzeugen. Bei zweisprachigen Gästelisten kommt hinzu, dass Ansagen in mehr als
-einer Sprache gebraucht werden, damit niemand nur zuschaut.
+**Er nimmt Wünsche an und lehnt sie ab.** Am Handy entscheidet, wer gerade daneben steht.
 
-### Technik und Ausfallsicherheit
+**Er bringt die Technik mit.** Dazu gehören Ersatzgeräte, falls etwas ausfällt.
 
-Der praktische Teil wird am häufigsten unterschätzt. Ein Endgerät, das den ganzen Abend
-bestreitet, ist auch ein Endgerät, das Anrufe und Benachrichtigungen bekommt.
-Streaming-Dienste blenden ohne bezahltes Abo Werbung ein, und eine Playlist ohne
-Offline-Kopie hängt am WLAN der Location. Kabel, Adapter, ein zweites Zuspielgerät und
-eine Anlage, die zum Raum und zur Gästezahl passt: Das alles muss jemand mitbringen,
-aufbauen, testen und am Ende wieder abbauen. Fällt während des Abends etwas aus, braucht
-es außerdem einen Plan B — und den hat eine Playlist nicht.
+## Playlist für die Hochzeit erstellen: Schritt für Schritt
 
-### Gästewünsche
+1. **Drei Listen statt einer.** Je eine für Empfang, Essen und Tanz. So läuft beim Hauptgang kein
+   Partyhit.
+2. **Genug Titel sammeln.** Bei dreieinhalb Minuten pro Lied brauchen Sie etwa 17 Titel pro Stunde.
+   Für vier Stunden Tanz sind das rund 70. Nehmen Sie ein Drittel mehr, falls es länger geht.
+3. **Gästewünsche vorher einholen.** Eine Zeile in der Einladung genügt: „Zu welchem Lied tanzt ihr
+   garantiert?“ Sie wählen aus und sortieren ein. Eine offene Liste, in die jeder schreiben kann,
+   wird schnell unübersichtlich.
+4. **Reihenfolge festlegen.** Zufallswiedergabe aus. Beginnen Sie mit Liedern, die alle kennen, und
+   legen Sie nach drei oder vier schnellen Titeln einen langsameren ein.
+5. **Herunterladen.** Bei Spotify geht das für Playlists nur mit Premium. Ihr Gerät muss außerdem
+   mindestens alle 30 Tage online gewesen sein.
+6. **Pausen entfernen.** In den Einstellungen zur Wiedergabe gibt es eine Funktion, die Titel
+   ineinander überblendet.
+7. **Handy vorbereiten.** Flugmodus an, Benachrichtigungen aus, Ladekabel angeschlossen,
+   Bildschirmsperre bekannt.
+8. **Eine Person bestimmen.** Sie startet die Listen, regelt die Lautstärke und weiß, wo der
+   Sicherungskasten ist. Das Brautpaar sollte es nicht sein.
 
-Spontane Wünsche sind auf fast jeder Hochzeit ein Thema. Mit einer Playlist gibt es zwei
-Wege, und beide sind unangenehm: Entweder wird jeder Wunsch eingeschoben, dann zerfällt
-die Dramaturgie des Abends; oder niemand fühlt sich zuständig, einen Wunsch abzulehnen,
-und die Diskussion landet beim Brautpaar. Beides ist vermeidbar, wenn eine Person mit
-klarem Mandat am Pult steht.
+## Welche Technik brauchen Sie?
 
-## Eine Playlist für die Hochzeitsgäste erstellen: so wird sie tragfähig
+Ein Bluetooth-Lautsprecher reicht für einen Tisch auf der Terrasse. Für einen Saal, in dem getanzt
+wird, brauchen Sie zwei große Lautsprecher auf Stativen, ein kleines Mischpult und ein Mikrofon. Das
+kann man mieten.
 
-Wer sich für die Playlist entscheidet, sollte sie nicht als eine lange Liste anlegen. Eine
-Hochzeit hat Phasen mit sehr unterschiedlichem Bedarf, und eine einzige Liste im
-Zufallsmodus spielt früher oder später das falsche Stück im falschen Moment.
+Fragen Sie bei der Location nach der Hausanlage: Ist sie für Hintergrundmusik gedacht oder zum
+Tanzen? Welcher Anschluss ist vorhanden? Probieren Sie alles vor der Feier mit Ihrem Handy und einem
+Kabel aus. Stehen Sie dabei auch hinten im Raum.
 
-- **Nach Phasen trennen.** Je eine eigene Liste für Empfang, Essen und Party. Beim Essen
-  soll Musik Gespräche tragen, nicht übertönen; für die Party gelten andere Regeln.
-- **Länger planen als die Feier dauert.** Jede Liste sollte deutlich mehr Laufzeit haben
-  als ihr Abschnitt, damit bei einer Verzögerung nichts von vorn beginnt.
-- **Gästewünsche vorher einsammeln, nicht am Abend.** Ein Feld in der Einladung oder eine
-  gemeinsame Wunschliste genügt. Entscheidend ist, dass das Paar auswählt und einsortiert —
-  eine offene Liste, in die jeder bis zuletzt hineinschreibt, hat keine Dramaturgie mehr.
-- **Die Generationen mitdenken.** Eine Liste, die nur den eigenen Freundeskreis bedient,
-  lässt Eltern und Großeltern sitzen. Bei zwei Kulturen im Raum gilt dasselbe für beide
-  Seiten der Gästeliste.
-- **Offline speichern und Übergänge einstellen.** Das WLAN einer Location ist kein
-  verlässlicher Partner. Listen herunterladen, Überblendung aktivieren, Lautstärke-Ausgleich
-  einschalten und Benachrichtigungen am Abspielgerät stummschalten.
-- **Eine Person benennen.** Jemand muss wissen, wann welche Liste startet, wo der
-  Lautstärkeregler ist und was bei einem Ausfall zu tun ist — und sollte dafür nicht das
-  Brautpaar selbst sein.
-- **Vorher in der Location testen.** Einmal mit der tatsächlichen Anlage im tatsächlichen
-  Raum abspielen. Was im Wohnzimmer ausgewogen klingt, ist in einem Saal oft zu leise oder
-  zu bassarm.
+## Müssen Sie die Feier bei der GEMA anmelden?
 
-Eine so vorbereitete Playlist löst die Aufgabe „Musik läuft" zuverlässig. Was sie auch dann
-nicht übernimmt, steht im vorherigen Abschnitt: reagieren, ansagen, Wünsche moderieren.
+Eine private Feier braucht laut GEMA keine Lizenz. Für „privat“ spricht, dass Sie alle Gäste
+persönlich eingeladen haben. Öffentlich wird eine Veranstaltung, wenn jeder kommen kann, zum
+Beispiel über Plakate oder verkaufte Karten.
 
-## Ein Freund will bei uns auflegen — reicht das?
+Spotify erlaubt nur die persönliche, nicht kommerzielle Nutzung und schließt das Abspielen in
+Betrieben wie Bars und Restaurants aus. Was das für eine private Feier im gemieteten Raum bedeutet,
+steht dort nicht ausdrücklich. Fragen Sie im Zweifel die Location, wie andere Paare es lösen.
 
-Diese Variante liegt zwischen den beiden Extremen und wird oft zu schnell abgeräumt. Sie
-kann funktionieren, aber nur unter Bedingungen, die vorher ausgesprochen gehören.
+## Ein Freund legt auf: Geht das?
 
-Dafür spricht einiges: Ein Freund kennt das Paar und die Gästestruktur meist besser als
-jeder externe Anbieter. Wenn er tatsächlich Erfahrung mit Publikum hat — nicht nur eine
-gute Musiksammlung —, bringt er den entscheidenden Teil bereits mit.
+Ja, wenn er schon vor Publikum gespielt hat. Klären Sie drei Dinge vorher:
 
-Dagegen sprechen drei Punkte, die selten vorab besprochen werden. Erstens: Er ist Gast.
-Wer den ganzen Abend am Pult steht, sitzt nicht beim Essen, tanzt nicht mit und stößt nicht
-an. Diese Rolle sollte er bewusst wählen, nicht aus Gefälligkeit übernehmen. Zweitens: Es
-fehlt meist die Technik. Ein Laptop und ein Controller sind keine Beschallung für einen
-vollen Saal, und die Hausanlage einer Location ist nicht automatisch dafür ausgelegt.
-Drittens: Es gibt keinen Ersatz. Bei einem gebuchten Dienstleister ist vorab besprochen
-und schriftlich festgehalten, wie in einem solchen Fall vorgegangen wird; fällt ein Freund
-kurzfristig aus, steht die Feier ohne Musik da.
+- **Will er das wirklich?** Er isst dann nebenbei und tanzt kaum mit.
+- **Woher kommt die Anlage?** Laptop und Controller reichen für einen Saal nicht.
+- **Was passiert, wenn er krank wird?** Mit einem DJ regeln Sie das im Vertrag. Bei einem Freund
+  brauchen Sie eine Liste in der Hinterhand.
 
-Ein fairer Kompromiss ist die Aufteilung: Der Freund übernimmt einen klar abgegrenzten Teil
-des Abends — den Empfang, die Dinner-Musik oder die letzte Stunde —, während Technik und
-Programmmomente professionell abgesichert sind. So bleibt die persönliche Note, ohne dass
-ein Gast die Verantwortung für den gesamten Abend trägt.
+Eine gute Aufteilung: Der Freund übernimmt den Empfang oder die letzte Stunde, der DJ alles
+dazwischen.
 
-## DJ oder Playlist: eine faire Entscheidungshilfe
+## Beides verbinden: Playlist am Nachmittag, DJ am Abend
 
-| Spricht für die Playlist | Spricht für einen DJ |
-|---|---|
-| Kleiner Kreis, Gespräche im Mittelpunkt | Die Tanzfläche soll den Abend tragen |
-| Kein festes Programm mit Musikeinsätzen | Einzug, Eröffnungstanz, Torte, Reden |
-| Hausanlage der Location reicht aus | Eigene Beschallung und Licht nötig |
-| Ein gemeinsamer Musikgeschmack | Mehrere Generationen oder Kulturen im Raum |
-| Eine verantwortliche Person ist benannt | Ansagen in mehreren Sprachen gewünscht |
-| Kein Bedarf an spontanen Wünschen | Gästewünsche sollen moderiert werden |
+Sie können beim Empfang selbst Musik laufen lassen und den DJ erst ab dem Einzug oder nach dem Essen
+buchen. Das verkürzt die Spielzeit. Bei DJ Veys gehören Ton, Licht, Aufbau und Abbau dazu. Für den
+Aufbau kommt er zwei bis drei Stunden vorher. Diese Zeit zählt nicht zur Spielzeit.
 
-Landen Sie bei drei oder mehr Zeilen in der rechten Spalte, wird eine reine Playlist den
-Abend wahrscheinlich nicht tragen. Überwiegt die linke Spalte deutlich, brauchen Sie
-keinen DJ und können das Budget an anderer Stelle einsetzen — das ist ein legitimes
-Ergebnis dieser Überlegung, kein Kompromiss.
+## Häufige Fragen
 
-## Wenn die Entscheidung für einen DJ fällt
+### Wie viele Lieder braucht man für eine Hochzeit?
 
-Dann verschiebt sich die Frage von "ob" zu "was genau enthalten ist". Eigene Ton- und
-Lichttechnik einschließlich Auf- und Abbau, Moderation auf Deutsch, Türkisch und Englisch,
-ein Planungsgespräch vor der Feier und Anfahrt innerhalb eines definierten Radius um
-Stuttgart gehören bei DJ Veys zum Rahmen; welcher Umfang zu welcher Feier passt, ordnet die
-Paketübersicht ein, und wie das Planungsgespräch abläuft, steht auf der Ablauf-Seite. Die
-Hochzeits- und Event-Seite zeigt, welche Bausteine überhaupt zur Wahl stehen — von reiner
-Beschallung bis zu Live-Musik mit Bläsern.
+Für Empfang, Essen und vier Stunden Tanz kommen leicht 130 bis 150 Titel zusammen. Entscheidend ist,
+dass sie nach Abschnitten sortiert sind.
 
-## Fazit
+### Reicht ein kostenloses Spotify-Konto?
 
-Die Frage ist nicht, ob eine Playlist funktioniert. Sie funktioniert, und für bestimmte
-Feiern besser als jede gebuchte Lösung. Die Frage ist, ob die eigene Feier auf Reaktion,
-Technik und Moderation angewiesen ist. Wer den geplanten Ablauf einmal ehrlich durchgeht
-und dabei bei Einzug, Eröffnungstanz und Tanzfläche hängen bleibt, hat die Antwort bereits.
-Wer dabei nirgends hängen bleibt, kann die Playlist mit gutem Gewissen bauen.
+Dafür nicht. Ohne Premium lassen sich Playlists nicht herunterladen, und zwischen den Liedern läuft
+Werbung.
+
+### Was ist mit türkischer oder kurdischer Musik?
+
+Halays leben davon, dass jemand sie verlängert, solange die Reihe tanzt. In einer Playlist endet der
+Halay nach vier Minuten, auch wenn gerade alle aufgestanden sind.
+
+### Kann der DJ unsere eigene Playlist spielen?
+
+Ja. Schicken Sie Ihre Lieblingslieder und die Lieder, die Sie nicht hören möchten. Der DJ baut sie
+an der passenden Stelle ein.
 `.trim();
 
 export const hochzeitOhneDjTr = `
-## Önce dürüst cevap
+Nikâhtan sonra yakın aileyle yenen bir yemekte çalma listesi fazlasıyla yeter. Halay çekilecek bir
+salon düğününde çoğu zaman yetmez. Liste, halayın başındaki teyzenin yorulduğunu da pistin
+boşaldığını da görmez.
 
-Bazı düğünlerde özenle hazırlanmış bir çalma listesi fazlasıyla yeterlidir. Bazılarında ise
-akşama gözle görülür bir bedel ödetir. Bu soruyu soran kişi genellikle satış argümanı değil,
-sağlam bir değerlendirme arar — ve bu değerlendirme, üç şey net biçimde ayrıldığında
-mümkün olur: bir listenin neyi iyi yaptığı, neyi ilkesel olarak yapamadığı ve söz konusu
-kutlamanın hangi türden olduğu.
+## DJ mi, çalma listesi mi? Karar tablosu
 
-## Çalma listesi gerçekten ne zaman yeter
+| Soru | Liste yeter | DJ gerekir |
+|---|---|---|
+| Misafirler ne yapacak? | yemek, sohbet | halay, dans |
+| Kaç kişi? | bir iki uzun masa | bir salon dolusu |
+| Giriş, takı, pasta, konuşma var mı? | neredeyse hiç | birkaçı var |
+| Kimler geliyor? | tek bir arkadaş grubu | üç kuşak ya da iki kültür |
+| Salonun sistemi | denendi, çalışıyor | yok ya da belirsiz |
+| Kim ilgilenecek? | istekli biri var | kimse istemiyor |
 
-Çalma listesi bir mecburiyet çözümü değildir. Bazı formatlar için doğru çözümdür ve
-tutulan bir DJ fazla kaçar. Aşağıdaki maddelerin birkaçı bir araya geliyorsa bir akşamı
-taşıyabilir:
+Sağda üç ya da daha fazla satır işaretlediyseniz liste geceyi büyük ihtimalle taşımaz.
 
-- **Kutlama küçük ve derli toplu kalıyor**, dar aile ya da arkadaş çevresinde.
-- **Akşam sohbet üzerine kurulu**, sürekli dolu bir dans pisti üzerine değil. Müzik fonda
-  çalıyor ve orada kalması isteniyor.
-- **Zamanlamasının tam oturması gereken program anları neredeyse yok** — gösterişli bir giriş,
-  müzikle desteklenen bir konuşma ya da etkisi saniyeye bağlı bir sürpriz yok.
-- **Mekân çalışan bir ses sistemi sağlıyor** ve buna bir kaynak cihaz güvenle
-  bağlanabiliyor.
-- **Kimin ilgileneceği önceden belli** — çift olmayan, akşam boyunca ulaşılabilir kalan bir
-  kişi.
+## Hangi kutlamalarda DJ’e gerek yok?
 
-Nikah sonrası öğlen karşılaması, dar çevreyle bir yemek, fon müzikli bir bahçe kutlaması:
-Böyle kutlamalarda DJ nadiren gereklidir. Burada çalma listesi planlayan kişi, canını
-yakmayacak bir yerden tasarruf eder. Asıl mesele, gerçekten dans edilecekse başlar.
+- Standesamt çıkışında yemek ya da kahve
+- Evde, yakın akrabayla söz ya da nişan
+- Bahçede, müziğin fonda kaldığı bir davet
 
-## Bir çalma listesinin yapamadıkları
+Bu kutlamalarda parayı başka yere ayırabilirsiniz.
 
-### Salona tepki vermek
+## Listenin yapamadığı beş şey
 
-Bir çalma listesi, hazırlandığı anda bitmiştir. Üçüncü şarkıdan sonra pistin boşaldığını,
-büyük kuşağın topluca ayağa kalktığını ya da kâğıt üzerinde kusursuz görünen bir parçanın
-havayı düşürdüğünü fark etmez. İşte bu gerçek zamanlı yön değiştirme — başka şarkı, başka
-tempo, başka bir on yıl — DJ işinin asıl çekirdeğidir. Geri kalan her şey önceden
-hazırlanabilir, bu hazırlanamaz.
+1. **Halayı uzatmak.** Herkes yeni kalkmışken şarkı biter. DJ parçayı döndürür ya da aynı havada
+   devam eder.
+2. **Yön değiştirmek.** Üç parça tutmadıysa dördüncüsü de tutmaz. Liste yine de çalar.
+3. **Sesi ayarlamak.** Eski kayıtla yeni kayıt aynı yükseklikte değildir.
+4. **Anons yapmak.** Takıya kim gelecek, pasta ne zaman, bunu biri söylemeli. İki dil gerekiyorsa iş
+   daha da zorlaşır.
+5. **İstek geri çevirmek.** Telefonun başında kim duruyorsa onun dediği olur.
 
-### Geçişler ve ses seviyesi
+## Düğün için çalma listesi nasıl hazırlanır?
 
-Bir listede iki parça arasında boşluk oluşur ve o boşlukta salondaki enerji düşer. Buna
-ses seviyesi farkları eklenir: farklı on yıllardan ve farklı etiketlerden gelen şarkılar
-farklı seviyelerde ayarlanmıştır; büyük bir sistemde bu açıkça duyulur ve kontrol
-düğmesinin başında bir insan gerektirir.
+1. Üç liste yapın: karşılama, yemek, dans.
+2. Üç buçuk dakikalık şarkılarla saatte yaklaşık 17 parça gerekir. Dört saatlik dans için 70 parça
+   toplayın, üçte bir de yedek ekleyin.
+3. Halayları art arda koyun, aralarına pop bölümleri girsin.
+4. Karışık çalmayı kapatın.
+5. Listeleri indirin. Spotify’da bunun için Premium gerekir, telefonun da 30 günde en az bir kez
+   internete bağlanmış olması gerekir.
+6. Şarkıların birbirine geçişini oynatma ayarlarından açın.
+7. Telefonu uçak moduna alın, şarja takın, bildirimleri kapatın.
+8. Listeyi başlatacak ve sesi ayarlayacak bir kişi seçin. Gelin ya da damat olmasın.
+9. Düğünden önce salonda, salonun kendi sistemiyle deneyin.
 
-### Anonslar ve program anları
+## GEMA’ya bildirmek gerekir mi?
 
-Açılış dansına kim davet edecek? Pasta kesilirken herkesin salonda olmasını ve müziğin tam
-doğru anda kısılmasını kim sağlayacak? DJ olmadığında bu görevler ortadan kalkmaz —
-davetliler arasından birine, çoğunlukla plansız biçimde ve çoğunlukla şahitlere geçer. İki
-dilli davetli listelerinde buna bir de anonsların birden fazla dilde gerekmesi eklenir; aksi
-hâlde bir grup akşam boyunca yalnızca izleyici kalır.
+GEMA’nın sayfasına göre özel kutlama için lisans gerekmez. Misafirleri tek tek siz davet ettiyseniz
+bu özel kutlamaya işaret eder. Afişle duyurulan ya da biletli bir gece ise halka açık sayılır (31
+Aralık 2026’da okundu).
 
-### Teknik ve arıza güvenliği
+Spotify hesabı yalnız kişisel ve ticari olmayan kullanım içindir. Kiralık salonda yapılan özel düğün
+hakkında orada açık bir cümle yok. Emin değilseniz salona sorun.
 
-En çok küçümsenen kısım pratik olanıdır. Bütün akşamı taşıyan bir cihaz, aynı zamanda arama
-ve bildirim alan bir cihazdır. Yayın servisleri ücretli abonelik olmadan reklam araya
-sokar, çevrimdışı kopyası olmayan bir liste ise mekânın kablosuz ağına bağımlıdır. Kablolar,
-adaptörler, ikinci bir kaynak cihaz ve salona ve davetli sayısına uygun bir ses sistemi:
-Bütün bunları birinin getirmesi, kurması, test etmesi ve sonunda yeniden toplaması gerekir.
-Akşam sırasında bir şey arızalanırsa ayrıca bir B planı gerekir — bir çalma listesinin B
-planı yoktur.
+## Arkadaşımız çalsa olur mu?
 
-### Davetli istekleri
+Kalabalık önünde çalmışsa olur. Önce şunları konuşun:
 
-Anlık istekler neredeyse her düğünde gündeme gelir. Çalma listesiyle iki yol vardır ve
-ikisi de rahatsız edicidir: Ya her istek araya sıkıştırılır, o zaman akşamın kurgusu
-dağılır; ya da bir isteği reddetmeyi kimse üstlenmez ve tartışma çiftin önüne gelir. Net
-bir yetkiyle konsolun başında duran bir kişi varsa ikisi de yaşanmaz.
+- Bütün gece masaya oturamayacağını biliyor mu?
+- Hoparlör ve mikrofonu kim getiriyor? Dizüstü bilgisayar salona yetmez.
+- Hastalanırsa kim çalacak?
+- Halay ve oyun havası arşivi var mı, yoksa yalnız kulüp müziği mi çalıyor?
 
-## Bir arkadaşımız çalmak istiyor — bu yeter mi?
+Güzel bir ara yol: Karşılamayı ya da son saati arkadaşınız çalar, arasını DJ üstlenir.
 
-Bu seçenek iki uç arasında durur ve çoğu zaman fazla hızlı elenir. İşleyebilir, ama ancak
-önceden açıkça konuşulması gereken koşullar altında.
+## İkisini birleştirmek
 
-Lehine sayılacak çok şey var: Bir arkadaş, çifti ve davetli yapısını çoğu dış sağlayıcıdan
-daha iyi tanır. Gerçekten kalabalık önünde deneyimi varsa — yalnızca iyi bir müzik arşivi
-değil — belirleyici kısmı zaten getiriyor demektir.
+Karşılamada kendi listeniz çalabilir, DJ çiftin girişinden itibaren başlar. Böylece çalma süresi
+kısalır. DJ Veys’te ses, ışık, kurulum ve toplama hizmete dahildir. Kurulum süresi çalma süresinden
+sayılmaz.
 
-Aleyhine ise nadiren önceden konuşulan üç nokta var. Birincisi: O bir davetli. Bütün akşamı
-konsolun başında geçiren kişi yemekte oturmaz, dans etmez, kadeh kaldırmaz. Bu rolü
-gönülsüz bir nezaketle değil, bilinçli seçmelidir. İkincisi: Genellikle teknik eksiktir. Bir
-dizüstü bilgisayar ve bir kontrol ünitesi, dolu bir salonun seslendirmesi değildir ve
-mekânın kendi sistemi buna otomatik olarak uygun değildir. Üçüncüsü: Yedeği yoktur. Tutulan
-bir hizmet sağlayıcı gelemezse böyle bir durumda nasıl ilerleneceği önceden konuşulmuş ve yazılı hâle getirilmiştir; bir
-arkadaş son anda gelemezse kutlama müziksiz kalır.
+## Sık sorulanlar
 
-Adil bir orta yol paylaştırmaktır: Arkadaş, akşamın net biçimde sınırlanmış bir bölümünü
-üstlenir — karşılamayı, yemek müziğini ya da son saati — teknik ve program anları ise
-profesyonelce güvence altındadır. Böylece kişisel dokunuş korunur, ama bütün akşamın
-sorumluluğu bir davetlinin sırtına binmez.
+### Ücretsiz Spotify hesabı yeter mi?
 
-## Adil bir karar tablosu
+Yetmez. Listeleri indiremezsiniz ve şarkıların arasına reklam girer.
 
-| Çalma listesi lehine | DJ lehine |
-|---|---|
-| Dar çevre, merkezde sohbet | Akşamı dans pisti taşımalı |
-| Müzik girişli sabit bir program yok | Giriş, açılış dansı, pasta, konuşmalar |
-| Mekânın kendi sistemi yetiyor | Kendi ses ve ışık sistemi gerekiyor |
-| Ortak bir müzik zevki var | Salonda birden çok kuşak ya da kültür |
-| Sorumlu bir kişi belirlenmiş | Birden fazla dilde anons isteniyor |
-| Anlık isteklere ihtiyaç yok | Davetli istekleri yönetilmeli |
+### DJ bizim listemizi çalar mı?
 
-Sağ sütunda üç ya da daha fazla satırda kalıyorsanız, yalnızca bir çalma listesi akşamı
-büyük olasılıkla taşımaz. Sol sütun belirgin şekilde ağır basıyorsa DJ'e ihtiyacınız yok ve
-bütçeyi başka bir yerde kullanabilirsiniz — bu, bu değerlendirmenin meşru bir sonucudur,
-bir ödün değil.
+Evet. Sevdiğiniz ve duymak istemediğiniz parçaları gönderin. DJ onları yeri gelince çalar.
 
-## Karar DJ yönünde çıkarsa
+### Kınada çalma listesi olur mu?
 
-O zaman soru "olsun mu" olmaktan çıkıp "tam olarak neler dahil" hâline gelir. Kurulum ve
-toplama dahil kendi ses ve ışık sistemi, Almanca, Türkçe ve İngilizce sunum, kutlamadan
-önce bir planlama görüşmesi ve Stuttgart çevresinde tanımlı bir yarıçap içinde ulaşım DJ
-Veys'te çerçevenin parçasıdır; hangi kapsamın hangi kutlamaya uyduğunu paket sayfası
-sıralar, planlama görüşmesinin nasıl işlediği ise süreç sayfasında yazar. Düğün ve etkinlik
-sayfası hangi yapı taşlarının seçilebildiğini gösterir — sade seslendirmeden nefesli
-sazların olduğu canlı müziğe kadar.
-
-## Sonuç
-
-Soru, bir çalma listesinin işe yarayıp yaramadığı değildir. İşe yarar, hatta bazı kutlamalar
-için tutulan her çözümden daha iyi. Soru, kendi kutlamanızın tepki verme, teknik ve sunum
-gerektirip gerektirmediğidir. Planladığı akışı dürüstçe bir kez gözden geçiren ve girişte,
-açılış dansında ve dans pistinde takılan kişi cevabı zaten bulmuştur. Hiçbir yerde
-takılmayan kişi ise çalma listesini gönül rahatlığıyla hazırlayabilir.
+Evde yapılan küçük bir kınada olur. Gelin girişi ve kına türküsü için ayrı bir liste hazırlayın ki
+tam o anda reklam ya da yanlış şarkı girmesin.
 `.trim();
 
 export const hochzeitOhneDjEn = `
-## The honest answer first
+For a meal with a small group, a playlist is all you need. If the evening is meant to happen on the
+dance floor, it is usually not enough. The songs are rarely the problem. A playlist simply does not
+notice what is going on in the room.
 
-There are weddings where a carefully prepared playlist is entirely enough. And there are
-weddings where it visibly costs you the evening. Anyone asking this question is usually
-after a reliable assessment rather than a sales pitch — and that assessment is possible
-once three things are kept apart: what a playlist does well, what it fundamentally cannot
-do, and what kind of celebration is actually being planned.
+## Playlist or DJ: which suits your wedding?
 
-## When a playlist genuinely is enough
+Count which column describes your party more often.
 
-A playlist is not a fallback. For certain formats it is the right answer, and a booked DJ
-would simply be oversized. It carries an evening when several of these points come
-together:
+| Question | Playlist | DJ |
+|---|---|---|
+| What will guests mostly do? | eat and talk | dance |
+| How many are coming? | one or two long tables | a whole hall |
+| Entrance, first dance, speeches, cake? | hardly any of these | several moments with music |
+| Who is celebrating? | a circle of friends | three generations or two cultures |
+| Does the venue have a suitable sound system? | yes, and you have tested it | no, or not sure |
+| Who looks after it all evening? | one person who enjoys it | nobody wants the job |
 
-- **The celebration stays small and manageable**, within close family or a circle of
-  friends.
-- **The evening is built around conversation**, not around a dance floor that has to stay
-  full. Music runs in the background and is meant to stay there.
-- **There are barely any programme moments** that have to land precisely — no elaborate
-  entrance, no speech cued to music, no surprise whose effect depends on timing.
-- **The venue provides a working sound system** that a source device can be connected to
-  reliably.
-- **It is settled in advance who looks after it** — someone who is not the couple and who
-  stays reachable all evening.
+With three or more answers on the right, a playlist will probably not carry the evening. If the left
+column wins, you can do without a DJ and keep the money.
 
-A lunchtime reception after the registry office, a dinner with a small group, a garden
-celebration with background music: a DJ is rarely necessary for those. Planning a playlist
-there saves money in a place where it does not hurt. The question only gets interesting
-once there is real dancing.
+## Which weddings work without a DJ?
 
-## What a playlist cannot do
+- Lunch or coffee after the register office
+- Dinner with the closest family
+- A garden party with music only in the background
+- A drinks reception when the big party is on another day
 
-### React to the room
+A DJ would be too much here. A good playlist and a decent speaker will do.
 
-A playlist is finished the moment it is built. It does not notice that the dance floor
-emptied after the third song, that the older generation just got up as a group, or that a
-track which looked perfect on paper is tipping the mood. That real-time correction —
-different song, different tempo, different decade — is the actual core of DJ work.
-Everything else can be prepared in advance; that cannot.
+## What can a DJ do that a playlist cannot?
 
-### Transitions and volume
+**Watch the floor.** If everyone sits down after the third song, a playlist still plays a fourth of
+the same kind. A DJ changes direction.
 
-Between two tracks in a playlist there is a gap, and in that gap the energy in the room
-drops. Add to that differences in volume: songs from different decades and different labels
-are mastered at different levels, which is clearly audible on a large system and calls for
-a person at the fader.
+**Even out the volume.** Old and new recordings differ in loudness, and a large system makes that
+obvious.
 
-### Announcements and programme moments
+**Make announcements.** Someone has to call guests to the first dance, announce the cake and have
+the microphone ready for speeches. Without a DJ, your wedding party gets the job.
 
-Who invites everyone to the first dance? Who makes sure the room is full when the cake is
-cut and that the music dips at exactly the right moment? Those jobs do not disappear when
-there is no DJ — they move to someone among the guests, usually unplanned and usually to
-the best man or maid of honour. With a bilingual guest list there is the added point that
-announcements are needed in more than one language, so that no group spends the evening
-merely watching.
+**Take and refuse requests.** With a phone, whoever is standing next to it decides.
 
-### Equipment and a fallback
+**Bring the equipment.** That includes spares in case something fails.
 
-The practical side is the most underestimated. A device that carries the whole evening is
-also a device that receives calls and notifications. Streaming services insert
-advertisements without a paid subscription, and a playlist without an offline copy depends
-on the venue's wireless network. Cables, adapters, a second source device and a system that
-matches the room and the guest count: someone has to bring all of it, set it up, test it and
-pack it down again afterwards. And if something fails during the evening, there needs to be
-a plan B — a playlist does not have one.
+## How do you make a wedding playlist?
 
-### Guest requests
+1. **Make three lists.** One each for reception, dinner and dancing, so no party hit plays over the
+   main course.
+2. **Collect enough titles.** At three and a half minutes a song you need about 17 per hour. Four
+   hours of dancing means around 70. Add a third in case you go on longer.
+3. **Gather guest requests early.** One line in the invitation will do: ‘Which song will definitely
+   get you dancing?’ You choose and sort. A list anyone can edit soon gets messy.
+4. **Fix the order.** Turn shuffle off. Start with songs everyone knows, and after three or four
+   fast ones add a slower one.
+5. **Download.** On Spotify, downloading playlists needs Premium. Your device must also go online at
+   least once every 30 days.
+6. **Remove gaps.** The playback settings can fade one track into the next.
+7. **Prepare the phone.** Flight mode on, notifications off, charger plugged in, screen lock code
+   known.
+8. **Name one person.** They start the lists, set the volume and know where the fuse box is. It
+   should not be either of you.
 
-Spontaneous requests come up at almost every wedding. With a playlist there are two routes,
-and both are uncomfortable: either every request gets squeezed in, in which case the shape
-of the evening falls apart; or nobody feels responsible for turning a request down, and the
-discussion lands with the couple. Both are avoidable when one person with a clear mandate
-is behind the booth.
+## What equipment do you need?
 
-## A friend wants to DJ for us — is that enough?
+A Bluetooth speaker is enough for one table on a terrace. For a hall with dancing you need two large
+speakers on stands, a small mixer and a microphone, all of which can be hired.
 
-This option sits between the two extremes and is often dismissed too quickly. It can work,
-but only under conditions that ought to be said out loud beforehand.
+Ask the venue about its own system. Is it meant for background music or for dancing? Which
+connection does it have? Try everything beforehand with your phone and a cable, and listen from the
+back of the room too.
 
-Plenty speaks for it: a friend usually knows the couple and the guest mix better than any
-external supplier. If he genuinely has experience reading a crowd — not just a good music
-collection — he already brings the decisive part.
+## Do you have to register the party with GEMA?
 
-Three points speak against it, and they are rarely discussed in advance. First: he is a
-guest. Anyone standing behind the booth all evening is not sitting down to eat, not
-dancing, not raising a glass. That role should be chosen deliberately, not accepted out of
-politeness. Second: the equipment is usually missing. A laptop and a controller are not
-sound reinforcement for a full hall, and a venue's house system is not automatically built
-for it. Third: there is no substitute. If a booked supplier drops out, a contract with a
-procedure for such a case has been agreed in advance and put in writing; if a friend drops
-out at short notice, the celebration is left without music.
+GEMA is Germany’s music rights society. It says a private party needs no licence. Having invited all
+guests personally points to ‘private’. An event becomes public when anyone can come, for instance
+through posters or ticket sales.
 
-A fair compromise is to split it: the friend takes a clearly bounded part of the evening —
-the reception, the dinner music or the last hour — while the equipment and the programme
-moments are professionally covered. The personal touch stays, without a guest carrying
-responsibility for the entire night.
+Spotify allows personal, non-commercial use only and rules out playing it in businesses such as bars
+and restaurants. It does not say expressly what that means for a private party in a hired room. If
+in doubt, ask the venue how other couples handle it.
 
-## A fair decision aid
+## Can a friend be your DJ?
 
-| Argues for the playlist | Argues for a DJ |
-|---|---|
-| Small group, conversation at the centre | The dance floor should carry the evening |
-| No fixed programme with musical cues | Entrance, first dance, cake, speeches |
-| The venue's house system is sufficient | Own sound and lighting are needed |
-| One shared musical taste | Several generations or cultures in the room |
-| A responsible person is named | Announcements in several languages wanted |
-| No need for spontaneous requests | Guest requests should be moderated |
+Yes, if they have played to an audience before. Settle three things first:
 
-If you land in the right-hand column on three or more rows, a playlist alone probably will
-not carry the evening. If the left-hand column clearly dominates, you do not need a DJ and
-can put the budget elsewhere — that is a legitimate outcome of this exercise, not a
-compromise.
+- **Do they really want to?** They will grab their food in between and hardly dance.
+- **Where does the sound system come from?** A laptop and controller are not enough for a hall.
+- **What if they are ill?** With a DJ the contract covers this. With a friend you need a list in
+  reserve.
 
-## If the decision goes towards a DJ
+A good split gives the friend the reception or the last hour and a DJ everything in between.
 
-The question then shifts from "whether" to "what exactly is included". With DJ Veys the
-standard scope covers his own sound and lighting equipment including set-up and tear-down,
-hosting in German, Turkish and English, a planning call before the celebration, and travel
-within a defined radius around Stuttgart; which scope suits which celebration is laid out on the
-packages page, and how the planning call runs is described on the how-it-works page. The
-weddings and events page shows which building blocks are available at all — from plain
-sound reinforcement through to live music with horns.
+## Can you combine a playlist and a DJ?
 
-## Conclusion
+Yes. Run your own music at the reception and book a DJ from the entrance or from after dinner, which
+shortens the playing time. With DJ Veys, sound, lights, setting up and packing away are included. He
+arrives two to three hours early to set up, and this is not counted as playing time.
 
-The question is not whether a playlist works. It does work, and for certain celebrations
-better than any booked solution. The question is whether your celebration depends on
-reaction, equipment and hosting. Anyone who walks honestly through the planned running
-order and keeps snagging on the entrance, the first dance and the dance floor already has
-the answer. Anyone who snags nowhere can build the playlist with a clear conscience.
+## Frequently asked questions
+
+### How many songs do you need for a wedding?
+
+Reception, dinner and four hours of dancing easily add up to 130 to 150 titles. What counts is
+sorting them by part of the day.
+
+### Is a free Spotify account enough?
+
+Not for this. Without Premium you cannot download playlists, and adverts run between songs.
+
+### What about Turkish or Kurdish music?
+
+A halay, the line dance, depends on someone stretching it while the line keeps going. On a playlist
+it ends after four minutes, even if everyone has just stood up.
+
+### Can a DJ play our own playlist?
+
+Yes. Send your favourites and the songs you do not want. The DJ will work them in where they fit.
 `.trim();
 
 export const hochzeitOhneDjSpotifyPlaylistEs = `
-## Primero, la respuesta sincera
+Para una comida con pocas personas, una lista de canciones basta de sobra. Si la fiesta va a vivirse
+en
+la pista, casi nunca es suficiente. La diferencia rara vez está en las canciones: la lista no se
+entera
+de lo que pasa en la sala.
 
-Hay bodas en las que una lista de reproducción cuidadosamente preparada basta por completo. Y
-hay bodas en las que cuesta visiblemente la noche. Quien se hace esta pregunta suele buscar una
-valoración fiable y no un discurso de venta, y esa valoración es posible si se separan tres
-cosas: qué hace bien una lista, qué no puede hacer por principio y qué tipo de celebración se
-está planificando realmente.
+## ¿DJ o lista de canciones? La decisión en una tabla
 
-## Cuándo una lista de reproducción basta de verdad
+Cuenten qué columna describe más veces su fiesta.
 
-Una lista no es un recurso de emergencia. Para ciertos formatos es la respuesta correcta, y un
-DJ contratado sería sencillamente desproporcionado. Sostiene una noche cuando coinciden varios
-de estos puntos:
+| Pregunta | Lista | DJ |
+|---|---|---|
+| ¿Qué harán sobre todo los invitados? | comer y charlar | bailar |
+| ¿Cuántos vienen? | una o dos mesas largas | un salón entero |
+| ¿Hay entrada, primer baile, discursos, tarta? | casi nada de eso | varios momentos con música |
+| ¿Quiénes celebran? | un grupo de amigos | tres generaciones o dos culturas |
+| ¿El local tiene un equipo adecuado? | sí, y lo han probado | no o no está claro |
+| ¿Quién se ocupa toda la noche? | alguien que lo hace con gusto | nadie quiere encargarse |
 
-- **La celebración sigue siendo pequeña y manejable**, dentro de la familia cercana o de un
-  círculo de amigos.
-- **La noche gira en torno a la conversación**, no a una pista de baile que deba mantenerse
-  llena. La música suena de fondo y está pensada para quedarse ahí.
-- **Apenas hay momentos del programa** que deban encajar con precisión: ninguna entrada
-  elaborada, ningún discurso con entrada musical, ninguna sorpresa cuyo efecto dependa del
-  momento.
-- **El lugar ofrece un sistema de sonido que funciona** y al que se puede conectar de forma
-  fiable un dispositivo de reproducción.
-- **Se ha acordado de antemano quién se ocupa**: alguien que no sea la pareja y que siga
-  localizable toda la noche.
+Con tres o más respuestas en la columna derecha, es probable que la lista no sostenga la noche. Si
+gana la izquierda, pueden ahorrarse el dinero del DJ.
 
-Un aperitivo al mediodía tras el registro civil, una cena con un grupo reducido, una fiesta en
-el jardín con música de fondo: para todo eso rara vez hace falta un DJ. Planificar una lista
-ahí ahorra dinero donde no duele. La pregunta solo se vuelve interesante cuando hay baile de
-verdad.
+## Boda sin DJ: ¿en qué celebraciones funciona?
 
-## Lo que una lista de reproducción no puede hacer
+- Comida o café después de la boda civil
+- Cena con la familia más cercana
+- Fiesta en el jardín con la música solo de fondo
+- Cóctel, si la gran fiesta es otro día
 
-### Reaccionar a la sala
+En estos casos un DJ sobraría. Bastan una buena lista y un altavoz decente.
 
-Una lista está terminada en el momento en que se construye. No percibe que la pista se vació
-tras la tercera canción, que la generación mayor acaba de levantarse en bloque o que un tema
-que sobre el papel parecía perfecto está haciendo caer el ambiente. Esa corrección en tiempo
-real (otra canción, otro tempo, otra década) es el verdadero núcleo del trabajo de un DJ. Todo
-lo demás puede prepararse de antemano; eso no.
+## ¿Qué hace un DJ que una lista no puede?
 
-### Transiciones y volumen
+**Ve la pista.** Si tras la tercera canción todos vuelven a las mesas, la lista pone igualmente la
+cuarta del mismo tipo. Un DJ cambia.
 
-Entre dos temas de una lista hay un hueco, y en ese hueco baja la energía de la sala. A ello se
-suman las diferencias de volumen: las canciones de distintas décadas y de distintos sellos se
-masterizan a niveles diferentes, lo que se nota claramente en un equipo grande y exige a una
-persona en el fader.
+**Iguala el volumen.** Las grabaciones antiguas y nuevas suenan distinto de fuerte, y en un equipo
+grande se nota mucho.
 
-### Avisos y momentos del programa
+**Hace los anuncios.** Alguien debe llamar al primer baile, anunciar la tarta y tener listo el
+micrófono para el discurso. Sin DJ, les toca a los testigos.
 
-¿Quién invita a todos al primer baile? ¿Quién se asegura de que la sala esté llena cuando se
-corta la tarta y de que la música baje exactamente en el momento adecuado? Esas tareas no
-desaparecen cuando no hay DJ: pasan a alguien entre los invitados, normalmente sin planificar
-y casi siempre al padrino o a la dama de honor. En una lista de invitados bilingüe se suma que
-los avisos hacen falta en más de un idioma, para que ningún grupo pase la noche limitándose a
-mirar.
+**Acepta y rechaza peticiones.** En un móvil decide quien esté al lado en ese momento.
 
-### Equipo y plan de reserva
+**Trae la técnica.** Incluidos los aparatos de repuesto por si algo falla.
 
-El aspecto práctico es el más subestimado. Un dispositivo que sostiene toda la noche es también
-un dispositivo que recibe llamadas y notificaciones. Los servicios de streaming insertan
-anuncios sin suscripción de pago, y una lista sin copia sin conexión depende de la red
-inalámbrica del lugar. Cables, adaptadores, un segundo dispositivo de reproducción y un sistema
-adecuado a la sala y al número de invitados: alguien tiene que traerlo todo, montarlo,
-probarlo y recogerlo después. Y si algo falla durante la noche, hace falta un plan B; una lista
-no lo tiene.
+## Cómo preparar la lista paso a paso
 
-### Peticiones de los invitados
+1. **Tres listas en vez de una.** Cóctel, cena y baile. Así no suena un éxito de fiesta durante el
+   plato principal.
+2. **Reunir suficientes títulos.** Con tres minutos y medio por canción, salen unas 17 por hora.
+   Para
+   cuatro horas de baile son unas 70. Añadan un tercio por si se alarga.
+3. **Pedir antes las sugerencias.** Basta una línea en la invitación: «¿Con qué canción salen a
+   bailar
+   seguro?». Ustedes eligen y ordenan. Una lista abierta donde todos escriben se desordena pronto.
+4. **Fijar el orden.** Desactiven la reproducción aleatoria. Empiecen con canciones conocidas y,
+   tras
+   tres o cuatro rápidas, pongan una más lenta.
+5. **Descargar.** En Spotify, las listas solo se pueden descargar con Premium. Además, el aparato
+   debe
+   haberse conectado a internet al menos cada 30 días.
+6. **Quitar los silencios.** En los ajustes de reproducción hay una función que funde una canción
+   con
+   la siguiente.
+7. **Preparar el móvil.** Modo avión, notificaciones apagadas, cargador puesto y código de bloqueo
+   conocido.
+8. **Nombrar a una persona.** Pone las listas, regula el volumen y sabe dónde está el cuadro
+   eléctrico.
+   No deberían ser los novios.
 
-Las peticiones espontáneas surgen en casi todas las bodas. Con una lista hay dos caminos, y
-ambos resultan incómodos: o se cuela cada petición, con lo que se desmorona la forma de la
-noche, o nadie se siente responsable de rechazar una petición y la discusión acaba en manos de
-la pareja. Ambas cosas se evitan cuando hay una persona con un mandato claro detrás de la
-mesa.
+## ¿Qué equipo hace falta?
 
-## Un amigo quiere hacer de DJ para nosotros: ¿basta?
+Un altavoz Bluetooth basta para una mesa en la terraza. Para un salón donde se baila hacen falta dos
+altavoces grandes en trípodes, una pequeña mesa de mezclas y un micrófono. Todo eso se puede
+alquilar.
 
-Esta opción queda entre los dos extremos y a menudo se descarta demasiado deprisa. Puede
-funcionar, pero solo bajo condiciones que conviene decir en voz alta de antemano.
+Pregunten al local por su equipo: ¿está pensado para música de fondo o para bailar? ¿Qué conexión
+tiene? Pruébenlo antes con su móvil y un cable, y escuchen también desde el fondo de la sala.
 
-Hay mucho a su favor: un amigo suele conocer a la pareja y la mezcla de invitados mejor que
-cualquier proveedor externo. Si de verdad tiene experiencia en leer al público (no solo una
-buena colección de música), ya aporta la parte decisiva.
+## ¿Hay que registrar la fiesta en la GEMA?
 
-Hay tres puntos en contra, y rara vez se hablan de antemano. Primero: es un invitado. Quien se
-pasa toda la noche detrás de la mesa no se sienta a comer, no baila y no brinda. Ese papel
-debería elegirse a propósito, no aceptarse por cortesía. Segundo: normalmente falta el equipo.
-Un portátil y un controlador no son una instalación de sonido para un salón lleno, y el sistema
-propio de un local no está construido automáticamente para ello. Tercero: no hay sustituto. Si
-falla un proveedor contratado, se ha pactado de antemano y por escrito en un contrato cómo
-proceder en ese caso; si un amigo falla en el último momento, la celebración se queda sin
-música.
+La GEMA es la entidad alemana de gestión de derechos de autor. Según ella, una fiesta privada no
+necesita licencia. Haber invitado personalmente a todos habla a favor de que sea privada. Un acto es
+público cuando puede
+entrar cualquiera, por ejemplo anunciado con carteles o con entradas a la venta.
 
-Un compromiso justo es repartirlo: el amigo asume una parte claramente delimitada de la noche
-(el aperitivo, la música de la cena o la última hora), mientras que el equipo y los momentos
-del programa quedan cubiertos de forma profesional. Se conserva el toque personal sin que un
-invitado cargue con la responsabilidad de toda la noche.
+Spotify solo permite el uso personal y no comercial, y excluye reproducirlo en negocios como bares y
+restaurantes. No dice expresamente qué significa eso para una fiesta privada en un salón alquilado.
+En
+caso de duda, pregunten al local cómo lo resuelven otras parejas.
 
-## Una ayuda justa para decidir
+## ¿Puede pinchar un amigo?
 
-| A favor de la lista | A favor de un DJ |
-|---|---|
-| Grupo pequeño, conversación en el centro | La pista de baile debe sostener la noche |
-| Sin programa fijo con entradas musicales | Entrada, primer baile, tarta, discursos |
-| El sistema propio del local es suficiente | Se necesita sonido e iluminación propios |
-| Un gusto musical compartido | Varias generaciones o culturas en la sala |
-| Hay una persona responsable designada | Se quieren avisos en varios idiomas |
-| No hacen falta peticiones espontáneas | Las peticiones de los invitados deben moderarse |
+Sí, si ya ha pinchado ante público. Aclaren antes tres cosas:
 
-Si en tres o más filas se queda en la columna de la derecha, una lista por sí sola
-probablemente no sostendrá la noche. Si domina claramente la columna de la izquierda, no
-necesita un DJ y puede destinar el presupuesto a otra cosa: es un resultado legítimo de este
-ejercicio, no un compromiso.
+- **¿De verdad quiere?** Cenará sobre la marcha y apenas bailará.
+- **¿De dónde sale el equipo?** Un portátil y una controladora no bastan para un salón.
+- **¿Y si enferma?** Con un DJ se regula en el contrato. Con un amigo necesitan una lista de
+  reserva.
 
-## Si la decisión se inclina por un DJ
+Un buen reparto es que el amigo se ocupe del cóctel o de la última hora, y el DJ de todo lo demás.
 
-La pregunta pasa entonces de «si» a «qué incluye exactamente». Con DJ Veys, el alcance
-estándar abarca su propio equipo de sonido e iluminación con montaje y desmontaje, la
-presentación en alemán, turco e inglés, una reunión de planificación antes de la celebración
-y el desplazamiento dentro de un radio definido en torno a Stuttgart; qué alcance encaja con
-cada celebración se explica en la página de paquetes, y cómo transcurre la reunión de
-planificación se describe en la página del desarrollo. La página de bodas y eventos muestra qué
-módulos existen en general, desde la simple amplificación de sonido hasta la música en directo
-con instrumentos de viento.
+## Combinar: lista por la tarde y DJ por la noche
 
-## Conclusión
+Pueden poner su propia música en el cóctel y contratar al DJ desde la entrada o después de cenar.
+Así
+se acortan sus horas. Con DJ Veys se incluyen sonido, luces, montaje y desmontaje. Llega de dos a
+tres
+horas antes para montar, y ese tiempo no cuenta como tiempo de música.
 
-La pregunta no es si una lista funciona. Funciona, y para ciertas celebraciones mejor que
-cualquier solución contratada. La pregunta es si su celebración depende de la reacción, del
-equipo y de la presentación. Quien repasa con sinceridad el programa previsto y se atasca una y
-otra vez en la entrada, el primer baile y la pista de baile ya tiene la respuesta. Quien no se
-atasca en ninguna parte puede construir la lista con la conciencia tranquila.
+## Preguntas frecuentes
+
+### ¿Cuántas canciones necesita una boda?
+
+Para cóctel, cena y cuatro horas de baile salen fácilmente de 130 a 150. Lo decisivo es que estén
+ordenadas por momentos.
+
+### ¿Sirve una cuenta gratuita de Spotify?
+
+Para esto no. Sin Premium no se pueden descargar listas y suena publicidad entre canciones.
+
+### ¿Qué pasa con la música turca o kurda?
+
+El halay, baile en fila, necesita que alguien lo alargue mientras la gente sigue bailando. En una
+lista
+acaba a los cuatro minutos, aunque todos se acaben de levantar.
+
+### ¿Puede el DJ usar nuestra propia lista?
+
+Sí. Envíen sus canciones favoritas y las que no quieren oír. El DJ las coloca en su momento.
 `.trim();
 
 export const hochzeitOhneDjSpotifyPlaylistFr = `
-## D'abord, la réponse honnête
+Pour un repas en petit comité, une playlist suffit. Si la soirée doit se passer sur la piste, elle
+ne suffit souvent pas. La différence tient rarement aux chansons. Une playlist ne remarque pas ce
+qui se passe dans la salle.
 
-Il existe des mariages pour lesquels une playlist soigneusement préparée suffit amplement. Et il en
-existe où elle coûte visiblement la soirée. Ceux qui se posent cette question cherchent
-généralement une évaluation fiable plutôt qu'un argumentaire de vente, et cette évaluation est
-possible dès que l'on distingue trois choses : ce qu'une playlist fait bien, ce qu'elle ne peut
-fondamentalement pas faire, et le type de fête réellement prévu.
+## DJ ou playlist : comment décider ?
 
-## Quand une playlist suffit vraiment
+Regardez quelle colonne correspond le plus souvent à votre fête.
 
-Une playlist n'est pas un pis-aller. Pour certains formats, c'est la bonne réponse, et un DJ réservé
-serait tout simplement surdimensionné. Elle porte une soirée lorsque plusieurs de ces points sont
-réunis :
+| Question | Playlist | DJ |
+|---|---|---|
+| Que font surtout les invités ? | manger et discuter | danser |
+| Combien sont-ils ? | une ou deux tablées | toute une salle |
+| Entrée, ouverture de bal, discours, gâteau ? | presque rien de cela | plusieurs moments en musique |
+| Qui fait la fête ? | un groupe d’amis | trois générations ou deux cultures |
+| Le lieu a-t-il une sono adaptée ? | oui, et vous l’avez testée | non ou incertain |
+| Qui s’en occupe toute la soirée ? | une personne qui aime le faire | personne ne le souhaite |
 
-- **La fête reste petite et gérable**, dans le cercle de la famille proche ou des amis.
-- **La soirée est construite autour de la conversation**, et non autour d'une piste de danse qui
-  doit rester pleine. La musique tourne en fond et doit y rester.
-- **Il n'y a pratiquement aucun moment du programme** qui doive tomber pile : pas d'entrée élaborée,
-  pas de discours lancé en musique, pas de surprise dont l'effet dépend du timing.
-- **Le lieu dispose d'une sonorisation fonctionnelle** à laquelle un appareil de lecture peut être
-  branché de façon fiable.
-- **On a convenu à l'avance de qui s'en occupe** : quelqu'un qui n'est pas le couple et qui reste
-  joignable toute la soirée.
+À partir de trois réponses à droite, une playlist ne portera probablement pas la soirée. Si la
+colonne de gauche domine, vous pouvez économiser le DJ.
 
-Un vin d'honneur à midi après la mairie, un dîner en petit comité, une fête au jardin avec musique de
-fond : un DJ est rarement nécessaire pour cela. Prévoir une playlist dans ces cas économise de
-l'argent là où cela ne fait pas mal. La question ne devient intéressante qu'à partir du moment où
-l'on danse vraiment.
+## Pour quelles fêtes un mariage sans DJ convient-il ?
 
-## Ce qu'une playlist ne peut pas faire
+- déjeuner ou goûter après le Standesamt, le mariage civil en Allemagne
+- dîner avec la famille proche
+- fête au jardin avec de la musique en fond seulement
+- vin d’honneur, quand la grande fête a lieu un autre jour
 
-### Réagir à la salle
+Dans ces cas, un DJ serait de trop. Une bonne playlist et une enceinte correcte suffisent.
 
-Une playlist est terminée au moment où elle est construite. Elle ne remarque pas que la piste s'est
-vidée après la troisième chanson, que la génération plus âgée vient de se lever en groupe ou qu'un
-titre qui semblait parfait sur le papier fait retomber l'ambiance. Cette correction en temps réel
-(autre chanson, autre tempo, autre décennie) est le véritable cœur du métier de DJ. Tout le reste
-peut se préparer à l'avance ; cela, non.
+## Que fait un DJ qu’une playlist ne fait pas ?
 
-### Transitions et volume
+**Il voit la piste.** Si tout le monde retourne s’asseoir après le troisième titre, la playlist
+enchaîne quand même le quatrième de la même série. Un DJ change.
 
-Entre deux titres d'une playlist, il y a un blanc, et dans ce blanc l'énergie de la salle retombe.
-S'y ajoutent les différences de volume : les chansons de décennies et de labels différents sont
-masterisées à des niveaux différents, ce qui s'entend nettement sur une grande sonorisation et
-exige quelqu'un au fader.
+**Il égalise le volume.** Anciens et nouveaux enregistrements n’ont pas le même niveau, et une
+grosse sono le fait entendre.
 
-### Annonces et moments du programme
+**Il annonce.** Quelqu’un doit appeler à l’ouverture de bal, annoncer le gâteau et tenir le micro
+prêt. Sans DJ, cela revient aux témoins.
 
-Qui invite tout le monde à la première danse ? Qui veille à ce que la salle soit pleine lors de la
-découpe du gâteau et à ce que la musique baisse exactement au bon moment ? Ces tâches ne
-disparaissent pas en l'absence de DJ : elles passent à quelqu'un parmi les invités, généralement
-sans préparation et le plus souvent au témoin. Avec une liste d'invités bilingue, il faut en plus des
-annonces dans plusieurs langues, pour qu'aucun groupe ne passe la soirée à simplement regarder.
+**Il accepte ou refuse les demandes.** Sur un téléphone, décide la personne qui se trouve à côté.
 
-### Matériel et solution de secours
+**Il apporte le matériel,** avec des appareils de secours en cas de panne.
 
-L'aspect pratique est le plus sous-estimé. Un appareil qui porte toute la soirée est aussi un
-appareil qui reçoit des appels et des notifications. Les services de streaming insèrent des
-publicités sans abonnement payant, et une playlist sans copie hors ligne dépend du réseau sans fil du
-lieu. Câbles, adaptateurs, un deuxième appareil de lecture et une sonorisation adaptée à la salle et
-au nombre d'invités : quelqu'un doit tout apporter, installer, tester et remballer ensuite. Et si
-quelque chose tombe en panne pendant la soirée, il faut un plan B ; une playlist n'en a pas.
+## Comment préparer une playlist de mariage ?
 
-### Les demandes des invités
+1. **Trois listes au lieu d’une.** Accueil, repas, danse. Ainsi, aucun tube de fête ne tombe pendant
+   le plat principal.
+2. **Réunir assez de titres.** À trois minutes et demie par chanson, il en faut environ 17 par
+   heure. Quatre heures de danse en demandent près de 70, plus un tiers en réserve.
+3. **Demander les souhaits avant.** Une ligne sur l’invitation suffit : « Sur quelle chanson
+   danserez-vous à coup sûr ? » Vous triez ensuite. Une liste ouverte à tous devient vite confuse.
+4. **Fixer l’ordre.** Désactivez la lecture aléatoire. Commencez par des titres connus et glissez un
+   morceau plus lent après trois ou quatre rapides.
+5. **Télécharger.** Sur Spotify, les playlists ne se téléchargent qu’avec Premium. L’appareil doit
+   aussi s’être connecté au moins tous les 30 jours.
+6. **Supprimer les blancs.** Les réglages de lecture proposent un fondu enchaîné.
+7. **Préparer le téléphone.** Mode avion, notifications coupées, chargeur branché, code d’écran
+   connu.
+8. **Désigner une personne.** Elle lance les listes, règle le volume et sait où est le tableau
+   électrique. Ce ne doit pas être le couple.
 
-Les demandes spontanées surviennent à presque tous les mariages. Avec une playlist, il y a deux
-options, et elles sont toutes deux inconfortables : soit on case chaque demande, et la forme de la
-soirée se délite ; soit personne ne se sent responsable de refuser une demande, et la discussion
-retombe sur le couple. Les deux sont évitables lorsqu'une personne avec un mandat clair se tient
-derrière la régie.
+## De quel matériel avez-vous besoin ?
 
-## Un ami veut être notre DJ : est-ce suffisant ?
+Une enceinte Bluetooth suffit pour une table en terrasse. Pour une salle où l’on danse, il faut deux
+grandes enceintes sur pieds, une petite table de mixage et un micro. Tout cela se loue.
 
-Cette option se situe entre les deux extrêmes et est souvent écartée trop vite. Elle peut
-fonctionner, mais seulement à des conditions qu'il vaut mieux formuler à voix haute à l'avance.
+Demandez au lieu si sa sono sert au fond sonore ou à la danse, et quel branchement elle propose.
+Essayez avant la fête avec votre téléphone et un câble, en écoutant aussi du fond de la salle.
 
-Beaucoup d'arguments plaident en sa faveur : un ami connaît généralement le couple et le mélange
-d'invités mieux que n'importe quel prestataire extérieur. S'il a réellement l'expérience de lire un
-public (et pas seulement une bonne collection de musique), il apporte déjà l'essentiel.
+## Faut-il déclarer la fête à la GEMA en Allemagne ?
 
-Trois points plaident contre, et ils sont rarement abordés à l'avance. Premièrement : c'est un
-invité. Celui qui passe toute la soirée derrière la régie ne s'assoit pas pour manger, ne danse pas
-et ne trinque pas. Ce rôle devrait être choisi délibérément, pas accepté par politesse.
-Deuxièmement : le matériel manque généralement. Un ordinateur portable et un contrôleur ne
-constituent pas une sonorisation pour une salle pleine, et le système d'un lieu n'est pas
-automatiquement conçu pour cela. Troisièmement : il n'y a pas de remplaçant. Si un prestataire
-réservé fait défaut, une procédure pour ce cas a été convenue à l'avance et mise par écrit dans un
-contrat ; si un ami se désiste au dernier moment, la fête se retrouve sans musique.
+La GEMA est la société allemande de droits musicaux. Selon elle, une fête privée ne demande pas de
+licence. Avoir invité chaque personne vous-mêmes plaide pour le caractère privé. Une fête devient
+publique quand n’importe qui peut venir, par exemple par des affiches ou des billets en vente.
 
-Un compromis équitable consiste à partager : l'ami prend en charge une partie clairement délimitée de
-la soirée (le vin d'honneur, la musique du dîner ou la dernière heure), tandis que le matériel et
-les moments du programme sont assurés de façon professionnelle. La touche personnelle demeure, sans
-qu'un invité porte la responsabilité de toute la nuit.
+Spotify n’autorise que l’usage personnel, non commercial, et exclut la diffusion dans des commerces
+comme les bars et les restaurants. Le texte ne dit pas expressément ce que cela implique pour une
+fête privée en salle louée. En cas de doute, demandez au lieu comment font les autres couples. Hors
+d’Allemagne, renseignez-vous sur les règles du pays.
 
-## Une aide à la décision équitable
+## Un ami aux platines : est-ce possible ?
 
-| Plutôt en faveur de la playlist | Plutôt en faveur d'un DJ |
-|---|---|
-| Petit groupe, conversation au centre | La piste de danse doit porter la soirée |
-| Pas de programme fixe avec des signaux musicaux | Entrée, première danse, gâteau, discours |
-| La sonorisation du lieu suffit | Une sono et un éclairage propres sont nécessaires |
-| Un goût musical commun | Plusieurs générations ou cultures dans la salle |
-| Une personne responsable est désignée | Des annonces en plusieurs langues sont souhaitées |
-| Pas besoin de demandes spontanées | Les demandes des invités doivent être modérées |
+Oui, s’il a déjà joué devant un public. Réglez trois points :
 
-Si vous vous retrouvez dans la colonne de droite sur trois lignes ou plus, une playlist seule ne
-portera probablement pas la soirée. Si la colonne de gauche domine nettement, vous n'avez pas besoin
-de DJ et pouvez consacrer le budget à autre chose : c'est un résultat légitime de cet exercice, pas
-un compromis.
+- **En a-t-il vraiment envie ?** Il mangera sur le pouce et dansera peu.
+- **D’où vient la sono ?** Un ordinateur et un contrôleur ne suffisent pas pour une salle.
+- **Et s’il tombe malade ?** Avec un DJ, le contrat le prévoit. Avec un ami, gardez une liste en
+  réserve.
 
-## Si la décision penche vers un DJ
+Un bon partage : l’ami prend l’accueil ou la dernière heure, le DJ le reste.
 
-La question passe alors du « si » au « ce qui est inclus exactement ». Chez DJ Veys, la prestation
-standard comprend son propre matériel de sonorisation et d'éclairage, montage et démontage inclus,
-l'animation en allemand, en turc et en anglais, un entretien de préparation avant la fête et le
-déplacement dans un rayon défini autour de Stuttgart ; quelle prestation convient à quelle fête est
-présenté sur la page des formules, et le déroulement de l'entretien de préparation est décrit sur
-la page du déroulé. La page mariages et événements montre quels éléments sont disponibles, de la
-simple sonorisation jusqu'à la musique live avec cuivres.
+## Peut-on combiner les deux ?
 
-## Conclusion
+Vous pouvez gérer vous-mêmes le vin d’honneur et ne prendre le DJ qu’à partir de l’entrée ou après
+le repas. Le temps de jeu diminue. Chez DJ Veys, son, lumière, montage et démontage sont compris. Il
+installe deux à trois heures avant, hors temps de jeu.
 
-La question n'est pas de savoir si une playlist fonctionne. Elle fonctionne, et pour certaines fêtes
-mieux que n'importe quelle solution réservée. La question est de savoir si votre fête dépend de la
-réactivité, du matériel et de l'animation. Celui qui parcourt honnêtement le programme prévu et bute
-sans cesse sur l'entrée, la première danse et la piste de danse a déjà la réponse. Celui qui ne bute
-nulle part peut construire la playlist en toute sérénité.
+## Questions fréquentes
+
+### Combien de chansons faut-il pour un mariage ?
+
+Accueil, repas et quatre heures de danse font facilement 130 à 150 titres. L’essentiel est de les
+classer par moment.
+
+### Un compte Spotify gratuit suffit-il ?
+
+Pas pour cela. Sans Premium, impossible de télécharger les playlists, et de la publicité passe entre
+les titres.
+
+### Et la musique turque ou kurde ?
+
+Un halay, la danse en ligne, dépend de quelqu’un qui le prolonge tant que la ligne tourne. Dans une
+playlist, il s’arrête après quatre minutes, même quand tout le monde vient de se lever.
+
+### Le DJ peut-il passer notre playlist ?
+
+Oui. Envoyez vos titres préférés et ceux que vous refusez. Il les place au bon moment.
 `.trim();
 
 export const hochzeitOhneDjSpotifyPlaylistNl = `
-## Eerst het eerlijke antwoord
+Voor een etentje in kleine kring is een playlist ruim voldoende. Moet de avond zich op de dansvloer
+afspelen, dan meestal niet. Het verschil zit zelden in de nummers. Een afspeellijst merkt niet wat
+er in de zaal gebeurt.
 
-Er zijn bruiloften waarbij een zorgvuldig voorbereide playlist volstrekt voldoende is. En er zijn
-bruiloften waarbij die zichtbaar de avond kost. Wie deze vraag stelt, zoekt meestal een betrouwbare
-inschatting in plaats van een verkooppraatje, en die inschatting is mogelijk zodra u drie dingen uit
-elkaar houdt: wat een playlist goed doet, wat ze principieel niet kan, en wat voor feest er werkelijk
-wordt gepland.
+## Dj of playlist: de keuze in één tabel
 
-## Wanneer een playlist echt volstaat
+Tel welke kolom vaker op uw feest past.
 
-Een playlist is geen noodoplossing. Voor bepaalde formats is ze het juiste antwoord, en een geboekte dj
-zou simpelweg overgedimensioneerd zijn. Ze draagt een avond wanneer meerdere van deze punten samenkomen:
+| Vraag | Playlist | Dj |
+|---|---|---|
+| Wat doen de gasten vooral? | eten en praten | dansen |
+| Hoeveel komen er? | een of twee tafels | een volle zaal |
+| Zijn er binnenkomst, eerste dans, toespraken, taart? | nauwelijks | meerdere momenten met muziek |
+| Wie viert mee? | een vriendengroep | drie generaties of twee culturen |
+| Heeft de locatie een passende installatie? | ja, en u hebt haar getest | nee of onduidelijk |
+| Wie zorgt er de hele avond voor? | iemand die het graag doet | niemand wil dat op zich nemen |
 
-- **Het feest blijft klein en overzichtelijk**, binnen de naaste familie of vriendenkring.
-- **De avond draait om gesprekken**, niet om een dansvloer die vol moet blijven. De muziek speelt op de
-  achtergrond en hoort daar ook te blijven.
-- **Er zijn nauwelijks programmaonderdelen** die precies moeten vallen: geen uitgewerkte binnenkomst,
-  geen speech met muzikale start, geen verrassing waarvan het effect van de timing afhangt.
-- **De locatie heeft een werkende geluidsinstallatie** waarop een afspeelapparaat betrouwbaar kan worden
-  aangesloten.
-- **Vooraf is afgesproken wie het beheert**: iemand die niet het bruidspaar is en de hele avond
-  bereikbaar blijft.
+Komt u drie keer of vaker rechts uit, dan draagt een playlist de avond waarschijnlijk niet. Wint de
+linkerkolom, dan kunt u het geld voor een dj uitsparen.
 
-Een lunchreceptie na het gemeentehuis, een diner in kleine kring, een tuinfeest met achtergrondmuziek:
-daar is zelden een dj voor nodig. Daar een playlist plannen bespaart geld op een plek waar het geen pijn
-doet. De vraag wordt pas interessant zodra er echt gedanst wordt.
+## Bruiloft zonder dj: bij welke feesten past dat?
 
-## Wat een playlist niet kan
+- Lunch of koffie na het burgerlijk huwelijk
+- Diner met de naaste familie
+- Tuinfeest waar de muziek alleen op de achtergrond klinkt
+- Borrel met bubbels, als het grote feest op een andere dag is
 
-### Reageren op de zaal
+Hier is een dj te veel. Een goede playlist en een degelijke speaker zijn genoeg.
 
-Een playlist is klaar op het moment dat ze is samengesteld. Ze merkt niet dat de dansvloer na het
-derde nummer leegliep, dat de oudere generatie net als groep is opgestaan of dat een nummer dat op papier
-perfect leek de stemming doet kantelen. Die realtimecorrectie (ander nummer, ander tempo, ander
-decennium) is de eigenlijke kern van het dj-werk. Al het andere kan vooraf worden voorbereid; dat niet.
+## Wat kan een dj wat een playlist niet kan?
 
-### Overgangen en volume
+**Hij ziet de dansvloer.** Gaat iedereen na het derde nummer weer zitten, dan speelt de lijst toch
+het vierde uit dezelfde hoek. Een dj schakelt om.
 
-Tussen twee nummers in een playlist zit een gat, en in dat gat zakt de energie in de zaal. Daar komen
-volumeverschillen bij: nummers uit verschillende decennia en van verschillende labels zijn op
-verschillende niveaus gemasterd, wat op een grote installatie duidelijk hoorbaar is en om iemand aan de
-fader vraagt.
+**Hij trekt het volume gelijk.** Oude en nieuwe opnames zijn niet even luid. Op een grote
+installatie hoort u dat duidelijk.
 
-### Aankondigingen en programmaonderdelen
+**Hij kondigt aan.** Iemand moet de gasten voor de eerste dans uitnodigen, de taart aankondigen en
+de microfoon voor de toespraak klaarhouden. Zonder dj komt dat bij de getuigen terecht.
 
-Wie nodigt iedereen uit voor de openingsdans? Wie zorgt ervoor dat de zaal vol is bij het aansnijden van
-de taart en dat de muziek precies op het juiste moment zachter gaat? Die taken verdwijnen niet zonder
-dj: ze verschuiven naar iemand onder de gasten, meestal ongepland en meestal naar de getuige. Bij een
-tweetalige gastenlijst komt daar nog bij dat aankondigingen in meer dan één taal nodig zijn, zodat geen
-enkele groep de avond alleen maar toekijkt.
+**Hij neemt verzoekjes aan en wijst ze af.** Bij een telefoon beslist wie er toevallig naast staat.
 
-### Apparatuur en een terugvaloptie
+**Hij brengt de techniek mee.** Daarbij horen reserveapparaten voor als iets uitvalt.
 
-De praktische kant wordt het meest onderschat. Een apparaat dat de hele avond draagt, is ook een apparaat
-dat gesprekken en meldingen ontvangt. Streamingdiensten voegen zonder betaald abonnement reclame in, en
-een playlist zonder offline kopie hangt af van het draadloze netwerk van de locatie. Kabels,
-adapters, een tweede afspeelapparaat en een installatie die bij de zaal en het aantal gasten past:
-iemand moet alles meebrengen, opbouwen, testen en na afloop weer afbreken. En als er tijdens de avond
-iets uitvalt, is er een plan B nodig; een playlist heeft er geen.
+## Een playlist voor uw bruiloft maken: stap voor stap
 
-### Verzoekjes van gasten
+1. **Drie lijsten in plaats van één.** Eén voor de ontvangst, één voor het eten en één om te dansen.
+   Dan klinkt er geen feesthit bij het hoofdgerecht.
+2. **Genoeg nummers verzamelen.** Bij drieënhalve minuut per nummer hebt u ongeveer 17 nummers per
+   uur nodig. Voor vier uur dansen zijn dat er circa 70. Neem een derde meer voor uitloop.
+3. **Verzoekjes vooraf vragen.** Eén regel in de uitnodiging is genoeg: ‘Op welk nummer staat u
+   beslist op?’ U kiest en sorteert. Een open lijst waarin iedereen kan schrijven, wordt snel
+   rommelig.
+4. **Volgorde vastleggen.** Zet willekeurig afspelen uit. Begin met nummers die iedereen kent en zet
+   na drie of vier snelle een rustiger nummer.
+5. **Downloaden.** Bij Spotify kan dat voor playlists alleen met Premium. Uw toestel moet bovendien
+   minstens elke 30 dagen online zijn geweest.
+6. **Stiltes wegnemen.** Bij de afspeelinstellingen zit een functie die nummers in elkaar laat
+   overvloeien.
+7. **Telefoon klaarmaken.** Vliegtuigstand aan, meldingen uit, oplader erin, de schermcode bekend.
+8. **Iemand aanwijzen.** Die persoon start de lijsten, regelt het volume en weet waar de
+   zekeringkast is. Niet het bruidspaar zelf.
 
-Spontane verzoekjes komen op bijna elke bruiloft voor. Met een playlist zijn er twee routes, en beide
-zijn ongemakkelijk: of elk verzoekje wordt ertussen geperst, waardoor de vorm van de avond uiteenvalt;
-of niemand voelt zich verantwoordelijk om een verzoekje af te wijzen, en de discussie belandt bij het
-bruidspaar. Beide zijn te vermijden wanneer er één persoon met een duidelijk mandaat achter de
-draaitafel staat.
+## Welke apparatuur hebt u nodig?
 
-## Een vriend wil voor ons draaien: is dat genoeg?
+Een bluetoothspeaker volstaat voor een tafel op het terras. Voor een zaal waarin gedanst wordt, hebt
+u twee grote speakers op statieven, een klein mengpaneel en een microfoon nodig. Die kunt u huren.
 
-Deze optie ligt tussen de twee uitersten en wordt vaak te snel afgedaan. Ze kan werken, maar alleen
-onder voorwaarden die u vooraf hardop zou moeten uitspreken.
+Vraag de locatie naar de eigen installatie: is die voor achtergrondmuziek bedoeld of om te dansen?
+Welke aansluiting is er? Test alles vooraf met uw telefoon en een kabel, en luister ook achter in de
+zaal.
 
-Er pleit veel voor: een vriend kent het bruidspaar en de gastenmix meestal beter dan welke externe
-aanbieder ook. Als hij echt ervaring heeft met het lezen van een publiek (en niet alleen een goede
-muziekcollectie), brengt hij het beslissende deel al mee.
+## Moet u het feest aanmelden bij de GEMA?
 
-Drie punten pleiten ertegen, en die worden zelden vooraf besproken. Ten eerste: hij is een gast. Wie de
-hele avond achter de draaitafel staat, gaat niet zitten om te eten, danst niet en proost niet mee. Die
-rol zou bewust gekozen moeten worden, niet uit beleefdheid geaccepteerd. Ten tweede: de apparatuur
-ontbreekt meestal. Een laptop en een controller zijn geen geluidsversterking voor een volle zaal, en de
-huisinstallatie van een locatie is daar niet automatisch op gebouwd. Ten derde: er is geen vervanger.
-Als een geboekte aanbieder uitvalt, is vooraf in een contract schriftelijk vastgelegd hoe er in zo'n
-geval wordt gehandeld; als een vriend op het laatste moment afhaakt, staat het feest zonder muziek.
+De GEMA is de Duitse organisatie voor muziekrechten. Volgens haar heeft een privéfeest geen licentie
+nodig. Dat u alle gasten persoonlijk hebt uitgenodigd, wijst erop dat het feest privé is. Openbaar
+wordt het als iedereen kan komen, bijvoorbeeld via affiches of kaartverkoop. In Nederland en België
+gelden eigen regels.
 
-Een eerlijk compromis is verdelen: de vriend neemt een duidelijk afgebakend deel van de avond voor zijn
-rekening (de receptie, de dinermuziek of het laatste uur), terwijl de apparatuur en de
-programmaonderdelen professioneel worden verzorgd. De persoonlijke touch blijft, zonder dat een gast de
-verantwoordelijkheid voor de hele nacht draagt.
+Spotify staat alleen persoonlijk, niet-commercieel gebruik toe en sluit afspelen in zaken zoals bars
+en restaurants uit. Wat dat voor een privéfeest in een gehuurde ruimte betekent, staat daar niet
+uitdrukkelijk. Vraag bij twijfel de locatie hoe andere paren dat oplossen.
 
-## Een eerlijk beslissingshulpmiddel
+## Een vriend als dj: kan dat?
 
-| Pleit voor de playlist | Pleit voor een dj |
-|---|---|
-| Kleine groep, gesprekken staan centraal | De dansvloer moet de avond dragen |
-| Geen vast programma met muzikale startmomenten | Binnenkomst, openingsdans, taart, speeches |
-| De huisinstallatie van de locatie volstaat | Eigen geluid en licht zijn nodig |
-| Eén gedeelde muzieksmaak | Meerdere generaties of culturen in de zaal |
-| Er is een verantwoordelijke persoon aangewezen | Aankondigingen in meerdere talen gewenst |
-| Geen behoefte aan spontane verzoekjes | Verzoekjes van gasten moeten worden gemodereerd |
+Ja, als hij al eens voor publiek heeft gedraaid. Bespreek drie dingen vooraf:
 
-Als u op drie of meer rijen in de rechterkolom uitkomt, zal een playlist alleen de avond waarschijnlijk
-niet dragen. Als de linkerkolom duidelijk overheerst, heeft u geen dj nodig en kunt u het budget elders
-inzetten: dat is een legitieme uitkomst van deze oefening, geen compromis.
+- **Wil hij dit echt?** Hij eet dan tussendoor en danst nauwelijks mee.
+- **Waar komt de installatie vandaan?** Laptop en controller zijn niet genoeg voor een zaal.
+- **Wat als hij ziek wordt?** Met een dj regelt u dat in het contract. Bij een vriend hebt u een
+  lijst achter de hand nodig.
 
-## Als de beslissing naar een dj gaat
+Een goede verdeling: de vriend doet de ontvangst of het laatste uur, de dj alles daartussen.
 
-De vraag verschuift dan van «of» naar «wat er precies bij inbegrepen is». Bij DJ Veys omvat het
-standaardpakket zijn eigen geluids- en lichtapparatuur inclusief op- en afbouw, presentatie in het
-Duits, Turks en Engels, een voorgesprek vóór het feest en reizen binnen een vastgestelde straal rond
-Stuttgart; welk pakket bij welk feest past, staat op de pakkettenpagina, en hoe het voorgesprek verloopt,
-wordt beschreven op de pagina over het verloop. De pagina bruiloften en evenementen laat zien welke
-bouwstenen er überhaupt zijn, van eenvoudige geluidsversterking tot livemuziek met blazers.
+## Combineren: overdag een playlist, ’s avonds een dj
 
-## Conclusie
+U kunt bij de ontvangst zelf muziek laten lopen en de dj pas vanaf de binnenkomst of na het eten
+boeken. Dat scheelt speeltijd. Bij DJ Veys horen geluid, licht, opbouw en afbouw erbij. Hij komt
+twee tot drie uur eerder om op te bouwen, en die uren rekent hij niet als speeltijd.
 
-De vraag is niet of een playlist werkt. Ze werkt, en voor bepaalde feesten beter dan welke geboekte
-oplossing ook. De vraag is of uw feest afhankelijk is van reactie, apparatuur en presentatie. Wie het
-geplande draaiboek eerlijk doorloopt en steeds blijft haken bij de binnenkomst, de openingsdans en de
-dansvloer, heeft het antwoord al. Wie nergens blijft haken, kan de playlist met een gerust hart
-samenstellen.
+## Veelgestelde vragen
+
+### Hoeveel nummers hebt u voor een bruiloft nodig?
+
+Voor ontvangst, eten en vier uur dansen komt u al snel op 130 tot 150 nummers. Belangrijk is dat ze
+per onderdeel gesorteerd zijn.
+
+### Is een gratis Spotify-account genoeg?
+
+Hiervoor niet. Zonder Premium kunt u playlists niet downloaden en klinkt er reclame tussen de
+nummers.
+
+### Hoe zit het met Turkse of Koerdische muziek?
+
+Een halay, de dans in een rij, leeft ervan dat iemand het nummer verlengt zolang de rij danst. In
+een playlist stopt de muziek na vier minuten, ook als net iedereen is opgestaan.
+
+### Kan de dj onze eigen playlist draaien?
+
+Ja. Stuur uw lievelingsnummers en de nummers die u niet wilt horen. De dj verwerkt ze op het juiste
+moment.
 `.trim();
 
 export const hochzeitOhneDjSpotifyPlaylistPost: BlogPost = {
@@ -848,9 +754,10 @@ export const hochzeitOhneDjSpotifyPlaylistPost: BlogPost = {
   relatedPosts: ['dj-live-band-oder-beides', 'dramaturgie-hochzeitsabend'],
   translations: {
     de: {
-      title: 'DJ oder Playlist? Hochzeit ohne DJ – reicht Spotify?',
+      title: 'DJ oder Playlist? Wann Spotify für die Hochzeit reicht',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Für kleine, gesprächsorientierte Feiern reicht eine Spotify-Playlist tatsächlich aus — dieser Artikel sagt das ausdrücklich. Kritisch wird es erst, wenn getanzt werden soll: Reaktion auf die Tanzfläche, Übergänge, Ansagen, Technik und Ausfallsicherheit lassen sich nicht vorab in eine Liste schreiben. Inklusive einer ehrlichen Abwägung der Variante "ein Freund legt auf" und einer Entscheidungstabelle.',
+        'Für ein Essen im kleinen Kreis reicht eine Playlist. Soll getanzt werden, meist nicht. Mit Tabelle zum Entscheiden und einer Anleitung, wie Sie eine Playlist für die Hochzeit so vorbereiten, dass sie den Abend durchhält.',
       body: hochzeitOhneDjDe,
       seo: {
         // GSC Aug–Nov 2026: „playlist oder dj event“ (60), „live dj oder
@@ -859,68 +766,108 @@ export const hochzeitOhneDjSpotifyPlaylistPost: BlogPost = {
         // Playlist“, der alte Titel fragte nur „Hochzeit ohne DJ“.
         metaTitle: 'DJ oder Playlist? Hochzeit ohne DJ im Check | DJ Veys',
         metaDescription:
-          'DJ oder Playlist für die Hochzeit? Wann Spotify reicht, was eine Playlist nicht kann, wie Gästewünsche laufen – mit Entscheidungstabelle.',
+          'Reicht Spotify für die Hochzeit? Entscheidungstabelle, Anleitung für die eigene Playlist, Technik, GEMA und was ein Freund am Pult leisten kann.',
       },
+      sources: [
+        { label: 'Spotify: Musik offline hören (englisch)', url: 'https://support.spotify.com/us/article/listen-offline/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: Titel überblenden (englisch)', url: 'https://support.spotify.com/us/article/crossfade-feature/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: Nutzung in Betrieben und in der Öffentlichkeit (englisch)', url: 'https://support.spotify.com/us/article/spotify-public-commercial-use/', checkedAt: '2026-12-31' },
+        { label: 'GEMA: Veranstaltungen und private Feiern (englisch)', url: 'https://www.gema.de/en/musicusers/events', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'dugunde-dj-yerine-spotify-listesi',
       title: 'Düğünde DJ yerine Spotify listesi yeter mi?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Küçük, sohbet ağırlıklı kutlamalarda bir Spotify listesi gerçekten yeterlidir — bu yazı bunu açıkça söylüyor. Kritik nokta, gerçekten dans edilecekse başlıyor: piste tepki vermek, geçişler, anonslar, teknik ve arıza güvenliği önceden bir listeye yazılamaz. "Bir arkadaşımız çalsın" seçeneğinin dürüst bir değerlendirmesi ve bir karar tablosuyla birlikte.',
+        'Yakın aileyle bir yemekte çalma listesi yeter. Halay çekilecekse çoğu zaman yetmez, çünkü liste pistin boşaldığını görmez. Karar tablosu ve liste hazırlama adımları aşağıda.',
       body: hochzeitOhneDjTr,
       seo: {
-        metaTitle: 'Düğünde DJ yerine Spotify listesi yeter mi? | DJ Veys',
+        metaTitle: 'Düğünde DJ Yerine Spotify Listesi Yeter mi? | DJ Veys',
         metaDescription:
-          'Düğünde DJ yerine Spotify listesi yeter mi? Listenin gerçekten yettiği durumlar, yapamadıkları, arkadaş seçeneği ve net bir karar tablosu.',
+          'Düğünde DJ yerine Spotify listesi ne zaman yeter? Karar tablosu, liste hazırlama adımları, GEMA kuralı ve arkadaşın çalması hakkında bilgiler.',
       },
+      sources: [
+        { label: 'Spotify: Çevrimdışı dinleme (İngilizce)', url: 'https://support.spotify.com/us/article/listen-offline/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: Şarkı geçişi ayarı (İngilizce)', url: 'https://support.spotify.com/us/article/crossfade-feature/', checkedAt: '2026-12-31' },
+        { label: 'GEMA: Etkinlikler ve özel kutlamalar (İngilizce)', url: 'https://www.gema.de/en/musicusers/events', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'wedding-without-dj-spotify-playlist',
-      title: 'Wedding without a DJ: is a Spotify playlist enough?',
+      title: 'Wedding without a DJ: when is a Spotify playlist enough?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'For small, conversation-led celebrations a Spotify playlist genuinely is enough — this article says so plainly. It only gets critical once there is real dancing: reading the floor, transitions, announcements, equipment and a fallback cannot be written into a list in advance. Including an honest look at the "a friend will DJ" option and a decision table.',
+        'A playlist is enough for a small dinner. If you want people dancing, it usually is not. Includes a decision table and steps for a playlist that lasts the night.',
       body: hochzeitOhneDjEn,
       seo: {
         metaTitle: 'Wedding Without a DJ: Is a Playlist Enough? | DJ Veys',
         metaDescription:
-          'Is a Spotify playlist enough instead of a wedding DJ? When a playlist really is enough, what it cannot do, the friend-as-DJ option and a decision table.',
+          'Is Spotify enough for a wedding? A decision table, how to build your own playlist, the equipment, GEMA rules and what a friend can handle.',
       },
+      sources: [
+        { label: 'Spotify: listen offline', url: 'https://support.spotify.com/us/article/listen-offline/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: crossfade between tracks', url: 'https://support.spotify.com/us/article/crossfade-feature/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: use in businesses and public places', url: 'https://support.spotify.com/us/article/spotify-public-commercial-use/', checkedAt: '2026-12-31' },
+        { label: 'GEMA: events and private parties', url: 'https://www.gema.de/en/musicusers/events', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'boda-sin-dj-lista-de-spotify',
-      title: 'Boda sin DJ: ¿basta una lista de Spotify?',
+      title: '¿DJ o lista de Spotify? Cuándo basta para una boda',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Para celebraciones pequeñas y centradas en la conversación, una lista de Spotify basta de verdad, y este artículo lo dice sin rodeos. Solo se vuelve crítico cuando hay baile de verdad: leer la pista, las transiciones, los avisos, el equipo y un plan de reserva no pueden escribirse de antemano en una lista. Incluye una mirada sincera a la opción «un amigo hará de DJ» y una tabla de decisión.',
+        'Para una comida íntima basta una lista de canciones. Si se va a bailar, casi nunca. Con tabla para decidir y pasos para preparar una lista que aguante toda la noche.',
       body: hochzeitOhneDjSpotifyPlaylistEs,
       seo: {
-        metaTitle: 'Boda sin DJ: ¿basta una lista de Spotify? | DJ Veys',
+        metaTitle: '¿DJ o lista de Spotify para la boda? | DJ Veys',
         metaDescription:
-          '¿Basta una lista de Spotify para su boda? Respuesta sincera: cuándo funciona, qué no puede hacer y la opción de un amigo como DJ.',
+          'Boda sin DJ: tabla para decidir, cómo preparar su lista de Spotify, qué equipo hace falta, la GEMA alemana y qué puede hacer un amigo.',
       },
+      sources: [
+        { label: 'Spotify: escuchar sin conexión (en inglés)', url: 'https://support.spotify.com/us/article/listen-offline/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: fundido entre canciones (en inglés)', url: 'https://support.spotify.com/us/article/crossfade-feature/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: uso en negocios y en público (en inglés)', url: 'https://support.spotify.com/us/article/spotify-public-commercial-use/', checkedAt: '2026-12-31' },
+        { label: 'GEMA: eventos y fiestas privadas (en inglés)', url: 'https://www.gema.de/en/musicusers/events', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'mariage-sans-dj-playlist-spotify',
-      title: 'Mariage sans DJ : une playlist Spotify suffit-elle ?',
+      title: 'DJ ou playlist ? Quand Spotify suffit pour un mariage',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Pour les petites fêtes centrées sur la conversation, une playlist Spotify suffit vraiment, et cet article le dit clairement. Cela ne devient critique qu\'à partir du moment où l\'on danse vraiment : lire la piste, les transitions, les annonces, le matériel et une solution de secours ne peuvent pas être écrits à l\'avance dans une liste. Avec un regard honnête sur l\'option « un ami fera le DJ » et un tableau d\'aide à la décision.',
+        'Pour un repas en petit comité, une playlist suffit. Si l’on veut danser, le plus souvent non. Avec un tableau pour décider et la méthode pour préparer une playlist qui tient toute la soirée.',
       body: hochzeitOhneDjSpotifyPlaylistFr,
       seo: {
-        metaTitle: 'Mariage sans DJ : une playlist suffit-elle ? | DJ Veys',
+        metaTitle: 'Mariage sans DJ : playlist ou DJ ? | DJ Veys',
         metaDescription:
-          'Une playlist Spotify suffit-elle pour votre mariage ? Réponse honnête : quand elle fonctionne, ce qu\'elle ne peut pas faire et l\'option d\'un ami DJ.',
+          'Spotify suffit-il pour un mariage ? Tableau de décision, playlist pas à pas, matériel, droits GEMA en Allemagne et ce qu’un ami peut assurer.',
       },
+      sources: [
+        { label: 'Spotify : écouter hors connexion (en anglais)', url: 'https://support.spotify.com/us/article/listen-offline/', checkedAt: '2026-12-31' },
+        { label: 'Spotify : fondu enchaîné entre les titres (en anglais)', url: 'https://support.spotify.com/us/article/crossfade-feature/', checkedAt: '2026-12-31' },
+        { label: 'Spotify : usage public et commercial (en anglais)', url: 'https://support.spotify.com/us/article/spotify-public-commercial-use/', checkedAt: '2026-12-31' },
+        { label: 'GEMA : événements et fêtes privées (en anglais)', url: 'https://www.gema.de/en/musicusers/events', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'bruiloft-zonder-dj-spotify-playlist',
-      title: 'Bruiloft zonder dj: is een Spotify-playlist genoeg?',
+      title: 'Bruiloft zonder dj: wanneer is een Spotify-playlist genoeg?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Voor kleine feesten waar gesprekken centraal staan, is een Spotify-playlist echt genoeg, en dit artikel zegt dat ronduit. Het wordt pas kritiek zodra er echt gedanst wordt: de dansvloer lezen, overgangen, aankondigingen, apparatuur en een terugvaloptie zijn niet vooraf in een lijst te schrijven. Met een eerlijke blik op de optie «een vriend draait wel» en een beslissingstabel.',
+        'Voor een etentje in kleine kring is een playlist genoeg. Wordt er gedanst, meestal niet. Met een keuzetabel en een stappenplan voor een afspeellijst die de avond volhoudt.',
       body: hochzeitOhneDjSpotifyPlaylistNl,
       seo: {
-        metaTitle: 'Bruiloft zonder dj: is een playlist genoeg? | DJ Veys',
+        metaTitle: 'Dj of playlist? Bruiloft zonder dj | DJ Veys',
         metaDescription:
-          'Is een Spotify-playlist genoeg voor uw bruiloft? Eerlijk antwoord: wanneer het werkt, wat een playlist niet kan en de optie van een vriend als dj.',
+          'Is Spotify genoeg voor uw bruiloft? Keuzetabel, stappenplan voor een eigen playlist, apparatuur, Duitse rechtenregels en een vriend als dj.',
       },
+      sources: [
+        { label: 'Spotify: muziek offline luisteren (Engels)', url: 'https://support.spotify.com/us/article/listen-offline/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: nummers laten overvloeien (Engels)', url: 'https://support.spotify.com/us/article/crossfade-feature/', checkedAt: '2026-12-31' },
+        { label: 'Spotify: gebruik in bedrijven en in het openbaar (Engels)', url: 'https://support.spotify.com/us/article/spotify-public-commercial-use/', checkedAt: '2026-12-31' },
+        { label: 'GEMA: evenementen en privéfeesten (Engels)', url: 'https://www.gema.de/en/musicusers/events', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

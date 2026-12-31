@@ -3,7 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
 import type { StaticPathname } from '@/lib/seo';
-import { getAnswerById, isReligiousAnswer, resolveAnswerText } from '@/content/answers';
+import { getAnswerById, isAnswerAuthoredIn, isReligiousAnswer, resolveAnswerText } from '@/content/answers';
 import { isIslamicLocale } from '@/content/islamic';
 import { getCityBySlug } from '@/content/cities';
 import { BLOG_ROUTE_LABEL_KEY, BLOG_ROUTE_LOCALES } from './route-labels';
@@ -62,26 +62,31 @@ export interface RelatedAnswerLinksProps {
 
 /**
  * `post.relatedAnswers` — GEO corpus entries from `@/content/answers`,
- * deep-linked to their anchor on `/fragen`.
+ * deep-linked to their anchor on `/fragen`, or on `/islamische-hochzeit` for
+ * the category that is answered there (see `getHubAnswers()`).
  *
  * The anchor has to exist for the link to be worth anything, and since the
  * religiously framed entries render only in tr/ku/ar (src/content/islamic.ts)
  * they are dropped everywhere else. Without this guard a German article
  * linking to `after-wedding-party` would point at `/fragen#after-wedding-party`
  * and land the reader at the top of a page that never mentions it.
+ *
+ * Entries not written in `locale` are dropped as well: `resolveAnswerText()`
+ * would put the German question on a Dutch, French or Spanish guide.
  */
 export function RelatedAnswerLinks({ ids, locale, title }: RelatedAnswerLinksProps) {
   if (!ids || ids.length === 0) return null;
   const answers = ids
     .map((id) => getAnswerById(id))
     .filter((answer): answer is NonNullable<ReturnType<typeof getAnswerById>> => Boolean(answer))
+    .filter((answer) => isAnswerAuthoredIn(answer, locale))
     .filter((answer) => isIslamicLocale(locale) || !isReligiousAnswer(answer));
   if (answers.length === 0) return null;
 
   return (
     <LinkPillSection title={title}>
       {answers.map((answer) => (
-        <Link key={answer.id} href={{ pathname: '/fragen', hash: answer.id }} className={pillClass}>
+        <Link key={answer.id} href={{ pathname: answer.category === 'islamisch' ? '/islamische-hochzeit' : '/fragen', hash: answer.id }} className={pillClass}>
           {resolveAnswerText(answer.q, locale)}
         </Link>
       ))}

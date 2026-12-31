@@ -8,689 +8,811 @@ import type { BlogPost } from './types';
  * terms and points to `/pakete` + `/anfrage` for DJ Veys's own (request-based) figures —
  * see docs/BLOG-PLAN.md "cannibalization notes" for why this split is intentional.
  *
- * The only concrete € figures in this post are explicitly attributed to "mehrere
- * bundesweite Hochzeitsportale" (a live web search across several independent German
- * wedding/DJ cost pages, July 2026 — ranges seen: ~900–3.000 €, ~1.500–3.000 €,
- * ~1.500–4.000 €, and ~800–1.600 € for an "erfahrener DJ"). None of it is presented as
- * DJ Veys's own pricing — `.claude/BRAND-FACTS.md` and `packages.ts` both mandate
- * "Preis auf Anfrage" until the client supplies real figures.
+ * Every € figure in this post comes from the pages listed in `sources` below (each
+ * opened and compared on 2026-12-31), plus one DJ agency for Turkish weddings that the
+ * text describes without naming, because it is a competitor:
+ * https://www.firstclass-dj.de/dj-buchen-fuer-tuerkische-hochzeit/
+ * None of it is presented as DJ Veys's own pricing — `.claude/BRAND-FACTS.md` and
+ * `packages.ts` both mandate "Preis auf Anfrage" until the client supplies real
+ * figures. Recheck the sources before changing a number.
  */
 export const wasKostetDe = `
-## Warum es keine einzelne, ehrliche Zahl gibt
+Alle Beträge auf dieser Seite sind Marktwerte aus öffentlich zugänglichen Quellen, gelesen im
+Dezember 2026. Für Hochzeiten im Jahr 2027 sind sie eine Orientierung, es sind aber nicht die Preise
+von DJ Veys. Seinen Preis nennt er im schriftlichen Angebot, weil er vom Ablauf, von der Gästezahl
+und vom Ort abhängt.
 
-"Was kostet ein Hochzeits-DJ?" ist eine der meistgesuchten Fragen bei der
-Hochzeitsplanung — und gleichzeitig eine, auf die es keine seriöse Einheitsantwort gibt.
-Wer eine einzelne Zahl verspricht, vereinfacht entweder zu stark oder hat sie sich
-ausgedacht. Was sich dagegen seriös beantworten lässt: welche Faktoren den Preis
-tatsächlich treiben, in welcher Größenordnung sich der Markt bundesweit bewegt, und
-worauf beim Vergleichen von Angeboten zu achten ist.
+## Was kostet ein Hochzeits-DJ für acht Stunden?
 
-## Die Größenordnung: was der Markt hergibt
+Für acht Stunden mit eigener Anlage und Licht liegen die meisten veröffentlichten Preise zwischen
+1.000 und 2.000 Euro. Kurze Einsätze bis vier Stunden ohne eigene Technik beginnen bei rund 500
+Euro. Angebote mit großer Lichtshow beginnen bei rund 2.000 Euro.
 
-Mehrere bundesweite Hochzeitsportale und DJ-Anbieter nennen unabhängig voneinander
-ähnliche Spannen für einen Hochzeits-DJ in Deutschland: grob zwischen 900 und 3.000 Euro
-pro Abend, mit Ausreißern bis etwa 4.000 Euro im gehobenen Segment, und mit niedrigeren
-Beträgen ab rund 800 Euro für kürzere oder einfachere Buchungen. Diese Spannen sind
-**allgemeine Marktbeobachtungen aus öffentlich zugänglichen Quellen, keine DJ Veys-Preise**
-— seine eigenen Pakete werden individuell nach Spielzeit, Gästezahl und Technikbedarf
-kalkuliert und erst nach dem Planungsgespräch als schriftliches Angebot ausgewiesen.
+| Quelle | Leistung | Preis |
+|---|---|---|
+| Herzblatt Journal, 15 Preislisten, Oktober 2026 | mindestens 8 Stunden mit Ton und Licht, rund 70 Gäste | 799 bis 2.648 Euro, die mittlere Hälfte 1.025 bis 1.750 Euro |
+| Herzblatt Journal, dieselben Listen | mindestens 6 Stunden mit Ton und Licht, rund 70 Gäste | 749 bis 2.499 Euro, die mittlere Hälfte 930 bis 1.600 Euro |
+| Bridebook, gelesen im Dezember 2026 | erfahrener Hochzeits-DJ bis 8 Stunden, mit Ton und Licht | rund 1.000 bis 1.500 Euro |
+| party-music.info, September 2026 | rund 5 Stunden mit Technik, 60 bis 150 Gäste | 800 bis 1.500 Euro |
+| Seite einer DJ-Agentur, Dezember 2026 | türkische oder deutsch-türkische Hochzeit, 5 bis 8 Stunden | rund 1.500 bis 2.000 Euro |
 
-Warum ist die Spanne so breit? Weil "Hochzeits-DJ" kein standardisiertes Produkt ist.
-Ein reiner Auflege-Service für vier Stunden ohne eigene Technik liegt woanders als ein
-Anbieter mit eigener Ton- und Lichtanlage, mehrsprachiger Moderation und Live-Musik.
+Die Stichprobe mit den 15 Preislisten ist klein, und wer Preise offen ins Netz stellt, muss nicht
+typisch sein. Für Baden-Württemberg allein gibt es keine belastbare Zahl. Unter den 15 lagen die
+vier Anbieter aus Hessen, Bayern und Baden-Württemberg für acht Stunden bei 1.850 Euro oder mehr.
+Eine Gegenprobe derselben Redaktion mit 24 Listen enthielt aber auch ein Münchner Team und eine
+Agentur aus Baden-Württemberg mit 1.250 und 1.400 Euro. party-music.info setzt für Stuttgart 15 bis
+25 Prozent mehr an.
 
-## Die vier Faktoren, die den Preis wirklich treiben
+## Wovon hängt der Preis ab?
 
-| Faktor | Was sich dahinter verbirgt |
+| Punkt | Was sich dadurch ändert |
 |---|---|
-| Spielzeit | Vier Stunden reiner DJ-Set unterscheiden sich deutlich von einem Paket, das vom Sektempfang bis zum Ausklang reicht |
-| Gästezahl | Mehr Gäste bedeuten meist mehr Beschallungsleistung und oft eine größere Tanzfläche |
-| Technikbedarf | Eine Anlage, zusätzliches Licht, Uplights, mehrere Zonen oder eine zweite Location wirken sich direkt auf den Aufwand aus |
-| Zusatzleistungen | Moderation, Live-Musik, Beschallung der freien Trauung oder eine zweite Location kosten Vorbereitungszeit, unabhängig vom reinen Auflegen |
+| Spielzeit | Vom Sektempfang bis drei Uhr nachts sind es schnell zehn Stunden. |
+| Gästezahl | Mehr Gäste brauchen mehr Lautsprecher, in großen Sälen auch einen zweiten Standort. |
+| Technik | Funkmikrofone, Bodenstrahler, bewegliches Licht und Ton im Nebenraum brauchen Material und Aufbauzeit. |
+| Zusätze | Moderation in zwei Sprachen, Live-Musik oder eine Trauung im Freien brauchen mehr Vorbereitung. |
 
-Dazu kommt die Anfahrt: Ein DJ mit Sitz in der Nähe der Location kalkuliert anders als
-einer, der für dieselbe Feier 150 Kilometer und eine Übernachtung einplanen muss.
+Dazu kommt die Anfahrt. Je nach Anbieter sind 20 bis 100 Kilometer enthalten. Danach kostet der
+Kilometer meist 0,40 bis 0,90 Euro.
 
-## Warum so wenige Anbieter ihre Preise öffentlich nennen
+## Was kommt oft noch dazu?
 
-Ein auffälliges Muster in diesem Markt: Die meisten Hochzeits-DJs — auch in
-Baden-Württemberg — veröffentlichen keine konkreten Zahlen auf ihrer Website, sondern
-verweisen auf ein individuelles Angebot. Das liegt selten an mangelnder Transparenz,
-sondern daran, dass der oben beschriebene Faktoren-Mix pro Feier zu unterschiedlich ist,
-um ihn seriös in eine einzige Zahl zu pressen. Ein Fixpreis, der für eine kleine
-Standesamtsfeier genauso gilt wie für eine große Hochzeit mit zwei Zonen und Live-Band,
-wäre entweder für die eine Seite zu teuer oder für die andere zu knapp kalkuliert.
+- **Verlängerung:** 60 bis 150 Euro je Stunde. Der mittlere Wert aus zwölf Preislisten liegt bei 100
+  Euro.
+- **Ton und Mikrofon für Trauung oder Sektempfang:** 120 bis 350 Euro, wenn dafür eine eigene Anlage
+  nötig ist.
+- **Mehr Licht, Nebel oder ein zweiter Raum:** 150 bis 600 Euro.
+- **Übernachtung bei langen Strecken:** Zwei der ausgewerteten Anbieter berechnen pauschal 100 und
+  110 Euro.
+- **Essen:** Der DJ ist mit Aufbau oft länger als zehn Stunden vor Ort. Melden Sie ihn beim Caterer
+  mit an.
 
-Das bedeutet für Sie als Paar: Ein schriftliches, individuelles Angebot nach einem
-Vorgespräch ist in diesem Markt der Normalfall, kein schlechtes Zeichen. Wichtig ist
-nicht, ob ein Anbieter vorab eine Zahl nennt, sondern ob das Angebot danach
-nachvollziehbar aufgeschlüsselt ist.
+## Rechenbeispiel: 40 Gäste und 180 Gäste
 
-## Worauf beim Vergleich von Angeboten wirklich achten
+Bei 40 Gästen, sechs Stunden und einem Raum reicht eine Anlage mit Grundlicht. Dafür nennen die
+Preislisten meist 930 bis 1.600 Euro.
 
-- **Ist die Anfahrt bereits enthalten oder kommt sie separat dazu?** Ein Angebot ohne
-  diese Angabe ist unvollständig.
-- **Ist die Spielzeit klar begrenzt oder gibt es einen fließenden Übergang, für den
-  Mehrstunden separat berechnet werden?**
-- **Sind Moderation und eventuelle Live-Musik im Preis enthalten oder Zusatzposten?**
-- **Wie viel Technik ist tatsächlich eingeschlossen** — reicht die Anlage für die
-  Gästezahl, oder ist ein Upgrade nötig?
-- **Gibt es einen schriftlichen Vertrag**, der Leistungen, Zeiten und Preis fixiert?
+Bei 180 Gästen, zehn Stunden, Sektempfang und langer Tanzfläche rechnen Sie mit denselben
+Marktwerten so:
 
-Das günstigste Angebot ist selten das beste, wenn zentrale Punkte wie Technikumfang oder
-Anfahrt erst nachträglich auftauchen.
+| Posten | Marktwert |
+|---|---|
+| 8 Stunden mit Ton und Licht | 1.025 bis 1.750 Euro |
+| 2 Stunden Verlängerung | rund 200 Euro |
+| Ton und Mikrofon für den Sektempfang | 120 bis 350 Euro |
+| Zusätzliches Licht | 150 bis 600 Euro |
+| **Summe** | **rund 1.500 bis 2.900 Euro** |
 
-## Günstiger Hochzeits-DJ — Chance oder Risiko?
+Die Preise aus den 15 Listen gelten für rund 70 Gäste. Für 180 Gäste braucht der DJ eine größere
+Anlage, deshalb ist die obere Hälfte dieser Spanne wahrscheinlicher.
 
-Ein niedriger Preis ist kein Fehler — er verlangt nur eine zweite Frage: Was ist dafür im
-Umfang enthalten? Der Markt reicht vom Hobby-DJ über nebenberufliche bis zu professionellen
-Anbietern, und die Leistungsumfänge dieser Stufen unterscheiden sich stärker als ihre
-Preise. Prüfbare Warnsignale sind unabhängig vom Preis dieselben: kein schriftlicher
-Vertrag, keine eigene Technik mit Backup, keine klare Antwort auf die Frage, wer am Abend
-tatsächlich auflegt. Wer drei Angebote nebeneinanderlegt, vergleicht deshalb am besten
-nicht die Endsummen, sondern Spielzeit, Technikumfang und die Person dahinter.
+## Was steckt in den Paketen von DJ Veys?
 
-## Versteckte Kostenpunkte, die häufig übersehen werden
+| Paket | Spielzeit | Gäste | Umfang |
+|---|---|---|---|
+| Essential | bis 6 Stunden | bis 80 | Tonanlage, Grundlicht, Funkmikrofon, Planungsgespräch |
+| Signature | bis 10 Stunden | bis 150 | dazu Musik zu Trauung und Sektempfang, Bodenstrahler, zweites Lautsprecher-Set |
+| Prestige | ohne feste Grenze | ab 150 | dazu bewegliches Licht, Bühnennebel, Techniker vor Ort, Besichtigung der Location |
 
-Neben den vier großen Preistreibern gibt es eine Reihe kleinerer Posten, die in einem
-unvollständigen Angebot gerne fehlen und später als Überraschung auftauchen:
+Auf- und Abbau, Ersatztechnik und die Anfahrt bis 50 Kilometer um Stuttgart gehören zu jedem Paket.
 
-- **Überstunden:** Was kostet es, wenn die Feier länger geht als gebucht? Ein fester
-  Stundensatz für Verlängerungen sollte bereits im Angebot stehen, nicht erst am Abend
-  ausgehandelt werden.
-- **Auf- und Abbauzeit:** Manche Anbieter rechnen Auf- und Abbau in die gebuchte
-  Spielzeit ein, andere nicht. Der Unterschied kann eine volle Stunde effektiver
-  Spielzeit ausmachen.
-- **Zweite Location:** Findet die Zeremonie an einem anderen Ort statt als die Feier
-  selbst, kann ein Technik-Umzug zusätzlich berechnet werden.
-- **Individuelle Wünsche mit Vorbereitungsaufwand:** Ein aufwendiges Mashup für den
-  Eröffnungstanz oder eine besonders umfangreiche Musikwunschliste bedeuten
-  Vorbereitungszeit, die nicht jeder Anbieter automatisch einpreist.
+## Wie vergleiche ich zwei Angebote?
 
-Ein vollständiges Angebot sollte all diese Punkte entweder explizit einschließen oder
-explizit ausschließen — "kommt auf die Situation an" ist keine ausreichende Antwort vor
-der Unterschrift.
+Vergleichen Sie zuerst den Umfang, dann die Summe. Diese Fragen können Sie kopieren und jedem
+Anbieter schicken:
 
-## Ein Beispiel, wie der Umfang den Preis verändert
+1. Wie viele Stunden sind enthalten, und zählt der Aufbau mit?
+2. Was kostet jede weitere Stunde, und wie lange können Sie bleiben?
+3. Sind Anfahrt und Übernachtung enthalten?
+4. Reicht Ihre Anlage für unsere Gästezahl und unseren Saal?
+5. Sind Moderation und Funkmikrofone dabei?
+6. Wer legt am Abend auf, und wer kommt bei Krankheit?
+7. Ist das der Endpreis, und steht alles im Vertrag?
 
-Ohne eine konkrete Zahl zu nennen, lässt sich die Wirkung des Umfangs anhand von zwei
-gegenläufigen Beispielen greifbar machen. Eine kleinere Feier mit 40 Gästen, vier
-Stunden Spielzeit, einer einzelnen Location und ohne Zusatzleistungen bewegt sich
-naturgemäß am unteren Ende der weiter oben genannten Marktspanne. Eine große Hochzeit
-mit 180 Gästen, einem durchgehenden Abend von Sektempfang bis in die Nacht, zwei
-Beschallungszonen, Moderation auf mehreren Sprachen und einer Live-Musik-Komponente
-bewegt sich naturgemäß am oberen Ende — nicht, weil der Anbieter "teurer" ist, sondern
-weil der tatsächliche Aufwand ein anderer ist. Wer zwei Angebote vergleicht, sollte
-deshalb immer fragen, ob beide von einem vergleichbaren Umfang ausgehen, bevor die
-reinen Endsummen gegenübergestellt werden.
+Die letzte Frage lohnt sich, weil manche Anbieter Nettopreise nennen.
 
-## Wie DJ Veys das handhabt
+## Ist ein günstiger DJ ein Risiko?
 
-Statt einer pauschalen Zahl gibt es auf der Paketübersicht drei Stufen mit klar
-definiertem Rahmen — Spielzeit, maximale Gästezahl und Technikumfang je Paket. Die
-konkrete Zahl entsteht erst nach dem Planungsgespräch, in dem Ihre tatsächlichen
-Anforderungen geklärt werden, und wird dann schriftlich als individuelles Angebot
-festgehalten. Anfahrt innerhalb eines definierten Radius um Stuttgart ist dabei bereits
-eingerechnet, weitere Strecken werden transparent ausgewiesen.
+Ein niedriger Preis ist noch kein Warnzeichen. Vier Stunden in einem Saal mit fest eingebauter
+Anlage dürfen weniger kosten als eine ganze Nacht mit mitgebrachter Technik. Ein Warnzeichen ist,
+wenn es keinen schriftlichen Vertrag gibt, wenn kein Ersatzgerät dabei ist oder wenn offen bleibt,
+wer am Abend auflegt. Das gilt auch bei teuren Angeboten.
 
-## Fazit
+## Warum nennen manche Anbieter erst nach dem Gespräch einen Preis?
 
-Es gibt keine einzelne ehrliche Zahl für "was kostet ein Hochzeits-DJ", aber es gibt
-nachvollziehbare Faktoren, die den Preis erklären, und eine grobe Marktorientierung, an
-der Sie sich orientieren können. Wichtiger als die Zahl selbst ist die Frage, ob ein
-Angebot transparent aufgeschlüsselt ist. Wer für die eigene Feier eine konkrete,
-individuelle Einschätzung möchte, kann diese über die Paketübersicht und eine
-unverbindliche Anfrage einholen.
+Einige DJs veröffentlichen Paketpreise, andere rechnen nach einem Gespräch. Beides ist üblich. Bei
+einer Feier mit Kına am Vorabend, Gelin Alma und zwei Sprachen am Mikrofon steht der Aufwand erst
+fest, wenn der Ablauf bekannt ist.
+
+## So bekommen Sie Ihren Preis
+
+Schreiben Sie Datum, Ort, Location und ungefähre Gästezahl. Innerhalb von 24 Stunden wissen Sie, ob
+der Termin frei ist. Nach dem Planungsgespräch per Video oder Telefon bekommen Sie das Angebot
+schriftlich, mit jedem Posten einzeln.
+
+## Häufige Fragen
+
+### Was kostet ein DJ für eine türkische Hochzeit?
+
+Eine DJ-Agentur nennt auf ihrer Seite zu türkischen Hochzeiten rund 1.500 bis 2.000 Euro für fünf
+bis acht Stunden. Mit 300 Gästen, Live-Musik oder Kına am Vorabend steigen Aufwand und Preis.
+
+### Was kostet eine Stunde DJ?
+
+Eine Verlängerungsstunde kostet 60 bis 150 Euro. Den Paketpreis können Sie nicht durch die Stunden
+teilen, denn Vorbereitung, Fahrt und Aufbau fallen nur einmal an.
+
+### Ist es im Winter oder unter der Woche günstiger?
+
+Bei manchen Anbietern ja. Ein DJ aus Hannover verlangt von November bis April 200 Euro weniger und
+zieht unter der Woche 50 Euro ab. Ein DJ aus dem Berliner Umland gibt montags bis donnerstags 10
+Prozent Rabatt. Beide stehen in der Auswertung des Herzblatt Journals.
 `.trim();
 
 export const wasKostetTr = `
-## Neden tek bir dürüst rakam yok
+Bu sayfadaki bütün tutarlar, herkese açık kaynaklardan Aralık 2026’da okuduğumuz piyasa
+değerleridir. 2027 düğünleri için yol gösterir, ama DJ Veys’in fiyatları değildir. O kendi fiyatını
+yazılı teklifte verir, çünkü fiyat akışa, misafir sayısına ve yere göre değişir.
 
-"Bir düğün DJ'i ne kadara mal olur?" düğün planlamasında en çok aranan sorulardan biri —
-ve aynı zamanda tek bir ciddi cevabı olmayan bir soru. Tek bir rakam vaat eden ya çok
-basitleştiriyor ya da uyduruyor demektir. Buna karşılık ciddi şekilde cevaplanabilecek
-şey şu: fiyatı gerçekten neyin belirlediği, pazarın Almanya genelinde hangi aralıkta
-hareket ettiği ve tekliflerin karşılaştırılmasında nelere dikkat edilmesi gerektiği.
+## Düğünde DJ sekiz saat için ne kadar?
 
-## Büyüklük düzeyi: pazar ne gösteriyor
+Kendi ses sistemi ve ışığıyla sekiz saat için yayımlanan fiyatların çoğu 1.000 ile 2.000 €
+arasındadır. Kendi ekipmanı olmadan dört saate kadar süren kısa işler yaklaşık 500 €’dan başlar.
+Büyük ışık gösterisi içeren teklifler yaklaşık 2.000 €’dan başlar.
 
-Almanya genelindeki birçok düğün portalı ve DJ sağlayıcısı, birbirinden bağımsız olarak
-benzer aralıklar veriyor: bir akşam için kabaca 900 ile 3.000 Euro arasında, üst
-segmentte 4.000 Euro'ya kadar çıkan istisnalarla, daha kısa ya da basit rezervasyonlar
-için 800 Euro civarından başlayan tutarlarla. Bu aralıklar **genel pazar
-gözlemleridir, DJ Veys'in fiyatları değildir** — kendi paketleri çalma süresi, misafir
-sayısı ve teknik ihtiyaca göre bireysel hesaplanır ve ancak planlama görüşmesinden sonra
-yazılı bir teklif olarak sunulur.
+| Kaynak | Hizmet | Fiyat |
+|---|---|---|
+| Herzblatt Journal, 15 fiyat listesi, Ekim 2026 | en az 8 saat, ses ve ışık dahil, yaklaşık 70 misafir | 799–2.648 €, ortadaki yarı 1.025–1.750 € |
+| Herzblatt Journal, aynı listeler | en az 6 saat, ses ve ışık dahil, yaklaşık 70 misafir | 749–2.499 €, ortadaki yarı 930–1.600 € |
+| Bridebook, Aralık 2026’da okundu | deneyimli düğün DJ’i, 8 saate kadar, ses ve ışık dahil | yaklaşık 1.000–1.500 € |
+| party-music.info, Eylül 2026 | yaklaşık 5 saat, ekipman dahil, 60–150 misafir | 800–1.500 € |
+| Bir DJ ajansının sayfası, Aralık 2026 | Türk veya Alman-Türk düğünü, 5–8 saat | yaklaşık 1.500–2.000 € |
 
-## Fiyatı gerçekten belirleyen dört etken
+15 fiyat listesinden oluşan örneklem küçüktür. Fiyatını internette açıkça yayımlayanlar da herkesi
+temsil etmeyebilir. Yalnızca Baden-Württemberg için güvenilir bir rakam yok. Bu 15 firma içinde
+Hessen, Bavyera ve Baden-Württemberg’den olan dördü sekiz saat için 1.850 € veya daha fazlasını
+istiyordu. Aynı yayının 24 listeyle yaptığı kontrolde ise Münih’ten bir ekip ve
+Baden-Württemberg’den bir ajans 1.250 ve 1.400 € ile daha uygundu. party-music.info, Stuttgart için
+yüzde 15 ile 25 daha fazlasını öngörüyor.
 
-| Etken | Neyi ifade ediyor |
+## Düğün DJ fiyatını ne belirler?
+
+| Kalem | Neyi değiştirir |
 |---|---|
-| Çalma süresi | Dört saatlik sade bir DJ seti ile kokteylden gecenin sonuna kadar süren bir paket birbirinden çok farklıdır |
-| Misafir sayısı | Daha fazla misafir genellikle daha güçlü bir ses sistemi ve daha büyük bir dans pisti gerektirir |
-| Teknik ihtiyaç | Ek ışık, uplight, birden fazla bölge ya da ikinci bir mekân doğrudan maliyeti etkiler |
-| Ek hizmetler | Sunum, canlı müzik ya da açık hava töreninin seslendirilmesi, sadece müzik çalmaktan bağımsız hazırlık gerektirir |
+| Çalma süresi | Kokteylden (Sektempfang) gece üçe kadar süre kolayca on saati bulur. |
+| Misafir sayısı | Daha çok misafir daha çok hoparlör ister, büyük salonlarda ikinci bir ses noktası da gerekir. |
+| Ekipman | Telsiz mikrofon, yer spotları, hareketli ışık ve yan odaya ses için malzeme ve kurulum süresi gerekir. |
+| Ek hizmetler | İki dilde sunuculuk, canlı müzik veya açık havada nikâh töreni daha fazla hazırlık ister. |
 
-## Neden bu kadar az sağlayıcı fiyatını açıkça paylaşıyor
+Buna yol masrafı eklenir. Firmaya göre 20 ile 100 kilometre fiyata dahildir. Sonrası için kilometre
+başına çoğunlukla 0,40–0,90 € alınır.
 
-Bu pazarda dikkat çekici bir örüntü var: Baden-Württemberg'deki dahil çoğu düğün DJ'i
-web sitesinde somut bir rakam vermiyor, bireysel teklife yönlendiriyor. Bunun nedeni
-genellikle şeffaflık eksikliği değil, yukarıdaki etken karışımının her düğün için o
-kadar farklı olması ki tek bir rakama sığdırmak ciddi olmaz. Küçük bir nikah dairesi
-kutlaması için de, iki bölgeli ve canlı gruplu büyük bir düğün için de aynı sabit fiyat
-uygulamak, bir taraf için çok pahalı, diğeri için çok yetersiz kalırdı.
+## Fiyata sıkça neler eklenir?
 
-Sizin için bunun anlamı: bir ön görüşmenin ardından yazılı, bireysel bir teklif almak bu
-pazarda kural, kötü bir işaret değil. Önemli olan bir sağlayıcının önceden bir rakam
-verip vermediği değil, teklifin sonrasında anlaşılır şekilde ayrıştırılmış olmasıdır.
+- **Ek saat:** saat başına 60–150 €. On iki fiyat listesinin ortanca değeri 100 €’dur.
+- **Nikâh töreni veya kokteyl için ses ve mikrofon:** bunun için ayrı bir ses sistemi gerekiyorsa
+  120–350 €.
+- **Daha fazla ışık, sis veya ikinci bir salon:** 150–600 €.
+- **Uzak mesafede konaklama:** incelenen firmalardan ikisi sabit 100 ve 110 € alıyor.
+- **Yemek:** DJ kurulumla birlikte çoğu zaman on saatten uzun süre oradadır. Onu da yemek firmasına
+  (Caterer) bildirin.
 
-## Teklifleri karşılaştırırken gerçekten nelere bakılmalı
+## Örnek hesap: 40 misafir ve 180 misafir
 
-- Ulaşım fiyata dahil mi, yoksa ayrıca mı ekleniyor?
-- Çalma süresi net mi, yoksa ek saatler ayrıca mı ücretlendiriliyor?
-- Sunum ve varsa canlı müzik fiyata dahil mi, yoksa ek kalem mi?
-- Teknik kapsam misafir sayısına gerçekten yetiyor mu?
-- Hizmetleri, süreleri ve fiyatı sabitleyen yazılı bir sözleşme var mı?
+40 misafir, altı saat ve tek salon için temel ışıklı bir ses sistemi yeter. Fiyat listeleri bunun
+için çoğunlukla 930–1.600 € gösteriyor.
 
-## Ucuz düğün DJ'i — fırsat mı, risk mi?
+180 misafir, on saat, kokteyl ve uzun süre dolu bir dans pisti için aynı piyasa değerleriyle hesap
+şöyle çıkar:
 
-Düşük fiyat bir hata değildir — yalnızca ikinci bir soruyu zorunlu kılar: Bu fiyata kapsam
-olarak ne dahil? Pazar, hobi olarak çalanlardan yarı zamanlılara ve profesyonel
-sağlayıcılara uzanır ve bu basamakların hizmet kapsamları, fiyatlarından daha fazla
-farklılaşır. Denetlenebilir uyarı işaretleri fiyattan bağımsız olarak aynıdır: yazılı
-sözleşme yok, yedekli kendi ekipmanı yok, akşam gerçekte kimin çalacağı sorusuna net yanıt
-yok. Üç teklifi yan yana koyan, bu yüzden en iyisi toplam rakamları değil çalma süresini,
-teknik kapsamı ve arkasındaki kişiyi karşılaştırır.
+| Kalem | Piyasa değeri |
+|---|---|
+| 8 saat, ses ve ışık dahil | 1.025–1.750 € |
+| 2 ek saat | yaklaşık 200 € |
+| Kokteyl için ses ve mikrofon | 120–350 € |
+| Ek ışık | 150–600 € |
+| **Toplam** | **yaklaşık 1.500–2.900 €** |
 
-## Sık gözden kaçan gizli maliyet kalemleri
+15 listedeki fiyatlar yaklaşık 70 misafir içindir. 180 misafirde DJ’in daha büyük bir ses sistemi
+gerekir. Bu yüzden aralığın üst yarısı daha olasıdır.
 
-Dört büyük fiyat etkeninin yanında, eksik bir teklifte sıkça yer almayan ve sonradan
-sürpriz olarak ortaya çıkan bazı küçük kalemler var:
+## DJ Veys paketlerinde neler var?
 
-- **Fazla mesai:** Kutlama rezerve edilenden uzun sürerse ne olur? Uzatmalar için sabit
-  bir saatlik ücret, akşam pazarlık edilmek yerine baştan teklifte yer almalı.
-- **Kurulum ve toplama süresi:** Bazı sağlayıcılar kurulum ve toplamayı rezerve edilen
-  çalma süresine dahil eder, bazıları etmez. Fark, tam bir saatlik etkin çalma süresine
-  denk gelebilir.
-- **İkinci mekân:** Tören, kutlamadan farklı bir yerde yapılıyorsa, ekipman taşıması ek
-  olarak ücretlendirilebilir.
-- **Hazırlık gerektiren özel istekler:** Açılış dansı için özel bir mashup ya da
-  kapsamlı bir müzik istek listesi, her sağlayıcının otomatik olarak fiyata dahil
-  etmeyebileceği bir hazırlık süresi gerektirir.
+| Paket | Çalma süresi | Misafir | Kapsam |
+|---|---|---|---|
+| Essential | 6 saate kadar | 80 kişiye kadar | ses sistemi, temel ışık, telsiz mikrofon, planlama görüşmesi |
+| Signature | 10 saate kadar | 150 kişiye kadar | ek olarak nikâh töreni ve kokteyl müziği, yer spotları, ikinci hoparlör takımı |
+| Prestige | sabit sınır yok | 150 kişiden itibaren | ek olarak hareketli ışık, sis efekti, salonda teknisyen, salon keşfi |
 
-## Kapsamın fiyatı nasıl değiştirdiğine bir örnek
+Kurulum ve toplama, yedek ekipman ve Stuttgart çevresinde 50 kilometreye kadar ulaşım her pakete
+dahildir.
 
-Somut bir rakam vermeden, kapsamın etkisini iki zıt örnekle somutlaştırmak mümkün: 40
-davetlili, dört saatlik, tek mekânlı ve ek hizmetsiz küçük bir kutlama, doğal olarak
-yukarıda belirtilen pazar aralığının alt ucunda yer alır. 180 davetlili, kokteylden
-geceye kadar süren, iki ses bölgesi, çok dilli sunum ve canlı müzik unsuru olan büyük
-bir düğün ise doğal olarak üst uçta yer alır — sağlayıcı "daha pahalı" olduğu için değil,
-gerçek iş yükü farklı olduğu için. İki teklifi karşılaştıranlar, sadece toplam tutarları
-yan yana koymadan önce her ikisinin de karşılaştırılabilir bir kapsamdan yola çıkıp
-çıkmadığını sormalı.
+## İki teklif nasıl karşılaştırılır?
 
-## DJ Veys bunu nasıl ele alıyor
+Önce kapsamı, sonra toplam tutarı karşılaştırın. Aşağıdaki soruları kopyalayıp her firmaya
+gönderebilirsiniz:
 
-Sabit bir rakam yerine paket sayfasında net tanımlanmış üç kademe bulunur — her paket
-için çalma süresi, azami misafir sayısı ve teknik kapsam. Somut rakam, planlama
-görüşmesinden sonra gerçek ihtiyaçlarınız netleştikten sonra ortaya çıkar ve bireysel bir
-teklif olarak yazılı hâle getirilir.
+1. Kaç saat dahil ve kurulum bu süreye sayılıyor mu?
+2. Her ek saat ne kadar ve en geç kaça kadar kalabiliyorsunuz?
+3. Ulaşım ve konaklama dahil mi?
+4. Ses sisteminiz misafir sayımıza ve salonumuza yeter mi?
+5. Sunuculuk ve telsiz mikrofonlar dahil mi?
+6. O akşam kim çalacak ve hastalık durumunda yerine kim gelecek?
+7. Bu son fiyat mı ve her şey sözleşmede yazıyor mu?
 
-## Sonuç
+Son soruyu sormaya değer, çünkü bazı firmalar KDV hariç (net) fiyat söylüyor.
 
-"Bir düğün DJ'i ne kadara mal olur?" sorusunun tek bir dürüst cevabı yok, ama fiyatı
-açıklayan somut etkenler ve yönelebileceğiniz kabaca bir pazar aralığı var. Rakamın
-kendisinden daha önemlisi, teklifin şeffaf şekilde ayrıştırılmış olmasıdır. Kendi
-düğününüz için somut bir değerlendirme isterseniz paket sayfası ve ücretsiz bir talep
-formu bu konuda yardımcı olur.
+## Uygun fiyatlı DJ riskli mi?
+
+Düşük fiyat tek başına bir uyarı işareti değildir. Sabit ses sistemi olan bir salonda dört saat,
+kendi ekipmanıyla bütün bir geceden daha ucuz olabilir. Yazılı sözleşme yoksa, yedek cihaz
+getirilmiyorsa veya akşam kimin çalacağı belli değilse dikkat edin. Bu, pahalı teklifler için de
+geçerlidir.
+
+## Neden bazı DJ’ler fiyatı ancak görüşmeden sonra söylüyor?
+
+Bazı DJ’ler paket fiyatlarını yayımlar, bazıları görüşmeden sonra hesaplar. İkisi de olağandır. Bir
+gün önce kına, düğün günü gelin alma ve mikrofonda iki dil varsa iş yükü ancak akış belli olunca
+netleşir.
+
+## Kendi fiyatınızı nasıl öğrenirsiniz?
+
+Tarihi, şehri, düğün salonunu ve yaklaşık misafir sayısını yazın. Tarihin boş olup olmadığını 24
+saat içinde öğrenirsiniz. Görüntülü veya telefonla yapılan planlama görüşmesinden sonra her kalemin
+ayrı yazıldığı teklifi alırsınız.
+
+## Sık sorulanlar
+
+### Türk düğünü için DJ ne kadar?
+
+Bir DJ ajansı, Türk düğünleriyle ilgili sayfasında beş ile sekiz saat için yaklaşık 1.500–2.000 €
+veriyor. 300 misafir, canlı müzik veya bir gün önce kına olduğunda iş yükü ve fiyat artar.
+
+### Bir DJ’in saati ne kadar?
+
+Uzatmada her ek saat 60–150 € tutar. Paket fiyatını saat sayısına bölemezsiniz, çünkü hazırlık, yol
+ve kurulum yalnızca bir kez yapılır.
+
+### Kışın veya hafta içinde daha ucuz mu?
+
+Bazı firmalarda evet. Hannover’den bir DJ, Kasım–Nisan arasında 200 € daha az alıyor ve hafta içi 50
+€ indirim yapıyor. Berlin çevresinden bir DJ, pazartesiden perşembeye yüzde 10 indirim yapıyor.
+İkisi de Herzblatt Journal’ın incelemesinde geçiyor.
 `.trim();
 
 export const wasKostetEn = `
-## Why there's no single honest number
+All amounts on this page are market figures for Germany from publicly available sources, read in
+December 2026. They are a guide for weddings in 2027, not DJ Veys’s prices. He states his price in a
+written quote, because it depends on the running order, the number of guests and the location.
 
-"How much does a wedding DJ cost?" is one of the most-searched questions in wedding
-planning — and also one with no serious single answer. Anyone promising one flat figure
-is either oversimplifying or making it up. What can be answered honestly: which factors
-actually drive the price, roughly where the German market sits, and what to check when
-comparing quotes.
+## How much is a wedding DJ for eight hours?
 
-## The order of magnitude: what the market shows
+For eight hours with their own sound system and lights, most published prices lie between €1,000 and
+€2,000. Short bookings of up to four hours without their own equipment start at around €500. Offers
+with a large light show start at around €2,000.
 
-Several nationwide German wedding portals and DJ providers independently cite similar
-ranges for a wedding DJ in Germany: roughly 900 to 3,000 euros per evening, with
-outliers up to around 4,000 euros at the premium end, and lower amounts from around 800
-euros for shorter or simpler bookings. These ranges are **general market observations,
-not DJ Veys's own pricing** — his packages are calculated individually based on playing
-time, guest count and technical needs, and only turn into a written quote after the
-planning call.
+| Source | Service | Price |
+|---|---|---|
+| Herzblatt Journal, 15 price lists, October 2026 | at least 8 hours with sound and lighting, around 70 guests | €799 to €2,648, the middle half €1,025 to €1,750 |
+| Herzblatt Journal, the same lists | at least 6 hours with sound and lighting, around 70 guests | €749 to €2,499, the middle half €930 to €1,600 |
+| Bridebook, read in December 2026 | experienced wedding DJ, up to 8 hours, with sound and lighting | around €1,000 to €1,500 |
+| party-music.info, September 2026 | around 5 hours with equipment, 60 to 150 guests | €800 to €1,500 |
+| Page of a DJ agency, December 2026 | Turkish or German-Turkish wedding, 5 to 8 hours | around €1,500 to €2,000 |
 
-## The four factors that actually drive the price
+The sample of 15 price lists is small, and DJs who publish prices openly may not be typical. There
+is no reliable figure for Baden-Württemberg alone. Among the 15, the four from Hesse, Bavaria and
+Baden-Württemberg charged €1,850 or more for eight hours. A cross-check by the same editors with 24
+lists, however, also included a Munich team and an agency from Baden-Württemberg at €1,250 and
+€1,400. party-music.info puts Stuttgart 15 to 25 per cent higher.
 
-| Factor | What it covers |
+## What does the price depend on?
+
+| Factor | What it changes |
 |---|---|
-| Playing time | A four-hour bare DJ set is a different job from a package running from the champagne reception to the end of the night |
-| Guest count | More guests usually means more sound output and often a larger dance floor |
-| Technical needs | Extra lighting, uplights, multiple zones or a second room feed directly into the cost |
-| Extras | Hosting, live music or sound for an outdoor ceremony require preparation time independent of playback itself |
+| Playing time | From the drinks reception to three in the morning quickly adds up to ten hours. |
+| Guest numbers | More guests need more speakers, and large halls a second speaker position too. |
+| Equipment | Wireless microphones, floor lights, moving lights and sound in a side room take kit and set-up time. |
+| Additions | Hosting in two languages, live music or an outdoor ceremony need more preparation. |
 
-## Why so few providers publish real prices
+Travel comes on top. Depending on the provider, 20 to 100 kilometres are included. After that, a
+kilometre mostly costs €0.40 to €0.90.
 
-A notable pattern in this market: most wedding DJs, including in Baden-Württemberg,
-don't publish a concrete figure on their site and point to an individual quote instead.
-That's rarely a lack of transparency — it's that the factor mix above varies too much
-per wedding to fit honestly into one number. A flat price that works equally for a small
-registry-office celebration and a large wedding with two zones and a live band would be
-either too expensive for one or too tight for the other.
+## What is often added to the bill?
 
-For you as a couple, that means: a written, individual quote following a planning call
-is the norm in this market, not a red flag. What matters isn't whether a number is
-quoted upfront, but whether the quote is itemised clearly afterwards.
+- **Extra time:** €60 to €150 per hour. The median of twelve price lists is €100.
+- **Sound and microphone for the ceremony or drinks reception:** €120 to €350, if a separate system
+  is needed.
+- **More lighting, haze or a second room:** €150 to €600.
+- **Overnight stay for long distances:** two of the providers in the sample charge a flat €100 and
+  €110.
+- **Food:** with setting up, the DJ is often on site for more than ten hours. Include them in your
+  numbers for the caterer.
 
-## What to actually check when comparing quotes
+## Worked example: 40 guests and 180 guests
 
-- Is travel already included, or added separately?
-- Is playing time clearly capped, or are extra hours billed separately?
-- Is hosting, and any live music, included or a line item on top?
-- Does the technical scope genuinely match your guest count?
-- Is there a written contract fixing services, times and price?
+For 40 guests, six hours and one room, a sound system with basic lighting is enough. The price lists
+mostly put this at €930 to €1,600.
 
-## A cheap wedding DJ — bargain or risk?
+For 180 guests, ten hours, a drinks reception and a long stretch of dancing, the same market figures
+add up like this:
 
-A low price is not a mistake — it just demands a second question: what exactly is included
-for it? The market runs from hobby DJs through part-timers to professional providers, and
-what separates those tiers is scope far more than price. The checkable warning signs are
-the same at any price point: no written contract, no own equipment with backup, no clear
-answer to who will actually be behind the booth that night. So when you put three quotes
-side by side, compare playing time, equipment scope and the person behind it — not the
-bottom lines.
+| Item | Market figure |
+|---|---|
+| 8 hours with sound and lighting | €1,025 to €1,750 |
+| 2 extra hours | around €200 |
+| Sound and microphone for the drinks reception | €120 to €350 |
+| Additional lighting | €150 to €600 |
+| **Total** | **around €1,500 to €2,900** |
 
-## Hidden costs that often get overlooked
+The prices in the 15 lists are for around 70 guests. For 180 guests the DJ needs a bigger system, so
+the upper half of this range is more likely.
 
-Beyond the four big price drivers, a handful of smaller line items are often missing
-from an incomplete quote and turn into a surprise later:
+## What is in DJ Veys’s packages?
 
-- **Overtime:** What does it cost if the celebration runs longer than booked? A fixed
-  hourly rate for extensions should already be in the quote, not negotiated on the
-  night.
-- **Set-up and tear-down time:** Some providers count set-up and tear-down within the
-  booked playing time, others don't. The difference can amount to a full hour of
-  effective playing time.
-- **A second venue:** If the ceremony happens somewhere different from the reception,
-  moving equipment between the two can be billed separately.
-- **Custom requests requiring prep:** An elaborate first-dance mashup or an especially
-  detailed wishlist means preparation time that not every provider automatically prices
-  in.
+| Package | Playing time | Guests | Included |
+|---|---|---|---|
+| Essential | up to 6 hours | up to 80 | sound system, basic lighting, wireless microphone, planning call |
+| Signature | up to 10 hours | up to 150 | plus music for ceremony and drinks reception, floor lights, second speaker set |
+| Prestige | no fixed limit | 150 and more | plus moving lights, stage haze, technician on site, visit to the venue |
 
-## An example of how scope changes the price
+Every package includes setting up and taking down, spare equipment and travel within 50 kilometres
+of Stuttgart.
 
-Without naming a concrete figure, the effect of scope is easy to see through two
-contrasting examples. A smaller celebration with 40 guests, four hours of playing time,
-a single venue and no extras naturally sits at the lower end of the market range cited
-above. A large wedding with 180 guests, a continuous evening from the champagne
-reception into the night, two sound zones, multilingual hosting and a live-music
-component naturally sits at the upper end — not because the provider is "more
-expensive", but because the actual workload is different. Anyone comparing two quotes
-should always ask whether both assume a comparable scope before comparing the final
-totals directly.
+## How do I compare two quotes?
 
-## How DJ Veys handles this
+Compare what is included first, then the total. You can copy these questions and send them to every
+provider:
 
-Instead of one flat figure, the packages page lays out three clearly defined tiers —
-playing time, maximum guest count and technical scope per package. The concrete number
-only appears after the planning call, once your actual requirements are clear, and is
-then set out in writing as an individual quote.
+1. How many hours are included, and does setting up count towards them?
+2. What does each extra hour cost, and how late can you stay?
+3. Are travel and accommodation included?
+4. Is your sound system big enough for our guest numbers and our hall?
+5. Are hosting and wireless microphones included?
+6. Who will be playing on the night, and who comes in case of illness?
+7. Is this the final price, and is everything in the contract?
 
-## Conclusion
+The last question is worth asking, because some providers quote prices before tax.
 
-There's no single honest answer to "how much does a wedding DJ cost", but there are
-concrete factors that explain the price and a rough market range to orient yourself by.
-What matters more than the number is whether a quote is itemised transparently. For a
-concrete assessment of your own wedding, the packages page and a free enquiry are the
-next step.
+## Is a cheap DJ a risk?
+
+A low price alone is no warning sign. Four hours in a hall with a built-in sound system may well
+cost less than a whole night with equipment brought in. It is a warning sign if there is no written
+contract, no spare equipment, or no clear answer on who will play that evening. The same applies to
+expensive quotes.
+
+## Why do some DJs only name a price after talking to you?
+
+Some DJs publish package prices, others work out the figure after a conversation. Both are common.
+Take a wedding with a henna night the evening before, the gelin alma (fetching the bride) and two
+languages on the microphone. There, the workload is only clear once the running order is known.
+
+## How to get your price
+
+Send your date, town, venue and approximate guest numbers. Within 24 hours you will know whether the
+date is free. After the planning call by video or phone, you receive the quote in writing, with
+every item listed separately.
+
+## Frequently asked questions
+
+### What does a DJ for a Turkish wedding cost?
+
+On its page about Turkish weddings, one DJ agency gives around €1,500 to €2,000 for five to eight
+hours. With 300 guests, live music or a henna night the evening before, the workload and the price
+go up.
+
+### What does a DJ cost per hour?
+
+An extra hour costs €60 to €150. You cannot divide the package price by the hours, because
+preparation, travel and setting up happen only once.
+
+### Is it cheaper in winter or on a weekday?
+
+With some providers, yes. A DJ from Hanover charges €200 less from November to April and takes €50
+off on weekdays. A DJ from the Berlin area gives 10 per cent off from Monday to Thursday. Both are
+in the Herzblatt Journal sample.
 `.trim();
 
 export const wasKostetNl = `
-## Waarom er geen enkel eerlijk bedrag bestaat
+Alle bedragen op deze pagina zijn marktprijzen voor Duitsland uit openbare bronnen, gelezen in
+december 2026. Ze geven richting voor bruiloften in 2027, maar het zijn niet de prijzen van DJ Veys.
+Zijn prijs noemt hij in een schriftelijke offerte, omdat die afhangt van het programma, het aantal
+gasten en de plaats.
 
-"Wat kost een bruiloft-dj?" is een van de meest gezochte vragen bij het plannen van een
-bruiloft — en tegelijk een vraag zonder één serieus antwoord. Wie één vast bedrag
-belooft, versimpelt te veel of verzint het. Wat zich wél eerlijk laat beantwoorden:
-welke factoren de prijs werkelijk bepalen, in welke orde van grootte de Duitse markt
-zich beweegt, en waar u op moet letten bij het vergelijken van offertes.
+## Wat kost een bruiloft-dj voor acht uur?
 
-## De orde van grootte: wat de markt laat zien
+Voor acht uur met eigen installatie en licht liggen de meeste gepubliceerde prijzen tussen 1.000 en
+2.000 euro. Korte boekingen tot vier uur zonder eigen apparatuur beginnen bij ongeveer 500 euro.
+Aanbiedingen met een grote lichtshow beginnen bij ongeveer 2.000 euro.
 
-Meerdere landelijke Duitse bruiloftsportalen en dj-aanbieders noemen onafhankelijk van
-elkaar vergelijkbare marges voor een bruiloft-dj in Duitsland: grofweg 900 tot 3.000 euro
-per avond, met uitschieters tot ongeveer 4.000 euro in het hogere segment, en lagere
-bedragen vanaf ongeveer 800 euro voor kortere of eenvoudiger boekingen. Deze marges zijn
-**algemene marktobservaties uit openbare bronnen, geen prijzen van DJ Veys** — zijn eigen
-pakketten worden individueel berekend op basis van speelduur, aantal gasten en technische
-behoefte, en worden pas na het planningsgesprek als schriftelijke offerte vastgelegd.
+| Bron | Wat u krijgt | Prijs |
+|---|---|---|
+| Herzblatt Journal, 15 prijslijsten, oktober 2026 | minstens 8 uur met geluid en licht, ongeveer 70 gasten | 799 tot 2.648 euro, de middelste helft 1.025 tot 1.750 euro |
+| Herzblatt Journal, dezelfde lijsten | minstens 6 uur met geluid en licht, ongeveer 70 gasten | 749 tot 2.499 euro, de middelste helft 930 tot 1.600 euro |
+| Bridebook, gelezen in december 2026 | ervaren bruiloft-dj tot 8 uur, met geluid en licht | ongeveer 1.000 tot 1.500 euro |
+| party-music.info, september 2026 | ongeveer 5 uur met apparatuur, 60 tot 150 gasten | 800 tot 1.500 euro |
+| Pagina van een dj-bureau, december 2026 | Turkse of Duits-Turkse bruiloft, 5 tot 8 uur | ongeveer 1.500 tot 2.000 euro |
 
-Waarom is die marge zo breed? Omdat "bruiloft-dj" geen gestandaardiseerd product is. Een
-kale draaiservice van vier uur zonder eigen apparatuur ligt ergens anders dan een
-aanbieder met eigen geluid- en lichtinstallatie, meertalige presentatie en live muziek.
+De steekproef van 15 prijslijsten is klein, en wie prijzen openlijk online zet, hoeft niet
+representatief te zijn. Voor Baden-Württemberg alleen bestaat er geen betrouwbaar cijfer. Van deze
+15 vroegen de vier uit Hessen, Beieren en Baden-Württemberg 1.850 euro of meer voor acht uur. In een
+controle van dezelfde redactie met 24 lijsten zaten echter ook een team uit München en een bureau
+uit Baden-Württemberg met 1.250 en 1.400 euro. party-music.info rekent voor Stuttgart 15 tot 25
+procent meer.
 
-## De vier factoren die de prijs echt bepalen
+## Waar hangt de prijs van af?
 
-| Factor | Wat erachter zit |
+| Punt | Wat erdoor verandert |
 |---|---|
-| Speelduur | Vier uur kale dj-set is iets anders dan een pakket dat loopt van de ontvangst tot het einde van de avond |
-| Aantal gasten | Meer gasten betekent meestal meer geluidsvermogen en vaak een grotere dansvloer |
-| Technische behoefte | Extra licht, uplights, meerdere zones of een tweede ruimte werken direct door in de inspanning |
-| Extra's | Presentatie, live muziek of geluid voor een buitenceremonie kosten voorbereidingstijd, los van het draaien zelf |
+| Speelduur | Van de receptie tot drie uur ’s nachts is al snel tien uur. |
+| Aantal gasten | Meer gasten vragen meer luidsprekers, in grote zalen ook een tweede opstelpunt. |
+| Techniek | Draadloze microfoons, vloerspots, bewegend licht en geluid in een zijruimte vragen materiaal en opbouwtijd. |
+| Extra’s | Presentatie in twee talen, live muziek of een huwelijksceremonie buiten vragen meer voorbereiding. |
 
-Daar komt de reisafstand bij: een dj die vlak bij de locatie zit, rekent anders dan
-iemand die voor dezelfde bruiloft 150 kilometer en een overnachting moet inplannen.
+Daar komt de reis bij. Afhankelijk van de aanbieder zijn 20 tot 100 kilometer inbegrepen. Daarna
+kost een kilometer meestal 0,40 tot 0,90 euro.
 
-## Waarom zo weinig aanbieders hun prijzen publiceren
+## Wat komt er vaak nog bij?
 
-Een opvallend patroon in deze markt: de meeste bruiloft-dj's — ook in Baden-Württemberg —
-publiceren geen concreet bedrag op hun website, maar verwijzen naar een individuele
-offerte. Dat komt zelden door een gebrek aan transparantie, maar doordat de hierboven
-beschreven mix van factoren per bruiloft te veel verschilt om eerlijk in één getal te
-persen. Een vaste prijs die net zo goed geldt voor een kleine viering op het gemeentehuis
-als voor een grote bruiloft met twee zones en een liveband, zou voor de een te duur zijn
-en voor de ander te krap gerekend.
+- **Verlenging:** 60 tot 150 euro per uur. De mediaan van twaalf prijslijsten is 100 euro.
+- **Geluid en microfoon voor ceremonie of receptie:** 120 tot 350 euro, als daarvoor een aparte
+  installatie nodig is.
+- **Meer licht, rook of een tweede ruimte:** 150 tot 600 euro.
+- **Overnachting bij grote afstanden:** twee van de onderzochte aanbieders rekenen een vast bedrag
+  van 100 en 110 euro.
+- **Eten:** met de opbouw is de dj vaak langer dan tien uur ter plaatse. Meld hem ook aan bij de
+  cateraar.
 
-Voor u als stel betekent dat: een schriftelijke, individuele offerte na een voorgesprek is
-in deze markt de norm, geen slecht teken. Belangrijk is niet of een aanbieder vooraf een
-bedrag noemt, maar of de offerte daarna navolgbaar is uitgesplitst.
+## Rekenvoorbeeld: 40 gasten en 180 gasten
 
-## Waar u bij het vergelijken van offertes echt op moet letten
+Bij 40 gasten, zes uur en één ruimte is een installatie met basisverlichting genoeg. De prijslijsten
+noemen daarvoor meestal 930 tot 1.600 euro.
 
-- **Is de reisafstand al inbegrepen of komt die er apart bij?** Een offerte zonder die
-  vermelding is onvolledig.
-- **Is de speelduur duidelijk begrensd, of worden extra uren apart gefactureerd?**
-- **Zijn presentatie en eventuele live muziek inbegrepen of losse posten?**
-- **Hoeveel techniek zit er werkelijk in** — volstaat de installatie voor het aantal
-  gasten, of is een upgrade nodig?
-- **Is er een schriftelijk contract** waarin diensten, tijden en prijs vastliggen?
+Bij 180 gasten, tien uur, een receptie en lang dansen rekent u met dezelfde marktprijzen zo:
 
-De goedkoopste offerte is zelden de beste als centrale punten als technische omvang of
-reiskosten pas achteraf opduiken.
+| Post | Marktprijs |
+|---|---|
+| 8 uur met geluid en licht | 1.025 tot 1.750 euro |
+| 2 uur verlenging | ongeveer 200 euro |
+| Geluid en microfoon voor de receptie | 120 tot 350 euro |
+| Extra licht | 150 tot 600 euro |
+| **Totaal** | **ongeveer 1.500 tot 2.900 euro** |
 
-## Verborgen kostenposten die vaak over het hoofd worden gezien
+De prijzen in de 15 lijsten gelden voor ongeveer 70 gasten. Voor 180 gasten heeft de dj een grotere
+installatie nodig. Daarom is de bovenste helft van deze marge waarschijnlijker.
 
-Naast de vier grote prijsbepalers is er een reeks kleinere posten die in een onvolledige
-offerte graag ontbreken en later als verrassing opduiken:
+## Wat zit er in de pakketten van DJ Veys?
 
-- **Overuren:** wat kost het als het feest langer doorloopt dan geboekt? Een vast uurtarief
-  voor verlenging hoort al in de offerte te staan, niet pas op de avond zelf te worden
-  onderhandeld.
-- **Op- en afbouwtijd:** sommige aanbieders rekenen op- en afbouw binnen de geboekte
-  speelduur, andere niet. Het verschil kan een vol uur effectieve speeltijd schelen.
-- **Tweede locatie:** vindt de ceremonie ergens anders plaats dan het feest, dan kan een
-  verhuizing van de apparatuur apart in rekening worden gebracht.
-- **Persoonlijke wensen met voorbereidingstijd:** een uitgewerkte mashup voor de openingsdans
-  of een bijzonder uitgebreide wensenlijst betekent voorbereiding die niet elke aanbieder
-  automatisch inprijst.
+| Pakket | Speelduur | Gasten | Inhoud |
+|---|---|---|---|
+| Essential | tot 6 uur | tot 80 | geluidsinstallatie, basisverlichting, draadloze microfoon, planningsgesprek |
+| Signature | tot 10 uur | tot 150 | daarbij muziek bij ceremonie en receptie, vloerspots, tweede luidsprekerset |
+| Prestige | geen vaste grens | vanaf 150 | daarbij bewegend licht, rookeffecten, technicus ter plaatse, bezichtiging van de locatie |
 
-Een volledige offerte hoort al deze punten expliciet in te sluiten of expliciet uit te
-sluiten — "dat hangt van de situatie af" is geen voldoende antwoord vóór de handtekening.
+Op- en afbouw, reserveapparatuur en de reis tot 50 kilometer rond Stuttgart horen bij elk pakket.
 
-## Een voorbeeld van hoe de omvang de prijs verandert
+## Hoe vergelijkt u twee offertes?
 
-Zonder een concreet bedrag te noemen laat het effect van de omvang zich goed zien aan twee
-tegengestelde voorbeelden. Een kleinere viering met 40 gasten, vier uur speelduur, één
-locatie en zonder extra's zit vanzelf aan de onderkant van de hierboven genoemde
-marktmarge. Een grote bruiloft met 180 gasten, een doorlopende avond van ontvangst tot
-diep in de nacht, twee geluidszones, meertalige presentatie en een livemuziek-component
-zit vanzelf aan de bovenkant — niet omdat de aanbieder "duurder" is, maar omdat het
-werkelijke werk een ander is. Wie twee offertes vergelijkt, zou daarom altijd moeten
-vragen of beide van een vergelijkbare omvang uitgaan, voordat de eindbedragen naast elkaar
-worden gelegd.
+Vergelijk eerst wat erin zit en dan het totaal. Deze vragen kunt u kopiëren en naar elke aanbieder
+sturen:
 
-## Hoe DJ Veys dit aanpakt
+1. Hoeveel uur is inbegrepen, en telt de opbouw mee?
+2. Wat kost elk extra uur, en tot hoe laat kunt u blijven?
+3. Zijn reiskosten en overnachting inbegrepen?
+4. Is uw installatie groot genoeg voor ons aantal gasten en onze zaal?
+5. Zijn presentatie en draadloze microfoons inbegrepen?
+6. Wie draait er op de avond zelf, en wie komt er bij ziekte?
+7. Is dit de eindprijs, en staat alles in het contract?
 
-In plaats van één vast bedrag staan op het pakketoverzicht drie stappen met een duidelijk
-afgebakend kader — speelduur, maximaal aantal gasten en technische omvang per pakket. Het
-concrete bedrag ontstaat pas na het planningsgesprek, waarin uw werkelijke wensen worden
-verhelderd, en wordt daarna schriftelijk als individuele offerte vastgelegd. Reisafstand
-binnen een vastgelegde straal rond Stuttgart is daarbij al inbegrepen, verdere afstanden
-worden transparant vermeld.
+De laatste vraag loont, omdat sommige aanbieders prijzen exclusief btw noemen.
 
-## Conclusie
+## Is een goedkope dj een risico?
 
-Er bestaat geen enkel eerlijk bedrag voor "wat kost een bruiloft-dj", maar er zijn wel
-navolgbare factoren die de prijs verklaren, en een globale marktoriëntatie om u aan vast
-te houden. Belangrijker dan het bedrag zelf is de vraag of een offerte transparant is
-uitgesplitst. Wie voor de eigen bruiloft een concrete, individuele inschatting wil, kan
-die via het pakketoverzicht en een vrijblijvende aanvraag opvragen.
+Een lage prijs is op zich geen waarschuwing. Vier uur in een zaal met een vaste geluidsinstallatie
+mag minder kosten dan een hele nacht met meegebrachte apparatuur. Let wel op als er geen
+schriftelijk contract is, als er geen reserveapparatuur meekomt of als open blijft wie er die avond
+draait. Dat geldt ook bij dure offertes.
+
+## Waarom noemen sommige dj’s pas na een gesprek een prijs?
+
+Sommige dj’s publiceren pakketprijzen, andere rekenen na een gesprek. Beide is gebruikelijk. Neem
+een bruiloft met een henna-avond (kına) de dag ervoor, het ophalen van de bruid (gelin alma) en twee
+talen aan de microfoon. Daar staat het werk pas vast als het programma bekend is.
+
+## Zo krijgt u uw prijs
+
+Stuur uw datum, plaats, locatie en het geschatte aantal gasten. Binnen 24 uur weet u of de datum
+vrij is. Na het planningsgesprek via video of telefoon krijgt u de offerte op papier, met elke post
+apart.
+
+## Veelgestelde vragen
+
+### Wat kost een dj voor een Turkse bruiloft?
+
+Een dj-bureau noemt op zijn pagina over Turkse bruiloften ongeveer 1.500 tot 2.000 euro voor vijf
+tot acht uur. Met 300 gasten, live muziek of een henna-avond de dag ervoor nemen het werk en de
+prijs toe.
+
+### Wat kost een dj per uur?
+
+Een extra uur kost 60 tot 150 euro. U kunt de pakketprijs niet door het aantal uren delen, want
+voorbereiding, reis en opbouw gebeuren maar één keer.
+
+### Is het in de winter of doordeweeks goedkoper?
+
+Bij sommige aanbieders wel. Een dj uit Hannover rekent van november tot en met april 200 euro minder
+en geeft doordeweeks 50 euro korting. Een dj uit de omgeving van Berlijn geeft van maandag tot en
+met donderdag 10 procent korting. Beide staan in het onderzoek van Herzblatt Journal.
 `.trim();
 
 export const wasKostetFr = `
-## Pourquoi il n'existe aucun chiffre unique et honnête
+Tous les montants de cette page sont des prix du marché en Allemagne, tirés de sources publiques
+consultées en décembre 2026. Ils donnent un ordre de grandeur pour les mariages de 2027, mais ce ne
+sont pas les tarifs de DJ Veys. Il indique son prix dans un devis écrit, car celui-ci dépend du
+déroulement, du nombre d’invités et du lieu.
 
-« Combien coûte un DJ de mariage ? » est l'une des questions les plus recherchées pendant
-la préparation d'un mariage — et l'une de celles qui n'admettent aucune réponse unique
-sérieuse. Qui promet un tarif unique simplifie à l'excès ou l'invente. Ce à quoi on peut
-répondre honnêtement : quels facteurs déterminent réellement le prix, dans quel ordre de
-grandeur se situe le marché allemand, et à quoi faire attention en comparant des devis.
+## Combien coûte un DJ de mariage pour huit heures ?
 
-## L'ordre de grandeur : ce que montre le marché
+Pour huit heures avec sono et lumières comprises, la plupart des prix publiés se situent entre 1 000
+et 2 000 €. Les prestations courtes, jusqu’à quatre heures et sans matériel propre, commencent vers
+500 €. Les offres avec un grand jeu de lumières commencent vers 2 000 €.
 
-Plusieurs portails de mariage allemands et prestataires DJ citent, indépendamment les uns
-des autres, des fourchettes comparables pour un DJ de mariage en Allemagne : grosso modo
-entre 900 et 3 000 euros par soirée, avec des pointes jusqu'à environ 4 000 euros sur le
-segment haut de gamme, et des montants plus bas à partir de 800 euros environ pour des
-prestations plus courtes ou plus simples. Ces fourchettes sont **des observations
-générales du marché issues de sources publiques, et non les tarifs de DJ Veys** — ses
-propres formules sont calculées individuellement selon la durée de prestation, le nombre
-d'invités et les besoins techniques, puis formalisées par écrit après l'entretien de
-préparation.
+| Source | Prestation | Prix |
+|---|---|---|
+| Herzblatt Journal, 15 grilles tarifaires, octobre 2026 | au moins 8 heures, son et lumière compris, environ 70 invités | 799 à 2 648 €, la moitié centrale 1 025 à 1 750 € |
+| Herzblatt Journal, mêmes grilles | au moins 6 heures, son et lumière compris, environ 70 invités | 749 à 2 499 €, la moitié centrale 930 à 1 600 € |
+| Bridebook, consulté en décembre 2026 | DJ de mariage expérimenté, jusqu’à 8 heures, son et lumière compris | environ 1 000 à 1 500 € |
+| party-music.info, septembre 2026 | environ 5 heures avec matériel, 60 à 150 invités | 800 à 1 500 € |
+| Page d’une agence de DJ, décembre 2026 | mariage turc ou germano-turc, 5 à 8 heures | environ 1 500 à 2 000 € |
 
-Pourquoi cette fourchette est-elle si large ? Parce qu'un « DJ de mariage » n'est pas un
-produit standardisé. Une prestation de quatre heures sans matériel propre ne se situe pas
-au même endroit qu'un prestataire disposant de sa propre sonorisation et de ses lumières,
-d'une animation multilingue et de musique live.
+L’échantillon de 15 grilles tarifaires est petit, et les DJ qui publient leurs prix ne sont pas
+forcément représentatifs. Il n’existe pas de chiffre fiable pour le seul Bade-Wurtemberg. Parmi ces
+15 prestataires, les quatre de Hesse, de Bavière et du Bade-Wurtemberg demandaient 1 850 € ou plus
+pour huit heures. Une vérification de la même rédaction sur 24 grilles comprenait toutefois aussi
+une équipe de Munich et une agence du Bade-Wurtemberg à 1 250 et 1 400 €. party-music.info compte 15
+à 25 % de plus pour Stuttgart.
 
-## Les quatre facteurs qui déterminent vraiment le prix
+## De quoi dépend le prix ?
 
-| Facteur | Ce qu'il recouvre |
+| Critère | Ce que cela change |
 |---|---|
-| Durée de prestation | Quatre heures de set DJ n'ont rien à voir avec une formule allant du vin d'honneur à la fin de la nuit |
-| Nombre d'invités | Plus d'invités implique généralement plus de puissance sonore et souvent une piste plus grande |
-| Besoins techniques | Éclairage supplémentaire, uplights, plusieurs zones ou une seconde salle pèsent directement sur la charge de travail |
-| Prestations annexes | Animation, musique live ou sonorisation d'une cérémonie laïque demandent un temps de préparation indépendant du mix lui-même |
+| Durée de prestation | Du vin d’honneur à trois heures du matin, on arrive vite à dix heures. |
+| Nombre d’invités | Plus d’invités demandent plus d’enceintes, et les grandes salles un deuxième point de diffusion. |
+| Matériel | Micros sans fil, projecteurs au sol, lumières mobiles et son dans une salle annexe demandent du matériel et du temps de montage. |
+| Options | Une animation en deux langues, de la musique live ou une cérémonie en plein air demandent plus de préparation. |
 
-S'y ajoute le déplacement : un DJ installé près du lieu de réception ne calcule pas comme
-celui qui doit prévoir 150 kilomètres et une nuit d'hôtel pour la même soirée.
+À cela s’ajoute le déplacement. Selon le prestataire, 20 à 100 kilomètres sont compris. Au-delà, le
+kilomètre coûte le plus souvent 0,40 à 0,90 €.
 
-## Pourquoi si peu de prestataires affichent leurs prix
+## Qu’est-ce qui s’ajoute souvent ?
 
-Un schéma frappant sur ce marché : la plupart des DJ de mariage — y compris en
-Bade-Wurtemberg — ne publient aucun chiffre concret sur leur site et renvoient vers un
-devis individuel. Cela tient rarement à un manque de transparence, mais au fait que le
-mélange de facteurs décrit plus haut varie trop d'un mariage à l'autre pour tenir
-honnêtement dans un seul nombre. Un prix fixe valable aussi bien pour une petite
-célébration à la mairie que pour un grand mariage à deux zones avec groupe live serait
-soit trop cher pour l'une, soit trop juste pour l'autre.
+- **Prolongation :** 60 à 150 € par heure. La valeur médiane de douze grilles tarifaires est de
+  100 €.
+- **Son et micro pour la cérémonie ou le vin d’honneur :** 120 à 350 €, si une installation séparée
+  est nécessaire.
+- **Plus de lumière, de la brume ou une deuxième salle :** 150 à 600 €.
+- **Nuit sur place pour les longues distances :** deux des prestataires étudiés facturent un forfait
+  de 100 et 110 €.
+- **Repas :** avec le montage, le DJ reste souvent plus de dix heures sur place. Comptez-le aussi
+  chez le traiteur.
 
-Pour vous, en tant que couple, cela signifie : un devis écrit et individuel après un
-premier entretien est la norme sur ce marché, pas un mauvais signe. L'important n'est pas
-qu'un prestataire annonce un chiffre à l'avance, mais que le devis soit ensuite détaillé
-de façon compréhensible.
+## Exemple chiffré : 40 invités et 180 invités
 
-## Ce qu'il faut vraiment vérifier en comparant des devis
+Pour 40 invités, six heures et une seule salle, une sono avec un éclairage de base suffit. Les
+grilles tarifaires indiquent pour cela le plus souvent 930 à 1 600 €.
 
-- **Le déplacement est-il déjà compris ou facturé à part ?** Un devis muet sur ce point
-  est incomplet.
-- **La durée est-elle clairement bornée, ou les heures supplémentaires sont-elles
-  facturées séparément ?**
-- **L'animation et l'éventuelle musique live sont-elles comprises ou en supplément ?**
-- **Quelle part de matériel est réellement incluse** — la sonorisation suffit-elle au
-  nombre d'invités, ou faut-il une montée en gamme ?
-- **Existe-t-il un contrat écrit** fixant prestations, horaires et prix ?
+Pour 180 invités, dix heures, un vin d’honneur et une longue soirée dansante, les mêmes prix du
+marché donnent ceci :
 
-Le devis le moins cher est rarement le meilleur si des points centraux comme l'étendue
-technique ou le déplacement n'apparaissent qu'après coup.
+| Poste | Prix du marché |
+|---|---|
+| 8 heures, son et lumière compris | 1 025 à 1 750 € |
+| 2 heures de prolongation | environ 200 € |
+| Son et micro pour le vin d’honneur | 120 à 350 € |
+| Éclairage supplémentaire | 150 à 600 € |
+| **Total** | **environ 1 500 à 2 900 €** |
 
-## Les coûts cachés que l'on oublie souvent
+Les prix des 15 grilles valent pour environ 70 invités. Pour 180 invités, il faut au DJ une
+installation plus grande. La moitié haute de cette fourchette est donc plus probable.
 
-Au-delà des quatre grands facteurs, une série de postes plus modestes manque volontiers
-dans un devis incomplet et resurgit plus tard en mauvaise surprise :
+## Que contiennent les formules de DJ Veys ?
 
-- **Heures supplémentaires :** que coûte une soirée qui dure plus longtemps que prévu ? Un
-  tarif horaire fixe pour les prolongations doit figurer dans le devis, et non se
-  négocier le soir même.
-- **Montage et démontage :** certains prestataires comptent le montage et le démontage
-  dans la durée réservée, d'autres non. L'écart peut représenter une heure pleine de
-  prestation effective.
-- **Second lieu :** si la cérémonie se tient ailleurs que la réception, le déplacement du
-  matériel peut être facturé en plus.
-- **Demandes personnalisées avec préparation :** un mashup élaboré pour l'ouverture de bal
-  ou une liste de souhaits particulièrement fournie représentent un temps de préparation
-  que tous les prestataires n'intègrent pas automatiquement.
+| Formule | Durée | Invités | Contenu |
+|---|---|---|---|
+| Essential | jusqu’à 6 heures | jusqu’à 80 | sonorisation, éclairage de base, micro sans fil, entretien de préparation |
+| Signature | jusqu’à 10 heures | jusqu’à 150 | en plus : musique pour la cérémonie et le vin d’honneur, projecteurs au sol, deuxième jeu d’enceintes |
+| Prestige | sans limite fixe | à partir de 150 | en plus : lumières mobiles, brume de scène, technicien sur place, visite du lieu |
 
-Un devis complet doit inclure ou exclure explicitement chacun de ces points — « cela
-dépend de la situation » n'est pas une réponse suffisante avant signature.
+Le montage et le démontage, le matériel de secours et le déplacement jusqu’à 50 kilomètres autour de
+Stuttgart font partie de chaque formule.
 
-## Un exemple : comment l'étendue change le prix
+## Comment comparer deux devis ?
 
-Sans avancer de chiffre précis, l'effet de l'étendue se saisit bien à travers deux
-exemples opposés. Une célébration réduite de 40 invités, quatre heures de prestation, un
-seul lieu et sans option se situe naturellement en bas de la fourchette citée plus haut.
-Un grand mariage de 180 invités, une soirée continue du vin d'honneur jusqu'au bout de la
-nuit, deux zones de sonorisation, une animation en plusieurs langues et une composante de
-musique live se situe naturellement en haut — non parce que le prestataire est « plus
-cher », mais parce que le travail réel n'est pas le même. Qui compare deux devis devrait
-donc toujours demander s'ils partent d'une étendue comparable, avant de mettre les
-totaux côte à côte.
+Comparez d’abord le contenu, puis le total. Vous pouvez copier ces questions et les envoyer à chaque
+prestataire :
 
-## Comment DJ Veys procède
+1. Combien d’heures sont comprises, et le montage en fait-il partie ?
+2. Combien coûte chaque heure en plus, et jusqu’à quelle heure pouvez-vous rester ?
+3. Le déplacement et l’hébergement sont-ils compris ?
+4. Votre sono suffit-elle pour notre nombre d’invités et notre salle ?
+5. L’animation au micro et les micros sans fil sont-ils inclus ?
+6. Qui mixe le soir même, et qui vient en cas de maladie ?
+7. Est-ce le prix définitif, et tout figure-t-il dans le contrat ?
 
-Plutôt qu'un tarif forfaitaire, la page des formules présente trois niveaux au cadre
-clairement défini — durée, nombre maximal d'invités et étendue technique par formule. Le
-chiffre concret n'apparaît qu'après l'entretien de préparation, une fois vos besoins
-réels clarifiés, puis il est consigné par écrit sous forme de devis individuel. Le
-déplacement dans un rayon défini autour de Stuttgart y est déjà intégré ; au-delà, les
-distances sont indiquées de façon transparente.
+La dernière question vaut la peine, car certains prestataires annoncent des prix hors taxes.
 
-## Conclusion
+## Un DJ bon marché est-il un risque ?
 
-Il n'existe pas de chiffre unique et honnête pour « combien coûte un DJ de mariage », mais
-il existe des facteurs compréhensibles qui expliquent le prix, et un repère de marché
-approximatif pour se situer. Plus important que le chiffre lui-même : le devis est-il
-détaillé de façon transparente ? Pour une estimation concrète et individuelle de votre
-propre mariage, la page des formules et une demande sans engagement sont l'étape suivante.
+Un prix bas n’est pas en soi un signal d’alerte. Quatre heures dans une salle équipée d’une sono
+fixe peuvent coûter moins cher qu’une nuit entière avec du matériel apporté. Méfiez-vous en revanche
+s’il n’y a pas de contrat écrit, pas de matériel de secours ou pas de réponse claire sur la personne
+qui mixera ce soir-là. Cela vaut aussi pour les offres chères.
+
+## Pourquoi certains DJ ne donnent-ils un prix qu’après un échange ?
+
+Certains DJ publient des prix de formules, d’autres calculent après un entretien. Les deux sont
+courants. Prenez un mariage avec une soirée du henné (kına) la veille, le départ de la mariée (gelin
+alma) et deux langues au micro. Dans ce cas, la charge de travail n’est connue qu’une fois le
+déroulement fixé.
+
+## Comment obtenir votre prix
+
+Envoyez la date, la ville, la salle et le nombre approximatif d’invités. Sous 24 heures, vous savez
+si la date est libre. Après l’entretien de préparation en visio ou par téléphone, vous recevez le
+devis par écrit, avec chaque poste détaillé.
+
+## Questions fréquentes
+
+### Combien coûte un DJ pour un mariage turc ?
+
+Sur sa page consacrée aux mariages turcs, une agence de DJ indique environ 1 500 à 2 000 € pour cinq
+à huit heures. Avec 300 invités, de la musique live ou une soirée du henné la veille, le travail et
+le prix augmentent.
+
+### Combien coûte une heure de DJ ?
+
+Une heure de prolongation coûte 60 à 150 €. Vous ne pouvez pas diviser le prix d’une formule par le
+nombre d’heures, car la préparation, le trajet et le montage n’ont lieu qu’une fois.
+
+### Est-ce moins cher en hiver ou en semaine ?
+
+Chez certains prestataires, oui. Un DJ de Hanovre demande 200 € de moins de novembre à avril et
+retire 50 € en semaine. Un DJ des environs de Berlin accorde 10 % de remise du lundi au jeudi. Les
+deux figurent dans l’échantillon du Herzblatt Journal.
 `.trim();
 
 export const wasKostetEs = `
-## Por qué no existe una única cifra honesta
+Todas las cantidades de esta página son precios de mercado en Alemania, tomados de fuentes públicas
+consultadas en diciembre de 2026. Sirven de orientación para bodas en 2027, pero no son los precios
+de DJ Veys. Él indica su precio en un presupuesto por escrito, porque depende del programa, del
+número de invitados y del lugar.
 
-«¿Cuánto cuesta un DJ de bodas?» es una de las preguntas más buscadas al organizar una
-boda, y a la vez una de las que no admiten una respuesta única seria. Quien promete una
-cifra cerrada simplifica en exceso o se la inventa. Lo que sí puede responderse con
-honestidad: qué factores determinan realmente el precio, en qué orden de magnitud se
-mueve el mercado alemán y en qué fijarse al comparar presupuestos.
+## ¿Cuánto cuesta un DJ de bodas por ocho horas?
 
-## El orden de magnitud: lo que muestra el mercado
+Por ocho horas con equipo de sonido y luces propios, la mayoría de los precios publicados está entre
+1.000 y 2.000 €. Los servicios cortos de hasta cuatro horas sin equipo propio empiezan en unos 500
+€. Las ofertas con un gran espectáculo de luces empiezan en unos 2.000 €.
 
-Varios portales de bodas y proveedores de DJ de ámbito nacional en Alemania citan, de
-forma independiente, horquillas parecidas para un DJ de bodas: aproximadamente entre 900
-y 3.000 euros por noche, con excepciones de hasta unos 4.000 euros en el segmento alto, y
-cantidades más bajas desde unos 800 euros para reservas más cortas o sencillas. Estas
-horquillas son **observaciones generales del mercado procedentes de fuentes públicas, no
-los precios de DJ Veys**: sus paquetes se calculan de forma individual según la duración,
-el número de invitados y las necesidades técnicas, y solo se concretan por escrito tras
-la reunión de planificación.
+| Fuente | Servicio | Precio |
+|---|---|---|
+| Herzblatt Journal, 15 listas de precios, octubre de 2026 | al menos 8 horas con sonido y luces, unos 70 invitados | de 799 a 2.648 €, la mitad central de 1.025 a 1.750 € |
+| Herzblatt Journal, las mismas listas | al menos 6 horas con sonido y luces, unos 70 invitados | de 749 a 2.499 €, la mitad central de 930 a 1.600 € |
+| Bridebook, consultado en diciembre de 2026 | DJ de bodas con experiencia, hasta 8 horas, con sonido y luces | unos 1.000 a 1.500 € |
+| party-music.info, septiembre de 2026 | unas 5 horas con equipo, de 60 a 150 invitados | de 800 a 1.500 € |
+| Página de una agencia de DJ, diciembre de 2026 | boda turca o germano-turca, de 5 a 8 horas | unos 1.500 a 2.000 € |
 
-¿Por qué es tan amplia la horquilla? Porque «DJ de bodas» no es un producto
-estandarizado. Un servicio de cuatro horas sin equipo propio no está en el mismo lugar
-que un proveedor con su propio equipo de sonido e iluminación, presentación multilingüe y
-música en directo.
+La muestra de 15 listas de precios es pequeña, y quien publica sus precios en internet no tiene por
+qué ser representativo. Para Baden-Wurtemberg por sí solo no hay una cifra fiable. De esos 15, los
+cuatro de Hesse, Baviera y Baden-Wurtemberg cobraban 1.850 € o más por ocho horas. Sin embargo, una
+comprobación de la misma redacción con 24 listas incluía también un equipo de Múnich y una agencia
+de Baden-Wurtemberg con 1.250 y 1.400 €. party-music.info calcula para Stuttgart entre un 15 y un 25
+por ciento más.
 
-## Los cuatro factores que de verdad determinan el precio
+## ¿De qué depende el precio?
 
-| Factor | Qué hay detrás |
+| Factor | Qué cambia |
 |---|---|
-| Duración | Cuatro horas de sesión de DJ no son lo mismo que un paquete que va del cóctel al final de la noche |
-| Número de invitados | Más invitados suele significar más potencia de sonido y a menudo una pista más grande |
-| Necesidades técnicas | Iluminación adicional, uplights, varias zonas o una segunda sala repercuten directamente en el trabajo |
-| Servicios adicionales | Presentación, música en directo o sonorizar una ceremonia civil requieren preparación al margen de pinchar |
+| Duración | Del cóctel a las tres de la madrugada se llega pronto a diez horas. |
+| Número de invitados | Más invitados necesitan más altavoces, y los salones grandes también un segundo punto de sonido. |
+| Equipo | Los micrófonos inalámbricos, los focos de suelo, las luces móviles y el sonido en una sala contigua requieren material y tiempo de montaje. |
+| Extras | La presentación en dos idiomas, la música en directo o una ceremonia al aire libre requieren más preparación. |
 
-A esto se añade el desplazamiento: un DJ con base cerca del lugar calcula de otra manera
-que quien debe prever 150 kilómetros y una noche de hotel para la misma celebración.
+A esto se suma el desplazamiento. Según el proveedor, se incluyen de 20 a 100 kilómetros. A partir
+de ahí, el kilómetro cuesta casi siempre de 0,40 a 0,90 €.
 
-## Por qué tan pocos proveedores publican sus precios
+## ¿Qué suele sumarse aparte?
 
-Un patrón llamativo en este mercado: la mayoría de los DJ de bodas —también en
-Baden-Wurtemberg— no publica cifras concretas en su web y remite a un presupuesto
-individual. Rara vez se debe a falta de transparencia, sino a que la mezcla de factores
-descrita arriba varía demasiado de una boda a otra como para comprimirla honestamente en
-un solo número. Un precio fijo que valga igual para una celebración pequeña en el
-registro civil y para una gran boda con dos zonas y banda en directo resultaría o
-demasiado caro para una o demasiado ajustado para la otra.
+- **Horas extra:** de 60 a 150 € por hora. La mediana de doce listas de precios es de 100 €.
+- **Sonido y micrófono para la ceremonia o el cóctel:** de 120 a 350 €, si hace falta un equipo
+  aparte.
+- **Más luces, humo o una segunda sala:** de 150 a 600 €.
+- **Alojamiento en distancias largas:** dos de los proveedores analizados cobran una tarifa fija de
+  100 y 110 €.
+- **Comida:** con el montaje, el DJ suele pasar más de diez horas allí. Inclúyanlo también en el
+  cáterin.
 
-Para vosotros como pareja eso significa: un presupuesto escrito e individual tras una
-reunión previa es lo normal en este mercado, no una mala señal. Lo importante no es si un
-proveedor adelanta una cifra, sino si el presupuesto está después desglosado de forma
-comprensible.
+## Ejemplo de cálculo: 40 invitados y 180 invitados
 
-## En qué fijarse de verdad al comparar presupuestos
+Con 40 invitados, seis horas y una sola sala basta un equipo de sonido con luces básicas. Las listas
+de precios indican para ello casi siempre de 930 a 1.600 €.
 
-- **¿El desplazamiento está incluido o se suma aparte?** Un presupuesto que no lo indica
-  está incompleto.
-- **¿La duración está claramente delimitada, o las horas extra se facturan por separado?**
-- **¿La presentación y la posible música en directo están incluidas o son partidas
-  adicionales?**
-- **¿Cuánto equipo se incluye realmente?** ¿Basta para el número de invitados o hace falta
-  una mejora?
-- **¿Hay un contrato escrito** que fije servicios, horarios y precio?
+Con 180 invitados, diez horas, cóctel y muchas horas de baile, el cálculo con los mismos precios de
+mercado queda así:
 
-El presupuesto más barato rara vez es el mejor si puntos centrales como el alcance técnico
-o el desplazamiento aparecen solo después.
+| Concepto | Precio de mercado |
+|---|---|
+| 8 horas con sonido y luces | de 1.025 a 1.750 € |
+| 2 horas extra | unos 200 € |
+| Sonido y micrófono para el cóctel | de 120 a 350 € |
+| Iluminación adicional | de 150 a 600 € |
+| **Total** | **unos 1.500 a 2.900 €** |
 
-## Costes ocultos que suelen pasarse por alto
+Los precios de las 15 listas valen para unos 70 invitados. Para 180 invitados el DJ necesita un
+equipo más grande, así que la mitad alta de esta horquilla es más probable.
 
-Junto a los cuatro grandes factores hay una serie de partidas menores que suelen faltar en
-un presupuesto incompleto y aparecen más tarde como sorpresa:
+## ¿Qué incluyen los paquetes de DJ Veys?
 
-- **Horas extra:** ¿qué cuesta que la fiesta se alargue más de lo reservado? Una tarifa
-  horaria fija para prolongaciones debería figurar ya en el presupuesto, no negociarse esa
-  misma noche.
-- **Montaje y desmontaje:** algunos proveedores computan el montaje y el desmontaje dentro
-  de la duración contratada y otros no. La diferencia puede suponer una hora entera de
-  música efectiva.
-- **Segundo lugar:** si la ceremonia se celebra en un sitio distinto de la fiesta, el
-  traslado del equipo puede facturarse aparte.
-- **Peticiones personalizadas con preparación:** un mashup elaborado para el primer baile o
-  una lista de deseos especialmente extensa implican un tiempo de preparación que no todos
-  los proveedores incluyen automáticamente.
+| Paquete | Duración | Invitados | Contenido |
+|---|---|---|---|
+| Essential | hasta 6 horas | hasta 80 | equipo de sonido, luces básicas, micrófono inalámbrico, reunión de planificación |
+| Signature | hasta 10 horas | hasta 150 | además, música para la ceremonia y el cóctel, focos de suelo, segundo juego de altavoces |
+| Prestige | sin límite fijo | desde 150 | además, luces móviles, humo de escenario, técnico en el lugar, visita al salón |
 
-Un presupuesto completo debe incluir o excluir explícitamente todos estos puntos;
-«depende de la situación» no es una respuesta suficiente antes de firmar.
+El montaje y desmontaje, el equipo de repuesto y el desplazamiento hasta 50 kilómetros alrededor de
+Stuttgart forman parte de todos los paquetes.
 
-## Un ejemplo de cómo el alcance cambia el precio
+## ¿Cómo comparar dos presupuestos?
 
-Sin dar una cifra concreta, el efecto del alcance se entiende bien con dos ejemplos
-opuestos. Una celebración pequeña de 40 invitados, cuatro horas de música, un solo lugar y
-sin extras se sitúa de forma natural en la parte baja de la horquilla citada arriba. Una
-gran boda de 180 invitados, con una noche continua desde el cóctel hasta la madrugada, dos
-zonas de sonido, presentación en varios idiomas y un componente de música en directo se
-sitúa de forma natural en la parte alta: no porque el proveedor sea «más caro», sino
-porque el trabajo real es distinto. Quien compare dos presupuestos debería preguntar
-siempre si ambos parten de un alcance comparable antes de poner los totales uno al lado
-del otro.
+Comparen primero lo que incluyen y después el total. Pueden copiar estas preguntas y enviárselas a
+cada proveedor:
 
-## Cómo lo gestiona DJ Veys
+1. ¿Cuántas horas están incluidas y cuenta el montaje dentro de ellas?
+2. ¿Cuánto cuesta cada hora adicional y hasta qué hora pueden quedarse?
+3. ¿Están incluidos el desplazamiento y el alojamiento?
+4. ¿Basta su equipo para nuestro número de invitados y nuestro salón?
+5. ¿Se incluyen la presentación y los micrófonos inalámbricos?
+6. ¿Quién pincha esa noche y quién viene en caso de enfermedad?
+7. ¿Es este el precio final y figura todo en el contrato?
 
-En lugar de una cifra cerrada, la página de paquetes presenta tres niveles con un marco
-claramente definido: duración, número máximo de invitados y alcance técnico por paquete.
-La cifra concreta surge solo tras la reunión de planificación, una vez aclaradas vuestras
-necesidades reales, y queda recogida por escrito como presupuesto individual. El
-desplazamiento dentro de un radio definido alrededor de Stuttgart ya está incluido; las
-distancias mayores se indican de forma transparente.
+La última pregunta merece la pena, porque algunos proveedores dan precios sin impuestos.
 
-## Conclusión
+## ¿Es un riesgo un DJ barato?
 
-No existe una única cifra honesta para «cuánto cuesta un DJ de bodas», pero sí factores
-comprensibles que explican el precio y una orientación aproximada del mercado. Más
-importante que la cifra en sí es si el presupuesto está desglosado con transparencia.
-Quien quiera una estimación concreta e individual para su propia boda puede pedirla a
-través de la página de paquetes y una solicitud sin compromiso.
+Un precio bajo no es por sí mismo una señal de alarma. Cuatro horas en un salón con equipo de sonido
+fijo pueden costar menos que una noche entera con equipo traído. Sí lo es que no haya contrato por
+escrito, que no lleven equipo de repuesto o que no quede claro quién pinchará esa noche. Esto vale
+también para las ofertas caras.
+
+## ¿Por qué algunos DJ solo dan un precio después de hablar?
+
+Algunos DJ publican precios por paquete y otros los calculan tras una conversación. Las dos cosas
+son habituales. Piensen en una boda con noche de henna (kına) la víspera, recogida de la novia
+(gelin alma) y dos idiomas al micrófono. En ese caso, el trabajo solo se conoce cuando está claro el
+programa.
+
+## Cómo obtener su precio
+
+Envíen la fecha, la localidad, el salón y el número aproximado de invitados. En 24 horas sabrán si
+la fecha está libre. Después de la reunión de planificación por videollamada o teléfono reciben el
+presupuesto por escrito, con cada concepto por separado.
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta un DJ para una boda turca?
+
+Una agencia de DJ indica en su página sobre bodas turcas unos 1.500 a 2.000 € por cinco a ocho
+horas. Con 300 invitados, música en directo o una noche de henna la víspera, aumentan el trabajo y
+el precio.
+
+### ¿Cuánto cuesta una hora de DJ?
+
+Una hora extra cuesta de 60 a 150 €. No pueden dividir el precio del paquete entre las horas, porque
+la preparación, el viaje y el montaje se hacen una sola vez.
+
+### ¿Sale más barato en invierno o entre semana?
+
+Con algunos proveedores, sí. Un DJ de Hannover cobra 200 € menos de noviembre a abril y descuenta 50
+€ entre semana. Un DJ de los alrededores de Berlín hace un 10 por ciento de rebaja de lunes a
+jueves. Ambos figuran en la muestra de Herzblatt Journal.
 `.trim();
 
 export const wasKostetEinHochzeitsDjPost: BlogPost = {
@@ -700,7 +822,7 @@ export const wasKostetEinHochzeitsDjPost: BlogPost = {
   type: 'guide',
   status: 'published',
   publishedAt: '2026-08-04',
-  updatedAt: '2026-08-23',
+  updatedAt: '2026-12-31',
   tags: ['kosten', 'preise', 'planung', 'budget'],
   readingTimeMinutes: 6,
   links: ['/pakete', '/anfrage', '/fragen'],
@@ -709,75 +831,111 @@ export const wasKostetEinHochzeitsDjPost: BlogPost = {
   relatedPosts: ['hochzeits-dj-checkliste', 'dj-live-band-oder-beides'],
   translations: {
     de: {
-      title: 'Was kostet ein Hochzeits-DJ in Baden-Württemberg? (2026)',
+      title: 'Was kostet ein Hochzeits-DJ? Marktpreise für 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Eine seriöse Einheitszahl für "was kostet ein Hochzeits-DJ" gibt es nicht — wohl aber nachvollziehbare Preistreiber und eine grobe Marktorientierung. Dieser Artikel erklärt beides, ohne DJ Veys’ eigene Preise zu erfinden: Die bleiben "Preis auf Anfrage", bis echte Zahlen vorliegen.',
+        'Ein Hochzeits-DJ mit eigener Ton- und Lichttechnik kostet in Deutschland für acht Stunden meist rund 1.000 bis 2.000 Euro. Große Feiern mit mehr Technik, zweisprachiger Moderation oder Live-Musik liegen oft darüber.',
       body: wasKostetDe,
       seo: {
-        metaTitle: 'Hochzeits-DJ Kosten: Was kostet ein DJ? (2026) | DJ Veys',
+        metaTitle: 'Hochzeits-DJ Kosten 2027: Was kostet ein DJ? | DJ Veys',
         metaDescription:
-          'Was kostet ein Hochzeits-DJ wirklich? Preistreiber, Marktspannen aus mehreren Quellen und eine Checkliste zum Angebotsvergleich, unabhängig eingeordnet.',
+          'Hochzeits-DJ mit Ton und Licht: meist 1.000 bis 2.000 Euro für acht Stunden. Quellen, Extrakosten, Rechenbeispiel und sieben Fragen zum Angebot.',
       },
+      sources: [
+        { label: 'Herzblatt Journal: DJ Hochzeit Kosten, Auswertung von 15 Preislisten', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+        { label: 'Bridebook: Was kostet Hochzeitsunterhaltung?', url: 'https://bridebook.com/de/article/was-kostet-hochzeitsunterhaltung-die-aktuellen-preise-im-ueberblick', checkedAt: '2026-12-31' },
+        { label: 'party-music.info: Was kostet ein DJ?', url: 'https://www.party-music.info/magazin/was-kostet-ein-dj', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'dugun-dj-fiyatlari',
-      title: 'Baden-Württemberg\'de bir düğün DJ\'i ne kadara mal olur? (2026)',
+      title: 'Düğün DJ fiyatları 2027: Almanya’da düğünde DJ ne kadar?',
+      updatedAt: '2026-12-31',
       excerpt:
-        '"Bir düğün DJ\'i ne kadara mal olur" sorusunun tek bir ciddi cevabı yok — ama somut fiyat etkenleri ve kabaca bir pazar aralığı var. Bu yazı ikisini de DJ Veys\'in kendi fiyatlarını uydurmadan açıklıyor: onlar gerçek rakamlar gelene kadar "talep üzerine" kalıyor.',
+        'Almanya’da kendi ses ve ışık sistemiyle gelen bir düğün DJ’i sekiz saat için çoğunlukla 1.000 ile 2.000 € arasında tutar. Daha çok ekipman, iki dilde sunuculuk veya canlı müzik isteyen büyük düğünler sıkça bunun üstüne çıkar.',
       body: wasKostetTr,
       seo: {
-        metaTitle: 'Düğün DJ\'i Fiyatları 2026: Pazar Genel Bakışı | DJ Veys',
+        metaTitle: 'Düğün DJ Fiyatları 2027: Almanya’da Ne Kadar? | DJ Veys',
         metaDescription:
-          'Bir düğün DJ\'i gerçekte ne kadara mal olur? Fiyatı belirleyen etkenler, birden fazla kaynaktan pazar aralıkları ve teklif karşılaştırma kontrol listesi.',
+          'Almanya’da ses ve ışıklı düğün DJ’i sekiz saat için çoğunlukla 1.000–2.000 €. Kaynaklar, ek masraflar, örnek hesap ve teklif için yedi soru.',
       },
+      sources: [
+        { label: 'Herzblatt Journal: DJ Hochzeit Kosten, Auswertung von 15 Preislisten', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+        { label: 'Bridebook: Was kostet Hochzeitsunterhaltung?', url: 'https://bridebook.com/de/article/was-kostet-hochzeitsunterhaltung-die-aktuellen-preise-im-ueberblick', checkedAt: '2026-12-31' },
+        { label: 'party-music.info: Was kostet ein DJ?', url: 'https://www.party-music.info/magazin/was-kostet-ein-dj', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'wedding-dj-cost',
-      title: 'How much does a wedding DJ cost in Baden-Württemberg? (2026)',
+      title: 'How much does a wedding DJ cost? Market prices for 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'There is no single honest number for "how much does a wedding DJ cost" — but there are real price drivers and a rough market range. This article explains both without inventing DJ Veys\'s own pricing: that stays "on request" until real figures exist.',
+        'In Germany, a wedding DJ with their own sound and lighting mostly costs around €1,000 to €2,000 for eight hours. Large weddings with more equipment, hosting in two languages or live music often come in above that.',
       body: wasKostetEn,
       seo: {
-        metaTitle: 'Wedding DJ Cost 2026: An Honest Overview | DJ Veys',
+        metaTitle: 'Wedding DJ Cost 2027: Prices in Germany | DJ Veys',
         metaDescription:
-          'What does a wedding DJ actually cost? Price drivers, market ranges from multiple sources, and a checklist for comparing quotes fairly.',
+          'A wedding DJ with sound and lighting in Germany: mostly €1,000 to €2,000 for eight hours. Sources, extra costs, a worked example and seven questions.',
       },
+      sources: [
+        { label: 'Herzblatt Journal: DJ Hochzeit Kosten, Auswertung von 15 Preislisten', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+        { label: 'Bridebook: Was kostet Hochzeitsunterhaltung?', url: 'https://bridebook.com/de/article/was-kostet-hochzeitsunterhaltung-die-aktuellen-preise-im-ueberblick', checkedAt: '2026-12-31' },
+        { label: 'party-music.info: Was kostet ein DJ?', url: 'https://www.party-music.info/magazin/was-kostet-ein-dj', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'wat-kost-een-bruiloft-dj',
-      title: 'Wat kost een bruiloft-dj in Duitsland?',
+      title: 'Wat kost een bruiloft-dj in Duitsland? Marktprijzen voor 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Er bestaat geen enkel eerlijk bedrag voor "wat kost een bruiloft-dj" — wel echte prijsbepalers en een globale marktmarge. Dit artikel legt beide uit zonder de prijzen van DJ Veys te verzinnen: die blijven "op aanvraag" zolang er geen echte cijfers zijn.',
+        'Een bruiloft-dj met eigen geluid en licht kost in Duitsland voor acht uur meestal ongeveer 1.000 tot 2.000 euro. Grote feesten met meer techniek, presentatie in twee talen of live muziek komen daar vaak boven.',
       body: wasKostetNl,
       seo: {
-        metaTitle: 'Wat kost een bruiloft-dj? Eerlijk marktoverzicht | DJ Veys',
+        metaTitle: 'Bruiloft-dj kosten 2027: prijzen in Duitsland | DJ Veys',
         metaDescription:
-          'Wat kost een bruiloft-dj werkelijk? Prijsbepalers, marktmarges uit meerdere bronnen en een checklist om offertes eerlijk te vergelijken.',
+          'Een bruiloft-dj met geluid en licht in Duitsland: meestal 1.000 tot 2.000 euro voor acht uur. Bronnen, extra kosten, rekenvoorbeeld en zeven vragen.',
       },
+      sources: [
+        { label: 'Herzblatt Journal: DJ Hochzeit Kosten, Auswertung von 15 Preislisten', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+        { label: 'Bridebook: Was kostet Hochzeitsunterhaltung?', url: 'https://bridebook.com/de/article/was-kostet-hochzeitsunterhaltung-die-aktuellen-preise-im-ueberblick', checkedAt: '2026-12-31' },
+        { label: 'party-music.info: Was kostet ein DJ?', url: 'https://www.party-music.info/magazin/was-kostet-ein-dj', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'combien-coute-un-dj-de-mariage',
-      title: 'Combien coûte un DJ de mariage en Allemagne ?',
+      title: 'Combien coûte un DJ de mariage en Allemagne ? Prix du marché 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Il n\'existe aucun chiffre unique et honnête pour « combien coûte un DJ de mariage » — mais il existe de vrais facteurs de prix et un ordre de grandeur de marché. Cet article explique les deux sans inventer les tarifs de DJ Veys : ils restent « sur demande » tant qu\'aucun chiffre réel n\'existe.',
+        'En Allemagne, un DJ de mariage avec sa propre sonorisation et ses lumières coûte le plus souvent 1 000 à 2 000 € environ pour huit heures. Les grandes fêtes avec plus de matériel, une animation bilingue ou de la musique live dépassent souvent ce montant.',
       body: wasKostetFr,
       seo: {
-        metaTitle: 'Prix d\'un DJ de mariage : aperçu honnête | DJ Veys',
+        metaTitle: 'DJ de mariage en Allemagne : les prix 2027 | DJ Veys',
         metaDescription:
-          'Combien coûte réellement un DJ de mariage ? Facteurs de prix, fourchettes de marché issues de plusieurs sources et check-list pour comparer les devis.',
+          'DJ de mariage avec son et lumière en Allemagne : souvent 1 000 à 2 000 € pour huit heures. Sources, frais en plus, exemple chiffré et sept questions.',
       },
+      sources: [
+        { label: 'Herzblatt Journal: DJ Hochzeit Kosten, Auswertung von 15 Preislisten', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+        { label: 'Bridebook: Was kostet Hochzeitsunterhaltung?', url: 'https://bridebook.com/de/article/was-kostet-hochzeitsunterhaltung-die-aktuellen-preise-im-ueberblick', checkedAt: '2026-12-31' },
+        { label: 'party-music.info: Was kostet ein DJ?', url: 'https://www.party-music.info/magazin/was-kostet-ein-dj', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'cuanto-cuesta-un-dj-de-bodas',
-      title: '¿Cuánto cuesta un DJ de bodas en Alemania?',
+      title: '¿Cuánto cuesta un DJ de bodas en Alemania? Precios para 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'No existe una única cifra honesta para «cuánto cuesta un DJ de bodas», pero sí factores de precio reales y una horquilla de mercado aproximada. Este artículo explica ambos sin inventar los precios de DJ Veys: siguen siendo «bajo petición» mientras no haya cifras reales.',
+        'En Alemania, un DJ de bodas con equipo propio de sonido e iluminación cuesta por ocho horas casi siempre entre 1.000 y 2.000 € aproximadamente. Las grandes fiestas con más equipo, presentación en dos idiomas o música en directo suelen superar esa cifra.',
       body: wasKostetEs,
       seo: {
-        metaTitle: 'Precio de un DJ de bodas: panorama honesto | DJ Veys',
+        metaTitle: 'DJ de bodas en Alemania: precios 2027 | DJ Veys',
         metaDescription:
-          '¿Cuánto cuesta realmente un DJ de bodas? Factores de precio, horquillas de mercado de varias fuentes y una lista para comparar presupuestos.',
+          'DJ de bodas con sonido y luces en Alemania: casi siempre de 1.000 a 2.000 € por ocho horas. Fuentes, extras, ejemplo de cálculo y siete preguntas.',
       },
+      sources: [
+        { label: 'Herzblatt Journal: DJ Hochzeit Kosten, Auswertung von 15 Preislisten', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+        { label: 'Bridebook: Was kostet Hochzeitsunterhaltung?', url: 'https://bridebook.com/de/article/was-kostet-hochzeitsunterhaltung-die-aktuellen-preise-im-ueberblick', checkedAt: '2026-12-31' },
+        { label: 'party-music.info: Was kostet ein DJ?', url: 'https://www.party-music.info/magazin/was-kostet-ein-dj', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

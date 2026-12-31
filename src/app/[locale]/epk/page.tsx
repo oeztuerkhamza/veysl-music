@@ -5,10 +5,13 @@ import type { Locale } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/seo';
 import { site } from '@/content/site';
 import { epkDownloads, epkImages, partnerLogos, pressMentions } from '@/content/epk';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
+import { FurtherReadingLinks } from '@/components/blog/internal-links';
+import { HeroProof } from '@/components/cro/hero-proof';
 import { PageHero } from '@/components/pages/page-hero';
 import { EpkDownloads } from '@/components/pages/epk-downloads';
 import { FinalCta } from '@/components/pages/final-cta';
@@ -33,46 +36,39 @@ export default async function EpkPage({ params }: PageProps) {
   const tRoot = await getTranslations();
 
   const bioLong = t.raw('bio.long') as string[];
+  const bioHeadings = t.raw('bio.headings') as string[];
+  const roles = t.raw('roles.items') as { title: string; text: string }[];
+  const hasDownloads = epkDownloads.some((item) => item.href);
 
   return (
     <>
-      <JsonLd data={buildEpkJsonLd({ locale, homeLabel: tRoot('nav.home'), pageLabel: tRoot('nav.epk') })} />
+      <JsonLd
+        data={buildEpkJsonLd({ locale, homeLabel: tRoot('nav.home'), pageLabel: tRoot('nav.epk'), bio: t('bio.short') })}
+      />
 
       <PageHero
         eyebrow={t('hero.eyebrow')}
         title={t('hero.title')}
         subtitle={t('hero.subtitle')}
         imageSlot="epk.portrait"
-      />
+      >
+        <HeroProof locale={locale} />
+      </PageHero>
 
       <Section>
         <Container>
           <div className="grid gap-10 lg:grid-cols-[2fr_1fr] lg:items-start">
             <Reveal>
-              <div>
+              <div className="max-w-2xl">
                 <p className="text-xs uppercase tracking-[0.2em] text-gold">{t('bioShort')}</p>
-                <p className="mt-3 max-w-2xl font-display text-2xl leading-snug text-ink">{t('bio.short')}</p>
+                <p className="mt-3 font-display text-2xl leading-snug text-ink">{t('bio.short')}</p>
 
-                <p className="mt-10 text-xs uppercase tracking-[0.2em] text-gold">{t('bioLong')}</p>
-                <div className="mt-3 flex max-w-2xl flex-col gap-4">
-                  {bioLong.map((paragraph, index) => (
-                    <p key={index} className="leading-relaxed text-ink-muted">
-                      {paragraph}
-                    </p>
-                  ))}
-                </div>
-
-                <dl className="mt-10 grid max-w-2xl grid-cols-1 gap-4 border-t border-line pt-6 sm:grid-cols-3">
-                  <div>
-                    <dd className="font-display text-2xl text-ink">{t('stats.years', { years: site.stats.yearsExperience })}</dd>
+                {bioLong.map((paragraph, index) => (
+                  <div key={index} className="mt-10">
+                    <h2 className="font-display text-2xl text-ink">{bioHeadings[index]}</h2>
+                    <p className="mt-3 leading-relaxed text-ink-muted">{paragraph}</p>
                   </div>
-                  <div>
-                    <dd className="font-display text-2xl text-ink">{t('stats.events', { events: site.stats.eventsCompleted })}</dd>
-                  </div>
-                  <div>
-                    <dd className="text-ink-muted">{t('stats.languages')}</dd>
-                  </div>
-                </dl>
+                ))}
               </div>
             </Reveal>
 
@@ -81,7 +77,7 @@ export default async function EpkPage({ params }: PageProps) {
                 <figure className="overflow-hidden rounded-lg border border-line">
                   <Image
                     src={epkImages.personalStory.src}
-                    alt={epkImages.personalStory.alt}
+                    alt={t('personalStoryAlt')}
                     width={epkImages.personalStory.width}
                     height={epkImages.personalStory.height}
                     sizes="(min-width: 1024px) 33vw, 100vw"
@@ -97,20 +93,34 @@ export default async function EpkPage({ params }: PageProps) {
       <Section>
         <Container>
           <Reveal>
-            <h2 className="font-display text-3xl text-ink sm:text-4xl">{t('downloads')}</h2>
+            <h2 className="font-display text-3xl text-ink sm:text-4xl">{t('roles.title')}</h2>
           </Reveal>
           <div className="mt-8 grid gap-10 lg:grid-cols-[2fr_1fr] lg:items-start">
-            <EpkDownloads downloads={epkDownloads} />
+            <div>
+              <dl className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
+                {roles.map(({ title, text }) => (
+                  <div key={title}>
+                    <dt className="font-display text-xl text-ink">{title}</dt>
+                    <dd className="mt-2 leading-relaxed text-ink-muted">{text}</dd>
+                  </div>
+                ))}
+              </dl>
+              <FurtherReadingLinks
+                links={['/hochzeit-events', '/tuerkischer-dj-stuttgart', '/islamische-hochzeit', '/echte-hochzeiten']}
+                locale={locale}
+                title={tRoot('blog.post.furtherReadingTitle')}
+              />
+            </div>
 
             {epkImages.setupDetail ? (
               <Reveal>
-                <figure className="w-40 overflow-hidden rounded-lg border border-line">
+                <figure className="overflow-hidden rounded-lg border border-line">
                   <Image
                     src={epkImages.setupDetail.src}
-                    alt={epkImages.setupDetail.alt}
+                    alt={t('setupDetailAlt')}
                     width={epkImages.setupDetail.width}
                     height={epkImages.setupDetail.height}
-                    sizes="160px"
+                    sizes="(min-width: 1024px) 33vw, 100vw"
                     className="h-full w-full object-cover"
                   />
                 </figure>
@@ -119,6 +129,19 @@ export default async function EpkPage({ params }: PageProps) {
           </div>
         </Container>
       </Section>
+
+      {hasDownloads ? (
+        <Section>
+          <Container>
+            <Reveal>
+              <h2 className="font-display text-3xl text-ink sm:text-4xl">{t('downloads')}</h2>
+            </Reveal>
+            <div className="mt-8">
+              <EpkDownloads downloads={epkDownloads} />
+            </div>
+          </Container>
+        </Section>
+      ) : null}
 
       {partnerLogos.length > 0 ? (
         <Section>
@@ -159,6 +182,7 @@ export default async function EpkPage({ params }: PageProps) {
           <Reveal>
             <div className="flex flex-col items-start gap-4 rounded-lg border border-line bg-surface p-8 sm:p-10">
               <h2 className="font-display text-3xl text-ink">{t('contactTitle')}</h2>
+              <p className="max-w-xl leading-relaxed text-ink-muted">{t('contactText')}</p>
               <div className="flex flex-col gap-1 text-ink-muted">
                 <a href={site.contact.phoneHref} className="transition-colors hover:text-gold">
                   {site.contact.phone}
@@ -176,6 +200,7 @@ export default async function EpkPage({ params }: PageProps) {
       </Section>
 
       <FinalCta compact />
+      <PageLanguages locale={locale} pathname="/epk" />
     </>
   );
 }

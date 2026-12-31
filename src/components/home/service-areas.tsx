@@ -12,8 +12,11 @@ import {
   findDestinationCityByName,
   getDestinationCities,
   isDestinationLocale,
+  localizedCityName,
+  localizedCountryName,
 } from '@/content/destination-cities';
 import { getRegionBySlug } from '@/content/regions';
+import { isTurkishDjLocale } from '@/content/turkish-dj';
 import type { Locale } from '@/i18n/routing';
 
 function Chip({ children }: { children: React.ReactNode }) {
@@ -24,6 +27,8 @@ function Chip({ children }: { children: React.ReactNode }) {
   );
 }
 
+const textLinkClass = 'underline decoration-gold/50 underline-offset-4 transition-colors hover:text-gold';
+
 const cityLinkClass =
   'inline-flex items-center rounded-full border border-gold/40 bg-surface px-4 py-2 text-sm text-ink transition-colors hover:border-gold hover:text-gold';
 
@@ -33,11 +38,12 @@ const cityLinkClass =
  * Die Staffelung ist eine SEO-Entscheidung: die Kernregion wird auf die
  * Städteseiten verlinkt und trägt die lokale Relevanz, Deutschland und Europa
  * zeigen die Reichweite — und führen seit 2026-10-16 ebenfalls auf eigene
- * Seiten (`/tuerkischer-dj/[stadt]`, Länderseiten). Bewusst getrennte Formulierungen: „regelmäßig
- * gebucht" nur für die Kernregion, sonst „buchbar".
+ * Seiten (`/tuerkischer-dj/[stadt]`, Länderseiten). Auch für die Kernregion steht hier nur, dass er
+ * dorthin kommt: „regelmäßig gebucht" ist für keine Stadt belegt.
  */
 export async function ServiceAreas() {
   const t = await getTranslations('home.serviceAreas');
+  const tNav = await getTranslations('nav');
   const locale = (await getLocale()) as Locale;
 
   // Nur Städte mit eigener Landingpage in dieser Sprache werden verlinkt.
@@ -80,13 +86,15 @@ export async function ServiceAreas() {
                   sitewide null interne Links (SEO-Audit) — dieser Anker und der
                   Footer sind ihre Einstiege. Nur in Sprachen mit echter Seite. */}
               {BW_SUPPORTED_LOCALES.includes(locale) ? (
-                <p className="mt-4 text-sm text-ink-muted">
-                  <Link
-                    href="/hochzeits-dj-baden-wuerttemberg"
-                    className="underline decoration-gold/50 underline-offset-4 transition-colors hover:text-gold"
-                  >
+                <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-muted">
+                  <Link href="/hochzeits-dj-baden-wuerttemberg" className={textLinkClass}>
                     {t('bwLink')}
                   </Link>
+                  {isTurkishDjLocale(locale) ? (
+                    <Link href="/tuerkischer-dj-baden-wuerttemberg" className={textLinkClass}>
+                      {tNav('turkishDjBw')}
+                    </Link>
+                  ) : null}
                 </p>
               ) : null}
             </div>
@@ -97,10 +105,8 @@ export async function ServiceAreas() {
                 {/* Auch diese Stufe wird gegen die veröffentlichten Stadtseiten
                     aufgelöst. Mannheim hat eine — sie war von der Startseite
                     aus trotzdem nicht erreichbar, weil nur die Kernregion
-                    verlinkt wurde. Die Stadt in die Kernregion zu verschieben,
-                    wäre der falsche Weg gewesen: deren Überschrift behauptet
-                    „regelmäßig gebucht", und dafür gibt es für Mannheim
-                    (95 km, außerhalb der Inklusivstrecke) keinen Beleg. */}
+                    verlinkt wurde. In die Kernregion gehört die Stadt nicht:
+                    Sie liegt 95 km entfernt, außerhalb der Inklusivstrecke. */}
                 {site.germanyCities.map((city) => {
                   const slug = linkable.get(city);
                   // Städte ohne Kernregion-Seite: die Zielstadt-Seite der
@@ -120,7 +126,7 @@ export async function ServiceAreas() {
                           href={{ pathname: '/tuerkischer-dj/[stadt]', params: { stadt: destination.slug } }}
                           className={cityLinkClass}
                         >
-                          {city}
+                          {localizedCityName(city, locale)}
                         </Link>
                       ) : (
                         <Chip>{city}</Chip>
@@ -129,6 +135,13 @@ export async function ServiceAreas() {
                   );
                 })}
               </ul>
+              {isTurkishDjLocale(locale) ? (
+                <p className="mt-4 text-sm text-ink-muted">
+                  <Link href="/tuerkischer-dj-deutschland" className={textLinkClass}>
+                    {tNav('turkishDjDe')}
+                  </Link>
+                </p>
+              ) : null}
             </div>
 
             <div>
@@ -148,10 +161,10 @@ export async function ServiceAreas() {
                           href={{ pathname: '/hochzeits-dj-europa/[land]', params: { land: regionPage.slug } }}
                           className={cityLinkClass}
                         >
-                          {country}
+                          {localizedCountryName(country, locale)}
                         </Link>
                       ) : (
-                        <Chip>{country}</Chip>
+                        <Chip>{localizedCountryName(country, locale)}</Chip>
                       )}
                     </li>
                   );

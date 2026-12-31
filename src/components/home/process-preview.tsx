@@ -4,6 +4,7 @@ import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
+import { Link } from '@/i18n/navigation';
 
 const STEP_KEYS = ['one', 'two', 'three', 'four'] as const;
 
@@ -17,6 +18,7 @@ const STEP_KEYS = ['one', 'two', 'three', 'four'] as const;
 export async function ProcessPreview() {
   const t = await getTranslations('home.process');
   const tSteps = await getTranslations('process.steps');
+  const tNav = await getTranslations('nav');
 
   return (
     <Section id="ablauf" tone="raised">
@@ -41,10 +43,16 @@ export async function ProcessPreview() {
           ))}
         </ol>
 
-        <div className="mt-12">
+        <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
           <Button href="/ablauf" variant="secondary" size="md">
             {t('cta')}
           </Button>
+          <Link
+            href="/fragen"
+            className="text-sm text-ink-muted underline decoration-gold/50 underline-offset-4 transition-colors hover:text-gold"
+          >
+            {tNav('questions')}
+          </Link>
         </div>
       </Container>
     </Section>

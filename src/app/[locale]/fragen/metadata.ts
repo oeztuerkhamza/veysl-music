@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { absoluteUrl, buildMetadata } from '@/lib/seo';
-import { getReadyLocalesForAnswers, getVisibleAnswers } from '@/content/answers';
+import { getHubAnswers, getReadyLocalesForAnswers } from '@/content/answers';
 import type { Locale } from '@/i18n/routing';
 
 /**
@@ -34,7 +34,7 @@ export async function buildFragenMetadata(locale: Locale): Promise<Metadata> {
     // religiös geprägten Einträge (src/content/islamic.ts); eine
     // Meta-Description, die 40 Antworten verspricht und 31 liefert, wäre
     // genau die Sorte Zahl, die eine Suchmaschine gegen die Seite verwendet.
-    values: { count: getVisibleAnswers(locale).length },
+    values: { count: getHubAnswers(locale).length },
     // Ohne diese beiden Zeilen behauptete die Seite hreflang für alle acht
     // Sprachen und stand in allen acht indexierbar in der Sitemap — obwohl
     // ku/nl/fr/es Wort für Wort den deutschen Text ausliefern (der Fallback in

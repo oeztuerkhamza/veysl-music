@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/seo';
 import { faqOrder } from '@/content/faq';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { Reveal } from '@/components/motion/reveal';
@@ -83,6 +84,7 @@ export default async function AblaufPage({ params }: PageProps) {
 
       <GuideLinks ids={GUIDE_LINKS_BY_PAGE.process} locale={locale} />
       <FinalCta />
+      <PageLanguages locale={locale} pathname="/ablauf" />
     </>
   );
 }

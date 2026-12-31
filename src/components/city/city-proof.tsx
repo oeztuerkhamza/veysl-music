@@ -3,9 +3,9 @@ import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Reveal } from '@/components/motion/reveal';
+import { WeddingCards } from '@/components/pages/wedding-cards';
 import { Link } from '@/i18n/navigation';
-import { localeTags, type Locale } from '@/i18n/routing';
-import { formatDate } from '@/lib/utils';
+import type { Locale } from '@/i18n/routing';
 import { getPublishedWeddings } from '@/lib/weddings';
 import { cityMatches, getPublishedVenues } from '@/lib/venues';
 import { isVenueLocale } from '@/content/venues';
@@ -44,26 +44,7 @@ export async function CityProof({ city, locale }: { city: City; locale: Locale }
           />
         </Reveal>
 
-        {weddings.length > 0 ? (
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {weddings.map((wedding) => (
-              <li key={wedding.id}>
-                <Link
-                  href={{ pathname: '/echte-hochzeiten', hash: `hochzeit-${wedding.id}` }}
-                  className="group flex h-full flex-col gap-2 rounded-lg border border-line bg-surface p-5 transition-colors hover:border-gold"
-                >
-                  <span className="font-display text-lg text-ink transition-colors group-hover:text-gold">{wedding.coupleLabel}</span>
-                  <span className="text-sm text-ink-muted">
-                    {[wedding.venue, wedding.date ? formatDate(wedding.date, localeTags[locale]) : undefined]
-                      .filter(Boolean)
-                      .join(' · ')}
-                  </span>
-                  <span className="mt-auto pt-2 text-sm text-gold">{t('viewWedding')} →</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        ) : null}
+        {weddings.length > 0 ? <WeddingCards weddings={weddings} locale={locale} /> : null}
 
         {venues.length > 0 ? (
           <div className={weddings.length > 0 ? 'mt-12' : 'mt-8'}>

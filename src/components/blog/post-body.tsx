@@ -65,7 +65,7 @@ function renderBlock(block: MarkdownBlock, index: number) {
             <thead>
               <tr className="border-b border-line bg-surface-2">
                 {block.header.map((cell, i) => (
-                  <th key={i} scope="col" className="px-4 py-3 font-display text-base font-medium text-ink">
+                  <th key={i} scope="col" className="px-4 py-3 text-start font-display text-base font-medium text-ink">
                     {renderInline(cell)}
                   </th>
                 ))}

@@ -20,710 +20,725 @@ import type { BlogPost } from './types';
  * dieser Artikel erteilt ausdrücklich keine religiöse Auskunft.
  */
 export const islamischeHochzeitDe = `
-## Zwei Feiern an einem Abend — und warum das der Kern der Planung ist
+Klären Sie zuerst drei Dinge: Wann ist der Termin beim Standesamt? Welche religiösen Teile soll es
+im Saal geben? Und wie möchten Sie danach feiern? Fragen zur Religion beantwortet Ihr Imam. Dieser
+Ratgeber hilft bei der Organisation.
 
-Eine islamisch geprägte Hochzeit stellt Paare vor eine Aufgabe, die eine rein
-standesamtliche Feier nicht kennt: Zwei sehr unterschiedliche Stimmungen sollen an einem
-Abend nebeneinander bestehen. Der religiöse Teil verlangt Ruhe, Aufmerksamkeit und
-Verständlichkeit. Die Feier danach verlangt Energie, Lautstärke und eine volle Tanzfläche.
-Beides ist selbstverständlich vereinbar — aber nicht zufällig. Es ist eine Frage des
-Ablaufplans.
+## Standesamt und Nikah: Was gilt in Deutschland?
 
-Der häufigste Planungsfehler ist deshalb kein musikalischer, sondern ein
-organisatorischer: Der religiöse Teil und die Feier werden getrennt gedacht, oft sogar
-getrennt gebucht, und niemand ist ausdrücklich für den Übergang zuständig. Genau dort
-kippt der Abend — die Musik bricht mitten im Stück ab, die Gäste wissen nicht, ob sie
-sitzen bleiben sollen, und nach der Dua steht der Saal still, weil niemand ihn wieder in
-Bewegung bringt.
+Rechtlich verheiratet sind Sie erst nach der Trauung beim Standesamt. So steht es in § 1310 des
+Bürgerlichen Gesetzbuchs. Die religiöse Trauung heißt Nikah, auf Türkisch İmam nikâhı. Im deutschen
+Eherecht hat sie allein keine Wirkung.
 
-## Wer macht was: die Rollen früh klären
+Früher musste das Standesamt zuerst kommen. Diese Vorschrift gibt es seit dem 1. Januar 2009 nicht
+mehr. Manche Imame und Moscheen möchten die Heiratsurkunde trotzdem vorher sehen. Fragen Sie früh
+danach.
 
-Bevor über Uhrzeiten gesprochen wird, lohnt sich eine nüchterne Liste, wer welchen Teil
-übernimmt:
+## Welche religiösen Teile passen in den Abend?
 
-| Aufgabe | Typische Zuständigkeit | Was früh geklärt sein sollte |
+| Teil | Wer übernimmt ihn? | Vorher klären |
 |---|---|---|
-| Kur'an-Rezitation | Ein Hoca, ein Familienmitglied — oder der DJ/Moderator selbst, wenn er rezitiert | Wer genau, und wie lange |
-| Dua | Meist dieselbe Person wie die Rezitation | Zeitpunkt im Ablauf, nicht nur „irgendwann vor dem Essen" |
-| İlahi | Live vorgetragen oder abgespielt | Live oder Playback, mit oder ohne Saz-Begleitung |
-| Ansage und Übergänge | Moderation | In welchen Sprachen, und wer den Saal wieder in Bewegung bringt |
-| Technik für den religiösen Teil | Ton- und Lichttechnik | Eigenes Mikrofon, Pegel, keine Effekte |
+| Kur’an-Rezitation (Tilawet) | ein Hoca, jemand aus der Familie oder DJ Veys | Dauer, eigenes Mikrofon |
+| Dua | meist dieselbe Person | Sprache und Zeitpunkt |
+| İlahi | live gesungen oder als Aufnahme | welche Stücke, mit Saz oder ohne |
+| Mevlit | jemand, der ihn regelmäßig vorträgt | Dauer, im Saal oder an einem anderen Tag |
+| Nikah | der Imam | im kleinen Kreis vorher oder im Saal |
 
-Die vierte Zeile wird am häufigsten übersehen und entscheidet am meisten. Eine Rezitation
-ohne vorherige, für alle verständliche Ansage trifft einen Teil der Gäste unvorbereitet —
-und ein Saal, in dem die Hälfte noch am Buffet steht, wird dem Moment nicht gerecht.
+Sie brauchen nicht alles davon. Richten Sie sich nach dem, was in Ihren Familien üblich ist.
 
-## Die Reihenfolge, die sich in der Praxis bewährt hat
+## Was wünscht man einem muslimischen Brautpaar?
 
-Es gibt keine verbindliche Reihenfolge, und Familien handhaben das unterschiedlich. Was
-sich in der Praxis aber immer wieder als tragfähig erweist: der religiöse Teil **früh am
-Abend**, vor dem Essen, nicht zwischen zwei Tanzrunden.
+Ein überlieferter Segenswunsch steht in der Sammlung von at-Tirmidhi unter Nummer 1091: Barakallahu
+laka wa baraka alaika wa dschama’a bainakuma fil-chair. Auf Deutsch etwa: Allah segne dich, schenke
+dir Segen und führe euch beide im Guten zusammen.
 
-Dafür sprechen drei praktische Gründe. Erstens sind die Gäste vollzählig und noch
-aufnahmefähig. Zweitens ist die Lautstärke des Abends zu diesem Zeitpunkt ohnehin niedrig,
-der Übergang also klein. Drittens — und das ist der wichtigste Punkt — muss die Energie
-danach nur noch steigen. Wer den religiösen Teil mitten in eine laufende Tanzrunde legt,
-bricht sie ab und muss die Stimmung anschließend ein zweites Mal aufbauen.
+Auf Türkisch sagen Gäste meist „Allah mübarek etsin“ oder „Hayırlı olsun“. Die türkische
+Religionsbehörde Diyanet schreibt, dass diese Sätze denselben Wunsch ausdrücken. Welche Dua am Abend
+gelesen wird, entscheidet Ihre Familie mit dem Imam.
 
-## Technik: der Unterschied zwischen gehört und verstanden
+## Ist Musik bei einer islamischen Hochzeit erlaubt?
 
-Für den religiösen Teil gelten andere technische Regeln als für den Rest des Abends, und
-sie sind unspektakulär, aber nicht verhandelbar:
+Dazu gibt es verschiedene Auffassungen. Diyanet zitiert Überlieferungen, nach denen zur Hochzeit die
+Rahmentrommel Def gespielt und gesungen werden soll. Die Behörde nennt auch Grenzen, zum Beispiel
+Alkohol und Maßlosigkeit. Andere sehen Instrumente enger. Fragen Sie Ihren Imam, und entscheiden Sie
+dann als Familie.
 
-- **Ein eigenes Mikrofon**, sauber eingepegelt, nicht das Handmikrofon vom Moderator, das
-  gerade zur Hand ist.
-- **Kein Hall, keine Effekte.** Was auf einer Stimme im Tanzset gut klingt, macht eine
-  Rezitation schwerer verständlich.
-- **Deutlich niedrigerer Pegel** als das Tanzset — Ziel ist Verständlichkeit im ganzen
-  Saal, nicht Lautstärke.
-- **Der Pegel wird beim Soundcheck eingestellt**, nicht im Moment selbst. Wer während der
-  Rezitation an Reglern dreht, ist zu spät dran.
+Drei Wege sind möglich:
 
-## Musik: was vorher, was danach
+- **Mit Tanz:** Nach Dua und Essen folgen İlahi oder ruhige Saz, später Halay und Pop.
+- **Ohne Tanz:** İlahi, Türk Sanat Müziği, instrumentale Saz, Reden und Takı füllen den Abend.
+- **Geteilt:** Getanzt wird erst, wenn die Älteren gegangen sind, oder in getrennten Bereichen.
 
-Die Musik vor dem religiösen Teil sollte leise, instrumental und unaufdringlich sein —
-sie wird ausgeblendet, nicht abgebrochen. Ein sauberes Fade über einige Sekunden ist der
-Unterschied zwischen einem Übergang und einem Abbruch.
+## In welcher Reihenfolge läuft der Abend?
 
-Nach der Dua funktioniert ein Zwischenschritt besser als der Sprung direkt in die
-Tanzmusik. İlahi — live vorgetragen, auf Wunsch mit Saz — ist genau dieser Zwischenschritt:
-noch nicht Party, nicht mehr Andacht. Wer diesen Block überspringt, verlangt vom Saal einen
-Stimmungswechsel in einer einzigen Sekunde, und der gelingt selten.
+1. Die Gäste kommen an, leise läuft Instrumentalmusik.
+2. Eine kurze Ansage in allen Sprachen der Gäste: Was kommt jetzt, und wie lange dauert es?
+3. Der Service hält an, die Musik wird ausgeblendet. Es folgen Rezitation und Dua.
+4. Das Essen beginnt. Ein oder zwei İlahi verbinden beide Teile.
+5. Danach kommen Reden, Torte und Takı.
+6. Wenn Sie es möchten, öffnet die Tanzfläche.
 
-Türk Sanat Müziği eignet sich aus demselben Grund gut für die Essensphase: ruhig genug für
-Gespräche, aber nicht beliebig.
+Vor dem Essen liegt der religiöse Teil am besten. Dann sind alle da, und keine Tanzrunde muss
+unterbrochen werden.
 
-## Alkoholfrei feiern — eine Frage, die keine ist
+## Gebetszeiten, getrennte Bereiche, Küche: Fragen an den Saal
 
-Viele Paare fragen, ob eine alkoholfreie Feier „schwerer in Stimmung zu bringen" sei. Die
-Erfahrung aus dem deutsch-türkischen Umfeld, wo das der Normalfall ist, sagt eindeutig
-nein. Die Tanzfläche lebt vom Repertoire, vom Timing und von der Moderation — nicht von
-der Bar. Wer das Gegenteil behauptet, hat meist ein Repertoire-Problem und kein
-Getränke-Problem.
+Das Abendgebet richtet sich nach dem Sonnenuntergang. In Stuttgart geht die Sonne Ende Juni gegen
+21:30 Uhr unter, kurz vor Weihnachten gegen 16:30 Uhr. Schauen Sie für Ihr Datum in den
+Gebetskalender, und planen Sie eine Pause ein.
 
-## Mehrsprachigkeit: der Punkt, an dem Stimmung entsteht oder verloren geht
+| Thema | Frage an den Saal |
+|---|---|
+| Gebet | Gibt es einen ruhigen Raum und eine Möglichkeit, sich zu waschen? |
+| Getrennte Bereiche | Haben Sie zwei Räume oder eine Trennwand, auch am Eingang und an der Garderobe? |
+| Ton | Hört man Rezitation und Ansagen in beiden Bereichen? |
+| Service | Können im Frauenbereich Kellnerinnen arbeiten? |
+| Küche | Kochen Sie halal, und wer bestätigt das? |
+| Getränke | Bleibt der ganze Abend ohne Alkohol, auch an der Bar? |
 
-Bei einer Gästeliste aus zwei Sprachwelten entscheidet die Moderation mit darüber, ob sich
-alle angesprochen fühlen. Wichtig ist weniger, dass jeder Satz doppelt gesagt wird, als
-dass **beide Gruppen wissen, was gerade passiert** — besonders vor dem religiösen Teil.
-Eine Ansage, die eine ganze Gästegruppe faktisch ausschließt, kostet spürbar Stimmung,
-unabhängig davon, wie gut die Musik ist.
+## Was schreiben Sie in die Einladung?
 
-## Die fünf Fehler, die sich wiederholen
+- Uhrzeit der Rezitation, mit der Bitte, pünktlich zu kommen
+- ob Frauen und Männer getrennt sitzen
+- Wünsche zur Kleidung
+- ob getanzt wird und ob es Alkohol gibt
 
-1. **Kein fester Zeitpunkt für Rezitation und Dua** — nur ein vages „vor dem Essen".
-2. **Zwei getrennte Dienstleister ohne gemeinsamen Ablaufplan**, jeder mit eigener
-   Vorstellung vom Timing.
-3. **Musik wird abgebrochen statt ausgeblendet**, was den Übergang hart und unabsichtlich
-   respektlos wirken lässt.
-4. **Kein Zwischenschritt zwischen Dua und Tanzfläche**, sodass der Saal im Stillstand
-   verharrt.
-5. **Der Pegel für die Rezitation wird erst im Moment gesucht**, statt beim Soundcheck
-   festgelegt zu werden.
+So weiß auch die Kollegin aus dem Büro, was sie erwartet.
 
-## Was das für die Auswahl des Dienstleisters heißt
+## Wer bekommt welche Frage?
 
-Die entscheidende Frage an einen Anbieter lautet nicht „spielst du auch türkische Musik",
-sondern: **Wer übernimmt den Übergang?** Kommen Rezitation, Dua, İlahi, Moderation und
-DJ-Set aus einer Hand, entfällt die Abstimmung zwischen mehreren Zeitplänen — und damit
-die häufigste Fehlerquelle des Abends.
+1. **Der Imam:** Welche Unterlagen und wie viele Zeugen brauchen Sie? Kommen Sie auch in den Saal?
+2. **Beide Familien:** Wer liest? Welche Musik ist in Ordnung?
+3. **DJ oder Moderation:** Wer kündigt den religiösen Teil an, und wie geht es danach weiter?
 
-Bei DJ Veys liegen diese Bausteine tatsächlich bei einer Person: Die Kur'an-Rezitation
-trägt Veysel Durmuş selbst vor, İlahi wird live gespielt, moderiert wird auf Deutsch,
-Türkisch und Englisch, und dieselbe Person übernimmt danach das DJ-Set. Ein ausführlicher
-Beispielablauf mit Uhrzeiten steht auf der Seite zur islamischen Hochzeit.
+Bei DJ Veys trägt Veysel Durmuş die Rezitation selbst vor. Auch Dua, İlahi, Moderation und DJ-Set
+kommen von ihm. Ob getanzt wird, entscheiden Sie im Planungsgespräch.
 
-## Fazit
+## Häufige Fragen
 
-Eine islamisch geprägte Hochzeit ist kein Sonderfall, der besondere Kompromisse verlangt —
-sie ist ein Abend mit zwei Teilen, der einen durchdachten Ablaufplan braucht statt zweier
-getrennter Buchungen. Wer den religiösen Teil früh setzt, die Technik dafür vorbereitet und
-den Übergang bewusst gestaltet, bekommt beides in voller Qualität: einen würdigen Rahmen und
-eine volle Tanzfläche.
+### Ist eine islamische Trauung in Deutschland gültig?
+
+Im deutschen Recht nicht. Die Rechte und Pflichten einer Ehe entstehen erst beim Standesamt.
+
+### Wie lange dauert der religiöse Teil?
+
+Das bestimmen Sie. Fragen Sie die Person, die liest, und schreiben Sie die Minuten in den Ablauf.
+Ein Mevlit braucht deutlich länger als eine kurze Rezitation mit Dua.
+
+### Kommt ohne Alkohol Stimmung auf?
+
+Ja. Getanzt wird zu Liedern, die alle kennen. Ein Halay braucht keine Bar.
+
+### Dürfen nicht-muslimische Gäste dabei sein?
+
+Laden Sie sie gern ein. Eine kurze Ansage auf Deutsch oder Englisch erklärt ihnen, was gelesen
+wird und dass es für einige Minuten still ist.
 `.trim();
 
 export const islamischeHochzeitTr = `
-## Bir akşamda iki tören — ve planlamanın asıl meselesi
+Dini bir düğünde önce üç şeyi netleştirin: resmi nikâh ne zaman olacak, salonda hangi dini bölümler
+yer alacak ve sonrasında nasıl bir kutlama istiyorsunuz. Dini kurallarla ilgili soruları imamınıza
+sorun. Bu yazı işin düzenlenmesini anlatıyor.
 
-İslami bir düğün, çiftlerin önüne yalnızca resmî nikâhla yapılan bir kutlamada
-karşılaşmadıkları bir görev koyar: Birbirinden çok farklı iki atmosferin aynı akşam yan
-yana durması gerekir. Dinî bölüm sükûnet, dikkat ve anlaşılırlık ister. Sonrasındaki
-kutlama ise enerji, ses ve dolu bir pist. İkisi elbette bir arada olur — ama kendiliğinden
-değil. Bu bir akış planı meselesidir.
+## İmam nikâhı ve Standesamt: hangisi ne sağlar?
 
-Bu yüzden en sık yapılan hata müzikle ilgili değil, organizasyonla ilgilidir: Dinî bölüm ve
-kutlama ayrı düşünülür, çoğu zaman ayrı ayrı rezerve edilir ve geçişten kimse açıkça
-sorumlu olmaz. Akşam tam orada bozulur — müzik şarkının ortasında kesilir, misafirler
-oturup oturmayacaklarını bilmez ve duadan sonra salon donup kalır, çünkü kimse onu yeniden
-harekete geçirmez.
+Alman Medeni Kanunu’nun (BGB) 1310. maddesine göre evlilik ancak Standesamt memuru önünde kurulur.
+İmam nikâhı tek başına Alman hukukunda evlilik doğurmaz.
 
-## Kim ne yapıyor: rolleri erken netleştirin
+Dini törenin resmi nikâhtan önce yapılmasına ilişkin eski yasak 1 Ocak 2009’da kalktı. Alman Federal
+Meclisi’nin araştırma servisi 2017 tarihli bir raporunda dini törenin medeni hukukta bir sonucu
+olmadığını yazıyor.
 
-Saatler konuşulmadan önce, hangi bölümü kimin üstlendiğine dair sade bir liste işe yarar:
+Uygulamada bazı imamlar ya da camiler önce resmi nikâh belgesini görmek isteyebilir. Bunu erkenden
+sorun ve Standesamt randevusunu buna göre alın.
 
-| Görev | Genellikle kim yapar | Erkenden netleşmesi gereken |
-|---|---|---|
-| Kur'an tilaveti | Bir hoca, aileden biri — ya da okuyorsa DJ/sunucunun kendisi | Tam olarak kim ve ne kadar sürecek |
-| Dua | Genellikle tilaveti okuyan kişi | Akıştaki yeri; "yemekten önce bir ara" değil |
-| İlahi | Canlı icra ya da kayıttan | Canlı mı playback mi, saz eşliğinde mi |
-| Anons ve geçişler | Sunum | Hangi dillerde ve salonu yeniden kim hareketlendirecek |
-| Dinî bölümün tekniği | Ses ve ışık | Ayrı mikrofon, seviye, efekt yok |
+## Salonda hangi dini bölümler olabilir?
 
-Dördüncü satır en çok atlanan ve en çok belirleyici olandır. Öncesinde herkesin anlayacağı
-bir anons yapılmadan başlayan bir tilavet, misafirlerin bir kısmını hazırlıksız yakalar —
-ve yarısı hâlâ açık büfede duran bir salon o ana hakkını vermez.
+- **Kur’an tilaveti:** Aileden biri, bir hoca ya da bu işi bilen başka biri okur.
+- **Dua:** Çoğu zaman tilavetin ardından yapılır.
+- **Mevlit:** Bazı aileler düğün öncesi evde, bazıları salonda okutur. Süresi uzun olabilir,
+  mevlithanla baştan konuşun.
+- **İlahi:** Canlı okunabilir ya da kayıttan çalınabilir.
+- **İmam nikâhı:** Birçok ailede evde ya da camide, dar çevrede yapılır. Salonda isteniyorsa imama
+  sorun.
 
-## Pratikte kendini kanıtlamış sıralama
+Hepsi gerekmez. Ailenizin alışkanlığı ve isteği belirler.
 
-Bağlayıcı bir sıralama yok; aileler farklı uyguluyor. Ancak pratikte tekrar tekrar sağlam
-çıkan şu: dinî bölüm **akşamın erken saatinde**, yemekten önce, iki dans turunun arasında
-değil.
+## Haremlik selamlık mı, karışık oturma mı?
 
-Bunun üç pratik gerekçesi var. Birincisi, misafirler tam kadro ve hâlâ dikkatli. İkincisi,
-o saatte akşamın ses seviyesi zaten düşük, yani geçiş küçük. Üçüncüsü — ve en önemlisi —
-enerjinin sonrasında yalnızca yükselmesi gerekir. Dinî bölümü süren bir dans turunun ortasına
-koyan kişi, o turu keser ve havayı ikinci kez baştan kurmak zorunda kalır.
+Bunu iki aileye ve salona birlikte sorulacak bir soru olarak ele alın. Karar verdikten sonra salona
+şunları sorun:
 
-## Teknik: duyulmak ile anlaşılmak arasındaki fark
+| Konu | Salona sorulacak soru |
+|---|---|
+| Alan | İki ayrı salon ya da paravanla bölünebilen bir alan var mı |
+| Giriş | Kadınlar ve erkekler için ayrı giriş ya da vestiyer mümkün mü |
+| Ses | İki bölümde de konuşma ve tilavet duyulacak mı, ek hoparlör gerekir mi |
+| Görüntü | Perde ya da ekran kurulabilir mi |
+| Servis | İstenirse kadın servis personeli sağlanabiliyor mu |
+| İbadet | Namaz için sakin bir oda var mı |
 
-Dinî bölüm için akşamın geri kalanından farklı teknik kurallar geçerlidir; gösterişsizdirler
-ama pazarlığa açık değildirler:
+Ayrı bölümlerde ses sistemi ikiye göre planlanır. Bunu teklif istemeden önce bildirin. Fotoğraf ve
+video çekiminin hangi bölümde kimin tarafından yapılacağını da konuşun.
 
-- **Kendi ayrı mikrofonu**, düzgün seviyelendirilmiş; sunucunun elinin altındaki el
-  mikrofonu değil.
-- **Reverb yok, efekt yok.** Dans setinde bir ses üzerinde iyi duran şey, tilaveti
-  anlaşılmaz kılar.
-- **Dans setinden belirgin şekilde düşük seviye** — amaç ses yüksekliği değil, salonun her
-  yerinde anlaşılırlık.
-- **Seviye ses kontrolünde ayarlanır**, o an değil. Tilavet sırasında düğmelerle uğraşan
-  kişi geç kalmıştır.
+## Dini bölüm akşamın neresine konur?
 
-## Müzik: öncesinde ne, sonrasında ne
+Sık tercih edilen yer, misafirler toplandıktan sonra ve yemekten öncesidir. Herkes yerindedir, dans
+henüz başlamamıştır. Bazı aileler dua ile yemeği açar, bazıları programı tamamen dini tutar.
 
-Dinî bölümden önceki müzik sessiz, enstrümantal ve öne çıkmayan cinsten olmalı — kesilmez,
-kısılarak kapatılır. Birkaç saniyelik düzgün bir fade, geçiş ile kesinti arasındaki farktır.
+Tilavetten önce kısa bir anons yapılmalı. Alman misafirler varsa ne olacağını ve ne kadar süreceğini
+Almanca da söyleyin. Servis o sırada dursun. Ayrı bir mikrofon kullanılsın, efekt ve yankı kapalı
+olsun.
 
-Duadan sonra doğrudan dans müziğine atlamak yerine bir ara adım daha iyi işler. İlahi —
-canlı, istenirse saz eşliğinde — tam olarak o ara adımdır: henüz kutlama değil, artık
-ibadet de değil. Bu bölümü atlayan kişi salondan tek saniyede ruh hâli değiştirmesini ister
-ki bu nadiren olur.
+## Yeni evlenenlere hangi dua edilir?
 
-Türk Sanat Müziği de aynı nedenle yemek bölümüne çok uyar: sohbeti bölmeyecek kadar sakin,
-ama sıradan değil.
+Diyanet’in aktardığı bir hadiste çift için şöyle dua edilmesi isteniyor: “Allah ona seni, sana da
+onu mübarek eylesin.” Tirmizî’nin 1091 numaralı hadisinde ise şu dua geçer: Bârekallâhu leke ve
+bâreke aleyke ve cemea beynekümâ fi’l-hayr. Anlamı yaklaşık olarak şudur: Allah sana bereket
+versin, bereketini üzerine indirsin ve ikinizi hayırda birleştirsin.
 
-## Alkolsüz kutlamak — aslında soru olmayan bir soru
+Bugün söylediğimiz “Allah mübarek etsin” ve “Hayırlı olsun” da aynı dileği taşır. Salonda hangi
+duanın okunacağına aileniz imamla birlikte karar verir.
 
-Birçok çift alkolsüz bir düğünün "havaya sokmasının daha zor" olup olmadığını sorar. Bunun
-olağan olduğu Alman-Türk çevresindeki tecrübe net biçimde hayır diyor. Pisti ayakta tutan
-repertuvar, zamanlama ve sunumdur — bar değil. Aksini iddia edenin genellikle içecek
-sorunu değil, repertuvar sorunu vardır.
+## Düğünde müzik caiz mi?
 
-## Çok dillilik: havanın kurulduğu ya da kaybedildiği nokta
+Bu konuda farklı görüşler var. Diyanet’in Hadislerle İslam kitabındaki düğün bölümü, def çalınmasını
+ve şarkı söylenmesini teşvik eden hadislere yer verir. Aynı bölüm içki, aşırıya kaçma ve
+mahremiyet gibi sınırları da sayar. Çalgı konusunda daha katı düşünenler de vardır. İmamınıza
+danışın, sonra iki aile birlikte karar versin.
 
-İki dilli bir misafir listesinde, herkesin kendini muhatap hissedip hissetmediğine büyük
-ölçüde sunum karar verir. Önemli olan her cümlenin iki kez söylenmesi değil, **iki grubun
-da o an ne olduğunu bilmesidir** — özellikle dinî bölümden önce. Koca bir misafir grubunu
-fiilen dışarıda bırakan bir anons, müzik ne kadar iyi olursa olsun havayı gözle görülür
-şekilde düşürür.
+## Dini bölümden sonra: kutlama mı, müziksiz akşam mı?
 
-## Tekrarlanan beş hata
+İki yol da geçerli bir seçimdir.
 
-1. **Tilavet ve dua için sabit bir saat olmaması** — sadece belirsiz bir "yemekten önce".
-2. **Ortak akış planı olmayan iki ayrı hizmet sağlayıcı**, her biri kendi zamanlama
-   anlayışıyla.
-3. **Müziğin kısılmak yerine kesilmesi**; bu geçişi sert ve istemeden saygısız gösterir.
-4. **Dua ile pist arasında ara adım olmaması**, salonun donup kalması.
-5. **Tilavet için seviyenin ses kontrolünde değil, o anda aranması.**
+**Kutlama istiyorsanız** duadan hemen sonra hızlı dans müziğine atlamayın. Araya bir iki ilahi ya da
+sakin bir yemek bölümü koyun. Sunucu geçişi sözle haber versin.
 
-## Bunun hizmet sağlayıcı seçimine etkisi
+**Dans müziği istemiyorsanız** akşam yine dolu geçebilir: ilahi, Türk Sanat Müziği ya da
+enstrümantal saz, aile büyüklerinin konuşmaları, takı merasimi ve uzun bir sofra. Çalınmasını
+istemediğiniz tarzları DJ’e ya da sunucuya yazılı verin.
 
-Bir sağlayıcıya sorulacak asıl soru "Türkçe müzik de çalıyor musun?" değil, şudur:
-**Geçişi kim üstleniyor?** Tilavet, dua, ilahi, sunum ve DJ seti tek elden geliyorsa,
-birden fazla zaman planını uyumlamak ortadan kalkar — akşamın en sık hata kaynağı da
-onunla birlikte.
+Aile içinde görüş ayrılığı varsa bunu düğünden önce çözün. Bazı aileler dans bölümünü büyükler
+ayrıldıktan sonraya koyar.
 
-DJ Veys'te bu bileşenler gerçekten tek kişide: Kur'an tilavetini Veysel Durmuş kendisi
-okur, ilahi canlı icra edilir, sunum Almanca, Türkçe ve İngilizce yapılır ve DJ setini de
-aynı kişi devralır. Saatleriyle birlikte ayrıntılı bir örnek akış, İslami düğün sayfasında
-yer alıyor.
+## Davetiyede ve programda ne yazmalı?
 
-## Sonuç
+Misafir ne ile karşılaşacağını bilirse kendini ona göre hazırlar.
 
-İslami bir düğün, özel tavizler gerektiren istisnai bir durum değildir — iki bölümü olan ve
-iki ayrı rezervasyon yerine düşünülmüş tek bir akış planı isteyen bir akşamdır. Dinî bölümü
-erkene alan, tekniğini önceden hazırlayan ve geçişi bilinçli kuran çift ikisini de tam
-kalitesinde alır: hem hakkı verilmiş bir çerçeve hem de dolu bir pist.
+- Dini bölümün saati ve yaklaşık süresi
+- Kıyafetle ilgili bir beklentiniz varsa, örneğin kadınlar için başörtüsü getirme ricası
+- Oturmanın ayrı mı, karışık mı olacağı
+- Alkol servisi olup olmayacağı
+- Müzikli kutlama olacaksa ne zaman başlayacağı
+
+Geç gelmeyi düşünen misafirler için tilavetin hangi saatte başlayacağını ayrıca vurgulayın.
+Başladıktan sonra salona giriş çıkış dikkati dağıtır. Kapıda bekleyecek bir aile üyesi belirlemek
+yeterlidir.
+
+## Kime ne sorulmalı?
+
+1. **İmama:** Nikâh için hangi belge ve kaç şahit isteniyor, salona gelebilir mi.
+2. **Salona:** Bölme, namaz odası, mutfakta helal yemek imkânı, bitiş saati.
+3. **İki aileye:** Kim okuyacak, oturma düzeni, müzik sınırı.
+4. **DJ’e ya da sunucuya:** Geçişleri kim anons edecek, hangi dillerde.
+
+DJ Veys Kur’an tilavetini kendisi okuyor. Tilavet, dua, ilahi, sunuculuk ve DJ seti tek kişiden
+geliyor. Kutlama isteyip istemediğiniz planlama görüşmesinde sizin kararınıza göre belirlenir.
+
+## Sık sorulanlar
+
+### İmam nikâhı Almanya’da resmi sayılır mı?
+
+Hayır. Resmi evlilik için Standesamt gerekir.
+
+### Önce hangi nikâh yapılmalı?
+
+Alman hukuku dini törenin önce yapılmasını artık yasaklamıyor. Dini açıdan sırayı imamınıza sorun;
+hukuki haklar resmi nikâhla başlar.
+
+### Alkolsüz ve dansı az bir düğünde süre nasıl dolar?
+
+Yemek, konuşmalar, takı, ilahi ve canlı saz bölümleriyle. Programı buna göre daha kısa tutmak da
+mümkündür.
 `.trim();
 
 export const islamischeHochzeitEn = `
-## Two celebrations in one evening — and why that is the heart of the planning
+Settle three things first. When is your appointment at the register office? Which religious parts do
+you want in the hall? And how would you like to celebrate afterwards? Your imam answers questions of
+faith, and this guide helps with the organising.
 
-An Islamic wedding puts a task in front of couples that a purely civil celebration never
-raises: two very different moods have to coexist in a single evening. The religious part
-calls for quiet, attention and intelligibility. The celebration afterwards calls for
-energy, volume and a full dance floor. The two are entirely compatible — but not by
-accident. It is a question of the running order.
+## Register office and nikah: what applies in Germany?
 
-The most common planning mistake is therefore not a musical one but an organisational one:
-the religious part and the party are thought of separately, often even booked separately,
-and nobody is explicitly responsible for the transition. That is exactly where the evening
-tips over — the music cuts off mid-track, guests do not know whether to stay seated, and
-after the dua the room simply stalls because nobody moves it on.
+You are legally married only after the ceremony at the Standesamt, the German register office. That
+is set out in section 1310 of the Civil Code. The religious marriage is called nikah, in Turkish
+İmam nikâhı. On its own it has no effect in German marriage law.
 
-## Who does what: settle the roles early
+The register office used to have to come first. That rule has not existed since 1 January 2009. Some
+imams and mosques still want to see the marriage certificate beforehand, so ask early.
 
-Before anyone talks about clock times, a plain list of who takes which part is worth more:
+## Which religious parts fit into the evening?
 
-| Task | Usually handled by | What to settle early |
+| Part | Who does it? | Agree beforehand |
 |---|---|---|
-| Quran recitation | A hoca, a family member — or the DJ/host himself, if he recites | Exactly who, and for how long |
-| Dua | Usually the same person as the recitation | Its slot in the running order, not a vague "before dinner" |
-| Ilahi | Performed live or played back | Live or playback, with or without saz |
-| Announcements and transitions | Hosting | In which languages, and who gets the room moving again |
-| Sound for the religious part | Audio and lighting | Own microphone, level, no effects |
+| Qur’an recitation (tilawet) | a hoca (religious teacher), a relative or DJ Veys | length, own microphone |
+| Dua (prayer of supplication) | usually the same person | language and timing |
+| İlahi (religious songs) | sung live or played as a recording | which pieces, with or without saz |
+| Mevlit (poem on the Prophet’s birth) | someone who recites it regularly | length, in the hall or on another day |
+| Nikah | the imam | in a small circle beforehand or in the hall |
 
-The fourth row is the one most often overlooked and the one that decides the most. A
-recitation with no prior announcement everyone can follow catches part of the guests
-unprepared — and a room where half the party is still at the buffet does not do the moment
-justice.
+You do not need all of these. Follow what is usual in your families. The saz is a Turkish
+long-necked lute.
 
-## The order that holds up in practice
+## What do you say to a Muslim couple at their wedding?
 
-There is no binding sequence, and families handle it differently. What does prove reliable
-again and again in practice: the religious part **early in the evening**, before dinner,
-not between two rounds of dancing.
+A blessing handed down in the collection of at-Tirmidhi, number 1091, reads: Barakallahu laka wa
+baraka alaika wa jama’a bainakuma fil-khair. In English, roughly: may Allah bless you, send
+blessings upon you and join you both in goodness.
 
-Three practical reasons support that. First, the guests are all present and still
-receptive. Second, the volume of the evening is low at that point anyway, so the transition
-is a small one. Third — and this matters most — the energy after it only has to rise.
-Placing the religious part in the middle of a running dance set breaks that set, and the
-mood then has to be built a second time.
+In Turkish, guests usually say ‘Allah mübarek etsin’ or ‘Hayırlı olsun’. Diyanet, Turkey’s religious
+affairs authority, writes that these phrases express the same wish. Your family and the imam decide
+which dua is read on the night.
 
-## Sound: the difference between heard and understood
+## Is music allowed at an Islamic wedding?
 
-Different technical rules apply to the religious part than to the rest of the evening.
-They are unspectacular, but they are not negotiable:
+There are different views. Diyanet quotes narrations according to which the def, a frame drum,
+should be played and there should be singing at a wedding. The authority also names limits, such as
+alcohol and excess. Others take a stricter view of instruments. Ask your imam, then decide as a
+family.
 
-- **Its own microphone**, properly levelled — not whichever handheld the host happens to
-  be holding.
-- **No reverb, no effects.** What flatters a voice in the dance set makes a recitation
-  harder to follow.
-- **A markedly lower level** than the dance set — the goal is intelligibility everywhere
-  in the room, not volume.
-- **The level is set at the soundcheck**, not in the moment. Anyone reaching for a fader
-  during the recitation is already too late.
+Three ways are possible:
 
-## Music: what comes before, what comes after
+- **With dancing:** after dua and dinner come ilahi or quiet saz, later halay line dances and pop.
+- **Without dancing:** ilahi, Turkish classical music, instrumental saz, speeches and takı (gifts of
+  gold and money) fill the evening.
+- **Split:** dancing starts only once the older guests have left, or takes place in separate areas.
 
-The music before the religious part should be quiet, instrumental and unobtrusive — and it
-is faded out, not cut. A clean fade over a few seconds is the difference between a
-transition and an interruption.
+## What order does the evening follow?
 
-After the dua, an intermediate step works better than jumping straight into dance music.
-Ilahi — performed live, with saz on request — is exactly that step: not yet a party, no
-longer a devotion. Skip that block and you are asking the room to change mood in a single
-second, which rarely works.
+1. Guests arrive while quiet instrumental music plays.
+2. A short announcement in all your guests’ languages: what comes now, and how long does it take?
+3. Service pauses and the music fades out. Recitation and dua follow.
+4. Dinner begins. One or two ilahi link the two parts.
+5. Speeches, cake and takı come next.
+6. If you wish, the dance floor opens.
 
-Türk Sanat Müziği suits the dinner phase for the same reason: calm enough for conversation,
-but never arbitrary.
+The religious part works best before dinner. Everyone is present, and no dancing has to be
+interrupted.
 
-## Celebrating without alcohol — a question that is not one
+## Prayer times, separate areas, kitchen: what should you ask the hall?
 
-Many couples ask whether an alcohol-free celebration is "harder to get going". The
-experience from the German-Turkish scene, where it is the norm, says clearly no. The dance
-floor lives off the repertoire, the timing and the hosting — not off the bar. Anyone
-claiming otherwise usually has a repertoire problem, not a drinks problem.
+The evening prayer follows sunset. In Stuttgart the sun sets around 21:30 at the end of June and
+around 16:30 just before Christmas. Look up your date in a prayer calendar and plan a pause.
 
-## Multilingual hosting: where the mood is made or lost
+| Topic | Question for the hall |
+|---|---|
+| Prayer | Is there a quiet room and somewhere to wash? |
+| Separate areas | Do you have two rooms or a partition, also at the entrance and cloakroom? |
+| Sound | Can recitation and announcements be heard in both areas? |
+| Service | Can waitresses work in the women’s area? |
+| Kitchen | Do you cook halal, and who confirms it? |
+| Drinks | Does the whole evening stay alcohol-free, the bar included? |
 
-With a guest list spanning two language worlds, the hosting decides in large part whether
-everyone feels addressed. What matters is less that every sentence is said twice than that
-**both groups know what is happening right now** — especially before the religious part. An
-announcement that effectively excludes a whole group of guests costs noticeable atmosphere,
-however good the music is.
+## What goes into the invitation?
 
-## The five mistakes that keep recurring
+- Time of the recitation, asking guests to be punctual
+- Whether women and men sit apart
+- Wishes about dress
+- Whether there will be dancing and alcohol
 
-1. **No fixed time for recitation and dua** — only a vague "before dinner".
-2. **Two separate suppliers with no shared running order**, each with their own idea of
-   timing.
-3. **Music cut rather than faded**, which makes the transition feel abrupt and unintentionally
-   disrespectful.
-4. **No intermediate step between dua and dance floor**, leaving the room at a standstill.
-5. **The level for the recitation searched for in the moment** instead of set at the
-   soundcheck.
+That way even a colleague from the office knows what to expect.
 
-## What this means for choosing a supplier
+## Who gets which question?
 
-The decisive question to ask a provider is not "do you play Turkish music too", but:
-**who owns the transition?** If recitation, dua, ilahi, hosting and the DJ set come from
-one source, coordinating several timetables disappears — and with it the most common
-source of error in the evening.
+1. **The imam:** which documents and how many witnesses do you need? Will you also come to the hall?
+2. **Both families:** who reads? Which music is acceptable?
+3. **DJ or host:** who announces the religious part, and what happens after it?
 
-At DJ Veys these building blocks genuinely sit with one person: Veysel Durmuş performs the
-Quran recitation himself, ilahi is played live, hosting runs in German, Turkish and English,
-and the same person takes over the DJ set afterwards. A detailed example running order with
-clock times is on the Islamic wedding page.
+With DJ Veys, Veysel Durmuş recites himself. The dua, ilahi, hosting and DJ set also come from him.
+You decide in the planning call whether there is dancing.
 
-## Conclusion
+## Frequently asked questions
 
-An Islamic wedding is not a special case demanding particular compromises — it is an
-evening with two parts that needs one considered running order rather than two separate
-bookings. Set the religious part early, prepare the sound for it, and shape the transition
-deliberately, and you get both at full quality: a dignified frame and a full dance floor.
+### Is an Islamic marriage valid in Germany?
+
+Not under German law. The rights and duties of marriage arise only at the register office.
+
+### How long does the religious part take?
+
+You decide. Ask whoever is reading and write the minutes into your timeline. A mevlit takes much
+longer than a short recitation with dua.
+
+### Can a wedding without alcohol still be lively?
+
+Yes. People dance to songs they all know, and a halay needs no bar.
+
+### May non-Muslim guests attend?
+
+Do invite them. A short announcement in German or English explains what is being read and that it
+will be quiet for a few minutes.
 `.trim();
 
 export const islamischeHochzeitNl = `
-## Twee vieringen op één avond — en waarom dat de kern van de planning is
+Regel eerst drie dingen: wanneer is het burgerlijk huwelijk, welke religieuze onderdelen wilt u in
+de zaal en hoe wilt u daarna feesten? Vragen over het geloof beantwoordt uw imam. Deze gids helpt
+bij de organisatie.
 
-Een islamitische bruiloft stelt paren voor een opgave die een puur burgerlijke viering niet
-kent: twee heel verschillende sferen moeten op één avond naast elkaar bestaan. Het
-religieuze deel vraagt rust, aandacht en verstaanbaarheid. Het feest daarna vraagt energie,
-volume en een volle dansvloer. Die twee gaan uitstekend samen — maar niet vanzelf. Het is
-een kwestie van het draaiboek.
+## Burgerlijk huwelijk en nikah: wat geldt in Duitsland?
 
-De meest gemaakte planningsfout is dan ook geen muzikale, maar een organisatorische: het
-religieuze deel en het feest worden los van elkaar bedacht, vaak zelfs los geboekt, en
-niemand is uitdrukkelijk verantwoordelijk voor de overgang. Precies daar kantelt de avond —
-de muziek wordt middenin afgekapt, gasten weten niet of ze moeten blijven zitten, en na de
-dua valt de zaal stil omdat niemand hem weer op gang brengt.
+Trouwt u in Duitsland, dan bent u pas wettelijk getrouwd na het huwelijk bij het Standesamt, de
+Duitse burgerlijke stand. Dat staat in § 1310 van het Duitse Burgerlijk Wetboek. Het religieuze
+huwelijk heet nikah, in het Turks imam nikâhı. In het Duitse huwelijksrecht heeft het op zichzelf
+geen rechtsgevolg.
 
-## Wie doet wat: leg de rollen vroeg vast
+Vroeger moest het Standesamt eerst komen. Die regel bestaat sinds 1 januari 2009 niet meer. Sommige
+imams en moskeeën willen de huwelijksakte toch eerst zien. Vraag daar vroeg naar.
 
-Voordat er over tijden wordt gesproken, levert een nuchtere lijst van wie welk deel doet
-meer op:
+## Welke religieuze onderdelen passen in de avond?
 
-| Taak | Meestal bij wie | Wat vroeg vast moet staan |
+| Onderdeel | Wie doet het? | Vooraf regelen |
 |---|---|---|
-| Koranrecitatie | Een hoca, een familielid — of de dj/presentator zelf, als die reciteert | Precies wie, en hoe lang |
-| Dua | Meestal dezelfde persoon als de recitatie | Het tijdstip in het draaiboek, niet een vaag "voor het eten" |
-| Ilahi | Live gebracht of afgespeeld | Live of playback, met of zonder saz |
-| Aankondigingen en overgangen | Presentatie | In welke talen, en wie de zaal weer in beweging brengt |
-| Techniek voor het religieuze deel | Geluid en licht | Eigen microfoon, niveau, geen effecten |
+| Koranrecitatie (tilawet) | een hoca, iemand uit de familie of DJ Veys | duur, eigen microfoon |
+| Dua (smeekbede) | meestal dezelfde persoon | taal en moment |
+| Ilahi (religieuze liederen) | live gezongen of opname | welke stukken, met of zonder saz |
+| Mevlit (lofdicht over de Profeet) | iemand die het regelmatig voordraagt | duur, in de zaal of op een andere dag |
+| Nikah | de imam | vooraf in kleine kring of in de zaal |
 
-De vierde regel wordt het vaakst over het hoofd gezien en is het meest bepalend. Een
-recitatie zonder voorafgaande, voor iedereen begrijpelijke aankondiging overvalt een deel
-van de gasten — en een zaal waarvan de helft nog bij het buffet staat, doet het moment geen
-recht.
+De saz is een snaarinstrument met een lange hals. U hebt niet alles nodig. Ga uit van wat in uw
+families gebruikelijk is.
 
-## De volgorde die zich in de praktijk bewijst
+## Wat wenst u een moslimbruidspaar?
 
-Er is geen bindende volgorde en families doen het verschillend. Wat in de praktijk telkens
-weer houdbaar blijkt: het religieuze deel **vroeg op de avond**, vóór het eten, niet tussen
-twee dansrondes door.
+Een overgeleverde zegenwens staat in de verzameling van at-Tirmidhi onder nummer 1091: Barakallahu
+laka wa baraka alaika wa djama’a bainakuma fil-chair. In het Nederlands ongeveer: moge Allah u
+zegenen, u Zijn zegen schenken en u beiden in het goede samenbrengen.
 
-Daar pleiten drie praktische redenen voor. Ten eerste zijn de gasten voltallig en nog
-ontvankelijk. Ten tweede is het volume van de avond op dat moment toch al laag, dus de
-overgang is klein. Ten derde — en dat weegt het zwaarst — hoeft de energie daarna alleen nog
-maar te stijgen. Wie het religieuze deel midden in een lopende dansronde plaatst, breekt die
-af en moet de sfeer daarna een tweede keer opbouwen.
+In het Turks zeggen gasten meestal ‘Allah mübarek etsin’ of ‘Hayırlı olsun’. De Turkse
+godsdienstdienst Diyanet schrijft dat deze zinnen dezelfde wens uitdrukken. Welke dua er op de avond
+wordt uitgesproken, beslist uw familie met de imam.
 
-## Techniek: het verschil tussen gehoord en begrepen
+## Is muziek op een islamitische bruiloft toegestaan?
 
-Voor het religieuze deel gelden andere technische regels dan voor de rest van de avond. Ze
-zijn weinig spectaculair, maar niet onderhandelbaar:
+Daarover bestaan verschillende opvattingen. Diyanet citeert overleveringen waarin wordt aangeraden
+om op een bruiloft te zingen en de def, een raamtrommel, te bespelen. De dienst noemt ook grenzen,
+zoals alcohol en overdaad. Anderen zijn strenger over instrumenten. Vraag het uw imam en beslis
+daarna als familie.
 
-- **Een eigen microfoon**, netjes uitgestuurd — niet de handmicrofoon die de presentator
-  toevallig vasthoudt.
-- **Geen galm, geen effecten.** Wat een stem in de dansset goed doet klinken, maakt een
-  recitatie moeilijker te volgen.
-- **Een duidelijk lager niveau** dan de dansset — het doel is verstaanbaarheid in de hele
-  zaal, niet volume.
-- **Het niveau wordt bij de soundcheck ingesteld**, niet op het moment zelf. Wie tijdens de
-  recitatie naar een fader grijpt, is te laat.
+Drie wegen zijn mogelijk:
 
-## Muziek: wat ervoor, wat erna
+- **Met dans:** na dua en eten volgen ilahi of rustige saz, later halay (dans in een rij) en pop.
+- **Zonder dans:** ilahi, Türk Sanat Müziği, instrumentale saz, toespraken en takı (het geven van
+  goud of geld) vullen de avond.
+- **Gesplitst:** er wordt pas gedanst als de ouderen weg zijn, of in gescheiden ruimtes.
 
-De muziek vóór het religieuze deel hoort zacht, instrumentaal en onopvallend te zijn — en
-wordt uitgefadet, niet afgekapt. Een nette fade van een paar seconden is het verschil tussen
-een overgang en een onderbreking.
+## In welke volgorde verloopt de avond?
 
-Na de dua werkt een tussenstap beter dan een sprong recht in de dansmuziek. Ilahi — live
-gebracht, desgewenst met saz — is precies die tussenstap: nog geen feest, geen gebed meer.
-Wie dat blok overslaat, vraagt de zaal in één seconde van stemming te wisselen, en dat lukt
-zelden.
+1. De gasten komen aan, zacht klinkt instrumentale muziek.
+2. Een korte aankondiging in alle talen van de gasten: wat komt er nu en hoe lang duurt het?
+3. De bediening stopt, de muziek wordt weggedraaid. Dan volgen recitatie en dua.
+4. Het eten begint. Een of twee ilahi verbinden beide delen.
+5. Daarna komen toespraken, taart en takı.
+6. Als u dat wilt, gaat de dansvloer open.
 
-Türk Sanat Müziği past om dezelfde reden goed bij het dinergedeelte: rustig genoeg om te
-praten, maar nooit willekeurig.
+Het religieuze deel past het best vóór het eten. Dan is iedereen er en hoeft geen dansronde te
+worden onderbroken.
 
-## Alcoholvrij vieren — een vraag die er geen is
+## Gebedstijden, aparte ruimtes, keuken: vragen aan de zaal
 
-Veel paren vragen of een alcoholvrije viering "moeilijker op gang komt". De ervaring uit de
-Duits-Turkse kring, waar dat de norm is, zegt duidelijk nee. De dansvloer draait op het
-repertoire, de timing en de presentatie — niet op de bar. Wie het tegendeel beweert, heeft
-meestal een repertoireprobleem en geen drankprobleem.
+Het avondgebed hangt af van de zonsondergang. In Stuttgart gaat de zon eind juni rond 21:30 onder,
+kort voor Kerstmis rond 16:30. Kijk voor uw datum in de gebedskalender en plan een pauze in.
 
-## Meertaligheid: waar de sfeer ontstaat of verdwijnt
+| Onderwerp | Vraag aan de zaal |
+|---|---|
+| Gebed | Is er een rustige ruimte en een plek om u te wassen? |
+| Gescheiden ruimtes | Zijn er twee zalen of een scheidingswand, ook bij ingang en garderobe? |
+| Geluid | Hoort men recitatie en aankondigingen in beide delen? |
+| Bediening | Kunnen er serveersters in het vrouwengedeelte werken? |
+| Keuken | Kookt u halal, en wie bevestigt dat? |
+| Dranken | Blijft de hele avond alcoholvrij, ook aan de bar? |
 
-Bij een gastenlijst uit twee taalwerelden bepaalt de presentatie voor een groot deel of
-iedereen zich aangesproken voelt. Belangrijker dan dat elke zin twee keer klinkt, is dat
-**beide groepen weten wat er op dat moment gebeurt** — zeker vóór het religieuze deel. Een
-aankondiging die een hele gastengroep feitelijk buitensluit, kost merkbaar sfeer, hoe goed
-de muziek ook is.
+## Wat zet u in de uitnodiging?
 
-## De vijf fouten die zich blijven herhalen
+- het tijdstip van de recitatie, met het verzoek op tijd te komen
+- of vrouwen en mannen apart zitten
+- wensen over de kleding
+- of er wordt gedanst en of er alcohol is
 
-1. **Geen vast tijdstip voor recitatie en dua** — alleen een vaag "voor het eten".
-2. **Twee losse dienstverleners zonder gedeeld draaiboek**, elk met een eigen idee over
-   timing.
-3. **Muziek afgekapt in plaats van uitgefadet**, waardoor de overgang hard en onbedoeld
-   respectloos aanvoelt.
-4. **Geen tussenstap tussen dua en dansvloer**, zodat de zaal stil blijft staan.
-5. **Het niveau voor de recitatie op het moment zelf gezocht** in plaats van bij de
-   soundcheck vastgelegd.
+Dan weet ook de collega van kantoor wat haar te wachten staat.
 
-## Wat dit betekent voor de keuze van een dienstverlener
+## Wie krijgt welke vraag?
 
-De beslissende vraag aan een aanbieder is niet "draai je ook Turkse muziek", maar: **wie
-neemt de overgang voor zijn rekening?** Komen recitatie, dua, ilahi, presentatie en dj-set
-uit één hand, dan vervalt het afstemmen van meerdere tijdschema's — en daarmee de meest
-voorkomende foutbron van de avond.
+1. **De imam:** welke documenten en hoeveel getuigen hebt u nodig? Komt u ook naar de zaal?
+2. **Beide families:** wie draagt voor? Welke muziek is in orde?
+3. **Dj of presentator:** wie kondigt het religieuze deel aan, en hoe gaat het daarna verder?
 
-Bij DJ Veys liggen die bouwstenen werkelijk bij één persoon: Veysel Durmuş verzorgt de
-Koranrecitatie zelf, ilahi wordt live gespeeld, de presentatie loopt in het Duits, Turks en
-Engels, en dezelfde persoon neemt daarna de dj-set over. Een uitgebreid voorbeeldverloop met
-tijden staat op de pagina over de islamitische bruiloft.
+Bij DJ Veys draagt Veysel Durmuş de recitatie zelf voor. Ook dua, ilahi, presentatie en dj-set komen
+van hem. Of er wordt gedanst, beslist u in het planningsgesprek.
 
-## Conclusie
+## Veelgestelde vragen
 
-Een islamitische bruiloft is geen bijzonder geval dat bijzondere concessies vraagt — het is
-een avond met twee delen die één doordacht draaiboek nodig heeft in plaats van twee losse
-boekingen. Wie het religieuze deel vroeg plaatst, de techniek erop voorbereidt en de
-overgang bewust vormgeeft, krijgt beide in volle kwaliteit: een waardig kader en een volle
-dansvloer.
+### Is een islamitisch huwelijk in Duitsland geldig?
+
+Volgens het Duitse recht niet. De rechten en plichten van een huwelijk ontstaan pas bij het
+Standesamt.
+
+### Hoe lang duurt het religieuze deel?
+
+Dat bepaalt u. Vraag het aan degene die voordraagt en zet de minuten in het verloop. Een mevlit
+duurt duidelijk langer dan een korte recitatie met dua.
+
+### Komt de sfeer er ook zonder alcohol in?
+
+Ja. Er wordt gedanst op nummers die iedereen kent. Een halay heeft geen bar nodig.
+
+### Mogen niet-moslims erbij zijn?
+
+Nodig ze gerust uit. Een aankondiging in hun taal legt uit wat er wordt voorgedragen en dat het
+enkele minuten stil is.
 `.trim();
 
 export const islamischeHochzeitFr = `
-## Deux célébrations en une soirée — et pourquoi c'est le cœur de la préparation
+Réglez d’abord trois points : quand a lieu le rendez-vous à l’état civil, quels moments religieux
+voulez-vous dans la salle, et comment souhaitez-vous fêter ensuite ? Pour les questions de religion,
+votre imam vous répondra. Ce guide aide à l’organisation.
 
-Un mariage musulman pose aux couples une question qu'une célébration purement civile ne
-soulève jamais : deux ambiances très différentes doivent coexister le même soir. La partie
-religieuse demande du calme, de l'attention et de l'intelligibilité. La fête qui suit
-demande de l'énergie, du volume et une piste pleine. Les deux sont parfaitement conciliables
-— mais pas par hasard. C'est une question de déroulé.
+## État civil et nikah : quelle règle en Allemagne ?
 
-L'erreur de préparation la plus fréquente n'est donc pas musicale mais organisationnelle :
-la partie religieuse et la fête sont pensées séparément, souvent même réservées séparément,
-et personne n'est explicitement responsable de la transition. C'est précisément là que la
-soirée bascule — la musique est coupée en plein morceau, les invités ne savent pas s'ils
-doivent rester assis, et après la doua la salle reste figée parce que personne ne la relance.
+En Allemagne, vous n’êtes mariés aux yeux de la loi qu’après la cérémonie au Standesamt, le bureau
+d’état civil allemand. C’est ce que prévoit le § 1310 du code civil allemand. Le mariage religieux
+s’appelle nikah, en turc İmam nikâhı. Seul, il n’a aucun effet en droit allemand du mariage.
 
-## Qui fait quoi : fixer les rôles tôt
+Autrefois, en Allemagne, l’état civil devait obligatoirement passer en premier. Cette règle n’existe
+plus depuis le 1er janvier 2009. Certains imams et certaines mosquées y veulent tout de même voir
+l’acte de mariage au préalable. Posez la question tôt.
 
-Avant même de parler d'horaires, une liste sobre de qui prend quelle partie vaut davantage :
+## Quels moments religieux pour la soirée ?
 
-| Tâche | Généralement assurée par | À fixer tôt |
+| Moment | Qui s’en charge ? | À régler avant |
 |---|---|---|
-| Récitation coranique | Un hoca, un membre de la famille — ou le DJ/animateur lui-même s'il récite | Qui exactement, et pour combien de temps |
-| Doua | Le plus souvent la même personne que la récitation | Son créneau dans le déroulé, pas un vague « avant le dîner » |
-| Ilahi | Interprété en live ou diffusé | Live ou playback, avec ou sans saz |
-| Annonces et transitions | Animation | Dans quelles langues, et qui relance la salle |
-| Son pour la partie religieuse | Sonorisation et lumière | Micro dédié, niveau, aucun effet |
+| Récitation du Coran (tilawet) | un hoca (maître religieux), un proche ou DJ Veys | durée, micro dédié |
+| Doua | le plus souvent la même personne | langue et moment |
+| İlahi (chant religieux turc) | chanté en direct ou enregistré | quels morceaux, avec ou sans saz (luth turc) |
+| Mevlit (long poème sur la naissance du Prophète) | une personne qui le récite régulièrement | durée, dans la salle ou un autre jour |
+| Nikah | l’imam | en petit comité avant ou dans la salle |
 
-La quatrième ligne est la plus souvent négligée et la plus déterminante. Une récitation sans
-annonce préalable compréhensible par tous prend une partie des invités au dépourvu — et une
-salle dont la moitié est encore au buffet ne rend pas justice au moment.
+Rien n’oblige à tout prévoir. Suivez ce qui se fait dans vos familles.
 
-## L'ordre qui tient dans la pratique
+## Que souhaite-t-on à des mariés musulmans ?
 
-Il n'existe pas d'ordre contraignant, et les familles font différemment. Ce qui se révèle
-pourtant solide encore et encore : la partie religieuse **tôt dans la soirée**, avant le
-dîner, et non entre deux séquences dansantes.
+Une invocation transmise figure dans le recueil d’at-Tirmidhi sous le numéro 1091 : Barakallahu laka
+wa baraka alayka wa jama’a baynakuma fil-khayr. En français, à peu près : qu’Allah vous bénisse,
+répande sur vous sa bénédiction et vous unisse tous deux dans le bien.
 
-Trois raisons pratiques plaident en ce sens. D'abord, les invités sont au complet et encore
-disponibles. Ensuite, le volume de la soirée est de toute façon bas à ce moment-là, donc la
-transition est courte. Enfin — et c'est le point le plus important — l'énergie n'a plus
-ensuite qu'à monter. Placer la partie religieuse au milieu d'une séquence dansante en cours,
-c'est la briser et devoir reconstruire l'ambiance une seconde fois.
+En turc, les invités disent le plus souvent « Allah mübarek etsin » ou « Hayırlı olsun ». La
+Diyanet, l’autorité religieuse turque, écrit que ces formules expriment le même vœu. C’est à votre
+famille de choisir, avec l’imam, la doua lue ce soir-là.
 
-## Le son : la différence entre entendu et compris
+## La musique est-elle permise à un mariage musulman ?
 
-La partie religieuse obéit à d'autres règles techniques que le reste de la soirée. Elles
-n'ont rien de spectaculaire, mais elles ne se négocient pas :
+Les avis divergent. La Diyanet cite des traditions qui invitent à jouer du def, un tambour sur
+cadre, et à chanter lors d’un mariage. Elle indique aussi des limites, par exemple l’alcool et les
+excès. D’autres avis sont plus stricts sur les instruments. Interrogez votre imam, puis décidez en
+famille.
 
-- **Un micro dédié**, correctement réglé — pas le micro main que l'animateur a sous la main.
-- **Aucune réverbération, aucun effet.** Ce qui flatte une voix dans le set dansant rend une
-  récitation plus difficile à suivre.
-- **Un niveau nettement inférieur** au set dansant — l'objectif est l'intelligibilité dans
-  toute la salle, pas le volume.
-- **Le niveau se règle à la balance**, pas sur le moment. Qui touche un fader pendant la
-  récitation s'y prend trop tard.
+Trois formules sont possibles :
 
-## La musique : avant et après
+- **Avec danse :** après la doua et le repas viennent des ilahis ou du saz calme, plus tard halay
+  (danse en ligne) et pop.
+- **Sans danse :** ilahis, Türk Sanat Müziği (musique classique turque), saz instrumental, discours
+  et takı (remise des cadeaux) remplissent la soirée.
+- **En deux temps :** on ne danse qu’après le départ des aînés, ou dans des espaces séparés.
 
-La musique qui précède la partie religieuse doit être discrète, instrumentale et effacée —
-et elle est fondue, non coupée. Un fondu propre de quelques secondes fait la différence
-entre une transition et une interruption.
+## Dans quel ordre se déroule la soirée ?
 
-Après la doua, une étape intermédiaire fonctionne mieux qu'un saut direct dans la musique de
-danse. L'ilahi — interprété en live, au saz si souhaité — est exactement cette étape : pas
-encore la fête, plus tout à fait le recueillement. Sauter ce bloc, c'est demander à la salle
-de changer d'humeur en une seconde, ce qui réussit rarement.
+1. Les invités arrivent sur une musique instrumentale discrète.
+2. Une courte annonce dans toutes les langues des invités : ce qui vient et combien de temps cela
+   dure.
+3. Le service s’arrête, la musique s’efface. Viennent la récitation et la doua.
+4. Le repas commence. Un ou deux ilahis font le lien.
+5. Suivent les discours, le gâteau et la takı.
+6. Si vous le souhaitez, la piste de danse ouvre.
 
-Le Türk Sanat Müziği convient au dîner pour la même raison : assez calme pour laisser parler,
-jamais quelconque.
+Le moment religieux se place au mieux avant le repas. Tout le monde est là, et aucune série de
+danses n’est interrompue.
 
-## Fêter sans alcool — une question qui n'en est pas une
+## Prière, espaces séparés, cuisine : que demander à la salle ?
 
-Beaucoup de couples demandent si une fête sans alcool est « plus difficile à lancer ».
-L'expérience du milieu germano-turc, où c'est la norme, répond clairement non. La piste vit
-du répertoire, du timing et de l'animation — pas du bar. Qui prétend le contraire a
-généralement un problème de répertoire, pas de boissons.
+L’heure de la prière du soir suit le coucher du soleil. À Stuttgart, le soleil se couche vers 21 h
+30 fin juin et vers 16 h 30 peu avant Noël. Consultez le calendrier des prières pour votre date et
+prévoyez une pause.
 
-## Le multilinguisme : là où l'ambiance se gagne ou se perd
+| Sujet | Question à la salle |
+|---|---|
+| Prière | Y a-t-il une pièce calme et de quoi faire ses ablutions ? |
+| Espaces séparés | Avez-vous deux salles ou une cloison, y compris à l’entrée et au vestiaire ? |
+| Son | Entend-on la récitation et les annonces des deux côtés ? |
+| Service | Des serveuses peuvent-elles s’occuper de l’espace des femmes ? |
+| Cuisine | Cuisinez-vous halal, et qui le certifie ? |
+| Boissons | La soirée reste-t-elle entièrement sans alcool, au bar aussi ? |
 
-Avec une liste d'invités issue de deux mondes linguistiques, l'animation décide en grande
-partie si chacun se sent concerné. L'important est moins que chaque phrase soit dite deux
-fois que **que les deux groupes sachent ce qui se passe à cet instant** — surtout avant la
-partie religieuse. Une annonce qui exclut de fait tout un groupe d'invités coûte
-sensiblement en ambiance, quelle que soit la qualité de la musique.
+## Qu’écrire sur l’invitation ?
 
-## Les cinq erreurs qui reviennent
+- l’heure de la récitation, en demandant d’être ponctuel
+- si femmes et hommes sont assis séparément
+- vos souhaits pour la tenue
+- si l’on dansera et s’il y aura de l’alcool
 
-1. **Aucun horaire fixe pour la récitation et la doua** — seulement un vague « avant le
-   dîner ».
-2. **Deux prestataires distincts sans déroulé commun**, chacun avec sa propre idée du timing.
-3. **Une musique coupée au lieu d'être fondue**, ce qui rend la transition brutale et
-   involontairement irrespectueuse.
-4. **Aucune étape intermédiaire entre la doua et la piste**, laissant la salle à l'arrêt.
-5. **Le niveau de la récitation cherché sur le moment** au lieu d'être fixé à la balance.
+La collègue de bureau saura ainsi à quoi s’attendre.
 
-## Ce que cela implique pour le choix du prestataire
+## Quelle question à quelle personne ?
 
-La question décisive à poser n'est pas « jouez-vous aussi de la musique turque », mais :
-**qui prend en charge la transition ?** Si récitation, doua, ilahi, animation et set DJ
-viennent de la même source, la coordination entre plusieurs plannings disparaît — et avec
-elle la source d'erreur la plus fréquente de la soirée.
+1. **L’imam :** quels documents et combien de témoins faut-il ? Venez-vous aussi dans la salle ?
+2. **Les deux familles :** qui récite ? Quelle musique convient ?
+3. **Le DJ ou l’animateur :** qui annonce le moment religieux, et comment enchaîne-t-on ?
 
-Chez DJ Veys, ces briques reposent réellement sur une seule personne : Veysel Durmuş assure
-lui-même la récitation coranique, l'ilahi est joué en live, l'animation se fait en allemand,
-turc et anglais, et la même personne enchaîne ensuite sur le set DJ. Un exemple de déroulé
-détaillé avec horaires figure sur la page consacrée au mariage musulman.
+Chez DJ Veys, Veysel Durmuş récite lui-même le Coran. Il assure aussi la doua, les ilahis,
+l’animation et le set de DJ. Vous décidez lors de l’entretien de préparation si l’on dansera.
 
-## Conclusion
+## Questions fréquentes
 
-Un mariage musulman n'est pas un cas particulier réclamant des compromis particuliers : c'est
-une soirée en deux parties qui a besoin d'un déroulé réfléchi plutôt que de deux réservations
-séparées. Placer la partie religieuse tôt, préparer le son en conséquence et travailler la
-transition sciemment, c'est obtenir les deux dans leur pleine qualité : un cadre digne et une
-piste pleine.
+### Un mariage religieux est-il valable en Allemagne ?
+
+Pas en droit allemand. Les droits et les devoirs du mariage naissent seulement au Standesamt.
+
+### Combien de temps dure le moment religieux ?
+
+C’est vous qui le fixez. Demandez à la personne qui récite et notez les minutes dans le déroulé. Un
+mevlit dure bien plus longtemps qu’une courte récitation suivie d’une doua.
+
+### L’ambiance est-elle au rendez-vous sans alcool ?
+
+Oui. On danse sur des chansons que tous connaissent. Un halay n’a pas besoin de bar.
+
+### Les invités non musulmans peuvent-ils venir ?
+
+Oui, invitez-les sans hésiter. Une annonce dans leur langue leur explique ce qui est récité et les
+prévient que le silence dure quelques minutes.
 `.trim();
 
 export const islamischeHochzeitEs = `
-## Dos celebraciones en una noche, y por qué ahí está el núcleo de la organización
+Aclaren primero tres cosas: cuándo es la cita en el registro civil, qué partes religiosas quieren en
+el salón y cómo desean celebrar después. Las dudas de religión las responde su imán. Esta guía les
+ayuda con la organización.
 
-Una boda islámica plantea a las parejas una tarea que una celebración puramente civil no
-conoce: dos ambientes muy distintos deben convivir la misma noche. La parte religiosa exige
-calma, atención e inteligibilidad. La fiesta posterior exige energía, volumen y una pista
-llena. Ambas cosas son perfectamente compatibles, pero no por casualidad. Es una cuestión de
-desarrollo.
+## Registro civil y nikah: ¿qué rige en Alemania?
 
-Por eso el error de planificación más frecuente no es musical, sino organizativo: la parte
-religiosa y la fiesta se piensan por separado, muchas veces incluso se contratan por
-separado, y nadie es responsable de forma explícita de la transición. Justo ahí se tuerce la
-noche: la música se corta a media canción, los invitados no saben si deben permanecer
-sentados y, tras la dua, la sala se queda parada porque nadie vuelve a ponerla en marcha.
+Solo estarán casados ante la ley tras la boda en el Standesamt, el registro civil alemán. Así lo
+establece el § 1310 del Código Civil alemán. La boda religiosa se llama nikah, en turco İmam nikâhı.
+Por sí sola no tiene efectos en el derecho matrimonial alemán.
 
-## Quién hace qué: fijar los papeles pronto
+Antiguamente, la boda civil tenía que celebrarse primero. Esa norma ya no existe en Alemania desde
+el 1 de enero de 2009. Aun así, algunos imanes y mezquitas quieren ver antes el certificado de
+matrimonio. Pregunten
+pronto.
 
-Antes de hablar de horas, una lista sobria de quién asume cada parte rinde más:
+## ¿Qué partes religiosas caben en la fiesta?
 
-| Tarea | Normalmente a cargo de | Qué debe estar claro pronto |
+| Parte | ¿Quién la hace? | Aclarar antes |
 |---|---|---|
-| Recitación del Corán | Un hoca, un familiar o el propio DJ/presentador, si recita | Quién exactamente y durante cuánto tiempo |
-| Dua | Habitualmente la misma persona que recita | Su momento en el desarrollo, no un vago «antes de la cena» |
-| Ilahi | Interpretado en directo o reproducido | En vivo o playback, con o sin saz |
-| Anuncios y transiciones | Presentación | En qué idiomas y quién reactiva la sala |
-| Sonido de la parte religiosa | Sonido e iluminación | Micrófono propio, nivel, sin efectos |
+| Recitación del Corán (tilawet) | un hoca (maestro religioso), alguien de la familia o DJ Veys | duración, micrófono propio |
+| Dua (oración de súplica) | normalmente la misma persona | idioma y momento |
+| İlahi (canto religioso turco) | en vivo o grabado | qué piezas, con saz (laúd turco) o sin él |
+| Mevlit (poema sobre el nacimiento del Profeta) | alguien que lo recite con regularidad | duración, en el salón u otro día |
+| Nikah | el imán | antes en un círculo pequeño o en el salón |
 
-La cuarta fila es la que más se pasa por alto y la que más decide. Una recitación sin un
-anuncio previo comprensible para todos pilla desprevenida a parte de los invitados, y una
-sala con la mitad de la gente todavía en el bufé no hace justicia al momento.
+No hace falta incluirlo todo. Guíense por lo que es habitual en sus familias.
 
-## El orden que se sostiene en la práctica
+## ¿Qué se desea a una pareja musulmana?
 
-No hay un orden vinculante y las familias lo resuelven de forma distinta. Lo que sí resulta
-sólido una y otra vez en la práctica: la parte religiosa **temprano**, antes de la cena, y no
-entre dos rondas de baile.
+La colección de at-Tirmidhi transmite una bendición con el número 1091: «Barakallahu laka wa baraka
+alaika wa yamaa bainakuma fil-jair». En español, más o menos: que Dios te bendiga, derrame sobre ti
+su
+bendición y los una a ambos en el bien.
 
-Hay tres razones prácticas. Primero, los invitados están todos y siguen receptivos. Segundo,
-a esa hora el volumen de la noche es bajo de todos modos, así que la transición es corta.
-Tercero, y es lo que más pesa: después la energía solo tiene que subir. Quien coloca la parte
-religiosa en mitad de una ronda de baile en marcha la interrumpe y tiene que reconstruir el
-ambiente por segunda vez.
+En turco, los invitados suelen decir «Allah mübarek etsin» o «Hayırlı olsun». Diyanet, la
+presidencia
+de Asuntos Religiosos de Turquía, escribe que estas frases expresan el mismo deseo. Qué dua se lee
+esa
+noche lo decide la familia con el imán.
 
-## Sonido: la diferencia entre oído y entendido
+## ¿Se permite la música en una boda islámica?
 
-Para la parte religiosa rigen reglas técnicas distintas a las del resto de la noche. No son
-espectaculares, pero no se negocian:
+Hay distintas opiniones. Diyanet cita tradiciones según las cuales en la boda conviene tocar el def,
+un pandero, y cantar. También señala límites, como el alcohol y el exceso. Otros son más estrictos
+con
+los instrumentos. Pregunten a su imán y decidan después en familia.
 
-- **Micrófono propio**, con el nivel bien ajustado, y no el de mano que el presentador tenga
-  a mano.
-- **Sin reverberación ni efectos.** Lo que favorece a una voz en la sesión de baile hace la
-  recitación más difícil de seguir.
-- **Un nivel claramente inferior** al de la sesión de baile: el objetivo es la inteligibilidad
-  en toda la sala, no el volumen.
-- **El nivel se fija en la prueba de sonido**, no en el momento. Quien toca un fader durante
-  la recitación llega tarde.
+Hay tres caminos posibles:
 
-## Música: qué antes y qué después
+- **Con baile:** tras la dua y la cena suenan ilahi o un saz tranquilo, y más tarde halay (baile en
+  fila) y pop.
+- **Sin baile:** ilahi, música clásica turca, saz instrumental, discursos y takı (entrega de
+  regalos)
+  llenan la noche.
+- **Por partes:** se baila cuando los mayores se han ido, o en zonas separadas.
 
-La música previa a la parte religiosa debe ser baja, instrumental y discreta, y se baja con
-un fundido, no se corta. Un fundido limpio de unos segundos es la diferencia entre una
-transición y una interrupción.
+## ¿En qué orden transcurre la noche?
 
-Tras la dua funciona mejor un paso intermedio que saltar directamente a la música de baile.
-El ilahi —interpretado en directo, con saz si se desea— es exactamente ese paso: todavía no
-es fiesta y ya no es recogimiento. Saltarse ese bloque es pedirle a la sala que cambie de
-ánimo en un segundo, y eso rara vez sale bien.
+1. Llegan los invitados con música instrumental suave.
+2. Un anuncio breve en todos los idiomas de los presentes: qué viene ahora y cuánto dura.
+3. El servicio se detiene y la música se apaga poco a poco. Siguen la recitación y la dua.
+4. Empieza la cena. Uno o dos ilahi enlazan ambas partes.
+5. Después vienen discursos, tarta y takı.
+6. Si lo desean, se abre la pista.
 
-El Türk Sanat Müziği encaja en la cena por el mismo motivo: lo bastante tranquilo para
-conversar, nunca indiferente.
+El mejor momento para la parte religiosa es antes de cenar. Todos están presentes y no hay que
+interrumpir ninguna ronda de baile.
 
-## Celebrar sin alcohol: una pregunta que no lo es
+## Oración, zonas separadas y cocina: preguntas para el salón
 
-Muchas parejas preguntan si una celebración sin alcohol «arranca peor». La experiencia del
-entorno germano-turco, donde es lo normal, responde con claridad que no. La pista se sostiene
-con el repertorio, el timing y la presentación, no con la barra. Quien afirma lo contrario
-suele tener un problema de repertorio y no de bebidas.
+La oración del atardecer depende de la puesta del sol. En Stuttgart, el sol se pone a finales de
+junio
+hacia las 21:30 y poco antes de Navidad hacia las 16:30. Miren el calendario de oraciones para su
+fecha y prevean una pausa.
 
-## Multilingüismo: donde el ambiente se gana o se pierde
+| Tema | Pregunta al salón |
+|---|---|
+| Oración | ¿Hay una sala tranquila y un lugar para hacer las abluciones? |
+| Zonas separadas | ¿Tienen dos salas o un tabique, también en la entrada y el guardarropa? |
+| Sonido | ¿Se oyen la recitación y los anuncios en ambas zonas? |
+| Servicio | ¿Pueden trabajar camareras en la zona de mujeres? |
+| Cocina | ¿Cocinan halal y quién lo certifica? |
+| Bebidas | ¿Será toda la noche sin alcohol, también en la barra? |
 
-Con una lista de invitados de dos mundos lingüísticos, la presentación decide en buena medida
-si todos se sienten aludidos. Importa menos que cada frase se diga dos veces que **que ambos
-grupos sepan qué está ocurriendo en ese momento**, sobre todo antes de la parte religiosa. Un
-anuncio que en la práctica excluye a todo un grupo de invitados cuesta ambiente de forma
-perceptible, por buena que sea la música.
+## ¿Qué poner en la invitación?
 
-## Los cinco errores que se repiten
+- La hora de la recitación, pidiendo puntualidad
+- Si mujeres y hombres se sientan por separado
+- Indicaciones sobre la ropa
+- Si habrá baile y si habrá alcohol
 
-1. **Ningún momento fijo para la recitación y la dua**, solo un vago «antes de la cena».
-2. **Dos proveedores separados sin un desarrollo compartido**, cada uno con su propia idea
-   del timing.
-3. **Música cortada en lugar de fundida**, lo que hace la transición brusca e
-   involuntariamente irrespetuosa.
-4. **Ningún paso intermedio entre la dua y la pista**, con la sala detenida.
-5. **El nivel de la recitación buscado en el momento** en vez de fijado en la prueba de
-   sonido.
+Así, hasta la compañera de la oficina sabrá qué esperar.
 
-## Qué significa esto al elegir proveedor
+## ¿A quién preguntar qué?
 
-La pregunta decisiva no es «¿pinchas también música turca?», sino: **¿quién asume la
-transición?** Si recitación, dua, ilahi, presentación y sesión de DJ vienen de la misma
-mano, desaparece la coordinación entre varios calendarios, y con ella la fuente de error
-más frecuente de la noche.
+1. **Al imán:** ¿qué documentos necesita y cuántos testigos? ¿Vendrá también al salón?
+2. **A las dos familias:** ¿quién recita y qué música les parece bien?
+3. **Al DJ o presentador:** ¿quién anuncia la parte religiosa y cómo se continúa?
 
-En DJ Veys esas piezas recaen realmente en una sola persona: Veysel Durmuş recita él mismo
-el Corán, el ilahi se toca en directo, la presentación se hace en alemán, turco e inglés y
-la misma persona asume después la sesión de DJ. Un desarrollo de ejemplo detallado con horas
-está en la página sobre la boda islámica.
+Con DJ Veys, el propio Veysel Durmuş hace la recitación. También se encarga de la dua, los ilahi, la
+presentación y la sesión de DJ. Si se baila o no, lo deciden ustedes en la conversación de
+planificación.
 
-## Conclusión
+## Preguntas frecuentes
 
-Una boda islámica no es un caso especial que exija concesiones especiales: es una noche con
-dos partes que necesita un único desarrollo bien pensado en lugar de dos reservas separadas.
-Situar la parte religiosa temprano, preparar el sonido para ella y diseñar la transición a
-conciencia da ambas cosas en plena calidad: un marco digno y una pista llena.
+### ¿Vale legalmente una boda islámica en Alemania?
+
+En el derecho alemán, no. Los derechos y deberes del matrimonio nacen en el registro civil.
+
+### ¿Cuánto dura la parte religiosa?
+
+Lo deciden ustedes. Pregunten a quien vaya a recitar y anoten los minutos en el programa. Un mevlit
+dura bastante más que una recitación corta con dua.
+
+### ¿Habrá ambiente sin alcohol?
+
+Sí. Se baila con canciones que todos conocen. Un halay no necesita barra.
+
+### ¿Pueden asistir invitados no musulmanes?
+
+Invítenlos con gusto. Un breve anuncio en alemán o inglés les explica qué se va a leer y que habrá
+unos minutos de
+silencio.
 `.trim();
 
 /**
@@ -966,7 +981,7 @@ export const islamischeHochzeitPost: BlogPost = {
   publishedAt: '2026-07-31',
   updatedAt: '2026-08-27',
   tags: ['islamische-hochzeit', 'ablauf', 'dua', 'ilahi', 'planung'],
-  readingTimeMinutes: 7,
+  readingTimeMinutes: 4,
   /**
    * Kein `restrictToLocales` mehr: Der Kunde hat die religiös geprägte Ebene
    * am 2026-08-27 für alle acht Sprachen freigegeben (Begründung bei
@@ -980,75 +995,117 @@ export const islamischeHochzeitPost: BlogPost = {
   relatedPosts: ['tuerkische-hochzeit-ablauf-musik-timing', 'hochzeits-timeline-musterablauf'],
   translations: {
     de: {
-      title: 'Islamische Hochzeit planen: Ablauf, Dua und Feier an einem Abend',
+      title: 'Islamische Hochzeit planen: Nikah, Dua, Musik und Ablauf',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Eine islamisch geprägte Hochzeit ist ein Abend mit zwei Teilen — der religiöse Rahmen und die Feier danach. Dieser Guide zeigt, welche Reihenfolge sich bewährt, welche Technik der religiöse Teil braucht und welche fünf Fehler sich immer wiederholen.',
+        'Klären Sie zuerst drei Dinge: den Termin beim Standesamt, die religiösen Teile im Saal und die Art der Feier danach. Mit Segenswunsch für das Brautpaar, Reihenfolge des Abends und Fragenliste.',
       body: islamischeHochzeitDe,
       seo: {
-        metaTitle: 'Islamische Hochzeit planen: Ablauf & Dua | DJ Veys',
+        metaTitle: 'Islamische Hochzeit planen: Nikah, Dua, Musik | DJ Veys',
         metaDescription:
-          'Kur’an-Rezitation, Dua und Feier an einem Abend planen: bewährte Reihenfolge, Technik für den religiösen Teil und die fünf häufigsten Fehler.',
+          'Islamische Hochzeit planen: Standesamt und Nikah, Rezitation und Dua im Saal, Musik, getrennte Bereiche und Fragen an Imam, Saal und DJ.',
       },
+      sources: [
+        { label: 'Bürgerliches Gesetzbuch (BGB), § 1310', url: 'https://www.gesetze-im-internet.de/bgb/__1310.html', checkedAt: '2026-12-31' },
+        { label: 'Deutscher Bundestag, Wissenschaftliche Dienste (2017)', url: 'https://www.bundestag.de/resource/blob/529868/52a8aee8abbd4e4a6ebf7b4eabeb89b8/WD-10-044-17-pdf-data.pdf', checkedAt: '2026-12-31' },
+        { label: 'Diyanet, Hadislerle İslam, Band 4, Kapitel zur Hochzeit ab Seite 71 (türkisch)', url: 'https://hadislerleislam.diyanet.gov.tr/sayfa.php?CILT=4&SAYFA=71', checkedAt: '2026-12-31' },
+        { label: 'Daily Hadith Online: Segenswunsch für Brautpaare, Tirmidhi 1091 (englisch)', url: 'https://www.abuaminaelias.com/dailyhadithonline/2019/06/03/dua-newly-wed-couple/', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'islami-dugun-planlama',
-      title: 'İslami düğün planlamak: akış, dua ve kutlama aynı akşamda',
+      title: 'Almanya’da dini düğün planlamak: nikâh, Kur’an, dua ve ilahi',
+      updatedAt: '2026-12-31',
       excerpt:
-        'İslami bir düğün, iki bölümü olan bir akşamdır — dinî çerçeve ve ardından gelen kutlama. Bu rehber hangi sıralamanın işe yaradığını, dinî bölümün hangi tekniği gerektirdiğini ve sürekli tekrarlanan beş hatayı gösteriyor.',
+        'Resmi evlilik Almanya’da yalnızca Standesamt’ta kurulur; imam nikâhı bunun yerine geçmez. Salon akşamında dini bölümün yerini, oturma düzenini ve sonrasında müzik olup olmayacağını önceden kararlaştırın.',
       body: islamischeHochzeitTr,
       seo: {
-        metaTitle: 'İslami düğün planlama: akış & dua | DJ Veys',
+        metaTitle: 'Almanya’da İslami Düğün: Nikâh, Kur’an, İlahi | DJ Veys',
         metaDescription:
-          'Kur’an tilaveti, dua ve kutlamayı aynı akşamda planlamak: kendini kanıtlamış sıralama, dinî bölümün tekniği ve en sık yapılan beş hata.',
+          'Standesamt ve imam nikâhı, Kur’an, dua, ilahi, haremlik selamlık ve “düğünde müzik caiz mi” sorusu. Dini bölümden kutlamaya geçiş için plan.',
       },
+      sources: [
+        { label: 'Bürgerliches Gesetzbuch (BGB), § 1310', url: 'https://www.gesetze-im-internet.de/bgb/__1310.html', checkedAt: '2026-12-31' },
+        { label: 'Deutscher Bundestag, Wissenschaftliche Dienste (2017)', url: 'https://www.bundestag.de/resource/blob/529868/52a8aee8abbd4e4a6ebf7b4eabeb89b8/WD-10-044-17-pdf-data.pdf', checkedAt: '2026-12-31' },
+        { label: 'Diyanet, Hadislerle İslam, Cilt 4, 71. sayfadan başlayan düğün bölümü', url: 'https://hadislerleislam.diyanet.gov.tr/sayfa.php?CILT=4&SAYFA=71', checkedAt: '2026-12-31' },
+        { label: 'Daily Hadith Online: Tirmizî 1091 (İngilizce)', url: 'https://www.abuaminaelias.com/dailyhadithonline/2019/06/03/dua-newly-wed-couple/', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'planning-an-islamic-wedding',
-      title: 'Planning an Islamic wedding: running order, dua and the party in one evening',
+      title: 'Planning an Islamic wedding: nikah, dua, music and running order',
+      updatedAt: '2026-12-31',
       excerpt:
-        'An Islamic wedding is an evening with two parts — the religious frame and the celebration that follows. This guide shows the order that holds up in practice, the sound the religious part needs, and the five mistakes that keep recurring.',
+        'Settle three things first: the register office date, the religious parts in the hall and how you celebrate afterwards. With a blessing for the couple, an order for the evening and questions to ask.',
       body: islamischeHochzeitEn,
       seo: {
-        metaTitle: 'Planning an Islamic Wedding: Order & Dua | DJ Veys',
+        metaTitle: 'Islamic Wedding Planning: Nikah and Dua | DJ Veys',
         metaDescription:
-          'Planning Quran recitation, dua and the celebration in one evening: the order that works, sound for the religious part, and five common mistakes.',
+          'Planning an Islamic wedding in Germany: register office and nikah, recitation and dua in the hall, music, separate areas and questions to ask.',
       },
+      sources: [
+        { label: 'German Civil Code (BGB), section 1310 (German)', url: 'https://www.gesetze-im-internet.de/bgb/__1310.html', checkedAt: '2026-12-31' },
+        { label: 'German Bundestag, research services, 2017 (German)', url: 'https://www.bundestag.de/resource/blob/529868/52a8aee8abbd4e4a6ebf7b4eabeb89b8/WD-10-044-17-pdf-data.pdf', checkedAt: '2026-12-31' },
+        { label: 'Diyanet, Hadislerle İslam, volume 4, chapter on weddings from page 71 (Turkish)', url: 'https://hadislerleislam.diyanet.gov.tr/sayfa.php?CILT=4&SAYFA=71', checkedAt: '2026-12-31' },
+        { label: 'Daily Hadith Online: blessing for newlyweds, Tirmidhi 1091', url: 'https://www.abuaminaelias.com/dailyhadithonline/2019/06/03/dua-newly-wed-couple/', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'islamitische-bruiloft-plannen',
-      title: 'Islamitische bruiloft plannen: verloop, dua en feest op één avond',
+      title: 'Islamitische bruiloft plannen: nikah, dua, muziek en verloop',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Een islamitische bruiloft is een avond met twee delen — het religieuze kader en het feest dat volgt. Deze gids laat zien welke volgorde zich bewijst, welke techniek het religieuze deel nodig heeft en welke vijf fouten zich blijven herhalen.',
+        'Regel eerst drie dingen: de datum van het burgerlijk huwelijk, de religieuze onderdelen in de zaal en het soort feest daarna. Met zegenwens, volgorde van de avond en vragenlijst.',
       body: islamischeHochzeitNl,
       seo: {
-        metaTitle: 'Islamitische bruiloft plannen: verloop & dua | DJ Veys',
+        metaTitle: 'Islamitische bruiloft plannen: nikah en dua | DJ Veys',
         metaDescription:
-          'Koranrecitatie, dua en feest op één avond plannen: de volgorde die werkt, de techniek voor het religieuze deel en de vijf meest gemaakte fouten.',
+          'Islamitische bruiloft plannen: burgerlijk huwelijk en nikah, recitatie en dua in de zaal, muziek, gescheiden ruimtes en vragen aan imam en zaal.',
       },
+      sources: [
+        { label: 'Duits Burgerlijk Wetboek (BGB), § 1310', url: 'https://www.gesetze-im-internet.de/bgb/__1310.html', checkedAt: '2026-12-31' },
+        { label: 'Duitse Bondsdag, wetenschappelijke dienst (2017)', url: 'https://www.bundestag.de/resource/blob/529868/52a8aee8abbd4e4a6ebf7b4eabeb89b8/WD-10-044-17-pdf-data.pdf', checkedAt: '2026-12-31' },
+        { label: 'Diyanet, Hadislerle İslam, deel 4, hoofdstuk over het huwelijk vanaf pagina 71 (Turks)', url: 'https://hadislerleislam.diyanet.gov.tr/sayfa.php?CILT=4&SAYFA=71', checkedAt: '2026-12-31' },
+        { label: 'Daily Hadith Online: zegenwens voor bruidsparen, Tirmidhi 1091 (Engels)', url: 'https://www.abuaminaelias.com/dailyhadithonline/2019/06/03/dua-newly-wed-couple/', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'organiser-un-mariage-musulman',
-      title: 'Organiser un mariage musulman : déroulé, doua et fête en une soirée',
+      title: 'Organiser un mariage musulman : nikah, doua, musique et déroulé',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Un mariage musulman est une soirée en deux parties — le cadre religieux et la fête qui suit. Ce guide montre l’ordre qui tient dans la pratique, le son dont la partie religieuse a besoin et les cinq erreurs qui reviennent sans cesse.',
+        'Réglez d’abord trois points : le rendez-vous à l’état civil, les moments religieux dans la salle et le type de fête qui suit. Avec les vœux aux mariés, l’ordre de la soirée et les questions à poser.',
       body: islamischeHochzeitFr,
       seo: {
-        metaTitle: 'Organiser un mariage musulman : déroulé & doua | DJ Veys',
+        metaTitle: 'Mariage musulman : nikah, doua, musique | DJ Veys',
         metaDescription:
-          'Récitation coranique, doua et fête en une soirée : l’ordre qui fonctionne, le son pour la partie religieuse et les cinq erreurs les plus fréquentes.',
+          'Organiser un mariage musulman : état civil et nikah en Allemagne, récitation et doua en salle, musique, espaces séparés et questions à poser.',
       },
+      sources: [
+        { label: 'Code civil allemand (BGB), § 1310 (en allemand)', url: 'https://www.gesetze-im-internet.de/bgb/__1310.html', checkedAt: '2026-12-31' },
+        { label: 'Bundestag allemand, services scientifiques, 2017 (en allemand)', url: 'https://www.bundestag.de/resource/blob/529868/52a8aee8abbd4e4a6ebf7b4eabeb89b8/WD-10-044-17-pdf-data.pdf', checkedAt: '2026-12-31' },
+        { label: 'Diyanet, Hadislerle İslam, tome 4, chapitre sur le mariage à partir de la page 71 (en turc)', url: 'https://hadislerleislam.diyanet.gov.tr/sayfa.php?CILT=4&SAYFA=71', checkedAt: '2026-12-31' },
+        { label: 'Daily Hadith Online : invocation pour les mariés, Tirmidhi 1091 (en anglais)', url: 'https://www.abuaminaelias.com/dailyhadithonline/2019/06/03/dua-newly-wed-couple/', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'organizar-una-boda-islamica',
-      title: 'Organizar una boda islámica: desarrollo, dua y fiesta en una noche',
+      title: 'Cómo organizar una boda islámica: nikah, dua, música y programa',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Una boda islámica es una noche con dos partes: el marco religioso y la fiesta posterior. Esta guía muestra el orden que se sostiene en la práctica, el sonido que necesita la parte religiosa y los cinco errores que se repiten.',
+        'Aclaren primero tres cosas: la cita en el registro civil alemán, las partes religiosas en el salón y el tipo de fiesta posterior. Con bendición para los novios, orden de la noche y preguntas.',
       body: islamischeHochzeitEs,
       seo: {
-        metaTitle: 'Organizar una boda islámica: desarrollo y dua | DJ Veys',
+        metaTitle: 'Boda islámica: nikah, dua y música | DJ Veys',
         metaDescription:
-          'Planificar recitación del Corán, dua y fiesta en una noche: el orden que funciona, el sonido de la parte religiosa y los cinco errores más comunes.',
+          'Organizar una boda islámica: registro civil y nikah, recitación y dua en el salón, música, zonas separadas y preguntas para el imán, el salón y el DJ.',
       },
+      sources: [
+        { label: 'Código Civil alemán (BGB), § 1310', url: 'https://www.gesetze-im-internet.de/bgb/__1310.html', checkedAt: '2026-12-31' },
+        { label: 'Parlamento Federal alemán, Servicios Científicos, 2017 (en alemán)', url: 'https://www.bundestag.de/resource/blob/529868/52a8aee8abbd4e4a6ebf7b4eabeb89b8/WD-10-044-17-pdf-data.pdf', checkedAt: '2026-12-31' },
+        { label: 'Diyanet, Hadislerle İslam, tomo 4, capítulo sobre la boda desde la página 71 (en turco)', url: 'https://hadislerleislam.diyanet.gov.tr/sayfa.php?CILT=4&SAYFA=71', checkedAt: '2026-12-31' },
+        { label: 'Daily Hadith Online: bendición para los recién casados, Tirmidhi 1091 (en inglés)', url: 'https://www.abuaminaelias.com/dailyhadithonline/2019/06/03/dua-newly-wed-couple/', checkedAt: '2026-12-31' },
+      ],
     },
     ku: {
       slug: 'plansaziya-daweta-islami',

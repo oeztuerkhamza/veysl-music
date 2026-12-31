@@ -3,7 +3,7 @@ import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Reveal } from '@/components/motion/reveal';
-import { resolveLocalized, type PublishedRegion } from '@/content/regions';
+import { countryValues, resolveLocalized, type PublishedRegion } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 
 /**
@@ -13,7 +13,7 @@ import type { Locale } from '@/i18n/routing';
  */
 export function RegionFaq({ region, locale }: { region: PublishedRegion; locale: Locale }) {
   const t = useTranslations('regions.country');
-  const countryName = resolveLocalized(region.name, locale) ?? region.name.de;
+  const values = countryValues(region, locale);
 
   const entries = region.faq
     .map((entry) => ({
@@ -28,7 +28,7 @@ export function RegionFaq({ region, locale }: { region: PublishedRegion; locale:
     <Section id="faq">
       <Container>
         <Reveal>
-          <SectionHeading eyebrow={t('faq.eyebrow')} title={t('faq.title', { country: countryName })} />
+          <SectionHeading eyebrow={t('faq.eyebrow')} title={t('faq.title', values)} />
         </Reveal>
         <div className="mt-8 divide-y divide-line border-y border-line">
           {entries.map((entry, i) => (

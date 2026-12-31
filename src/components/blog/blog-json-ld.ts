@@ -14,10 +14,8 @@ import { postModifiedAt, type BlogLocaleContent, type BlogPost } from '@/content
  * rationale. Worth promoting a `blogPostingSchema()` into `src/lib/schema.ts`
  * later for reuse — see the final report.
  *
- * `image` is deliberately omitted: no real, non-placeholder cover photo
- * exists for any post yet (`.claude/BRAND-FACTS.md` — no fabricated/stock
- * images). Add it here once `PostCover`/`SiteImage` resolves a real photo
- * for `blog.cover.<slug>`.
+ * `image` is the article's own cover (`postCoverUrl()` in `blog-seo.ts`) and
+ * is left out when a post has none — never a stand-in photo.
  */
 
 interface BuildPostJsonLdArgs {
@@ -28,6 +26,8 @@ interface BuildPostJsonLdArgs {
   indexUrl: string;
   indexLabel: string;
   homeUrl: string;
+  /** Absolute URL of the cover photo, `null` when the post has none. */
+  imageUrl: string | null;
 }
 
 // The shared `@/lib/schema` interfaces use literal `'@type'` string unions
@@ -37,7 +37,7 @@ function asRecord(value: object): Record<string, unknown> {
   return value as Record<string, unknown>;
 }
 
-export function buildPostJsonLd({ post, content, locale, pageUrl, indexUrl, indexLabel, homeUrl }: BuildPostJsonLdArgs): Record<string, unknown>[] {
+export function buildPostJsonLd({ post, content, locale, pageUrl, indexUrl, indexLabel, homeUrl, imageUrl }: BuildPostJsonLdArgs): Record<string, unknown>[] {
   const publisher = organizationSchema();
 
   const article = {
@@ -47,10 +47,11 @@ export function buildPostJsonLd({ post, content, locale, pageUrl, indexUrl, inde
     description: content.excerpt,
     inLanguage: localeTags[locale],
     datePublished: post.publishedAt,
-    dateModified: postModifiedAt(post),
+    dateModified: postModifiedAt(post, locale),
     timeRequired: `PT${post.readingTimeMinutes}M`,
     keywords: post.tags.join(', '),
     url: pageUrl,
+    ...(imageUrl && { image: imageUrl }),
     mainEntityOfPage: { '@type': 'WebPage' as const, '@id': pageUrl },
     author: { '@type': 'Organization' as const, '@id': publisher['@id'], name: site.name },
     publisher: { '@id': publisher['@id'] },

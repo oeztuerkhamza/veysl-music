@@ -12,7 +12,6 @@ import type { Locale } from '@/i18n/routing';
 import { extractYouTubeVideoId, youTubeEmbedUrl } from '@/lib/social/embed';
 import { getYouTubePosts } from '@/lib/social/provider';
 import type { SocialPost } from '@/lib/social/types';
-import { SocialEmptyState } from './social-empty-state';
 
 const STRIP_LIMIT = 4;
 // Nominal 16:9 dimensions passed to <VideoFacade> for its aspect-ratio/intrinsic-size
@@ -28,11 +27,15 @@ const NOMINAL_HEIGHT = 360;
  * explicit click, so it stays inside the "no consent banner needed" design —
  * see docs/SOCIAL-FEED.md for why Instagram deliberately does NOT get the
  * same treatment.
+ *
+ * Renders nothing without videos: a heading above an empty box says less than
+ * no section at all, and the footer already links the channel.
  */
 export async function YouTubeStrip() {
   const t = await getTranslations('social');
   const locale = (await getLocale()) as Locale;
   const posts = await getYouTubePosts(STRIP_LIMIT, { placement: 'home', locale });
+  if (posts.length === 0) return null;
   const altFallback = t('grid.altFallback.youtube');
 
   return (
@@ -61,23 +64,13 @@ export async function YouTubeStrip() {
           letzten Reihe.
         */}
         <div className="mt-10">
-          {posts.length > 0 ? (
-            <div className="grid gap-6 sm:grid-cols-2">
-              {posts.map((post) => (
-                <Reveal key={post.id}>
-                  <YouTubeVideoTile post={post} playLabel={t('grid.playLabel')} altFallback={altFallback} />
-                </Reveal>
-              ))}
-            </div>
-          ) : (
-            <SocialEmptyState
-              icon={YouTubeIcon}
-              title={t('grid.empty.title')}
-              text={t('youtubeStrip.empty')}
-              ctaLabel={t('youtubeStrip.cta')}
-              ctaHref={site.social.youtube}
-            />
-          )}
+          <div className="grid gap-6 sm:grid-cols-2">
+            {posts.map((post) => (
+              <Reveal key={post.id}>
+                <YouTubeVideoTile post={post} playLabel={t('grid.playLabel')} altFallback={altFallback} />
+              </Reveal>
+            ))}
+          </div>
         </div>
       </Container>
     </Section>

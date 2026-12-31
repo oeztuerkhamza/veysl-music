@@ -148,3 +148,17 @@ jobs:
           # detached HEAD, which is what checking out a tag produces).
           ssh -i ~/.ssh/deploy_key -o BatchMode=yes -o ConnectTimeout=20 "$SSH_USER@$SSH_HOST" \
             "cd /opt/veysl/app && git fetch --prune --tags origin && git checkout '${GITHUB_REF_NAME}' && deploy/deploy.sh"
+
+      - name: Refresh prerendered pages
+        # The image is built without a database, so every page starts out with
+        # the static fallbacks: no real weddings, no photos from the CMS. It
+        # picks up the CMS content when it is regenerated, which happens on the
+        # first request after `revalidate = 300` (src/app/[locale]/layout.tsx),
+        # and that first request still gets the old version. Without this step
+        # it is a visitor or Googlebot. Best effort: it never fails the deploy.
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          sleep 300
+          curl -fsS -m 60 https://dj-veys.de/sitemap.xml | grep -oE '<loc>[^<]+' | sed 's/<loc>//' | sort -u \
+            | xargs -P 4 -I{} curl -s -o /dev/null -m 30 -w '%{http_code}\n' {} | sort | uniq -c

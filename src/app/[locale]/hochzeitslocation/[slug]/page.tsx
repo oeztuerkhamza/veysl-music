@@ -13,6 +13,7 @@ import { getPublishedWeddings } from '@/lib/weddings';
 import { getVenueBySlug, getVenueParams, weddingsAtVenue } from '@/lib/venues';
 import { VENUE_SUPPORTED_LOCALES, isVenueLocale } from '@/content/venues';
 import { getAllCities } from '@/content/cities';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
@@ -228,6 +229,12 @@ export default async function VenuePage({ params }: PageProps) {
           </Reveal>
         </Container>
       </Section>
+      <PageLanguages
+        locale={locale}
+        pathname="/hochzeitslocation/[slug]"
+        params={{ slug: venue.slug }}
+        availableLocales={VENUE_SUPPORTED_LOCALES}
+      />
     </>
   );
 }

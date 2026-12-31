@@ -29,8 +29,10 @@
  */
 import 'server-only';
 
+import type { Locale } from '@/i18n/routing';
 import { toSameOriginMediaPath } from '@/lib/media-url';
 import { readFromCms } from '@/lib/payload';
+import { photoAlt } from './photo-alts';
 
 /** The five aspect ratios used across the whole site — deliberately small and closed, so every mounted photo (real or placeholder) reads as part of one system. */
 export type SlotAspect = '16/9' | '4/5' | '1/1' | '3/2' | '21/9';
@@ -371,17 +373,17 @@ export const imageSlots: ImageSlot[] = [
     fallbackSrc: null,
     altHint: 'Beschreibt das konkrete Motiv des Artikelbilds, nicht den Artikeltitel wiederholen.',
     dynamic: true,
-    // Alle 15 veröffentlichten Ratgeber-Artikel. Der Schlüssel ist der
+    // Alle 24 veröffentlichten Ratgeber-Artikel. Der Schlüssel ist der
     // kanonische (deutsche) `post.slug` — `PostCover` übergibt ihn in jeder
     // Sprache, deshalb reicht ein Eintrag pro Artikel. Die beiden
     // Recap-Vorlagen (`status: 'template'`) stehen bewusst nicht hier: sie
     // werden öffentlich gar nicht gerendert.
     //
-    // 13 verschiedene Motive auf 15 Artikel — die Übersichtsseite zeigt alle
-    // Karten in einem Raster, dort fällt jede Wiederholung sofort auf. Nur
-    // `moderation-live-band` und `buehne-orchester` kommen doppelt vor, und
-    // zwar bei den beiden Artikeln, bei denen die Live-Besetzung wirklich das
-    // Thema ist.
+    // Die Übersichtsseite zeigt alle Karten in einem Raster, dort fällt jede
+    // Wiederholung sofort auf. Deshalb steht keine Aufnahme öfter als zweimal
+    // hier. `moderation-live-band` und `buehne-orchester` kommen doppelt vor,
+    // und zwar bei den Artikeln, bei denen die Live-Besetzung wirklich das
+    // Thema ist; die übrigen Doppelungen sind andere Zuschnitte.
     dynamicFallbacks: {
       'hochzeits-dj-checkliste': {
         src: '/images/veys/dj-controller-hands-3x2.jpg',
@@ -450,6 +452,38 @@ export const imageSlots: ImageSlot[] = [
       'destination-wedding-dj-buchen': {
         src: '/images/veys/reise-ausland-3x2.jpg',
         alt: 'Veysel Durmuş auf Reisen im Ausland, Hafenstadt und Hängebrücke im Hintergrund',
+      },
+      'musik-fuer-die-hochzeit-lieder': {
+        src: '/images/veys/hero-dj-love.jpg',
+        alt: 'Veysel Durmuş im Smoking am DJ-Pult, dahinter leuchtende LOVE-Buchstaben',
+      },
+      'wann-hochzeits-dj-buchen': {
+        src: '/images/veys/saal-hochzeit-3x2.jpg',
+        alt: 'Veysel Durmuş am DJ-Pult in einem festlich eingedeckten Saal',
+      },
+      'tuerkische-hochzeit-als-gast': {
+        src: '/images/veys/moderation-hochformat-3x2.jpg',
+        alt: 'Veysel Durmuş im Anzug auf der Bühne, Mikrofon in der Hand, der andere Arm zeigt nach oben',
+      },
+      'nisan-verlobung-planen': {
+        src: '/images/veys/setup-neutral-4x5.jpg',
+        alt: 'Aufgebaute Technik vor der Feier: DJ-Pult, zwei Lautsprecher auf Stativen und Lichtanlage',
+      },
+      'gelin-alma-brautabholung-musik': {
+        src: '/images/veys/saz-stuttgart-4x5.jpg',
+        alt: 'Veysel Durmuş spielt Bağlama (Saz) auf einer Anhöhe über dem Neckartal in Stuttgart',
+      },
+      'hochzeit-ohne-dj-spotify-playlist': {
+        src: '/images/veys/licht-nebel-21x9.jpg',
+        alt: 'DJ-Pult mit Lautsprechern und Lichtstativ vor einer rosa beleuchteten Wand',
+      },
+      'hochzeitsbudget-musik-anteil': {
+        src: '/images/veys/dj-pult-gruss-4x5.jpg',
+        alt: 'Veysel Durmuş am DJ-Pult in einem festlich eingedeckten Saal',
+      },
+      'hochzeitslocation-stuttgart-dj-perspektive': {
+        src: '/images/veys/saal-abend-16x9.jpg',
+        alt: 'Blick über das DJ-Pult in einen Hochzeitssaal mit Blumenbogen, im violetten Licht',
       },
     },
   },
@@ -614,17 +648,22 @@ export interface ResolvedImage {
  * `dynamicFallbacks` and fall through to `null` when there is no entry —
  * never to the base slot's image.
  */
-export function getSlotFallback(key: string): ResolvedImage | null {
+export function getSlotFallback(key: string, locale: Locale): ResolvedImage | null {
   const slot = getImageSlot(key);
   if (!slot) return null;
 
+  // Die Texte in der Registry sind deutsch; `photoAlt` kennt dasselbe Motiv in
+  // allen Sprachen.
   if (slot.dynamic) {
     if (!key.startsWith(`${slot.key}.`)) return null;
     const id = key.slice(slot.key.length + 1);
-    return slot.dynamicFallbacks?.[id] ?? null;
+    const image = slot.dynamicFallbacks?.[id];
+    return image ? { src: image.src, alt: photoAlt(image.src, locale) ?? image.alt } : null;
   }
 
-  return slot.fallbackSrc ? { src: slot.fallbackSrc, alt: slot.fallbackAlt ?? '' } : null;
+  return slot.fallbackSrc
+    ? { src: slot.fallbackSrc, alt: photoAlt(slot.fallbackSrc, locale) ?? slot.fallbackAlt ?? '' }
+    : null;
 }
 
 /**
@@ -670,7 +709,7 @@ export function getSlotFallback(key: string): ResolvedImage | null {
  * gesetzte von beiden.
  */
 
-export async function resolveSlot(key: string): Promise<ResolvedImage | null> {
+export async function resolveSlot(key: string, locale: Locale): Promise<ResolvedImage | null> {
   // Läuft im Render-Pfad jeder Seite mit Bild-Slot, deshalb über `readFromCms`
   // (Zeitlimit + Fallback). Ein blockierendes Payload würde sonst nicht nur
   // dieses Bild, sondern die ganze Seite aufhalten — beim Build hat genau das
@@ -684,12 +723,19 @@ export async function resolveSlot(key: string): Promise<ResolvedImage | null> {
         depth: 1,
         limit: 1,
         pagination: false,
+        locale,
       });
 
       const image = result.docs[0]?.image;
       if (!image || typeof image !== 'object' || !('url' in image) || !image.url) return null;
 
-      return { src: toSameOriginMediaPath(image.url as string), alt: typeof image.alt === 'string' ? image.alt : '' };
+      // „Bild ändern" speicherte bis Dezember 2026 die Slot-Bezeichnung als
+      // Alt-Text („Artikel-Titelbild"). Die beschreibt kein Bild und zählt
+      // deshalb wie ein fehlender Text.
+      const src = toSameOriginMediaPath(image.url as string);
+      const isSlotLabel = imageSlots.some((slot) => slot.label === image.alt);
+      const savedAlt = typeof image.alt === 'string' && !isSlotLabel ? image.alt.trim() : '';
+      return { src, alt: savedAlt || (photoAlt(src, locale) ?? '') };
     },
     null,
     `site-image "${key}"`

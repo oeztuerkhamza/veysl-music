@@ -1,7 +1,9 @@
 import type { Locale } from '@/i18n/routing';
 import type { StaticPathname } from '@/lib/seo';
 import { BW_SUPPORTED_LOCALES } from '@/content/region-bw';
+import { HUB_SUPPORTED_LOCALES } from '@/content/regions';
 import { TURKISH_DJ_SUPPORTED_LOCALES } from '@/content/turkish-dj';
+import { WEDDING_CULTURE_SUPPORTED_LOCALES } from '@/content/wedding-cultures';
 
 /**
  * Maps a static route (as referenced by `BlogPost.links` in
@@ -25,6 +27,13 @@ export const BLOG_ROUTE_LABEL_KEY: Partial<Record<StaticPathname, string>> = {
   // `BLOG_ROUTE_LOCALES` unten.
   '/hochzeits-dj-baden-wuerttemberg': 'nav.badenWuerttemberg',
   '/tuerkischer-dj-stuttgart': 'nav.turkishDj',
+  '/tuerkischer-dj-baden-wuerttemberg': 'nav.turkishDjBw',
+  '/tuerkischer-dj-deutschland': 'nav.turkishDjDe',
+  '/tuerkische-hochzeit': 'nav.turkishWedding',
+  '/deutsch-tuerkische-hochzeit': 'nav.germanTurkishWedding',
+  '/kurdische-hochzeit': 'nav.kurdishWedding',
+  '/islamische-hochzeit': 'nav.islamicWedding',
+  '/hochzeits-dj-europa': 'nav.europe',
   '/pakete': 'nav.packages',
   '/echte-hochzeiten': 'nav.weddings',
   '/ablauf': 'nav.process',
@@ -47,4 +56,10 @@ export const BLOG_ROUTE_LABEL_KEY: Partial<Record<StaticPathname, string>> = {
 export const BLOG_ROUTE_LOCALES: Partial<Record<StaticPathname, readonly Locale[]>> = {
   '/hochzeits-dj-baden-wuerttemberg': BW_SUPPORTED_LOCALES,
   '/tuerkischer-dj-stuttgart': TURKISH_DJ_SUPPORTED_LOCALES,
+  '/tuerkischer-dj-baden-wuerttemberg': TURKISH_DJ_SUPPORTED_LOCALES,
+  '/tuerkischer-dj-deutschland': TURKISH_DJ_SUPPORTED_LOCALES,
+  '/tuerkische-hochzeit': WEDDING_CULTURE_SUPPORTED_LOCALES,
+  '/deutsch-tuerkische-hochzeit': WEDDING_CULTURE_SUPPORTED_LOCALES,
+  '/kurdische-hochzeit': WEDDING_CULTURE_SUPPORTED_LOCALES,
+  '/hochzeits-dj-europa': HUB_SUPPORTED_LOCALES,
 };

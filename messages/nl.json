@@ -11,12 +11,13 @@
     "guide": "Gids",
     "europe": "DJ in Europa",
     "gallery": "Galerij",
-    "epk": "EPK",
+    "epk": "Over Veysel",
     "contact": "Contact",
     "booking": "Datum aanvragen",
     "menu": "Menu",
     "close": "Sluiten",
-    "language": "Taal"
+    "language": "Taal",
+    "alsoIn": "Deze pagina in andere talen"
   },
   "cta": {
     "primary": "Datum controleren & offerte ontvangen",
@@ -51,39 +52,39 @@
     },
     "services": {
       "title": "Bruiloft & events — diensten | DJ Veys",
-      "description": "DJ voor bruiloft, verloving, henna, after-party en bedrijfsfeesten. Wat er bij elke dienst inbegrepen is — transparant uitgelegd."
+      "description": "Dj voor bedrijfsfeest, gala, zomerfeest en afterparty in Stuttgart, met saz, gitaar of liveorkest. Presentatie in het Duits, Turks en Engels."
     },
     "packages": {
-      "title": "Pakketten & prijzen — bruiloft-DJ | DJ Veys",
-      "description": "Drie duidelijke pakketten voor bruiloft en feest: uren, techniek en extra's in één oogopslag. Persoonlijke offerte binnen 24 uur."
+      "title": "Bruiloft-dj Stuttgart: prijzen & pakketten | DJ Veys",
+      "description": "Bruiloft-dj in Stuttgart: vergelijk drie pakketten op speeltijd, aantal gasten en techniek. De offerte volgt na het planningsgesprek."
     },
     "weddings": {
       "title": "Echte bruiloften — referenties & locaties | DJ Veys",
-      "description": "Echte bruiloften, echte dansvloeren: referentieclips, reacties van paren en weddingplanners en onze partnerlocaties."
+      "description": "Echte bruiloften van DJ Veys met datum, locatie, aantal gasten, video’s en foto’s. Feesten van 40 tot 350 gasten."
     },
     "music": {
       "title": "Muziek & sets — bruiloft-DJ mixen | DJ Veys",
       "description": "Bruiloft- en eventsets om te beluisteren: van receptie via diner tot peaktime. Duits, Turks, internationaal."
     },
     "process": {
-      "title": "Werkwijze & veelgestelde vragen | DJ Veys",
-      "description": "Van het eerste gesprek tot het laatste nummer: de werkwijze in vier stappen en antwoord op de meestgestelde vragen over een DJ-boeking."
+      "title": "Bruiloft met dj: verloop & veelgestelde vragen | DJ Veys",
+      "description": "Zo verloopt een bruiloft met dj: in vier stappen van het eerste gesprek tot het laatste nummer, met antwoorden op veelgestelde boekingsvragen."
     },
     "booking": {
       "title": "Datum controleren & offerte aanvragen | DJ Veys",
-      "description": "Datum invullen, beschikbaarheid controleren, vrijblijvende offerte ontvangen — antwoord binnen 24 uur."
+      "description": "Boek een dj voor uw bruiloft: kies uw datum en doe een aanvraag. Binnen 24 uur hoort u of de datum vrij is. Vrijblijvend."
     },
     "gallery": {
-      "title": "Galerij & video's — bruiloft-DJ | DJ Veys",
-      "description": "Foto's, aftermovies en reels van bruiloften en events met DJ Veys – dj-sets, livemuziek op saz en gitaar en presentatie in actie."
+      "title": "Galerij: foto’s van de bruiloft-dj | DJ Veys",
+      "description": "Foto’s van bruiloften en events met DJ Veys uit Stuttgart: dj-booth in de zaal, livemuzikanten, saz, presentatie en techniek."
     },
     "epk": {
-      "title": "EPK & partners — presskit | DJ Veys",
-      "description": "Biografie, persfoto's, technical rider en partnerlocaties van DJ Veys, bruiloft-dj, muzikant en presentator uit Stuttgart — om te downloaden."
+      "title": "Veysel Durmuş – dj & muzikant uit Stuttgart | DJ Veys",
+      "description": "Wie er achter DJ Veys zit: Veysel Durmuş uit Stuttgart, dj, livemuzikant op saz en gitaar, presentatie in het Duits, Turks en Engels."
     },
     "contact": {
       "title": "Contact — bruiloft-dj Stuttgart | DJ Veys",
-      "description": "Neem direct contact op met uw bruiloft-dj in Stuttgart via WhatsApp, telefoon of e-mail. Binnen 24 uur krijgt u antwoord over uw datum."
+      "description": "Bereik uw bruiloft-dj in Stuttgart via WhatsApp, telefoon of e-mail. Binnen 24 uur hoort u of uw datum vrij is."
     },
     "imprint": {
       "title": "Impressum | DJ Veys",
@@ -100,20 +101,20 @@
       "eyebrow": "Bruiloft-DJ · Livemuziek · Presentatie",
       "title": "Bruiloft-DJ Stuttgart —",
       "titleAccent": "de sound die iedereen zich herinnert.",
-      "subtitle": "Van de eerste noot bij de receptie tot het laatste nummer om vier uur 's nachts — een avond met opbouw en een dansvloer die niet leegloopt.",
-      "availability": "De data voor {year} raken op — controleer direct de beschikbaarheid."
+      "subtitle": "Muziek, live saz en presentatie in het Duits, Turks en Engels: voor Duitse, Turkse en Duits-Turkse bruiloften, van de receptie tot het laatste nummer.",
+      "availability": "Vraag nu uw datum in {year} aan — antwoord over de beschikbaarheid binnen 24 uur."
     },
-    "intro": "{name} is al meer dan {years} jaar bruiloft-DJ, livemuzikant op saz en gitaar en presentator uit {city}. Hij begeleidt bruiloften en events in heel Baden-Württemberg, heel Duitsland en heel Europa — presenteert live in het Duits, Turks en Engels en is gespecialiseerd in Duits-Turkse en multiculturele bruiloften.",
+    "intro": "<person>{name}</person> is al meer dan {years} jaar bruiloft-DJ, livemuzikant op saz en gitaar en presentator uit {city}. Hij begeleidt bruiloften en events in heel Baden-Württemberg, heel Duitsland en heel Europa — presenteert live in het Duits, Turks en Engels en is gespecialiseerd in Duits-Turkse en multiculturele bruiloften.",
     "trust": {
       "title": "Waar u op de dag zelf op kunt rekenen",
       "items": {
         "planning": {
           "title": "Persoonlijk voorgesprek",
-          "text": "Voor elke bruiloft een uitgebreid gesprek over draaiboek, muzieksmaak, no-go's en timing."
+          "text": "Vóór elke bruiloft een uitgebreid gesprek: draaiboek, muzieksmaak, verboden nummers en tijdschema."
         },
         "tech": {
           "title": "Eigen geluid & licht",
-          "text": "Professionele apparatuur, netjes bekabeld, discreet opgebouwd — inclusief back-upapparatuur ter plaatse."
+          "text": "Professionele apparatuur, netjes bekabeld en discreet opgebouwd. Er staat een reserveapparaat klaar in de zaal."
         },
         "contract": {
           "title": "Schriftelijk contract",
@@ -152,7 +153,8 @@
       "eyebrow": "Pakketten",
       "title": "Transparant gecalculeerd",
       "subtitle": "Drie duidelijke pakketten als uitgangspunt — de definitieve omvang stemmen wij altijd persoonlijk af.",
-      "cta": "Details & prijzen"
+      "cta": "Details & prijzen",
+      "details": "Bekijk pakket {name}"
     },
     "music": {
       "eyebrow": "Muziek",
@@ -190,7 +192,7 @@
     "serviceAreas": {
       "eyebrow": "Werkgebied",
       "title": "Bruiloft-dj voor Stuttgart en omgeving",
-      "subtitle": "Regelmatig geboekt in deze steden rond Stuttgart — en overal waar gefeest wordt.",
+      "subtitle": "DJ Veys komt naar deze steden rond Stuttgart. Viert u ergens anders, dan komt hij ook daarheen.",
       "coreTitle": "Kernregio — Stuttgart & Baden-Württemberg",
       "germanyTitle": "Boekbaar in heel Duitsland",
       "europeTitle": "Boekbaar in heel Europa",
@@ -199,7 +201,7 @@
     "finalCta": {
       "eyebrow": "Volgende stap",
       "title": "Is uw datum nog vrij?",
-      "subtitle": "Controleer in minder dan twee minuten de beschikbaarheid en ontvang een vrijblijvende offerte — antwoord binnen 24 uur.",
+      "subtitle": "Datum en plaats invullen duurt nog geen twee minuten. Binnen 24 uur hoort u of de datum vrij is. De offerte volgt na het planningsgesprek.",
       "reassurance": "Vrijblijvend · Geen verborgen kosten · Antwoord binnen 24 uur"
     }
   },
@@ -207,24 +209,24 @@
     "hero": {
       "eyebrow": "Bruiloft & events",
       "title": "Eén DJ, vier gelegenheden, één standaard",
-      "subtitle": "Of het nu een vrije ceremonie op een wijngoed is of een bedrijfsgala in een balzaal — de voorbereiding is altijd dezelfde: grondig."
+      "subtitle": "Bruiloft- en eventdj uit Stuttgart voor bruiloft, verloving, afterparty en bedrijfsfeest."
     },
     "items": {
       "wedding": {
         "title": "Bruiloft",
         "tagline": "De hele dag uit één hand",
-        "text": "Vrije ceremonie, receptie, muziek bij het diner, openingsdans en feest — een doordachte opbouw over de hele dag, afgestemd met u en uw weddingplanner.",
+        "text": "Vrije ceremonie, receptie, diner, openingsdans en feest: de muziek voor elk onderdeel legt u vooraf samen vast, desgewenst met uw weddingplanner.",
         "features": [
           "Muziek bij de ceremonie incl. draadloze microfoon",
           "Sfeermuziek bij de receptie en het diner",
-          "Begeleiding van de openingsdans",
+          "Muziek voor de openingsdans in overleg",
           "Afstemming met fotograaf, cateraar en locatie"
         ]
       },
       "engagement": {
         "title": "Verloving & henna",
         "tagline": "Twee culturen, één avond",
-        "text": "Nişan, Kına Gecesi en verlovingsfeesten met het juiste gevoel voor traditie en timing — Turkse, Koerdische, Arabische en internationale repertoires trefzeker gecombineerd.",
+        "text": "Nişan (verloving), Kına Gecesi (henna-avond) en verlovingsfeest met Turkse, Koerdische en internationale muziek. Binnenkomst en ceremonies spreken we vooraf door.",
         "features": [
           "Halay, Roman Havası & internationale sets",
           "Presentatie live in het Duits en Turks",
@@ -235,9 +237,9 @@
       "afterparty": {
         "title": "After-party",
         "tagline": "Wanneer de echte avond begint",
-        "text": "Na het diner verandert de avond van karakter. Precies daarvoor is er een apart concept: lichtsfeer, volume en opbouw over de laatste uren.",
+        "text": "Na het diner wordt er gedanst. Licht en volume veranderen en de muziek wordt stap voor stap sneller.",
         "features": [
-          "Peaktime-set met een eigen opbouw",
+          "Aparte dj-set voor het hoogtepunt van de avond",
           "Lichtontwerp voor de wissel op de dansvloer",
           "Verlenging per uur bij te boeken",
           "Afgestemd op de geluidsnormen van de locatie"
@@ -246,11 +248,11 @@
       "corporate": {
         "title": "Bedrijfsevent",
         "tagline": "Professioneel, discreet, op tijd",
-        "text": "Zomerfeest, kerstborrel, gala of productlancering: heldere afspraken, verzorgde techniek, betrouwbare tijden — en muziek die bij het merk past in plaats van bij het toeval.",
+        "text": "Zomerfeest, kerstborrel, gala of productpresentatie: tijden en techniek leggen we vooraf vast. U krijgt muziek die bij uw bedrijf past.",
         "features": [
           "Techniek voor toespraken, prijsuitreikingen en panels",
           "Discrete opbouw in representatieve ruimtes",
-          "Factuur met vermelde btw",
+          "Correcte factuur voor uw boekhouding",
           "Eén aanspreekpunt tot het einde van het event"
         ]
       }
@@ -260,16 +262,16 @@
       "items": [
         "Vrijblijvend kennismakingsgesprek",
         "Persoonlijk planningsgesprek vóór de datum",
-        "Persoonlijke muziekwensenlijst inclusief no-go-lijst",
+        "Persoonlijke wensenlijst met verboden nummers",
         "Op- en afbouw buiten de speeltijd",
-        "Back-upapparatuur ter plaatse",
+        "Reserveapparatuur ter plaatse",
         "Aansprakelijkheidsverzekerd & schriftelijk contract"
       ]
     },
     "capabilitiesStrip": {
       "eyebrow": "Meer dan DJ'en",
       "title": "Eén aanspreekpunt voor muziek, presentatie en techniek",
-      "subtitle": "DJ, muzikant en presentator in één persoon — op elkaar afgestemd in plaats van bij elkaar gezocht.",
+      "subtitle": "Dj, muzikant en presentator in één persoon. U spreekt alles met hem af.",
       "items": {
         "wedding-dj": {
           "label": "Bruiloft-DJ",
@@ -289,24 +291,62 @@
         },
         "orchestra": {
           "label": "DJ & orkest",
-          "text": "Liveband inclusief blazers voor het grote moment — alles uit één hand."
+          "text": "Op verzoek speelt een liveorkest met blazers naast de dj-set."
         },
         "traditional-turkish": {
           "label": "Turkse tradities",
-          "text": "Gelin Çıkarma, bando en davul-zurna — de traditionele momenten van een Turkse bruiloft, met de juiste timing begeleid."
+          "text": "Gelin Çıkarma (het ophalen van de bruid), bando (blaaskapel) en op verzoek davul en zurna, afgestemd op het verloop van uw dag."
         },
         "av-rental": {
           "label": "Geluid, licht & eventtechniek",
           "text": "Eigen apparatuur, professioneel opgebouwd en ook te huur."
         }
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Turkse livemuziek en orkest op uw bruiloft",
+        "paragraphs": [
+          "DJ Veys speelt zelf saz en gitaar. Met de saz kan Turkse klassieke muziek (Türk Sanat Müziği) live worden gespeeld, bijvoorbeeld tijdens het diner.",
+          "Op verzoek komt er een liveorkest met blazers bij. De bezetting wordt voor uw feest besproken, een vast pakket is er niet.",
+          "De gids <guideBand>dj, liveband of allebei</guideBand> helpt bij de keuze. Voor religieuze feesten is er een apart <islamicWedding>programma met Koran, dua en ilahi</islamicWedding>."
+        ]
+      },
+      {
+        "title": "Dj voor kına, nişan en verloving",
+        "paragraphs": [
+          "Een nişan (verlovingsfeest) begint meestal met de binnenkomst, de ringen en de takı, het schenken van goud en geld. Daarna wordt er gedanst. Op de kına-avond klinken rustige liederen bij het hennaritueel, later wordt er vaak feestgevierd.",
+          "Aankondigingen en muziek spreken we vooraf af, desgewenst in het Duits en Turks. Er zijn artikelen over de <guideKina>henna-avond</guideKina> en het <guideNisan>verlovingsfeest</guideNisan>. Koerdische muziek hoort bij het repertoire. Gepresenteerd wordt niet in het Koerdisch en ook niet in het Nederlands."
+        ]
+      },
+      {
+        "title": "Feest-dj voor verjaardag, jubileum en privéfeest",
+        "paragraphs": [
+          "Ook een kroonverjaardag of jubileum vraagt muziek voor meerdere generaties. U zegt vooraf wat wel en wat beslist niet gedraaid wordt. Ook de taal van de aankondigingen spreken we af.",
+          "De techniek hangt af van de ruimte en het aantal gasten. Vermeld beide in uw <booking>aanvraag</booking>, met datum, plaats en eindtijd. In de <gallery>galerij</gallery> ziet u DJ Veys in de dj-booth en met de saz."
+        ]
+      },
+      {
+        "title": "Dj voor uw bedrijfsfeest",
+        "paragraphs": [
+          "Op een bedrijfsfeest moeten toespraken en huldigingen goed te verstaan zijn. Daarvoor zijn er een draadloze microfoon en een geluidsinstallatie. Presentatie kan in het Duits, Turks en Engels.",
+          "Vraag de locatie op tijd naar geluidsniveau en eindtijd. Het artikel over <guideNoise>geluidsregels en sluitingstijden</guideNoise> legt uit wat in Baden-Württemberg geldt. Noem datum en programma in uw <booking>aanvraag</booking>. Zeg erbij of er na het officiële deel nog gedanst wordt."
+        ]
+      },
+      {
+        "title": "Geluid en licht huren in Stuttgart",
+        "paragraphs": [
+          "DJ Veys verhuurt geluid, licht en eventtechniek ook zonder dat u hem als dj boekt. Het is zijn eigen apparatuur en die wordt vakkundig opgebouwd.",
+          "Noem datum, plaats, aantal gasten en type ruimte. Zeg ook of u microfoons voor toespraken of licht voor de dansvloer nodig hebt. Omvang en voorwaarden spreken we af via de <booking>aanvraag</booking>. Antwoorden over uitval van apparatuur staan bij de <questions>veelgestelde vragen</questions>."
+        ]
+      }
+    ]
   },
   "packages": {
     "hero": {
       "eyebrow": "Pakketten & prijzen",
       "title": "Heldere omvang, heldere prijs",
-      "subtitle": "Deze drie pakketten dekken de meeste bruiloften. Alles daarbuiten calculeren wij persoonlijk — zonder toeslag voor het advies."
+      "subtitle": "Drie pakketten: tot 6 uur en 80 gasten, tot 10 uur en 150 gasten, of zonder vaste grens. Reiskosten binnen 50 km rond Stuttgart zijn inbegrepen."
     },
     "hours": "Speeltijd",
     "hoursValue": "{hours} uur",
@@ -317,9 +357,9 @@
     "includes": "Inbegrepen",
     "cta": "Dit pakket aanvragen",
     "customTitle": "Past er niets precies?",
-    "customText": "Destination wedding, meerdaags feest, een extra floor of livemuzikanten — vertel ons over uw dag, wij calculeren op maat.",
+    "customText": "Een bruiloft in het buitenland, een feest van meerdere dagen, een tweede dansvloer of livemuzikanten: beschrijf ons uw feest. U krijgt daarvoor een aparte offerte.",
     "customCta": "Offerte op maat aanvragen",
-    "note": "Alle prijzen zijn inclusief reiskosten binnen 50 km. De definitieve voorwaarden staan in de schriftelijke offerte.",
+    "note": "Reiskosten binnen 50 km rond Stuttgart zijn inbegrepen. De bindende voorwaarden staan in de schriftelijke offerte.",
     "items": {
       "essential": {
         "name": "Essential",
@@ -341,7 +381,7 @@
           "Tot 10 uur speeltijd",
           "Muziek bij de vrije ceremonie & receptie",
           "Geluidsinstallatie voor maximaal 150 gasten",
-          "Uitgebreid lichtontwerp incl. uplights",
+          "Uitgebreider licht met vloerspots",
           "Tweede set speakers voor een aangrenzende ruimte",
           "Begeleiding van de openingsdans",
           "Twee planningsgesprekken"
@@ -349,19 +389,76 @@
       },
       "prestige": {
         "name": "Prestige",
-        "tagline": "Zonder compromissen",
-        "description": "Voor grote feesten, bijzondere locaties en avonden die niemand mag vergeten.",
+        "tagline": "Voor grote feesten",
+        "description": "Voor feesten vanaf 150 gasten, zalen met meerdere ruimtes en lange avonden.",
         "features": [
           "Speeltijd zonder vaste bovengrens",
           "Geluid voor 150+ gasten, meerdere zones",
-          "Moving heads, haze & een eigen lichtconcept",
+          "Bewegende lampen, haze en een eigen lichtplan",
           "Technicus ter plaatse tijdens het hele feest",
-          "Eigen intocht & sounddesign voor sleutelmomenten",
+          "Eigen muziek en geluiden voor de binnenkomst en bijzondere momenten",
           "Vooraf een bezoek aan de locatie",
           "Onbeperkt planningsgesprekken"
         ]
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Welk pakket past bij uw bruiloft?",
+        "paragraphs": [
+          "Het aantal gasten, de speeltijd en het aantal ruimtes geven de doorslag. De drie feesten hieronder zijn voorbeelden om u op weg te helpen.",
+          "Reken de speeltijd vanaf de eerste muziek tot het laatste nummer. Een <guideTimeline>voorbeeldschema per uur</guideTimeline> helpt daarbij. Bij <guideSchedule>Turkse bruiloften</guideSchedule> tellen ook de binnenkomst van het paar en de takı mee, het moment waarop de gasten goud en geld schenken."
+        ],
+        "points": [
+          "Avondfeest met 70 gasten, diner en dansen: Essential",
+          "Vrije ceremonie, receptie en feest met 130 gasten: Signature",
+          "250 gasten, meerdere ruimtes en een grootse entree: Prestige"
+        ]
+      },
+      {
+        "title": "Wat zit er in elk pakket?",
+        "paragraphs": [
+          "De pakketten verschillen vooral in speeltijd, aantal gasten en licht. Vóór het feest bespreekt u draaiboek en muziek met DJ Veys per video of telefoon. Hoe de voorbereiding gaat, leest u bij de <process>vier stappen</process>. Meer antwoorden vindt u bij de <questions>veelgestelde vragen</questions>."
+        ],
+        "points": [
+          "Planningsgesprek vóór de datum",
+          "Wensenlijst en lijst met verboden nummers",
+          "Draadloze microfoon voor toespraken",
+          "Op- en afbouw buiten de speeltijd",
+          "Reserveapparatuur ter plaatse",
+          "Schriftelijk contract"
+        ]
+      },
+      {
+        "title": "Wat kost extra?",
+        "paragraphs": [
+          "Sommige wensen gaan verder dan een pakket. Die staan als aparte posten in de offerte, en u beslist vóór u boekt.",
+          "Bepaal op tijd of u een <guideBand>dj-set, een liveband of allebei</guideBand> wilt. Over de trommels leest u meer in het artikel over <guideDavulZurna>davul, zurna en halay</guideDavulZurna>."
+        ],
+        "points": [
+          "Extra speeltijd, per uur",
+          "Reiskosten vanaf 50 km, zo nodig met overnachting",
+          "Liveorkest met blazers",
+          "Davul (trommel) en zurna (schalmei) op verzoek",
+          "Een tweede dansvloer"
+        ]
+      },
+      {
+        "title": "Kına, nişan en bruiloft samen plannen",
+        "paragraphs": [
+          "Veel families vieren op meerdere avonden. Elke avond heeft eigen gasten, een eigen zaal en een eigen verloop. Daarom kan per avond iets anders nodig zijn.",
+          "Noem alle data in één <booking>aanvraag</booking>. Dan kunt u muziek, taal en techniek samen bespreken. Voor de voorbereiding zijn er artikelen over de <guideKina>henna-avond</guideKina> en het <guideNisan>verlovingsfeest</guideNisan>. Zeg er ook bij op welke avond u davul en zurna wilt."
+        ]
+      },
+      {
+        "title": "Prijzen: zo krijgt u uw offerte",
+        "paragraphs": [
+          "De prijs hangt af van speeltijd, aantal gasten, techniek en reisafstand. Daarom staat hier geen bedrag.",
+          "U noemt datum en plaats. Binnen 24 uur hoort u of de datum vrij is. In het planningsgesprek bespreekt u de details. Daarna ontvangt u de schriftelijke offerte.",
+          "Wat in Duitsland gebruikelijk is, leest u in de gids over de <guideCost>kosten van een bruiloft-dj</guideCost>. De volgende stappen staan bij de <process>werkwijze</process>."
+        ]
+      }
+    ]
   },
   "upload":   {
     "metaTitle": "Foto's uploaden — DJ Veys",
@@ -433,16 +530,39 @@
     "hero": {
       "eyebrow": "Referenties",
       "title": "Echte bruiloften",
-      "subtitle": "Geen stockfoto's, geen geleende clips — momenten van avonden die echt hebben plaatsgevonden."
+      "subtitle": "Feesten van DJ Veys met datum, plaats en aantal gasten, plus video’s en foto’s."
     },
-    "venuesTitle": "Locaties & partners",
-    "venuesSubtitle": "Vaak geboekte huizen waar techniek, looproutes en akoestiek al bekend zijn.",
-    "empty": "De referentiegalerij wordt op dit moment gevuld. Vraag gerust naar voorbeelden bij uw locatie.",
+    "venuesTitle": "Locaties waar DJ Veys heeft gedraaid",
+    "venuesSubtitle": "Deze locaties hebben toestemming gegeven om genoemd te worden.",
+    "empty": "Hier zijn nog geen bruiloften gepubliceerd. Vraag ons gerust om foto’s en video’s.",
     "guests": "gasten",
     "venue": "Locatie",
     "story": "Over deze avond",
     "photos": "Foto's",
-    "videos": "Video's"
+    "videos": "Video's",
+    "sections": [
+      {
+        "title": "Bruiloften met {minGuests} tot {maxGuests} gasten",
+        "paragraphs": [
+          "De kleinste bruiloft die hier te zien is, had {minGuests} gasten ({minCity}), de grootste {maxGuests} ({maxCity}).",
+          "Met meer gasten worden de ruimte en de geluidsinstallatie groter en duurt de opbouw langer. Ook het verloop verandert: felicitaties en takı (het schenken van goud en geld) nemen meer tijd. Plan die tijd vóór het eerste lange dansblok. De <packages>drie pakketten</packages> laten zien welke installatie bij hoeveel gasten past. Voor het tijdschema is er het <guideSchedule>verloop van een Turkse bruiloft</guideSchedule>."
+        ]
+      },
+      {
+        "title": "Wat werd er gedanst?",
+        "paragraphs": [
+          "In de gepubliceerde verslagen komen halay, zeybek en çiftetelli voor, alle drie traditionele dansen. Er waren ook davul en zurna (trommel en schalmei) en een afterparty. In Aalen danste de hele familie samen de zeybek. Ook Roman Havası hoort bij het repertoire.",
+          "Vertel vooraf uit welke streken uw families komen en welke dansen voor hen belangrijk zijn. Lees meer over <guideDavulZurna>davul, zurna en halay</guideDavulZurna> en over de <guideTwoFamilies>Duits-Turkse bruiloft met twee families</guideTwoFamilies>."
+        ]
+      },
+      {
+        "title": "En hoe wordt uw bruiloft?",
+        "paragraphs": [
+          "Uw feest hoeft niet op een van deze bruiloften te lijken. Noteer nummers voor de binnenkomst en de openingsdans, dansen voor beide families en de nummers die u niet wilt horen.",
+          "De voorbereiding gaat in <process>vier stappen</process>. Of uw datum vrij is, vraagt u via de <booking>aanvraag</booking>. Noem daar ook de talen voor de presentatie: Duits, Turks of Engels."
+        ]
+      }
+    ]
   },
   "music": {
     "hero": {
@@ -496,8 +616,8 @@
   "process": {
     "hero": {
       "eyebrow": "Werkwijze",
-      "title": "Zo werken wij samen",
-      "subtitle": "Transparant van het eerste bericht tot de afbouw — zodat u op uw trouwdag nergens aan hoeft te denken."
+      "title": "Bruiloft met dj: het verloop in vier stappen",
+      "subtitle": "Zo boekt en plant u met DJ Veys, van het eerste bericht tot de afbouw. Een tijdschema voor de dag zelf vindt u hieronder in de gidsen."
     },
     "steps": {
       "one": {
@@ -506,15 +626,15 @@
       },
       "two": {
         "title": "Kennismaking & offerte",
-        "text": "In een videogesprek of persoonlijk gesprek bespreken wij draaiboek, muzieksmaak en techniek. Daarna volgt een schriftelijke offerte."
+        "text": "Per video of telefoon bespreken we draaiboek, muzieksmaak en techniek. Daarna ontvangt u de schriftelijke offerte."
       },
       "three": {
         "title": "Boeking & fijnplanning",
-        "text": "Na het contract nemen wij timing, wensenlijst, no-go's en sleutelmomenten in detail door — afgestemd met de locatie en de weddingplanner."
+        "text": "Na het contract nemen we tijden, wensenlijst, verboden nummers en belangrijke momenten door, in overleg met de zaal en uw weddingplanner."
       },
       "four": {
         "title": "De dag zelf",
-        "text": "Vroege opbouw, soundcheck vóór aankomst van de gasten, discrete aanwezigheid, volle dansvloer. Afbouw na de laatste ronde."
+        "text": "Opbouw en soundcheck zijn klaar voordat de gasten komen. Daarna volgen muziek en aankondigingen volgens uw plan. Na het laatste nummer wordt afgebouwd."
       }
     },
     "faqTitle": "Veelgestelde vragen",
@@ -526,11 +646,11 @@
       },
       {
         "q": "Wat kost een bruiloft-DJ?",
-        "a": "De prijs hangt af van de speeltijd, het aantal gasten, de techniek en de reisafstand. De drie pakketten op deze pagina laten de gebruikelijke bandbreedte zien; de bindende offerte ontvangt u na het planningsgesprek."
+        "a": "De prijs hangt af van de speeltijd, het aantal gasten, de techniek en de reisafstand. Op de pakketpagina ziet u wat elk van de drie pakketten bevat. De bindende offerte ontvangt u na het planningsgesprek."
       },
       {
         "q": "Kunnen wij muziekwensen doorgeven?",
-        "a": "Ja. U krijgt een gestructureerde wensenlijst voor must-play-nummers, wensnummers en uitdrukkelijke no-go's. Verzoeken van gasten worden 's avonds alleen gespeeld als ze binnen uw kader passen."
+        "a": "Ja. U krijgt een lijst voor nummers die beslist moeten, wensnummers en verboden nummers. Verzoekjes van gasten spelen we alleen als ze bij uw wensen passen."
       },
       {
         "q": "Verzorgt u ook de muziek bij de vrije ceremonie?",
@@ -538,11 +658,11 @@
       },
       {
         "q": "Draait u ook op Turkse bruiloften?",
-        "a": "Ja. Halay, Roman Havası, arabesk en actuele Turkse charts horen bij het vaste repertoire — gecombineerd met Duitse en internationale sets. Presentatie in het Duits en Turks is mogelijk."
+        "a": "Ja. Halay (rijendans), Roman Havası, arabesk en actuele Turkse hits horen bij het vaste repertoire, naast Duitse en internationale muziek. Gepresenteerd wordt in het Duits, Turks en Engels, niet in het Nederlands."
       },
       {
         "q": "Wat gebeurt er als de techniek uitvalt?",
-        "a": "Er is altijd back-upapparatuur ter plaatse: een tweede laptop, een reservecontroller en een reserve-eindversterker. Het uitvallen van één apparaat onderbreekt de avond niet."
+        "a": "Er is altijd reserveapparatuur aanwezig: een tweede laptop, een reservecontroller en een reserveversterker. Valt er een apparaat uit, dan gaat de avond door."
       },
       {
         "q": "Hoe lang duren op- en afbouw?",
@@ -565,39 +685,39 @@
   "islamic": {
     "meta": {
       "title": "Islamitische bruiloft met dj — dua, ilahi & feest | DJ Veys",
-      "description": "Koranrecitatie, dua en live ilahi — en daarna een volle dansvloer. Eén draaiboek, één installatie, één aanspreekpunt. Stuttgart en heel Duitsland."
+      "description": "Koranrecitatie, dua en live ilahi, daarna op verzoek muziek om op te dansen. Eén draaiboek en één aanspreekpunt. Stuttgart en heel Duitsland."
     },
     "hero": {
       "eyebrow": "Islamitische & religieuze bruiloften",
-      "title": "De dua en de dansvloer, dezelfde avond",
-      "subtitle": "Koranrecitatie, dua en ilahi horen hier in het draaiboek, niet in een aparte boeking. Daarna begint het feest — allebei uit één hand, gepresenteerd in het Duits, Turks en Engels."
+      "title": "Islamitische bruiloft met dj: dua en dansvloer op één avond",
+      "subtitle": "Veysel reciteert zelf uit de Koran, spreekt de dua uit en draait daarna als u dat wilt. Hij presenteert in het Duits, Turks en Engels en komt uit Stuttgart."
     },
     "intro": {
       "eyebrow": "De echte vraag",
-      "title": "Gaan die twee eigenlijk samen?",
-      "body": "Bijna elk paar krijgt op dit punt twee losse offertes — één voor het religieuze deel, één voor het feest — en moet de overgangen zelf regelen. Precies daar kantelt de avond: de muziek wordt middenin afgekapt, niemand weet wanneer de gasten moeten gaan zitten, en na de dua valt de zaal stil. Hier zijn beide één draaiboek, geschreven door de persoon die het die avond ook uitvoert."
+      "title": "Gaat dat samen?",
+      "body": "Ja, als de overgang gepland is. Het gaat mis wanneer de muziek midden in een nummer stopt, niemand weet wanneer hij moet gaan zitten of de zaal na de dua stil blijft. Daarom staan recitatie, dua, ilahi en feest in één draaiboek. Wie het schrijft, voert het die avond ook uit."
     },
     "verse": {
       "eyebrow": "Waar de avond op rust",
-      "title": "Een vers en een dua die bij deze avond horen",
+      "title": "Een vers en een dua voor een bruiloft",
       "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
       "source": "Koran, soera ar-Roem 30:21",
-      "duaLead": "En de dua die het bruidspaar traditioneel wordt toegewenst:",
+      "duaLead": "En de dua die traditioneel tot het bruidspaar wordt gericht:",
       "duaArabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
-      "duaTranslit": "Bârakallâhu leke, ve bâreke aleyke, ve cemea beynekumâ fî hayr.",
+      "duaTranslit": "Bārakallāhu laka wa bāraka ʿalayka wa djamaʿa baynakumā fī khayr.",
       "duaSource": "Overgeleverd door Aboe Dawoed en at-Tirmidhi",
       "text": "En tot Zijn tekenen behoort dat Hij voor jullie uit jullie eigen midden echtgenotes heeft geschapen, opdat jullie rust bij haar vinden, en Hij bracht tussen jullie liefde en barmhartigheid. Voorwaar, daarin zijn tekenen voor mensen die nadenken.",
       "duaText": "Moge Allah je zegenen, Zijn zegen over je uitstorten en jullie beiden in het goede verenigen."
     },
     "recitation": {
       "eyebrow": "Het verschil",
-      "title": "De tilawet reciteer ik zelf",
-      "body": "De Koranrecitatie komt niet van een opname en niet van een externe gast die tussen twee afspraken langskomt: Veysel Durmuş reciteert zelf. In de praktijk betekent dat dat recitatie, dua, ilahi, presentatie en dj-set bij één persoon liggen — waardoor de overgang van het laatste woord naar de eerste aankondiging geen risico meer is, maar onderdeel van het plan."
+      "title": "Veysel reciteert zelf de Koran",
+      "body": "De recitatie komt niet van een opname en ook niet van een extra gast: Veysel Durmuş reciteert zelf. Hij verzorgt ook de dua, de ilahi, de presentatie en de dj-set. U spreekt alles met één persoon af, en de overgang naar de eerste aankondiging is gepland."
     },
     "program": {
       "eyebrow": "Bouwstenen",
       "title": "Waaruit de avond bestaat",
-      "lead": "Vrij te combineren. In het planningsgesprek bepalen we samen wat hiervan bij uw feest hoort — en wat uitdrukkelijk niet.",
+      "lead": "Vrij te combineren. In het planningsgesprek bepaalt u wat bij uw feest hoort en wat niet.",
       "optionalLabel": "Optioneel",
       "items": {
         "tilawet": {
@@ -618,7 +738,7 @@
         },
         "djset": {
           "title": "Dj-set & presentatie",
-          "text": "Turks, Duits en internationaal door elkaar in plaats van in aparte blokken. Presentatie live in het Duits, Turks en Engels."
+          "text": "Halay (rijendans) en Turkse, Duitse en internationale nummers, in blokken die bij uw gasten passen. Gepresenteerd wordt in het Duits, Turks en Engels."
         },
         "afterparty": {
           "title": "After-wedding party",
@@ -629,8 +749,8 @@
     "timeline": {
       "eyebrow": "Voorbeeldverloop",
       "title": "Hoe zo’n avond werkelijk loopt",
-      "lead": "Een patroon uit de praktijk. Tijden, volgorde en de lengte van elk blok schuiven mee met uw locatie en uw aantal gasten.",
-      "note": "Dit verloop is een voorbeeld, geen aanbod. Uw echte draaiboek ontstaat in het planningsgesprek en wordt daarna schriftelijk in het contract vastgelegd.",
+      "lead": "Een voorbeeld. Tijden, volgorde en lengte van elk blok hangen af van uw locatie en het aantal gasten.",
+      "note": "Dit verloop is een voorbeeld, geen offerte. Uw eigen draaiboek ontstaat in het planningsgesprek.",
       "steps": {
         "welcome": {
           "title": "Ontvangst",
@@ -658,7 +778,7 @@
         },
         "dance": {
           "title": "Dansvloer",
-          "text": "Halay, Roman Havası, actuele Turkse en internationale sets — door elkaar, niet in blokken."
+          "text": "Halay, Roman Havası, actuele Turkse en internationale nummers in afwisselende blokken. Wilt u geen dansmuziek, dan vervalt dit onderdeel."
         },
         "close": {
           "title": "Afsluiting",
@@ -674,9 +794,43 @@
     "cta": {
       "eyebrow": "Datum",
       "title": "Is uw datum nog vrij?",
-      "subtitle": "Stuur ons de datum, de locatie en een globaal aantal gasten. Een antwoord over beschikbaarheid komt meestal binnen 24 uur.",
+      "subtitle": "Stuur de datum, de plaats, het geschatte aantal gasten en of u dansmuziek wilt. Binnen 24 uur hoort u of de datum vrij is.",
       "button": "Datum aanvragen"
-    }
+    },
+    "sections": [
+      {
+        "title": "Verloop met Koranrecitatie, dua en ilahi",
+        "paragraphs": [
+          "Het religieuze deel valt vaak vroeg op de avond, vóór het diner. De gasten zijn er dan en luisteren aandachtig, en het volume is nog laag. Een korte aankondiging in het Duits en Turks legt eerst uit wat er volgt.",
+          "Voor de recitatie is er een aparte microfoon zonder galm of effecten. De muziek vloeit langzaam weg en wordt niet afgekapt. Daarna leiden live gezongen ilahi (religieuze liederen) naar het feestelijke deel. Over de voorbereiding leest u meer in de <guideIslamic>gids voor de islamitische bruiloft</guideIslamic>."
+        ],
+        "points": [
+          "Wie reciteert: <about>Veysel Durmuş</about>, of ook iemand uit uw familie?",
+          "Op welk moment komt de dua?",
+          "Gaan de gasten daarbij zitten?"
+        ]
+      },
+      {
+        "title": "Met of zonder dans: dat bepaalt u",
+        "paragraphs": [
+          "Sommige paren willen na het religieuze deel een volle dansvloer. Andere willen een rustige avond zonder dansmuziek. Beide kunt u boeken. Zeg het al bij de aanvraag, dan past de planning erbij.",
+          "Zonder dans vullen ilahi, Türk Sanat Müziği met saz en rustige instrumentale stukken de avond. Met dans volgen halay, Roman Havası en internationale nummers. Ook een after-weddingparty in kleine kring is mogelijk. Bespreek met beide families wat bij hen past."
+        ],
+        "points": [
+          "Instrumentale muziek tijdens het diner: ja of nee?",
+          "Dansmuziek: helemaal niet, vanaf een bepaald uur of de hele avond na de dua?",
+          "Welke liedjes en teksten mogen niet gedraaid worden?"
+        ]
+      },
+      {
+        "title": "Nikah en feest op dezelfde dag",
+        "paragraphs": [
+          "Sommige families houden de nikah (islamitische huwelijkssluiting) en het feest op één dag. Uw families bepalen wie de nikah leidt en waar die plaatsvindt. Voor de planning tellen het tijdstip, de ruimte en de weg naar de zaal.",
+          "Vindt de nikah in de zaal plaats, dan zijn stilte en een goed verstaanbare microfoon nodig. Vindt die eerder op een andere plek plaats, dan houden we een tijdsbuffer tot de ontvangst aan. Het burgerlijk huwelijk staat hier los van. Speeltijd en techniek vergelijkt u bij de <packages>pakketten</packages>. Hoe het boeken gaat, leest u bij de <process>werkwijze</process>.",
+          "Leg ook vast wie de gasten na de nikah weer uitnodigt voor het diner of het feest."
+        ]
+      }
+    ]
   },
   "answers": {
     "hero": {
@@ -709,7 +863,7 @@
       "event-dj": "Event-DJ",
       "host": "Presentatie",
       "live-music": "Livemuziek",
-      "orchestra": "DJ & Orkestra",
+      "orchestra": "DJ & orkest",
       "traditional-turkish": "DJ & orkest · Gelin Çıkarma, bando, davul-zurna",
       "av-rental": "Geluid, licht & techniek"
     },
@@ -725,7 +879,7 @@
     "hero": {
       "eyebrow": "Offerte-aanvraag",
       "title": "Is uw datum nog vrij?",
-      "subtitle": "Drie korte stappen, in minder dan twee minuten. Binnen 24 uur krijgt u persoonlijk antwoord — geheel vrijblijvend."
+      "subtitle": "Drie korte stappen, minder dan twee minuten. Binnen 24 uur hoort u of uw datum vrij is. Vrijblijvend."
     },
     "stepLabel": "Stap {current} van {total}",
     "steps": {
@@ -852,27 +1006,79 @@
       "title": "Liever direct contact?",
       "text": "Voor korte termijn en losse vragen is WhatsApp de snelste weg.",
       "responseTime": "Antwoord meestal binnen 24 uur."
-    }
+    },
+    "sections": [
+      {
+        "title": "Een dj voor de bruiloft boeken: wat houdt u bij de hand?",
+        "paragraphs": [
+          "Hoe preciezer uw gegevens, hoe minder navraag er nodig is. Wat nog niet vaststaat, laat u gewoon open. De <packages>pakketten</packages> laten zien welke speeltijd en welk aantal gasten samengaan. Bij de bezichtiging van de zaal helpt onze <guideVenues>lijst met 15 vragen</guideVenues>. De nummers die u niet wilt horen, kunt u alvast opschrijven."
+        ],
+        "points": [
+          "Datum van het feest",
+          "Stad en zaal, als u die al weet",
+          "Geschat aantal gasten",
+          "Welke avonden: kına, nişan, bruiloft",
+          "Talen voor de presentatie (Duits, Turks, Engels)"
+        ]
+      },
+      {
+        "title": "Wat gebeurt er na het versturen?",
+        "paragraphs": [
+          "U krijgt een bevestiging per e-mail. Binnen 24 uur hoort u of uw datum vrij is.",
+          "Daarna volgt het planningsgesprek per video of telefoon. Het gaat over draaiboek, muziek en zaal. Vervolgens ontvangt u de schriftelijke offerte. De datum is pas geboekt met het contract.",
+          "De stappen tot aan de trouwdag staan bij de <process>werkwijze</process>. Andere vragen beantwoorden we bij de <questions>veelgestelde vragen</questions>."
+        ]
+      },
+      {
+        "title": "Nog geen vaste datum of twee avonden?",
+        "paragraphs": [
+          "Het formulier vraagt om een datum. Staat die nog niet vast, stuur ons dan via WhatsApp de dagen die in aanmerking komen.",
+          "Viert u twee avonden, kies dan in het formulier de eerste datum. Noem de tweede in het berichtveld, met plaats en aantal gasten. Dan kunnen beide avonden samen besproken worden. Voor de voorbereiding is er het artikel over de <guideKina>henna-avond</guideKina>. Meer antwoorden staan bij de <questions>veelgestelde vragen</questions>."
+        ]
+      }
+    ]
   },
   "gallery": {
     "hero": {
       "eyebrow": "Galerij",
-      "title": "Beeld & bewegend beeld",
-      "subtitle": "Aftermovies, reels en foto's van bruiloften en events."
+      "title": "Foto’s van de bruiloft-dj",
+      "subtitle": "Foto’s van bruiloften en events: dj-booth in de zaal, livemuzikanten, saz, presentatie en techniek."
     },
     "filterAll": "Alle",
     "filterPhoto": "Foto's",
     "filterVideo": "Video's",
-    "empty": "Hier ontstaat op dit moment de galerij."
+    "empty": "Hier ontstaat op dit moment de galerij.",
+    "sections": [
+      {
+        "title": "Wat laten de foto’s zien?",
+        "paragraphs": [
+          "De foto’s tonen DJ Veys aan het werk in de zaal. Zo ziet u hoe dj-booth, licht en luidsprekers op een feest kunnen staan.",
+          "Welke diensten erbij horen, leest u bij <services>bruiloft en events</services>. Meer over hem staat op de <about>pagina over DJ Veys</about>."
+        ],
+        "points": [
+          "Dj-booth in feestzalen",
+          "Saz, live gespeeld",
+          "Presentatie met microfoon, naast livemuzikanten",
+          "Lichteffecten en lage rook",
+          "Opgebouwde techniek vóór het feest"
+        ]
+      },
+      {
+        "title": "Zijn er video’s van echte bruiloften?",
+        "paragraphs": [
+          "Ja. Video’s van gevierde bruiloften vindt u bij de <weddings>echte bruiloften</weddings>. Bij elk feest staan ook datum, stad, zaal en aantal gasten.",
+          "Let bij het kijken op de aankondigingen en op de overgangen in de muziek. Bedenk welke onderdelen u op uw eigen feest wilt. Noem ze in uw <booking>aanvraag</booking>, dan worden ze in het planningsgesprek besproken."
+        ]
+      }
+    ]
   },
   "epk": {
     "hero": {
-      "eyebrow": "Press kit",
-      "title": "EPK & partners",
-      "subtitle": "Materiaal voor locaties, weddingplanners, bureaus en pers — direct te downloaden."
+      "eyebrow": "Over DJ Veys",
+      "title": "Veysel Durmuş: dj, muzikant en presentator",
+      "subtitle": "Wie er op de avond van uw feest achter de draaitafel staat, de saz pakt en de microfoon vasthoudt."
     },
-    "bioShort": "Korte biografie",
-    "bioLong": "Lange versie",
+    "bioShort": "In het kort",
     "bio": {
       "short": "Veysel Durmuş is al meer dan 12 jaar DJ, muzikant en presentator voor Duits-Turkse, Turkse en multiculturele bruiloften en events. Hij begeleidde meer dan 200 feesten, speelde live op saz en gitaar en presenteerde in drie talen: Duits, Turks, Engels.",
       "long": [
@@ -880,12 +1086,13 @@
         "In het dagelijks leven werkt hij als informaticus — de precisie en planningsdiscipline uit dat vak brengt hij rechtstreeks over op elk event: een doordacht draaiboek, verzorgde techniek, geen verrassingen.",
         "Privé is hij marathonloper en triatleet. Niet zelden loopt hij op de ochtend van een bruiloft nog 10 kilometer, om 's avonds met volle energie op de dansvloer te staan. Na het bruiloftsseizoen trekt hij de bergen in om op te laden, kamperend in de Alpen.",
         "Zijn eigen woorden vatten het samen: “Mijn doel is niet alleen muziek draaien. Mijn doel is emoties creëren.” En: “Alleen wie zelf vol energie zit, kan die energie ook aan anderen doorgeven.”"
+      ],
+      "headings": [
+        "Muzikant sinds zijn jeugd",
+        "Informaticus van beroep",
+        "Tien kilometer op de ochtend van de bruiloft",
+        "In zijn eigen woorden"
       ]
-    },
-    "stats": {
-      "years": "{years}+ jaar ervaring als DJ & muzikant",
-      "events": "{events}+ begeleide bruiloften & events",
-      "languages": "Presentatie in het Duits, Turks & Engels"
     },
     "downloads": "Downloads",
     "downloadPress": "Persfoto's (ZIP)",
@@ -894,7 +1101,31 @@
     "downloadPending": "In voorbereiding",
     "partnersTitle": "Locaties & partners",
     "pressTitle": "Pers & vermeldingen",
-    "contactTitle": "Bookingcontact"
+    "contactTitle": "Direct contact",
+    "personalStoryAlt": "Veysel Durmuş speelt bağlama op een bank buiten, met wijngaarden en een dorp op de achtergrond",
+    "roles": {
+      "title": "Wat hij op uw feest doet",
+      "items": [
+        {
+          "title": "Dj",
+          "text": "Halay, Roman havası en Turkse pop naast Duitse en internationale hits. Hij mixt voor uw gasten, niet volgens een kant-en-klare lijst."
+        },
+        {
+          "title": "Livemuziek",
+          "text": "Saz en gitaar speelt hij zelf; op verzoek komt het live-orkest met blazers erbij."
+        },
+        {
+          "title": "Presentatie",
+          "text": "In het Duits, Turks en Engels, zodat beide families elk onderdeel van de avond volgen."
+        },
+        {
+          "title": "Religieus gedeelte",
+          "text": "Bij islamitische bruiloften reciteert hij zelf uit de Koran en leidt hij daarna over naar het feest."
+        }
+      ]
+    },
+    "contactText": "Vragen van locaties, weddingplanners of de pers komen op hetzelfde adres binnen als bruiloftsaanvragen.",
+    "setupDetailAlt": "Veysel Durmuş achter zijn verlichte dj-booth, met lage mist en sfeerlicht in de zaal"
   },
   "city": {
     "eyebrow": "Bruiloft-DJ ter plaatse",
@@ -973,12 +1204,39 @@
     "emailText": "Voor uitgebreide aanvragen en documenten",
     "phoneText": "ma – vr, 10 – 18 uur",
     "areaTitle": "Werkgebied",
-    "areaText": "Regelmatig geboekt in {areas} — en overal waar gefeest wordt.",
+    "areaText": "DJ Veys komt voor uw feest naar {areas} en ook naar andere plaatsen. Binnen 50 km rond Stuttgart zijn de reiskosten inbegrepen.",
     "formCta": "Naar het aanvraagformulier",
     "formSectionEyebrow": "Bericht schrijven",
     "socialTitle": "Volgen",
     "instagramCta": "Volgen op Instagram",
-    "youtubeCta": "Abonneren op YouTube"
+    "youtubeCta": "Abonneren op YouTube",
+    "sections": [
+      {
+        "title": "WhatsApp, telefoon of e-mail?",
+        "paragraphs": [
+          "Voor een datumaanvraag is het <booking>aanvraagformulier</booking> het overzichtelijkst, omdat datum, plaats en aantal gasten er meteen bij staan. Veel antwoorden vindt u ook bij de <questions>veelgestelde vragen</questions>. Noem in elk bericht liefst meteen datum en plaats."
+        ],
+        "points": [
+          "WhatsApp: korte vragen en data op korte termijn",
+          "Telefoon: maandag tot en met vrijdag, 10 tot 18 uur",
+          "E-mail: langere aanvragen en documenten zoals een draaiboek of zaalplattegrond"
+        ]
+      },
+      {
+        "title": "Van Stuttgart-Obertürkheim naar uw zaal",
+        "paragraphs": [
+          "DJ Veys is gevestigd in Stuttgart-Obertürkheim. U kunt hem boeken in heel Baden-Württemberg, Duitsland en Europa. Verder dan 50 km van Stuttgart staan de reiskosten als aparte post in de offerte. Noem daarom in uw aanvraag meteen de plaats van uw zaal.",
+          "U kunt in het Duits, Turks of Engels schrijven en spreken, niet in het Nederlands. Voor feesten in het buitenland is er de pagina <europe>bruiloft-dj in Europa</europe>."
+        ]
+      },
+      {
+        "title": "Zalen, planners, pers en verhuur van techniek",
+        "paragraphs": [
+          "Plant u voor een bruidspaar, hebt u een feestzaal of schrijft u over bruiloften? Gebruik het formulier op deze pagina en kies het passende onderwerp. Zo komt uw vraag goed terecht.",
+          "Informatie over hem staat op de <about>pagina over DJ Veys</about>. Wilt u alleen techniek huren, lees dan eerst het stuk bij <services>bruiloft en events</services>. Stuur daarna datum, plaats en afmetingen van de ruimte."
+        ]
+      }
+    ]
   },
   "contactForm": {
     "title": "Een andere vraag?",
@@ -1056,7 +1314,7 @@
         "question": "Gewenste dienst (optioneel)",
         "options": {
           "dj": "DJ",
-          "djOrchestra": "DJ & Orkestra",
+          "djOrchestra": "DJ & orkest",
           "hosting": "+ presentatie",
           "technik": "+ techniek"
         }
@@ -1283,8 +1541,7 @@
     "youtubeStrip": {
       "eyebrow": "YouTube",
       "title": "Nieuwste video's",
-      "cta": "Abonneren op het kanaal",
-      "empty": "Nieuwe video's volgen binnenkort. Abonneer u nu alvast."
+      "cta": "Abonneren op het kanaal"
     }
   },
   "regions": {
@@ -1296,44 +1553,44 @@
       },
       "hero": {
         "title": "Bruiloft-DJ voor destination weddings in Europa",
-        "subtitle": "Duits-Turks, gepresenteerd in het Duits, Turks en Engels en met transparant gecalculeerde reiskosten – boekbaar tot ver buiten Baden-Württemberg, zonder concessies aan de standaard uit Stuttgart."
+        "subtitle": "DJ Veys komt vanuit Stuttgart naar Duits-Turkse en internationale bruiloften in heel Europa. De presentatie is in het Duits, Turks en Engels, en de reiskosten staan apart in de offerte."
       },
       "intent": {
         "eyebrow": "Vaak gezocht",
-        "title": "Ook zonder stadsnaam: de juiste antwoorden",
+        "title": "Een DJ voor uw bruiloft in het buitenland: kort beantwoord",
         "items": [
           {
             "q": "Is er een Turkse bruiloft-DJ die in heel Duitsland boekbaar is?",
-            "a": "Ja. DJ Veys heeft zijn basis in Stuttgart en Baden-Württemberg en is in heel Duitsland boekbaar – van München tot Hamburg. Reiskosten en techniek worden voor elke plaats apart in de offerte gecalculeerd; de presentatie blijft overal dezelfde: Duits, Turks, Engels."
+            "a": "Ja. DJ Veys komt uit Stuttgart en is in heel Duitsland te boeken, van München tot Hamburg. Reiskosten en techniek worden per locatie berekend, en gepresenteerd wordt overal in het Duits, Turks en Engels."
           },
           {
             "q": "Kan ik een bruiloft-DJ boeken voor een destination wedding in het buitenland?",
-            "a": "Ja. Vijf landen zijn uitgebreid voorbereid – Oostenrijk, Zwitserland, Nederland, België, Frankrijk – met een eigen reislogica en eigen technische bijzonderheden per land. Ook andere Europese landen zijn boekbaar, met individueel gecalculeerde reiskosten."
+            "a": "Ja. Voor Nederland en België beschrijven wij de reis, de regels en de techniek op eigen pagina’s. Ook andere Europese landen zijn te boeken; de reiskosten worden dan apart berekend."
           },
           {
             "q": "Is er een DJ voor een Turkse bruiloft in het buitenland?",
-            "a": "Ja, dat is een van de kernkwaliteiten: Duits-Turkse, volledig Turkse en multiculturele bruiloften buiten Duitsland, met halay, live-orkestelementen en presentatie in het Duits, Turks en Engels – dezelfde standaard als in Stuttgart, alleen met reiskosten die apart in de offerte worden vermeld."
+            "a": "Ja. DJ Veys draait op Turkse, Duits-Turkse en internationale bruiloften buiten Duitsland, met halay, live muziek en presentatie in drie talen. Reiskosten en overnachting staan apart in de offerte."
           },
           {
             "q": "Hoe ver reist u voor bruiloften?",
-            "a": "Binnen de kernregio rond Stuttgart zijn de reiskosten meestal inbegrepen; daarbuiten is hij in heel Duitsland en in heel Europa boekbaar, en komen aanvragen daarvoor regelmatig binnen. De afstand bepaalt de voorbereidingstijd en de kosten, niet de bereidheid."
+            "a": "Binnen 50 kilometer rond Stuttgart zijn de reiskosten inbegrepen. Daarbuiten is DJ Veys boekbaar in heel Duitsland en heel Europa. De afstand bepaalt de voorbereidingstijd en de kosten, niet de bereidheid."
           }
         ]
       },
       "countries": {
-        "eyebrow": "Vijf landen in detail",
-        "title": "Uitgebreid uitgewerkt, geen standaardtekst",
-        "subtitle": "Elk land met een eigen reislogica, eigen technische bijzonderheden en een eigen band met de diaspora – bewust geen stadspagina's, zie de FAQ hieronder."
+        "eyebrow": "Per land",
+        "title": "Nederland en België",
+        "subtitle": "De route, de techniek en de Turkse gemeenschap verschillen per land. De details staan op de landenpagina’s."
       },
       "more": {
-        "eyebrow": "Meer dan deze vijf landen",
-        "title": "Meer landen boekbaar in heel Europa",
-        "text": "Voor de volgende landen is er nog geen eigen pagina – boekbaar zijn ze wel, met dezelfde zorgvuldigheid. Reiskosten, overnachting en techniek worden in de persoonlijke offerte vermeld. Bij bestemmingen buiten de douane-unie van de EU (bijv. Noorwegen, net als Zwitserland) komt er voor de techniek een extra douanestap met een ATA-carnet bij – ook daarmee wordt in de offerte rekening gehouden.",
+        "eyebrow": "Meer landen",
+        "title": "Ook in deze landen te boeken",
+        "text": "Voor deze landen is er nog geen pagina in het Nederlands, maar u kunt ons er wel boeken. Reiskosten, overnachting en techniek staan apart in de offerte. Buiten de douane-unie van de EU, bijvoorbeeld in Noorwegen, is voor de apparatuur ook een ATA-carnet nodig.",
         "cta": "Aanvragen voor {country}"
       },
       "languages": {
         "eyebrow": "Eerlijk gezegd",
-        "title": "Welke talen er werkelijk live gepresenteerd worden",
+        "title": "In welke talen de avond wordt gepresenteerd",
         "text": "Live gepresenteerd wordt er in het Duits, Turks en Engels – in elk van de genoemde landen, ongeacht de landstaal. Deze website staat ook in het Nederlands, zodat zo veel mogelijk paren comfortabel kunnen lezen en aanvragen; dat is iets anders dan de taal waarin de avond zelf gepresenteerd wordt."
       },
       "faq": {
@@ -1341,8 +1598,8 @@
         "title": "Vragen over destination weddings",
         "items": [
           {
-            "q": "Waarom zijn er geen aparte pagina's voor afzonderlijke Europese steden?",
-            "a": "Omdat lokale Google-resultaten nabijheid en een Google-bedrijfsprofiel ter plaatse veronderstellen – en dat heeft een aanbieder uit Stuttgart in Oslo of Amsterdam allebei niet. Landenpagina's met echte, van elkaar verschillende inhoud zijn eerlijker en werken ook daadwerkelijk; tientallen gelijkluidende stadspagina's zijn precies wat Google in zijn spamrichtlijnen als doorway pages aanmerkt."
+            "q": "Naar welke Europese steden komt u?",
+            "a": "Onder andere naar Wenen, Graz, Zürich, Bern, Amsterdam, Rotterdam, Brussel, Antwerpen, Parijs, Straatsburg, Kopenhagen, Stockholm en Oslo. Voor deze steden zijn er eigen pagina’s in het Duits, Turks en Engels, met de afstand vanaf Stuttgart en de route. Staat uw stad er niet bij, schrijf ons dan toch."
           },
           {
             "q": "Hoe lang van tevoren kan ik het beste aanvragen voor een bruiloft in het buitenland?",
@@ -1350,11 +1607,11 @@
           },
           {
             "q": "Hoe worden de reiskosten naar het buitenland berekend?",
-            "a": "Altijd apart en transparant in de persoonlijke offerte: rijafstand of vlucht met lichte techniekbagage, overnachting en, bij bestemmingen buiten de douane-unie van de EU (bijv. Zwitserland, Noorwegen), een extra douanestap voor de techniek met een ATA-carnet."
+            "a": "Altijd apart in de offerte: de rit of vlucht, de overnachting en, bij bestemmingen buiten de douane-unie van de EU (bijv. Zwitserland, Noorwegen), een extra douanestap voor de apparatuur met een ATA-carnet."
           },
           {
             "q": "Draait u ook in landen die hier niet staan?",
-            "a": "Ja. De vijf genoemde landen zijn het uitgebreidst voorbereid, andere Europese bestemmingen zijn in principe eveneens boekbaar – met individueel gecalculeerde reiskosten."
+            "a": "Ja. Ook andere Europese landen zijn te boeken. De reiskosten worden daarvoor apart berekend."
           }
         ]
       },
@@ -1368,41 +1625,41 @@
     "country": {
       "meta": {
         "title": "Bruiloft-DJ {country} — destination wedding | DJ Veys",
-        "description": "Bruiloft-DJ boekbaar in {country}: Duits-Turks, gepresenteerd in het Duits, Turks en Engels. Reis en techniek transparant gecalculeerd."
+        "description": "Bruiloft-DJ {inCountry}: Duits-Turkse feesten, presentatie in het Duits, Turks en Engels. Reis en apparatuur staan apart in de offerte."
       },
       "eyebrow": "Destination wedding",
       "hero": {
-        "title": "Bruiloft-DJ voor {country}",
+        "title": "Bruiloft-DJ {forCountry}",
         "ctaNote": "Vrijblijvende aanvraag – antwoord binnen 24 uur."
       },
       "availability": {
         "verifiedTitle": "Al gedraaid",
-        "verifiedText": "DJ Veys heeft al in {city} gedraaid – tot nu toe het enige aantoonbare optreden buiten Duitsland.",
-        "availableTitle": "Boekbaar in {country}",
-        "availableText": "Nog geen eigen referentie-event in {country} – maar altijd aan te vragen, met dezelfde zorgvuldigheid als elke andere boeking."
+        "verifiedText": "DJ Veys heeft al in {city} gedraaid. Beelden daarvan staan op Instagram.",
+        "availableTitle": "Boekbaar {inCountry}",
+        "availableText": "Uit dit land hebben wij nog geen eigen referentie. Aanvragen kan altijd."
       },
       "logistics": {
         "eyebrow": "Reis & transparantie",
-        "title": "Reis naar {country}"
+        "title": "Reis {toCountry}"
       },
       "distance": {
         "label": "ongeveer {km} km vanaf Stuttgart (hemelsbreed, {city})"
       },
       "whatChanges": {
         "eyebrow": "Wat er in het buitenland verandert",
-        "title": "Techniek, stroom en voorschriften in {country}"
+        "title": "Techniek, stroom en voorschriften {inCountry}"
       },
       "diaspora": {
         "eyebrow": "Twee culturen, één avond",
-        "title": "De Duits-Turkse kracht – ook in {country}"
+        "title": "Turkse en Duits-Turkse bruiloften {inCountry}"
       },
       "languages": {
         "eyebrow": "Eerlijk gezegd",
-        "title": "Presentatietalen voor {country}"
+        "title": "Presentatietalen {inCountry}"
       },
       "faq": {
         "eyebrow": "Veelgestelde vragen",
-        "title": "Vragen over bruiloften in {country}"
+        "title": "Vragen over bruiloften {inCountry}"
       },
       "nearby": {
         "eyebrow": "Ook in heel Europa boekbaar",
@@ -1411,9 +1668,9 @@
       },
       "cta": {
         "eyebrow": "Volgende stap",
-        "title": "Uw bruiloft in {country} – laten we erover praten",
-        "subtitle": "Controleer vrijblijvend datum en kader voor {country}.",
-        "button": "Aanvragen voor {country}"
+        "title": "Uw bruiloft {inCountry} – laten we erover praten",
+        "subtitle": "Controleer vrijblijvend datum en kader.",
+        "button": "Bruiloft {inCountry} aanvragen"
       }
     }
   },
@@ -1458,7 +1715,11 @@
         "body": "Onze uitgebreide gidsen bestaan nu in het Duits, Turks en Engels. Tot de vertaling klaar is, beantwoorden wij uw vragen graag rechtstreeks.",
         "questionsCta": "Veelgestelde vragen bekijken",
         "requestCta": "Vrijblijvend aanvragen"
-      }
+      },
+      "intro": [
+        "Bij het plannen van een bruiloft blijft de muziek makkelijk tot het laatst liggen. Toch komen juist hier het verloop, het einde van de muziek in de zaal en de wensen van beide families samen. Nog geen datum? Begin met <guideCost>wat een bruiloft-dj in Duitsland kost</guideCost> en wanneer u moet boeken. Staat de zaal vast, dan helpt een <guideTimeline>draaiboek met tijden</guideTimeline>. Voor Turkse en Duits-Turkse bruiloften zijn er aparte gidsen: over het <guideSchedule>verloop van de avond</guideSchedule>, de <guideKina>hennaavond</guideKina>, de <guideNisan>verloving</guideNisan> en het <guideGelinAlma>ophalen van de bruid</guideGelinAlma>.",
+        "De meeste gidsen gaan uit van een feest in Duitsland. Daarom gaan ze ook over het Standesamt (de burgerlijke stand), over <guideNoise>geluidsregels en sluitingstijden in Baden-Württemberg</guideNoise> en over aankondigingen in twee talen. Bent u uitgenodigd? Lees dan <guideGuest>wat gasten op een Turkse bruiloft kunnen verwachten</guideGuest>. Noemt een gids wetten of marktprijzen, dan staan de bronnen onderaan."
+      ]
     },
     "categories": {
       "planung": "Planning",
@@ -1489,7 +1750,9 @@
         "eyebrow": "Verder lezen is niet genoeg?",
         "title": "Laten we het over uw datum hebben",
         "subtitle": "Controleer vrijblijvend of uw gewenste datum nog vrij is — antwoord binnen 24 uur."
-      }
+      },
+      "sourcesTitle": "Bronnen",
+      "sourceChecked": "gecontroleerd op {date}"
     }
   }
 }

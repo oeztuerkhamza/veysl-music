@@ -89,7 +89,7 @@ export async function GET(request: NextRequest) {
     `    <link>${xmlEscape(indexUrl)}</link>`,
     `    <description>${xmlEscape(site.tagline[locale] ?? site.tagline.de)}</description>`,
     `    <language>${xmlEscape(localeTags[locale])}</language>`,
-    `    <lastBuildDate>${rfc822(latestBlogUpdate())}</lastBuildDate>`,
+    `    <lastBuildDate>${rfc822(latestBlogUpdate(locale))}</lastBuildDate>`,
     // Self-reference: lets a reader that was handed the file re-find its source.
     `    <atom:link href="${xmlEscape(feedUrl)}" rel="self" type="application/rss+xml"/>`,
     ...items,

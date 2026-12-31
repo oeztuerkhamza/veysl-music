@@ -18,12 +18,13 @@
     "guide": "Guide",
     "europe": "DJ in Europe",
     "gallery": "Gallery",
-    "epk": "EPK",
+    "epk": "About Veysel",
     "contact": "Contact",
     "booking": "Check your date",
     "menu": "Menu",
     "close": "Close",
-    "language": "Language"
+    "language": "Language",
+    "alsoIn": "This page in other languages"
   },
   "cta": {
     "primary": "Check your date & get a quote",
@@ -62,11 +63,11 @@
     },
     "packages": {
       "title": "Wedding DJ Prices & Packages Stuttgart | DJ Veys",
-      "description": "What does a wedding DJ cost in Stuttgart? Three packages with hours, technical setup and extras at a glance. Individual quote within 24 hours."
+      "description": "Wedding DJ packages in Stuttgart: compare three packages by playing time, guest numbers and equipment. Your quote follows the planning call."
     },
     "weddings": {
       "title": "Real Weddings — References & Venues | DJ Veys",
-      "description": "Real weddings, real dance floors: reference clips, words from couples and planners, and our partner venues."
+      "description": "Real weddings by DJ Veys with date, venue, guest numbers, videos and photos. Celebrations from 40 to 350 guests."
     },
     "music": {
       "title": "Music & Sets — Wedding DJ Mixes | DJ Veys",
@@ -78,19 +79,19 @@
     },
     "booking": {
       "title": "Check your date & request a quote | DJ Veys",
-      "description": "Enter your date, check availability, receive a no-obligation quote — reply within 24 hours."
+      "description": "Book a DJ for your wedding: choose your date and enquire. Within 24 hours you hear whether it is free. No obligation."
     },
     "gallery": {
-      "title": "Gallery & Videos — Wedding DJ | DJ Veys",
-      "description": "Photos, aftermovies and reels from weddings and events with DJ Veys – DJ sets, live music on saz and guitar, and hosting in action."
+      "title": "Gallery: Wedding DJ Photos | DJ Veys",
+      "description": "Photos from weddings and events with DJ Veys from Stuttgart: DJ booth in the hall, live musicians, saz, hosting, sound and lighting equipment."
     },
     "epk": {
-      "title": "EPK & Partners — Press Kit | DJ Veys",
-      "description": "Biography, press photos, technical rider and partner venues of DJ Veys, wedding DJ, musician and host from Stuttgart — available to download."
+      "title": "Veysel Durmuş – Wedding DJ & Musician, Stuttgart | DJ Veys",
+      "description": "The person behind DJ Veys: Veysel Durmuş from Stuttgart, DJ, live musician on saz and guitar, and host in German, Turkish and English."
     },
     "contact": {
       "title": "Contact — Wedding DJ Stuttgart | DJ Veys",
-      "description": "Reach your Stuttgart wedding DJ directly on WhatsApp, by phone or by email. We reply within 24 hours with an answer for your date."
+      "description": "Reach your Stuttgart wedding DJ on WhatsApp, by phone or by email. Within 24 hours you hear whether your date is free."
     },
     "imprint": {
       "title": "Imprint | DJ Veys",
@@ -107,16 +108,16 @@
       "eyebrow": "Wedding DJ · Live Music · Hosting",
       "title": "Wedding DJ Stuttgart —",
       "titleAccent": "the sound everyone will remember.",
-      "subtitle": "From the first note at the reception to the last song at four in the morning — an evening with real dramaturgy and a dance floor that never empties.",
-      "availability": "{year} dates are filling up — check availability now."
+      "subtitle": "Music, live saz and hosting in German, Turkish and English: for German, Turkish and German-Turkish weddings, from the drinks reception to the last song.",
+      "availability": "Ask about your {year} date now — we reply on availability within 24 hours."
     },
-    "intro": "{name} has been a wedding DJ, live musician on saz and guitar, and host based in {city} for over {years} years. He accompanies weddings and events across Baden-Württemberg, throughout Germany and Europe — hosting live in German, Turkish and English, and specialising in German-Turkish and multicultural weddings.",
+    "intro": "<person>{name}</person> has been a wedding DJ, live musician on saz and guitar, and host based in {city} for over {years} years. He accompanies weddings and events across Baden-Württemberg, throughout Germany and Europe — hosting live in German, Turkish and English, and specialising in German-Turkish and multicultural weddings.",
     "trust": {
       "title": "What you can rely on on the day",
       "items": {
         "planning": {
           "title": "Personal planning call",
-          "text": "Before every wedding: a thorough conversation about timeline, taste, no-gos and timing."
+          "text": "Before every wedding, a thorough conversation: running order, taste in music, songs you do not want and timing."
         },
         "tech": {
           "title": "Own sound & lighting rig",
@@ -159,7 +160,8 @@
       "eyebrow": "Packages",
       "title": "Transparently priced",
       "subtitle": "Three clear packages as a starting point — the final scope is always agreed individually.",
-      "cta": "Details & pricing"
+      "cta": "Details & pricing",
+      "details": "See the {name} package"
     },
     "music": {
       "eyebrow": "Music",
@@ -197,7 +199,7 @@
     "serviceAreas": {
       "eyebrow": "Service area",
       "title": "Wedding DJ for Stuttgart and the surrounding area",
-      "subtitle": "Regularly booked in these cities around Stuttgart — and anywhere there's a celebration.",
+      "subtitle": "DJ Veys travels to these towns around Stuttgart. If you are celebrating elsewhere, he comes there too.",
       "coreTitle": "Core region — Stuttgart & Baden-Württemberg",
       "bwLink": "Wedding DJ Baden-Württemberg: all cities at a glance",
       "germanyTitle": "Bookable across Germany",
@@ -211,32 +213,55 @@
     "finalCta": {
       "eyebrow": "Next step",
       "title": "Is your date still free?",
-      "subtitle": "Check availability in under two minutes and receive a no-obligation quote — reply within 24 hours.",
+      "subtitle": "Entering date and place takes less than two minutes. Within 24 hours you hear whether the date is free. The quote follows after the planning call.",
       "reassurance": "No obligation · No hidden costs · Reply in 24 h"
+    },
+    "cultures": {
+      "eyebrow": "Turkish, Kurdish, mixed, religious",
+      "title": "What kind of wedding are you planning?",
+      "lead": "Customs, music and hosting differ. These pages explain how Veysel plans the evening for each.",
+      "items": {
+        "turkish": {
+          "title": "Turkish wedding",
+          "text": "Gelin alma, the entrance, takı and plenty of halay. On request with live saz or with davul and zurna."
+        },
+        "germanTurkish": {
+          "title": "German-Turkish wedding",
+          "text": "Announcements in both languages and music for both families: a halay block, then German hits and charts."
+        },
+        "kurdish": {
+          "title": "Kurdish wedding",
+          "text": "Kurdish repertoire and long govend rounds. Hosting is in German, Turkish and English."
+        },
+        "islamic": {
+          "title": "Islamic wedding",
+          "text": "Veysel recites the Qur’an, says the dua and performs the ilahi himself. Whether there is dancing afterwards is up to you."
+        }
+      }
     }
   },
   "services": {
     "hero": {
       "eyebrow": "Weddings & Events",
       "title": "DJ for weddings & events — four occasions, one standard",
-      "subtitle": "Whether it's an outdoor ceremony at a vineyard or a corporate gala in a ballroom — the preparation is always the same: thorough."
+      "subtitle": "Wedding and event DJ from Stuttgart for weddings, engagements, after-parties and company celebrations."
     },
     "items": {
       "wedding": {
         "title": "Wedding",
         "tagline": "The whole day from one hand",
-        "text": "Ceremony, reception, dinner ambience, first dance and party — one considered arc across the entire day, agreed with you and your planner.",
+        "text": "Ceremony, drinks reception, dinner, first dance and party: you agree the music for each part in advance, with your planner if you like.",
         "features": [
           "Ceremony sound incl. wireless microphone",
           "Reception and dinner ambience",
-          "First-dance choreography support",
+          "Agreeing the music for your first dance",
           "Coordination with photographer, caterer and venue"
         ]
       },
       "engagement": {
         "title": "Engagement & Henna",
         "tagline": "Two cultures, one evening",
-        "text": "Nişan, Kına Gecesi and engagement parties with the right feel for tradition and timing — Turkish, Kurdish, Arabic and international repertoires confidently combined.",
+        "text": "Nişan, kına gecesi and engagement parties with Turkish, Kurdish and international music. Entrances and ceremonies are agreed beforehand.",
         "features": [
           "Halay, Roman Havası & international sets",
           "Live hosting in German and Turkish",
@@ -247,22 +272,22 @@
       "afterparty": {
         "title": "After-party",
         "tagline": "When the real evening begins",
-        "text": "After dinner the evening changes character. That deserves its own concept: lighting mood, volume and the curve across the final hours.",
+        "text": "After dinner it is time to dance. The lighting and volume change, and the music picks up step by step.",
         "features": [
-          "Peak-time set with its own dramaturgy",
+          "A separate DJ set for the high point of the night",
           "Lighting design for the dance floor switch",
-          "Extra hours bookable on the night",
+          "Extra hours bookable by the hour",
           "Adapted to the venue's noise restrictions"
         ]
       },
       "corporate": {
         "title": "Corporate event",
         "tagline": "Professional, discreet, on time",
-        "text": "Summer party, Christmas dinner, gala or product launch: clear agreements, clean technology, reliable timing — and music that fits the brand rather than chance.",
+        "text": "Summer party, Christmas dinner, gala or product launch: times and equipment are fixed in advance. The music suits your company.",
         "features": [
           "Audio for speeches, awards and panels",
           "Discreet setup in representative spaces",
-          "Invoice with VAT stated",
+          "Proper invoice for your accounts",
           "One contact person until the event ends"
         ]
       }
@@ -272,16 +297,16 @@
       "items": [
         "No-obligation first conversation",
         "Personal planning call before the event",
-        "Individual song wishlist including no-go list",
+        "Your own wish list, including a do-not-play list",
         "Setup and teardown outside the booked hours",
-        "Backup equipment on site",
+        "Spare equipment on site",
         "Liability insured & written contract"
       ]
     },
     "capabilitiesStrip": {
       "eyebrow": "Beyond DJing",
       "title": "One contact for music, hosting and technology",
-      "subtitle": "DJ, musician and host in one person — coordinated, not outsourced.",
+      "subtitle": "DJ, musician and host in one person, so you arrange everything with him.",
       "items": {
         "wedding-dj": {
           "label": "Wedding DJ",
@@ -301,24 +326,62 @@
         },
         "orchestra": {
           "label": "DJ & Orchestra",
-          "text": "Live band including horn players for the big moments — all from one hand."
+          "text": "On request, a live orchestra with horns joins the DJ set."
         },
         "traditional-turkish": {
           "label": "Turkish traditions",
-          "text": "Gelin Çıkarma, bando and davul-zurna — the traditional moments of a Turkish wedding, accompanied with the right timing."
+          "text": "Gelin çıkarma, bando (brass band) and davul and zurna on request, timed to fit your day."
         },
         "av-rental": {
           "label": "Sound, light & event technology",
           "text": "Own equipment, professionally set up and also available to hire."
         }
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Turkish live music and orchestra for weddings",
+        "paragraphs": [
+          "DJ Veys plays saz and guitar himself. With the saz, Turkish art music can be performed live, for example during dinner.",
+          "A live orchestra with horns can be added on request. The line-up is discussed for your celebration, as there is no fixed package.",
+          "The guide <guideBand>DJ, live band or both</guideBand> helps you choose. For the repertoire, see <turkishDj>Turkish DJ in Stuttgart</turkishDj>. Religious celebrations have their own <islamicWedding>programme with Qur’an recitation, dua and ilahi</islamicWedding>."
+        ]
+      },
+      {
+        "title": "DJ for kına, nişan and engagement parties",
+        "paragraphs": [
+          "A nişan usually opens with the entrance, the rings and takı, followed by dancing. A kına night has quiet songs for the henna ritual and often a party afterwards.",
+          "Announcements and music are agreed beforehand, in German and Turkish if you wish. See our guides to the <guideKina>henna night</guideKina> and the <guideNisan>engagement party</guideNisan>. Kurdish music is part of the repertoire, described under <kurdishWedding>Kurdish weddings</kurdishWedding>. Hosting is not offered in Kurdish."
+        ]
+      },
+      {
+        "title": "Party DJ for birthdays, anniversaries and private parties",
+        "paragraphs": [
+          "A big birthday or an anniversary also needs music for several generations. You say in advance what should be played and what must not be. The language of announcements is agreed too.",
+          "The equipment depends on the room and the number of guests. Give both in your <booking>enquiry</booking>, with date, place and finishing time. You can see DJ Veys at the decks and playing saz in the <gallery>gallery</gallery>."
+        ]
+      },
+      {
+        "title": "DJ for your company party",
+        "paragraphs": [
+          "At a company party, speeches and awards need to be heard clearly. There is a wireless microphone and a sound system for that. Hosting is possible in German, Turkish and English.",
+          "Ask the venue early about volume and finishing time. Our guide to <guideNoise>noise rules and closing hours</guideNoise> explains the position in Baden-Württemberg. Give the date and programme in your <booking>enquiry</booking>. Say whether there should be dancing after the formal part."
+        ]
+      },
+      {
+        "title": "Sound and lighting hire in Stuttgart",
+        "paragraphs": [
+          "DJ Veys hires out sound, lighting and event equipment without a DJ booking too. It is his own equipment, and it is set up professionally.",
+          "Give the date, place, guest numbers and type of room. Say if you need microphones for speeches or lights for the dance floor. Scope and terms are agreed through the <booking>enquiry form</booking>. Questions about equipment failure are answered in the <questions>frequently asked questions</questions>."
+        ]
+      }
+    ]
   },
   "packages": {
     "hero": {
       "eyebrow": "Packages & pricing",
       "title": "Packages & prices for your wedding DJ",
-      "subtitle": "These three packages cover most weddings. Anything beyond is quoted individually — with no surcharge for the consultation."
+      "subtitle": "Three packages: up to 6 hours and 80 guests, up to 10 hours and 150 guests, or with no fixed limit. Travel is included within 50 km of Stuttgart."
     },
     "hours": "Playing time",
     "hoursValue": "{hours} hrs",
@@ -329,9 +392,9 @@
     "includes": "Included",
     "cta": "Enquire about this package",
     "customTitle": "Nothing quite fits?",
-    "customText": "Destination wedding, multi-day celebration, a second floor or live musicians — tell us about your day and we'll quote individually.",
+    "customText": "A wedding abroad, a celebration over several days, a second dance floor or live musicians: tell us about it and you receive a separate quote.",
     "customCta": "Request an individual quote",
-    "note": "All prices include travel within 50 km. Final terms are confirmed in the written quote.",
+    "note": "Travel is included within 50 km of Stuttgart. The binding terms are set out in the written quote.",
     "items": {
       "essential": {
         "name": "Essential",
@@ -353,7 +416,7 @@
           "Up to 10 hours playing time",
           "Ceremony and reception sound",
           "Sound system for up to 150 guests",
-          "Extended lighting design incl. uplights",
+          "Extended lighting with floor uplighters",
           "Second speaker set for an adjacent room",
           "First-dance support",
           "Two planning calls"
@@ -361,19 +424,76 @@
       },
       "prestige": {
         "name": "Prestige",
-        "tagline": "No compromises",
-        "description": "For large celebrations, exceptional venues and evenings nobody should forget.",
+        "tagline": "For large celebrations",
+        "description": "For 150 guests or more, venues with several areas and long evenings.",
         "features": [
           "Playing time with no fixed limit",
           "Sound for 150+ guests across multiple zones",
-          "Moving heads, haze & bespoke lighting concept",
+          "Moving lights, haze and your own lighting plan",
           "Technician on site throughout the celebration",
-          "Custom entrance & sound design for key moments",
+          "Chosen music and sound effects for the entrance and key moments",
           "Venue site visit in advance",
           "Unlimited planning calls"
         ]
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Which package suits your wedding?",
+        "paragraphs": [
+          "Guest numbers, playing time and the number of rooms decide it. The three celebrations below are examples to help you judge.",
+          "Count playing time from the first piece of music to the last song. A <guideTimeline>sample timeline by the hour</guideTimeline> helps. At <turkishWedding>Turkish weddings</turkishWedding>, the couple’s entrance and the takı ceremony count too."
+        ],
+        "points": [
+          "An evening with 70 guests, dinner and dancing: Essential",
+          "Outdoor ceremony, drinks reception and party with 130 guests: Signature",
+          "250 guests, several areas and a large entrance: Prestige"
+        ]
+      },
+      {
+        "title": "What does every package include?",
+        "paragraphs": [
+          "The packages differ mainly in playing time, guest numbers and lighting. Before the day you talk through running order and music with DJ Veys by video or phone. The preparation is described in <process>four steps</process>. You will find more answers in the <questions>frequently asked questions</questions>."
+        ],
+        "points": [
+          "Planning call before the date",
+          "Wish list and do-not-play list",
+          "Wireless microphone for speeches",
+          "Setting up and packing away outside the playing time",
+          "Spare equipment on site",
+          "Written contract"
+        ]
+      },
+      {
+        "title": "What costs extra?",
+        "paragraphs": [
+          "Some wishes go beyond a package. They appear as separate items in the quote, and you decide before you book.",
+          "Think early about whether you want a <guideBand>DJ set, a live band or both</guideBand>. For the drums, read about <guideDavulZurna>davul, zurna and halay</guideDavulZurna>."
+        ],
+        "points": [
+          "Extra playing time, by the hour",
+          "Travel beyond 50 km, with an overnight stay if needed",
+          "Live orchestra with horns",
+          "Davul and zurna on request",
+          "A second dance floor"
+        ]
+      },
+      {
+        "title": "Planning kına, nişan and wedding together",
+        "paragraphs": [
+          "Many families celebrate on several evenings. Each evening has its own guests, venue and running order. So each one may need a different amount of time and equipment.",
+          "Put all the dates in one <booking>enquiry</booking>. You can then discuss music, language and sound together. Our guides to the <guideKina>henna night</guideKina> and the <guideNisan>engagement party</guideNisan> help you prepare. Also say on which evening you would like davul and zurna."
+        ]
+      },
+      {
+        "title": "Prices: how you get your quote",
+        "paragraphs": [
+          "The price depends on playing time, guest numbers, equipment and travel. That is why there is no figure here.",
+          "You give the date and place. Within 24 hours you hear whether the date is free. You go through the details on the planning call. The written quote follows.",
+          "For typical figures in Germany, see the guide to <guideCost>what a wedding DJ costs</guideCost>. The next steps are on the <process>process page</process>."
+        ]
+      }
+    ]
   },
   "upload":   {
     "metaTitle": "Upload photos — DJ Veys",
@@ -445,16 +565,39 @@
     "hero": {
       "eyebrow": "References",
       "title": "Real weddings",
-      "subtitle": "No stock photos, no borrowed clips — moments from evenings that actually happened."
+      "subtitle": "Celebrations by DJ Veys with date, place and guest numbers, plus videos and photos."
     },
-    "venuesTitle": "Venues & partners",
-    "venuesSubtitle": "Frequently booked houses where the technology, routes and acoustics are already known.",
-    "empty": "The reference gallery is being filled. Ask us for examples from your venue.",
+    "venuesTitle": "Venues where DJ Veys has played",
+    "venuesSubtitle": "These venues have agreed to be named.",
+    "empty": "No weddings are published here yet. Ask us for photos and videos.",
     "guests": "guests",
     "venue": "Venue",
     "story": "About this evening",
     "photos": "Photos",
-    "videos": "Videos"
+    "videos": "Videos",
+    "sections": [
+      {
+        "title": "Weddings with {minGuests} to {maxGuests} guests",
+        "paragraphs": [
+          "The smallest wedding shown here had {minGuests} guests ({minCity}), the largest {maxGuests} ({maxCity}).",
+          "More guests mean a larger area, more sound equipment and a longer set-up. The running order changes too: greetings and takı take longer. Allow for that before the first long dance set. The <packages>three packages</packages> show how much equipment comes with each. For timings, see the <guideSchedule>running order of a Turkish wedding</guideSchedule>."
+        ]
+      },
+      {
+        "title": "What did people dance?",
+        "paragraphs": [
+          "The published entries mention halay, zeybek and çiftetelli. There were also davul and zurna and an after-party. In Aalen the whole family danced zeybek together. Roman Havası is in the repertoire too.",
+          "Tell us beforehand which regions your families come from and which dances matter to them. Read more about <guideDavulZurna>davul, zurna and halay</guideDavulZurna>, <turkishWedding>Turkish weddings</turkishWedding> and <germanTurkishWedding>German-Turkish weddings</germanTurkishWedding>."
+        ]
+      },
+      {
+        "title": "What about your wedding?",
+        "paragraphs": [
+          "Yours does not have to resemble any of these. Note songs for the entrance and first dance, dances for both families and the songs you do not want.",
+          "For ideas, see our guide to <guideSongs>wedding songs</guideSongs>. The preparation takes <process>four steps</process>. You can ask about your date through the <booking>enquiry form</booking>. Give your hosting languages there too."
+        ]
+      }
+    ]
   },
   "music": {
     "hero": {
@@ -508,8 +651,8 @@
   "process": {
     "hero": {
       "eyebrow": "Process",
-      "title": "How we work together",
-      "subtitle": "Transparent from the first message to teardown — so you don't have to think about anything on the day."
+      "title": "A wedding with a DJ: how it works in four steps",
+      "subtitle": "Booking and preparing with DJ Veys, from the first message to packing away. For an hour-by-hour plan of the day, see the guides below."
     },
     "steps": {
       "one": {
@@ -518,15 +661,15 @@
       },
       "two": {
         "title": "Getting to know each other & quote",
-        "text": "In a video or in-person meeting we go through timeline, musical taste and technical needs. A written quote follows."
+        "text": "By video or phone we go through running order, musical taste and equipment. You then receive the written quote."
       },
       "three": {
         "title": "Booking & detailed planning",
-        "text": "After signing we work through timing, wishlist, no-gos and key moments in detail — coordinated with venue and planner."
+        "text": "After the contract we settle timings, wish list, do-not-play songs and key moments, together with venue and planner."
       },
       "four": {
         "title": "The day itself",
-        "text": "Early setup, soundcheck before guests arrive, discreet presence, full dance floor. Teardown after the last round."
+        "text": "Set-up and soundcheck are finished before guests arrive. Music and announcements then follow your plan. Packing away starts after the last song."
       }
     },
     "faqTitle": "Frequently asked questions",
@@ -538,11 +681,11 @@
       },
       {
         "q": "What does a wedding DJ cost?",
-        "a": "The price depends on playing time, guest count, technical requirements and travel. The three packages on this page show the usual range; the binding quote follows the planning call."
+        "a": "The price depends on playing time, guest numbers, equipment and travel. The three packages on the packages page show what each includes. You receive the binding quote after the planning call."
       },
       {
         "q": "Can we choose the music?",
-        "a": "Yes. You receive a structured wishlist for must-play songs, nice-to-have songs and explicit no-gos. Guest requests on the night are only played if they fit your frame."
+        "a": "Yes. You receive a list for must-play songs, nice-to-have songs and songs you do not want. Guest requests on the night are only played if they fit your wishes."
       },
       {
         "q": "Do you also cover the ceremony?",
@@ -550,11 +693,11 @@
       },
       {
         "q": "Do you play Turkish weddings?",
-        "a": "Yes. Halay, Roman Havası, Arabesk and current Turkish charts are part of the core repertoire, combined with German and international sets. Hosting in German and Turkish is available."
+        "a": "Yes. Halay, Roman Havası, arabesk and current Turkish charts are part of the core repertoire, alongside German and international music. Hosting is in German, Turkish and English."
       },
       {
         "q": "What happens if equipment fails?",
-        "a": "Backup equipment is always on site: a second laptop, a spare controller and a reserve amplifier. A single device failure does not interrupt the evening."
+        "a": "Spare equipment is always on site: a second laptop, a spare controller and a reserve amplifier. If one device fails, the evening carries on."
       },
       {
         "q": "How long do setup and teardown take?",
@@ -577,39 +720,39 @@
   "islamic": {
     "meta": {
       "title": "Islamic Wedding With a DJ — Dua, Ilahi & Party | DJ Veys",
-      "description": "Quran recitation, dua and live ilahi — then a full dance floor. One running order, one PA, one point of contact. Stuttgart and across Germany."
+      "description": "Quran recitation, dua and live ilahi, then music for dancing if you want it. One running order, one point of contact. Stuttgart and across Germany."
     },
     "hero": {
       "eyebrow": "Islamic & faith-based weddings",
-      "title": "The dua and the dance floor, same evening",
-      "subtitle": "Quran recitation, dua and ilahi belong in the running order here, not in a separate booking. The celebration starts afterwards — both from one supplier, hosted in German, Turkish and English."
+      "title": "Islamic wedding with a DJ: dua and dancing on one evening",
+      "subtitle": "Veysel recites the Qur’an himself, says the dua and then DJs if you want him to. He is based in Stuttgart and hosts in German, Turkish and English."
     },
     "intro": {
       "eyebrow": "The real question",
-      "title": "Can the two actually go together?",
-      "body": "Almost every couple is handed two separate quotes at this point — one for the religious part, one for the party — and has to organise the transitions themselves. That is exactly where the evening tips over: the music is cut mid-track, nobody knows when guests are meant to sit down, and after the dua the room simply stalls. Here both are a single running order, written by the person who also runs it on the night."
+      "title": "Can the two go together?",
+      "body": "Yes, if the transition is planned. It goes wrong when the music stops mid-song, nobody knows when to sit down or the room stays silent after the dua. So recitation, dua, ilahi and celebration sit in one running order. It is written by the person who runs it on the night."
     },
     "verse": {
       "eyebrow": "What the evening rests on",
-      "title": "A verse and a dua that belong to this evening",
+      "title": "A verse and a dua for a wedding",
       "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
       "source": "Qur’an, Surah ar-Rūm 30:21",
       "duaLead": "And the dua traditionally said to the newly married couple:",
       "duaArabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
-      "duaTranslit": "Bârakallâhu leke, ve bâreke aleyke, ve cemea beynekumâ fî hayr.",
+      "duaTranslit": "Bārakallāhu laka wa bāraka ʿalayka wa jamaʿa baynakumā fī khayr.",
       "duaSource": "Narrated by Abū Dāwūd and at-Tirmidhī",
       "text": "And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.",
       "duaText": "May Allah bless you, and shower His blessings upon you, and join you together in goodness."
     },
     "recitation": {
       "eyebrow": "The difference",
-      "title": "I recite the tilawet myself",
-      "body": "The Quran recitation does not come from a recording, and not from an outside guest squeezed in between two other bookings: Veysel Durmuş recites it himself. In practice that means recitation, dua, ilahi, hosting and the DJ set all sit with one person — so the transition from the last word to the first announcement stops being a risk and becomes part of the plan."
+      "title": "Veysel recites the Qur’an himself",
+      "body": "The recitation does not come from a recording or an extra guest: Veysel Durmuş recites himself. He also takes on the dua, ilahi, hosting and DJ set. You agree everything with one person, and the move to the first announcement is planned."
     },
     "program": {
       "eyebrow": "Building blocks",
       "title": "What the evening is made of",
-      "lead": "Freely combinable. In the planning call we decide which of these belong to your celebration — and which explicitly do not.",
+      "lead": "Freely combinable. In the planning call you decide what belongs to your celebration and what does not.",
       "optionalLabel": "Optional",
       "items": {
         "tilawet": {
@@ -630,7 +773,7 @@
         },
         "djset": {
           "title": "DJ set & hosting",
-          "text": "Turkish, German and international music blended rather than played in separate blocks. Hosting live in German, Turkish and English."
+          "text": "Halay plus Turkish, German and international tracks, in blocks that suit your guests. Hosting in German, Turkish and English."
         },
         "afterparty": {
           "title": "After-wedding party",
@@ -641,8 +784,8 @@
     "timeline": {
       "eyebrow": "Example running order",
       "title": "How an evening like this actually runs",
-      "lead": "A pattern from practice. Times, order and the length of each block shift with your venue and your guest count.",
-      "note": "This running order is an example, not an offer. Your real one comes out of the planning call and is then written into the contract.",
+      "lead": "An example. Times, order and the length of each block depend on your venue and guest count.",
+      "note": "This running order is an example, not a quote. Your own is drawn up in the planning call.",
       "steps": {
         "welcome": {
           "title": "Reception",
@@ -670,7 +813,7 @@
         },
         "dance": {
           "title": "Dance floor",
-          "text": "Halay, Roman Havası, current Turkish and international sets — blended, not in blocks."
+          "text": "Halay, Roman Havası, current Turkish and international tracks in alternating blocks. If you do not want dance music, this part is left out."
         },
         "close": {
           "title": "Closing",
@@ -686,78 +829,152 @@
     "cta": {
       "eyebrow": "Date",
       "title": "Is your date still free?",
-      "subtitle": "Send us the date, the venue and a rough guest count. An answer on availability usually comes within 24 hours.",
+      "subtitle": "Send the date, venue, rough guest count and whether you want dance music. You hear about availability within 24 hours.",
       "button": "Check availability"
-    }
+    },
+    "sections": [
+      {
+        "title": "Running order with recitation, dua and ilahi",
+        "paragraphs": [
+          "The religious part often comes early in the evening, before dinner. Guests have arrived and are attentive, and the volume is still low. A short announcement in both languages first explains what follows.",
+          "The recitation has its own microphone without reverb or effects. The music is faded out, not cut off. Ilahi performed live then leads into the festive part. The <guideIslamic>guide to planning an Islamic wedding</guideIslamic> covers the preparation."
+        ],
+        "points": [
+          "Who recites: <about>Veysel Durmuş</about>, or also someone from your family?",
+          "At which point does the dua come?",
+          "Should guests be seated for it?"
+        ]
+      },
+      {
+        "title": "With or without dancing: you decide",
+        "paragraphs": [
+          "Some couples want a full dance floor after the religious part. Others want a calm evening without dance music. You can book either. Say so in your enquiry, so the planning fits.",
+          "Without dancing, ilahi, Turkish art music on the saz and calm instrumental pieces carry the evening. With dancing, halay, Roman Havası and international tracks follow. An after-wedding party in a small circle is possible too. Talk to both families about what suits them."
+        ],
+        "points": [
+          "Instrumental music during dinner: yes or no?",
+          "Dance music: none, from a set time or all evening after the dua?",
+          "Which songs and lyrics should not be played?"
+        ]
+      },
+      {
+        "title": "Nikâh and celebration on the same day",
+        "paragraphs": [
+          "Some families combine the nikâh and the party on one day. Your families decide who leads the nikâh and where it takes place. For planning, the time, the room and the way to the hall matter.",
+          "If it takes place in the hall, it needs quiet and a microphone everyone can follow. If it takes place elsewhere beforehand, we allow a time buffer before the reception. The civil ceremony is a separate matter. Compare playing time and equipment in the <packages>packages</packages>. The <process>booking steps</process> show how it works.",
+          "Also note who invites the guests back to dinner or the party after the nikâh."
+        ]
+      }
+    ]
   },
   "bw": {
     "meta": {
       "title": "Wedding DJ Baden-Württemberg – DJ & Live Music | DJ Veys",
-      "description": "Wedding DJ across Baden-Württemberg: Stuttgart, Ludwigsburg, Karlsruhe, Mannheim and more. Hosted in German, Turkish and English, travel costed transparently."
+      "description": "Wedding DJ in Baden-Württemberg with his own sound and lighting. Travel included up to 50 km from Stuttgart, hosting in German, Turkish and English."
     },
     "hero": {
       "eyebrow": "Baden-Württemberg",
       "title": "Wedding DJ across Baden-Württemberg",
-      "subtitle": "From Mannheim to Reutlingen, Karlsruhe to Heilbronn — with our own sound and lighting, hosting in German, Turkish and English, and travel that appears in the quote beforehand rather than on the invoice afterwards."
+      "subtitle": "DJ Veys travels from Stuttgart to your venue with his own sound and lighting, from Mannheim to Lake Constance. Travel is included in the package up to 50 km."
     },
     "intro": {
-      "eyebrow": "Why this is its own question",
-      "title": "One state, very different weddings",
-      "body": "A wedding in central Stuttgart and one in the Kraichgau have little in common beyond the state: different venues, different noise curfews, different journeys, often a completely different mix of guests. What has to stay the same is the standard — the same equipment, the same preparation, the same person. That is what this page is about: not claiming to be everywhere, but explaining concretely what stays the same across distance and what changes."
+      "eyebrow": "Who it suits",
+      "title": "Small party, large hall, two families",
+      "body": "Are you planning a dinner for 60, a garden ceremony with a party afterwards or a hall for 300 people? There are three packages for these. DJ Veys plays German, Turkish and international music and, if you like, saz or guitar live. When the families come from different countries, he hosts in German, Turkish and English."
     },
     "pillars": {
-      "eyebrow": "Across distance",
-      "title": "What the kilometres change — and what they do not",
+      "eyebrow": "At a glance",
+      "title": "Travel, equipment and your contact",
       "items": {
         "travel": {
-          "title": "Travel priced before, not after",
-          "text": "Within 50 km of Stuttgart, travel is included in the packages. Beyond that it appears as its own line in the quote, before anything is signed. What does not happen: a flat fee that quietly grows at the end."
+          "title": "Travel costs before you sign",
+          "text": "If your venue is more than 50 km from Stuttgart, the journey appears as its own line in the quote. Closer than that, you pay nothing extra for it."
         },
         "equipment": {
-          "title": "The same equipment, wherever",
-          "text": "The rig travels with us — it is not assembled from local rentals. That means familiar gear and known weak points instead of a black box on the wedding day, and it is why a celebration in Mannheim runs technically the same as one in Esslingen."
+          "title": "Equipment is included",
+          "text": "Every package comes with speakers, a wireless microphone and lighting. You do not need to rent anything at the venue. Spare equipment always comes along."
         },
         "oneContact": {
-          "title": "One contact, not a subcontractor",
-          "text": "Whoever runs the planning call is the person behind the decks that evening. With agencies working across regions that is often not the case — you book a brand and get a freelancer you have never spoken to."
+          "title": "One person from start to finish",
+          "text": "The person you plan with is the one behind the decks on the day. You explain your wishes only once."
         }
       }
     },
     "cities": {
       "eyebrow": "Cities",
-      "title": "Detailed pages for the core region",
-      "lead": "These cities have their own page covering venues, travel and the questions that actually come up there — not a template with the place name swapped out.",
-      "note": "Your town not listed? That does not mean it is too far — only that it does not have its own page yet. Just ask about the date.",
-      "turkishLink": "Turkish DJ across Baden-Württemberg — see the dedicated page"
+      "title": "Wedding DJ in your city",
+      "lead": "Each of these cities has its own page with venues, travel and answers for the area. Distances are as the crow flies from Stuttgart.",
+      "note": "Your town is missing? Ask about your date anyway. You can book across the whole state.",
+      "turkishLink": "Planning a Turkish wedding? See the page “Turkish DJ across Baden-Württemberg”"
     },
     "faq": {
       "eyebrow": "Common questions",
       "title": "What couples outside Stuttgart ask",
       "items": [
         {
-          "q": "Does a wedding further away automatically cost more?",
-          "a": "Not automatically. Within 50 km of Stuttgart travel is included in the packages; beyond that it is added as its own line, visible in advance. The DJ side itself — playing time, equipment, hosting — does not change with distance."
+          "q": "What does travel cost if we celebrate more than 50 km away?",
+          "a": "That depends on the distance. You see the amount as its own line in the quote before you book. Playing time, equipment and hosting do not cost more because of the distance."
         },
         {
-          "q": "Do you know the venues in our area?",
-          "a": "Not every one, and no such claim is made. What happens instead: the venue is clarified technically before the day — power, access, room layout, curfews. For larger celebrations the Prestige package includes a walk-through in advance."
+          "q": "Does DJ Veys know our venue?",
+          "a": "Not every one. Before the day, power, access, room layout and quiet hours are settled with the venue. The Prestige package includes a site visit."
         },
         {
-          "q": "Is an overnight stay needed for longer journeys?",
-          "a": "For celebrations running into the night at a real distance, that is the more honest answer than a drive home at four in the morning. Whether it is needed and what it costs is in the quote, not a surprise afterwards."
+          "q": "Do we have to come to Stuttgart to plan?",
+          "a": "No. The planning call is by video or phone. For the first enquiry, the date, the place and a rough guest count are enough."
         },
         {
-          "q": "Does the multilingual hosting apply everywhere?",
-          "a": "Yes. German, Turkish and English are not an add-on but part of the service — in Mannheim exactly as in Stuttgart."
+          "q": "Does the DJ need an overnight stay?",
+          "a": "It can make sense when the journey is long and the party ends late. Whether it is needed and what it costs is in the quote beforehand."
+        },
+        {
+          "q": "Is hosting in three languages available in every city?",
+          "a": "Yes. German, Turkish and English are part of the service. DJ Veys also plays Kurdish songs, but he does not host in Kurdish."
         }
       ]
     },
     "cta": {
       "eyebrow": "Date",
       "title": "Is your date still free?",
-      "subtitle": "The date, the place and a rough guest count are enough. An answer on availability usually comes within 24 hours.",
+      "subtitle": "The date, the place and a rough guest count are enough. Within 24 hours you know whether DJ Veys is free that day.",
       "button": "Check availability"
-    }
+    },
+    "sections": [
+      {
+        "title": "How much does a wedding DJ cost in Baden-Württemberg?",
+        "paragraphs": [
+          "There is no reliable figure for Baden-Württemberg alone. Across Germany, most published prices for eight hours with sound and lighting lie between €1,000 and €2,000. These are market figures, not DJ Veys’s prices. The sources and a worked example are in the guide to <guideCost>wedding DJ costs</guideCost>.",
+          "His quote depends on playing time, guest numbers, equipment and distance. You receive it in writing after the planning call. The <packages>packages</packages> page shows what each of the three includes."
+        ]
+      },
+      {
+        "title": "Five questions for your venue before you book a DJ",
+        "paragraphs": [
+          "With these answers a DJ can assess even a venue where he has never played. There is a longer list in the guide to <guideVenues>viewing a wedding venue</guideVenues>."
+        ],
+        "points": [
+          "When does the music have to stop, and is that the same on a Saturday?",
+          "Is there a volume limiter, or a house system you have to use?",
+          "From what time can the DJ set up? Two to three hours before the first guests is usual.",
+          "Can a van get to the door, and how many steps are there up to the hall?",
+          "Do windows and doors have to stay shut after 10 pm? The guide to <guideNoise>closing hours and noise rules</guideNoise> explains the framework."
+        ]
+      },
+      {
+        "title": "Ceremony, drinks reception and party in different places",
+        "paragraphs": [
+          "If the ceremony is in the garden and the party in a hall, the equipment needs time to be packed, moved and set up again. Plan a break for this, for example for photos and the drinks reception.",
+          "The Signature package covers music for the ceremony and the reception. There is a second speaker set for an adjacent room. What matters outdoors is in the guide to <guideCeremony>sound and microphones for an outdoor ceremony</guideCeremony>. For the times, you can use the <guideTimeline>sample timeline</guideTimeline> as a template."
+        ]
+      },
+      {
+        "title": "DJ for company parties, birthdays and other events",
+        "paragraphs": [
+          "Are you looking for a DJ for a company party, a big birthday or an anniversary in Baden-Württemberg? You can book DJ Veys for these too. There is a wireless microphone for speeches, and he hosts the evening if you wish.",
+          "What is included is listed under <services>services</services>. In your <booking>enquiry</booking>, give the date, place, number of guests and planned end."
+        ]
+      }
+    ]
   },
   "weddingCulture": {
     "germanTurkish": {
@@ -769,55 +986,55 @@
       "hero": {
         "eyebrow": "German-Turkish wedding · Stuttgart & across Germany",
         "title": "Wedding DJ for German-Turkish weddings",
-        "subtitle": "Two families, two languages, two musical worlds — and one dance floor where everyone feels at home. Playing for over {years} years, at more than {events} weddings and events."
+        "subtitle": "Turkish and German music in turns, hosting in both languages. DJ Veys from Stuttgart plays at German-Turkish weddings across Germany."
       },
       "intro": {
-        "eyebrow": "Two worlds, one evening",
-        "title": "What makes a German-Turkish wedding different",
-        "body": "At a German-Turkish wedding, guests at one table bring different celebration traditions: some expect a classic first dance and chart hits, others halay, davul zurna and an entrance with gelin çıkarma. Serving both is not a compromise but dramaturgy. Veysel lives in Stuttgart, is at home in both worlds and has played for over {years} years at celebrations where both sides meet — as a DJ, as a live musician on saz and guitar and, on request, with a live orchestra including brass."
+        "eyebrow": "Two families, one hall",
+        "title": "What comes together at a German-Turkish wedding",
+        "body": "One family is waiting for the first dance, the other for the first halay. Some know the takı, others ask their neighbour what is going on. So Veysel plans both in advance: which music plays when and what gets announced. He hosts in German and Turkish, and in English on request."
       },
       "pillars": {
         "eyebrow": "What sets it apart",
-        "title": "An evening that sees both sides",
+        "title": "Two families, two languages, one programme",
         "items": [
           {
-            "title": "Two musical worlds, one dance floor",
-            "text": "Turkish pop and halay sit alongside German and international hits as equals. The dance floor is read in both directions, so no family waits for “their” music."
+            "title": "Switching in blocks",
+            "text": "A halay block, then a German block, then back again. Each side knows its music will return."
           },
           {
-            "title": "Bringing two families together",
-            "text": "Grandparents, parents, friends: who dances when depends on the music. In the planning call we work out which moments matter to which family and build the evening so nobody feels like a second-class guest."
+            "title": "Songs that bridge",
+            "text": "Turkish pop such as Tarkan often works for both families. Tracks like these carry the change."
           },
           {
-            "title": "Hosting in German & Turkish",
-            "text": "Hosting switches fluidly between German and Turkish, and English on request — so both families understand every part of the programme."
+            "title": "Both languages on the microphone",
+            "text": "One short sentence in German and Turkish before each custom. Guests who do not know it can still join in."
           }
         ]
       },
       "customs": {
         "eyebrow": "Typical running order",
-        "title": "What often happens at German-Turkish weddings",
-        "lead": "Every celebration is different. These points come up often and are worth settling in advance — you decide the order and the weight.",
+        "title": "When only one side knows the custom",
+        "lead": "For these moments we plan a short explanation or an invitation to join in.",
         "items": [
           {
-            "title": "Kına Gecesi (henna night)",
-            "text": "Often an evening of its own before the wedding, with the henna ceremony and emotional music. How much weight it carries differs from family to family."
-          },
-          {
-            "title": "Nişan (engagement)",
-            "text": "The Turkish engagement, with ring exchange and a family celebration, can be a party of its own — alongside the civil or free ceremony."
-          },
-          {
-            "title": "Gelin Çıkarma (bride's pick-up)",
-            "text": "Collecting the bride from her parents' home, with music and davul zurna on request. It can be combined with the couple's entrance into the hall."
+            "title": "Bride’s pick-up (gelin alma)",
+            "text": "The German family may be there for the first time. Tell them beforehand where to stand and when to come."
           },
           {
             "title": "First dance",
-            "text": "A first dance in the German tradition can be combined with a Turkish number or a halay start."
+            "text": "For many German guests it opens the dance floor. A halay can follow straight away."
           },
           {
-            "title": "Halay and chart hits in turns",
-            "text": "Halay rounds bring several generations onto the dance floor; the music then changes again so guests without halay experience can join in too."
+            "title": "Takı",
+            "text": "One sentence in German explains when and how gifts are presented. Nobody stands in the queue wondering."
+          },
+          {
+            "title": "Halay",
+            "text": "The announcement explicitly invites everyone. Those who do not know the steps join at the end."
+          },
+          {
+            "title": "Cake cutting and bouquet",
+            "text": "Some Turkish guests do not know the bouquet toss in this form. A short announcement calls the right people forward."
           }
         ]
       },
@@ -826,37 +1043,84 @@
         "title": "What couples want to know before booking",
         "items": [
           {
-            "q": "Do you play both kinds of music at German-Turkish weddings?",
-            "a": "Yes — that is exactly the core of a German-Turkish wedding. The repertoire covers Turkish pop, halay and Roman havası as well as German and international hits. How the mix is weighted is decided together in the planning call."
+            "q": "Does DJ Veys play Turkish and German music on the same evening?",
+            "a": "Yes. Halay, Roman Havası and Turkish pop alternate with German and international tracks. You decide in the planning call how much room each side gets."
           },
           {
-            "q": "Is the hosting bilingual?",
-            "a": "Yes. Hosting switches between German and Turkish, and English on request, so both families understand every part of the programme."
+            "q": "Is every announcement made twice?",
+            "a": "No, long repetition tires people. Important points come briefly in both languages. For speeches a short summary in the other language is often enough."
           },
           {
-            "q": "Can Kına Gecesi, engagement and wedding be booked together?",
-            "a": "Yes. Kına Gecesi, engagement (Nişan) and wedding each have their own dramaturgy and are part of the offer — individually or combined."
+            "q": "Our German guests do not know halay. Is that a problem?",
+            "a": "No. Before the first halay an announcement explains how to join. Anyone can link on at the end of the line."
           },
           {
-            "q": "What does a wedding DJ for a German-Turkish wedding cost?",
-            "a": "The same three packages as for any wedding apply, with playing time, equipment and extras on the packages page. Travel is included within 50 km of Stuttgart; your individual quote arrives within 24 hours."
+            "q": "Which package fits if ceremony and party are on the same day?",
+            "a": "Signature covers up to 10 hours and 150 guests and includes music for ceremony and reception. Above that, Prestige fits. Essential covers up to 6 hours and 80 guests."
           },
           {
-            "q": "How does planning work?",
-            "a": "In the planning call we clarify languages, traditions, running order, music requests and a possible do-not-play list. That way the evening is set before it begins, and both families know what to expect."
+            "q": "How do we combine the song wishes of both families?",
+            "a": "Collect a short list from each family and one shared do-not-play list. Veysel plans the blocks from these. You as the couple have the final say."
           }
         ]
       },
       "related": {
         "eyebrow": "More pages",
-        "title": "You may also like"
+        "title": "Other kinds of wedding"
       },
       "cta": {
         "eyebrow": "Date",
         "title": "Is your date still free?",
-        "subtitle": "Date, venue and approximate guest count are enough for the first step. The planning call then clarifies languages, traditions and running order.",
+        "subtitle": "Send the date, venue, guest count and which languages your guests speak. You hear about availability within 24 hours.",
         "button": "Check my date"
-      }
+      },
+      "sections": [
+        {
+          "title": "Which music plays when",
+          "paragraphs": [
+            "The mix runs in blocks, so the floor does not empty after a single song. The evening usually starts with the calmer part: ceremony, reception, dinner. Once people dance, the halay rounds get longer.",
+            "The order below is an example. Dinner shifts everything, a menu of several courses most of all. The <guideTimeline>sample timeline</guideTimeline> gives times you can adapt.",
+            "After a halay block the German side often returns to the floor more easily when a familiar song follows."
+          ],
+          "points": [
+            "Reception: calm music in both languages",
+            "Dinner: low volume, conversation first",
+            "First dance, then the first halay",
+            "Evening: halay, German hits and charts in blocks",
+            "Late: what the couple’s friends want to hear"
+          ]
+        },
+        {
+          "title": "Hosting in two languages without saying everything twice",
+          "paragraphs": [
+            "Hosting in one language leaves half the guests waiting. Translating every sentence costs time. <about>Veysel Durmuş</about> says what is needed briefly in both languages: what happens now and who is needed.",
+            "Think about who gives a speech and in which language. A friend of the couple can translate a few sentences. Before the first halay this is enough: everyone joins in, even first-timers. You find more answers in the <questions>frequently asked questions</questions>.",
+            "Also tell us how names are pronounced. A name said correctly matters to both families. Agree beforehand who translates the elders’ wishes if there are any."
+          ]
+        },
+        {
+          "title": "What the German side should know beforehand",
+          "paragraphs": [
+            "A few lines on the invitation or a chat takes away uncertainty. Nobody has to know the customs by heart. It helps if witnesses and parents know what is coming. You can forward them the <guideGuest>guide for guests at a Turkish wedding</guideGuest>.",
+            "If the witnesses join the first halay, others find the courage faster. Mixed tables also get both sides talking early."
+          ],
+          "points": [
+            "The party may be louder and longer than they are used to.",
+            "Dancing often starts well before late evening.",
+            "At the takı, guests give gold or money.",
+            "Anyone may join the halay.",
+            "The guest list is often larger than usual."
+          ]
+        },
+        {
+          "title": "What the Turkish side expects",
+          "paragraphs": [
+            "Parents and grandparents often have clear ideas: who stands where at the entrance, when the takı happens and which songs must not be missing. Ask them before the running order is written.",
+            "The German side often expects a punctual start and a clear programme. Both fit into one evening when every item has a fixed slot. The <guideTwoFamilies>guide for two families</guideTwoFamilies> shows where expectations usually differ. If an engagement or henna night comes first, see what belongs to a <turkishWedding>Turkish wedding</turkishWedding>.",
+            "A short talk with both sets of parents settles what is essential and what is open to change."
+          ]
+        }
+      ]
     },
     "turkish": {
       "meta": {
@@ -867,59 +1131,59 @@
       "hero": {
         "eyebrow": "Turkish wedding (Düğün) · Stuttgart & across Germany",
         "title": "Wedding DJ for Turkish weddings",
-        "subtitle": "Gelin çıkarma, davul zurna, halay and an evening hosted in Turkish — with equipment, live music and one point of contact. Playing for over {years} years, at more than {events} weddings and events."
+        "subtitle": "DJ, live music and hosting in Turkish for Kına, Nişan and düğün, from Stuttgart and across Germany. Veysel plays saz and guitar himself, and davul zurna can be planned in on request."
       },
       "intro": {
-        "eyebrow": "A düğün with dramaturgy",
-        "title": "What a Turkish wedding asks of the DJ",
-        "body": "A Turkish wedding (düğün) is rarely just one evening: Kına Gecesi, Nişan and the wedding itself each have their own running order, and the guest list can be large. On top come moments that need timing and a microphone — the entrance, the bride's pick-up, the gift ceremony. Veysel has played at Turkish and German-Turkish celebrations for over {years} years, plays saz and guitar live and hosts in Turkish, German and English."
+        "eyebrow": "From Nişan to the last halay",
+        "title": "What the DJ does at a Turkish wedding",
+        "body": "The DJ takes the guests from one custom to the next with music and a microphone. At a Turkish wedding these are often the bride’s pick-up, the entrance, the takı and many rounds of halay. Kına Gecesi and Nişan frequently have an evening of their own. Veysel hosts in Turkish, and in German or English too when the guests are mixed. He plays saz and guitar live, and a live orchestra with brass can join on request."
       },
       "pillars": {
         "eyebrow": "What sets it apart",
-        "title": "A Turkish celebration, one point of contact",
+        "title": "Music, hosting and equipment from one source",
         "items": [
           {
-            "title": "From Turkish pop to halay",
-            "text": "Turkish pop, halay classics and Roman havası; Turkish art music live on the saz on request. Plus international tracks so guests without Turkish roots dance along too."
+            "title": "Halay, Roman Havası, Arabesk",
+            "text": "Plus Turkish pop and, on request, Turkish art music live on the saz. Your requests and do-not-play songs are fixed before the day."
           },
           {
-            "title": "Gelin çıkarma, bando & davul zurna",
-            "text": "Traditions need timing: the bride's pick-up, davul zurna moments, bando and the couple's entrance are planned in the planning call — with a live orchestra including brass on request."
+            "title": "Davul zurna and bando",
+            "text": "Davul and zurna or a bando (brass band) on request. Time, space and the handover to the DJ are agreed in advance."
           },
           {
-            "title": "Hosting in Turkish",
-            "text": "Announcements, programme items and transitions in Turkish, and in German or English as well when guests are mixed. That keeps the room together."
+            "title": "Announcements in Turkish",
+            "text": "The entrance, takı and cake get a clear announcement. The tables at the back know what is happening too."
           }
         ]
       },
       "customs": {
         "eyebrow": "Typical running order",
-        "title": "Building blocks of a Turkish wedding",
-        "lead": "Order and weight differ by region and family. These building blocks come up often and are agreed together in the planning call.",
+        "title": "The customs of a Turkish wedding",
+        "lead": "Region and family decide what belongs. Leave out whatever is not customary in yours.",
         "items": [
           {
             "title": "Nişan (engagement)",
-            "text": "The engagement with ring exchange and a family celebration is often a party of its own, with its own music and programme."
+            "text": "The two families meet officially, often with a ring ceremony. The music is usually a little calmer than at the wedding."
           },
           {
             "title": "Kına Gecesi (henna night)",
-            "text": "The henna ceremony with emotional music, usually among family and friends. It has a very different mood from the wedding party."
+            "text": "The bride usually enters under a red veil and has henna placed in her hand. After the emotional songs the dancing starts."
           },
           {
-            "title": "Gelin Çıkarma (bride's pick-up)",
-            "text": "The bride is collected from her parents' home, with davul zurna or bando on request. A moment that gets its effect from music and timing."
+            "title": "Gelin alma (bride’s pick-up)",
+            "text": "The groom’s family fetches the bride from home. A red ribbon is often tied around her waist."
           },
           {
-            "title": "Entrance and opening",
-            "text": "The couple's entrance and first dance set the tone for the evening. Song, lighting mood and hosting are matched to each other."
+            "title": "Entrance and first dance",
+            "text": "The couple enter the hall to their song. Then they either dance alone or open straight away with halay."
           },
           {
             "title": "Takı ceremony",
-            "text": "Guests present gifts to the couple. The moment needs calm, a microphone and a clear announcement to stay dignified."
+            "text": "Guests pin gold and money on the couple. The host often announces whose turn it is."
           },
           {
-            "title": "Halay and dance programme",
-            "text": "Halay rounds connect several generations. The dance programme alternates between Turkish and international music so every guest finds a place on the dance floor."
+            "title": "Halay and Oyun Havası",
+            "text": "Halay is danced in a line or a circle. Newcomers join at the end."
           }
         ]
       },
@@ -928,96 +1192,163 @@
         "title": "What couples want to know before booking",
         "items": [
           {
-            "q": "Do you handle gelin çıkarma and davul zurna?",
-            "a": "Yes. Gelin çıkarma, bando and davul zurna are part of the offer and are timed in the planning call — with a live orchestra including brass on request."
+            "q": "Can we book Kına Gecesi and the wedding together?",
+            "a": "Yes. The two evenings can be booked together or separately. Give both dates in your enquiry and Veysel will check both."
           },
           {
-            "q": "Is the hosting in Turkish?",
-            "a": "Yes. Hosting is in Turkish, alternating with German when guests are mixed, and English on request."
+            "q": "Do davul and zurna come to the bride’s pick-up?",
+            "a": "On request the pick-up is planned with davul and zurna. Send us the address and time. Ask the Ordnungsamt beforehand what is possible outside the front door."
           },
           {
-            "q": "Do you also play Kına Gecesi and Nişan?",
-            "a": "Yes. Kına Gecesi, engagement (Nişan) and wedding each have their own dramaturgy and are taken on individually or combined."
+            "q": "Who hosts the takı?",
+            "a": "Veysel can lead the takı at the microphone, in Turkish and in German if needed. Your families decide whether names and gifts are read out."
+          },
+          {
+            "q": "Does Veysel play Turkish art music live?",
+            "a": "Yes. He accompanies Türk Sanat Müziği live on the saz, for example during dinner. We talk beforehand about the pieces your parents would like to hear."
           },
           {
             "q": "What does a DJ for a Turkish wedding cost?",
-            "a": "The same three packages as for any wedding apply, with playing time, equipment and extras on the packages page. Travel is included within 50 km of Stuttgart; your individual quote arrives within 24 hours."
-          },
-          {
-            "q": "Are you only bookable in Stuttgart or in other cities too?",
-            "a": "Bookings cover all of Baden-Württemberg and beyond, across Germany. Many cities in the region have their own pages with venues and travel details."
+            "a": "The price depends on the package, playing time, guest count and venue. Travel is included up to 50 km around Stuttgart. You hear about availability within 24 hours. The quote follows the planning call."
           }
         ]
       },
       "related": {
         "eyebrow": "More pages",
-        "title": "You may also like"
+        "title": "Other kinds of wedding"
       },
       "cta": {
         "eyebrow": "Date",
         "title": "Is your date still free?",
-        "subtitle": "Date, venue and approximate guest count are enough for the first step. The planning call then clarifies languages, traditions and running order.",
+        "subtitle": "Send the date, venue and guest count, plus the date of the henna night if you have one. You hear about availability within 24 hours.",
         "button": "Check my date"
-      }
+      },
+      "sections": [
+        {
+          "title": "What the DJ does in each moment",
+          "paragraphs": [
+            "The delicate point of the <guideGelinAlma>bride’s pick-up</guideGelinAlma> is the farewell at her parents’ home. The song and the person giving the cue are settled beforehand. In the hall, each custom then asks something different of the DJ.",
+            "The <guideSchedule>guide to the running order of a Turkish wedding</guideSchedule> shows the whole day as a timetable."
+          ],
+          "points": [
+            "Guests arriving: quiet music, so people can greet each other.",
+            "Entrance: an announcement, then the couple’s song in the agreed version.",
+            "Dinner: calm pieces, Turkish art music if you like.",
+            "Takı: the music steps back and the announcements lead.",
+            "Halay: long blocks with no gap between tracks.",
+            "Last halay: announced in good time, so everyone gets up once more."
+          ]
+        },
+        {
+          "title": "Kına Gecesi and wedding: two evenings",
+          "paragraphs": [
+            "The henna night needs its own song list. It starts quietly with the reception, the bride’s entrance and the henna ritual. Many families ask for ‘Yüksek Yüksek Tepelere’ here. Then the mood turns into a party, and that change has to be announced.",
+            "Today women and men celebrate together in many families. Agree with both sides early how you want it. The <guideKina>henna night guide</guideKina> explains the steps, and the <guideNisan>engagement guide</guideNisan> covers Nişan. You deal with the same person for every evening you book.",
+            "Leave no long gap between the ritual and the party, or nobody knows whether dancing may start."
+          ]
+        },
+        {
+          "title": "Takı ceremony: calm, microphone, order",
+          "paragraphs": [
+            "During the takı the room should know whose turn it is. The music is turned down or paused for that. It helps when a family member stands next to the microphone and gives the names.",
+            "With many guests the takı takes a long time. Schedule it so that nobody waits hungry and the first big halay does not slip late into the night.",
+            "Also tell us whether the two families are called one after the other or mixed. Then nobody has to argue at the microphone on the night."
+          ],
+          "points": [
+            "Who is called up first?",
+            "Are names and gifts read out loud?",
+            "Who looks after the gold and envelopes?",
+            "Which music plays underneath?"
+          ]
+        },
+        {
+          "title": "Music from halay to Turkish art music",
+          "paragraphs": [
+            "Halay is a dance, Roman Havası a musical style and davul zurna a pair of instruments. The <guideDavulZurna>guide to halay and davul zurna</guideDavulZurna> explains the difference. Add Oyun Havası such as ‘Erik Dalı’ or ‘Misket’, Arabesk and Turkish pop.",
+            "Families from the Black Sea, Central Anatolia or the south-east dance differently. So tell us where your parents come from. The <guideSongs>wedding song list</guideSongs> has classics you can tick off. For calmer stretches <about>Veysel Durmuş</about> plays the saz live.",
+            "Plan several halay blocks across the evening instead of one long one. Older guests then get time to sit down in between."
+          ]
+        },
+        {
+          "title": "What to settle beforehand",
+          "paragraphs": [
+            "The earlier these points are fixed, the calmer your day will be. Ask both sets of parents, as they often have their own expectations about the entrance, the takı and songs.",
+            "Compare playing time and contents in the <packages>three packages</packages>.",
+            "Ask the hall operator about the closing time, because their contract decides. This matters most if davul and zurna are to play late."
+          ],
+          "points": [
+            "Dates of Nişan, Kına and düğün",
+            "Venue and approximate guest count",
+            "Davul zurna: yes or no, and at which point",
+            "Songs for the entrance and the farewell",
+            "Do-not-play songs",
+            "How late the hall allows loud music"
+          ]
+        }
+      ]
     },
     "kurdish": {
       "meta": {
-        "title": "Kurdish Wedding DJ: Govend & Repertoire | DJ Veys",
+        "title": "Kurdish Wedding DJ Stuttgart: Govend | DJ Veys",
         "description": "Wedding DJ for Kurdish weddings: Kurdish repertoire, govend, engagement and henna night. Hosting in German, Turkish and English. Check your date."
       },
       "serviceType": "Wedding DJ for Kurdish weddings",
       "hero": {
         "eyebrow": "Kurdish wedding · Stuttgart & across Germany",
         "title": "Wedding DJ for Kurdish weddings",
-        "subtitle": "Kurdish repertoire, govend rounds and an evening that takes your family seriously — with equipment, live music and one point of contact. Playing for over {years} years, at more than {events} weddings and events."
+        "subtitle": "Kurdish repertoire and govend for engagement, henna night and wedding. Hosting is in German, Turkish and English, not in Kurdish."
       },
       "intro": {
-        "eyebrow": "Your celebration, your music",
-        "title": "What matters at a Kurdish wedding",
-        "body": "Kurdish weddings are lively, loud and full of dancing — and very different by region and family. That is why Veysel assumes nothing and asks instead. Kurdish repertoire is explicitly part of the offer for engagement, henna night and wedding; which songs, dances and running order matter to your family is settled in the planning call. For over {years} years Veysel has played in Stuttgart at celebrations where several musical worlds meet."
+        "eyebrow": "From Stuttgart and across Germany",
+        "title": "A DJ for Kurdish weddings in Stuttgart",
+        "body": "Govend from Amed sounds different from govend from Serhat or Behdinan. So Veysel first asks where your families come from and which songs must not be missing. The song list for engagement, henna night or wedding grows from that. He plays saz and guitar live, and a live orchestra with brass can join on request."
       },
       "pillars": {
         "eyebrow": "What sets it apart",
-        "title": "A conversation instead of assumptions",
+        "title": "Govend and repertoire agreed with your family",
         "items": [
           {
             "title": "Kurdish repertoire",
-            "text": "Kurdish music is part of the repertoire — alongside Turkish, German and international tracks for mixed guest lists. Your requests and do-not-plays are noted in advance."
+            "text": "Alongside Turkish, German and international tracks. Requests and do-not-play songs are noted in advance."
           },
           {
-            "title": "Govend and the dance floor",
-            "text": "Govend, the shared circle dance, is at the heart of many Kurdish celebrations. We plan enough space and the right music and don't let the dance floor run empty."
+            "title": "Long govend rounds",
+            "text": "Govend needs space and music that does not break off. Tracks follow each other without a gap."
           },
           {
-            "title": "Hosting in German, Turkish & English",
-            "text": "Hosting is in German, Turkish and English. What matters to you in the announcements we talk through beforehand, so it is clear what can be done."
+            "title": "Live saz",
+            "text": "For quiet moments and, on request, during dinner. Ask in advance about the pieces you would like Veysel to play live."
           }
         ]
       },
       "customs": {
         "eyebrow": "Typical running order",
-        "title": "Building blocks of a Kurdish wedding",
-        "lead": "Customs differ by region and family. These building blocks come up often — which of them belong to your celebration is up to you.",
+        "title": "The parts of a Kurdish wedding",
+        "lead": "Every family does it differently. You tell us what belongs in yours.",
         "items": [
           {
-            "title": "Engagement and henna night",
-            "text": "Engagement and henna night are often celebrations of their own, with their own music and mood. Both are part of the offer, individually or combined with the wedding."
+            "title": "Engagement",
+            "text": "Often a celebration of its own for both families. Conversation volume at first, govend later."
           },
           {
-            "title": "Welcoming the couple",
-            "text": "The bride's pick-up and the couple's entrance are accompanied by music in many families — with davul zurna on request."
+            "title": "Henna night",
+            "text": "The evening often starts quietly with the henna ritual. Dancing follows."
           },
           {
-            "title": "Govend",
-            "text": "The shared dance in a circle or a line connects generations. Music and space need enough reserve for it."
+            "title": "Bride’s pick-up",
+            "text": "In many families with music outside the house, with davul and zurna on request."
           },
           {
-            "title": "Mixed guests",
-            "text": "When guests with different languages and musical tastes celebrate together, the programme alternates between Kurdish, Turkish and international music."
+            "title": "The couple’s entrance",
+            "text": "A song you choose, for instance a Kurdish wedding song. It is announced in German and Turkish."
           },
           {
-            "title": "The family's requests",
-            "text": "Songs with special meaning for the families are collected in advance and placed at the right moments of the evening."
+            "title": "First govend",
+            "text": "It opens the dance floor. Tell us who leads the line."
+          },
+          {
+            "title": "Gifts to the couple",
+            "text": "If gold and money are presented openly in your family, this gets its own slot."
           }
         ]
       },
@@ -1026,37 +1357,83 @@
         "title": "What couples want to know before booking",
         "items": [
           {
-            "q": "Do you play Kurdish music?",
-            "a": "Yes. Kurdish repertoire is explicitly part of the offer for engagement, henna night and wedding. Which genres should take centre stage is discussed individually rather than assumed."
+            "q": "Do you play Kurdish music at our wedding?",
+            "a": "Yes. Kurdish repertoire is part of the offer for engagement, henna night and wedding. Send your most important songs in advance."
           },
           {
             "q": "Is the hosting in Kurdish?",
-            "a": "Hosting is in German, Turkish and English. If Kurdish announcements matter to you, we talk openly in the planning call about what can be done."
+            "a": "No. Veysel hosts in German, Turkish and English. Someone from your family can give a Kurdish welcome or speech at the microphone."
           },
           {
-            "q": "Are there davul zurna and govend rounds?",
-            "a": "Davul zurna can be planned in on request. Govend rounds are planned with fitting music and enough dance-floor space; we agree the details with you."
+            "q": "Our families come from different regions. How do you plan that?",
+            "a": "Each family names its region and songs. These become separate govend blocks that take turns. Neither side misses out."
           },
           {
-            "q": "Do you also take on engagements and henna nights?",
-            "a": "Yes. Engagement, henna night and wedding are part of the offer — individually or combined."
+            "q": "We expect a very large number of guests. Is the equipment enough?",
+            "a": "For 150 guests and more there is the Prestige package, with a technician on site and a visit to the venue. Name the hall and guest count in your enquiry."
           },
           {
-            "q": "What does a wedding DJ cost and where can I book you?",
-            "a": "The same three packages as for any wedding apply, visible on the packages page. Travel is included within 50 km of Stuttgart, and bookings cover all of Baden-Württemberg and across Germany; your individual quote arrives within 24 hours."
+            "q": "Do you come to weddings outside Stuttgart?",
+            "a": "Yes, Veysel can be booked across Germany. Travel is included up to 50 km around Stuttgart. Further away, distance and overnight stay are listed separately in the quote."
           }
         ]
       },
       "related": {
         "eyebrow": "More pages",
-        "title": "You may also like"
+        "title": "Other kinds of wedding"
       },
       "cta": {
         "eyebrow": "Date",
         "title": "Is your date still free?",
-        "subtitle": "Date, venue and approximate guest count are enough for the first step. The planning call then clarifies languages, traditions and running order.",
+        "subtitle": "Send the date, venue, guest count and your families’ region. You hear about availability within 24 hours.",
         "button": "Check my date"
-      }
+      },
+      "sections": [
+        {
+          "title": "Govend and repertoire",
+          "paragraphs": [
+            "Govend carries the evening. It is danced in a line or a circle, by children and grandmothers alike. The DJ holds the tempo and links tracks without a gap. If the music breaks off, the line falls apart.",
+            "The <guideSongs>song list with Kurdish classics</guideSongs> names eight tracks often played at these weddings. Tick the ones that suit you and add the rest."
+          ],
+          "points": [
+            "‘Delilo’ often opens the first govend.",
+            "‘Şemame’ stands for a fast govend.",
+            "‘Le Buke’ by Rojda suits the entrance or a govend.",
+            "‘Zer Mircan’ by Agire Jiyan is another govend track."
+          ]
+        },
+        {
+          "title": "We ask about your region first",
+          "paragraphs": [
+            "Amed, Serhat and Behdinan sound different. A general hit list therefore often misses both families. Answer these questions before the wedding, ideally with your parents.",
+            "An old recording from a family celebration helps more than a description. A link or a short video is enough.",
+            "Send your answers a few weeks before the day. That leaves time to find missing tracks."
+          ],
+          "points": [
+            "Which region does each family come from?",
+            "Which singers do your parents listen to?",
+            "Which dance must not be missing?",
+            "Which songs must never be played?",
+            "Who leads the first govend?"
+          ]
+        },
+        {
+          "title": "The language of hosting",
+          "paragraphs": [
+            "<about>Veysel Durmuş</about> hosts in German, Turkish and English. He does not host in Kurdish. You should know this before booking, especially if older relatives speak mainly Kurdish.",
+            "A good solution is a family member who says certain things in Kurdish: the welcome, speeches, the call for gifts. The DJ hands over the microphone and the cue. That keeps the running order with one person. The <process>booking steps</process> show how it works from enquiry to wedding.",
+            "Decide beforehand who that is and give them the running order. Writing the sentences down beforehand helps."
+          ]
+        },
+        {
+          "title": "Mixed guests",
+          "paragraphs": [
+            "Many weddings bring Kurdish, Turkish and German guests together. Then the blocks take turns: govend, halay with Turkish tracks, then pop and charts. The right share for each depends on your guest list.",
+            "Say in advance if certain songs or announcements are sensitive for one side. A short list is enough. For the Turkish side, look at the <turkishWedding>customs of a Turkish wedding</turkishWedding>. The <guideDavulZurna>guide to davul zurna and halay</guideDavulZurna> explains the live instruments.",
+            "Name one person in each family for song requests and tell us who they are. Then nobody has to negotiate at the DJ desk during the party."
+          ]
+        }
+      ]
     }
   },
   "turkishDj": {
@@ -1067,28 +1444,28 @@
     "hero": {
       "eyebrow": "Turkish DJ · Stuttgart & Baden-Württemberg",
       "title": "Turkish DJ in Stuttgart – for Turkish and German-Turkish weddings",
-      "subtitle": "Halay alongside the current charts, gelin çıkarma before the first dance, and hosting that moves between Turkish and German without losing either half of the room. {years}+ years in the job, {events}+ weddings and events in total."
+      "subtitle": "DJ Veys is a Turkish DJ from Stuttgart-Obertürkheim. He hosts in Turkish and German and plays saz and guitar live. Travel is included within 50 km."
     },
     "intro": {
       "eyebrow": "Two cultures, one evening",
-      "title": "Why a Turkish wedding needs its own DJ approach",
-      "body": "A Turkish or German-Turkish wedding follows its own dramaturgy: the grand entrance, halay circles with three generations dancing at once, kına moments that give you goosebumps — and in between, guests expecting German and international music. Veysel lives in Stuttgart, is at home in exactly this mix, and has played celebrations where both musical worlds meet for over {years} years — as a DJ, as a live musician on saz and guitar, and with a live orchestra including horns."
+      "title": "DJ, musician and host for your celebration in Stuttgart",
+      "body": "Veysel looks after the music, the microphone and the equipment. He has played for over {years} years, at more than {events} weddings and events. You plan the halay, the takı ceremony, the first dance and the songs for your German guests with one person."
     },
     "pillars": {
       "eyebrow": "What makes the difference",
-      "title": "Two musical worlds, one standard",
+      "title": "Repertoire, live music and hosting",
       "items": {
         "repertoire": {
-          "title": "Halay to charts",
-          "text": "Turkish pop, halay classics and Roman havası sit alongside German and international charts as equals. The floor gets read for both crowds at once — neither half of the room has to wait for its music."
+          "title": "Turkish and German music",
+          "text": "Turkish pop, halay, Roman havası and Arabesk sit beside German and international charts. Kurdish songs are part of the repertoire too."
         },
         "traditions": {
-          "title": "Gelin çıkarma, davul zurna & kına",
-          "text": "Traditions need timing: the couple's entrance, davul-zurna moments, the kına ceremony. The running order and transitions are planned to the minute in the planning call — with live orchestra and horns if you wish."
+          "title": "Saz and guitar, live",
+          "text": "Veysel plays both instruments himself, including Turkish art music. For a fuller stage you can add a live orchestra with horns."
         },
         "hosting": {
-          "title": "Hosting in Turkish & German",
-          "text": "Both families should follow every part of the programme. Hosting switches fluently between Turkish and German — English on request — so nobody feels like a second-class guest."
+          "title": "Hosting in three languages",
+          "text": "He announces the entrance, the takı and the cake in Turkish and German. He adds English when your guests need it."
         }
       }
     },
@@ -1101,7 +1478,7 @@
     "cities": {
       "eyebrow": "Service area",
       "title": "Turkish DJ for Stuttgart and the region",
-      "lead": "Stuttgart is home base — plus the cities of the region, many with their own page covering venues and travel.",
+      "lead": "Stuttgart is home. The towns of the region have their own pages on venues and travel. Distances are as the crow flies from Stuttgart.",
       "bwLink": "Turkish DJ across Baden-Württemberg — see the state page",
       "deLink": "Turkish wedding DJ across Germany — to the Germany page",
       "germanTurkishLink": "DJ for German-Turkish weddings — to the dedicated page"
@@ -1111,29 +1488,84 @@
       "title": "What couples ask before booking",
       "items": [
         {
-          "q": "Does a Turkish DJ also play German and international music?",
-          "a": "Yes — that is the heart of a German-Turkish wedding. The repertoire covers Turkish pop, halay and Roman havası as much as German and international charts. How the mix is weighted is decided together in the planning call."
+          "q": "When does davul zurna fit, and what should we watch out for?",
+          "a": "It suits the bride pick-up, the entrance into the hall and the ceremonies at a nişan or kına night. Outdoors, think of the neighbours and quiet hours, often from 10 pm. Indoors, the venue’s rules apply."
         },
         {
-          "q": "Do you also cover kına gecesi and engagements?",
-          "a": "Yes. Kına gecesi, engagement (nişan) and the wedding each have their own dramaturgy — from the music for the henna ceremony to the evening's programme. All three are a fixed part of the offer, on their own or combined."
+          "q": "What is included when you book a Turkish DJ in Stuttgart?",
+          "a": "Essential covers up to 6 hours and 80 guests, Signature up to 10 hours and 150 guests. Prestige has no fixed time limit. All three include sound and lights, with travel up to 50 km."
         },
         {
-          "q": "What does a Turkish DJ in Stuttgart cost?",
-          "a": "The packages are the same as for any wedding: three clear packages with playing time, equipment and extras, listed on the packages page. Travel within 50 km of Stuttgart is included; your individual quote arrives within 24 hours."
+          "q": "Do you also play at kına nights and engagements?",
+          "a": "Yes, on their own or together with the wedding. For the kına night you agree the henna songs and the order with both families beforehand. A nişan is usually about rings, speeches and dancing."
         },
         {
-          "q": "Are you only available in Stuttgart, or in other cities too?",
-          "a": "Bookings cover all of Baden-Württemberg — from Ludwigsburg and Esslingen to Karlsruhe and Mannheim — and Germany-wide beyond that. Many cities in the region have their own page with venues and travel details."
+          "q": "Can Veysel be there for the bride pick-up?",
+          "a": "Gelin alma and gelin çıkarma can be part of the programme on request, also with davul and zurna. Give the time and both addresses in your enquiry. That shows how the morning fits with the evening."
+        },
+        {
+          "q": "How soon will we know whether our date is free?",
+          "a": "You hear back on availability within 24 hours. The quote follows after the planning call. The date is booked once the written contract is in place."
         }
       ]
     },
     "cta": {
       "eyebrow": "Date",
-      "title": "Düğün, kına or nişan — is your date still free?",
+      "title": "Düğün, kına or nişan: is your date still free?",
       "subtitle": "The date, the venue and a rough guest count are enough to start. Languages, traditions and the running order are settled in the planning call.",
       "button": "Check availability"
-    }
+    },
+    "sections": [
+      {
+        "title": "Live Turkish music in Stuttgart: saz, guitar and orchestra",
+        "paragraphs": [
+          "<about>Veysel Durmuş</about> has played saz and guitar since childhood. At your party he moves between the decks and his instrument. A folk song at the family table can carry on as a halay on the dance floor.",
+          "Quieter parts of the day suit live music: the reception, the meal or the henna night. He plays Turkish art music on the saz for these.",
+          "For large halls you can add a live orchestra with horns. Mention it early, because the players need room on stage. You choose which <services>wedding services</services> to combine. If you are weighing a band against a DJ, read <guideBand>DJ, live band or both</guideBand>. Photos of the stage and equipment are in the <gallery>gallery</gallery>."
+        ]
+      },
+      {
+        "title": "Davul zurna in Stuttgart",
+        "paragraphs": [
+          "Davul and zurna are loud, so they work best at a few planned moments. Typical ones are the bride pick-up, the entrance and the start of a halay. On request they are written into your running order.",
+          "Take care outdoors. The City of Stuttgart does not allow drums as street music in the central pedestrian zone. Whether that covers a short bride pick-up at the front door is not laid down. Ask the public order office first. For night-time rules, see <guideNoise>closing hours in Baden-Württemberg</guideNoise>.",
+          "The custom is explained in <guideDavulZurna>davul zurna, halay and Roman havası</guideDavulZurna>. For the morning at the bride’s home, read about <guideGelinAlma>gelin alma music</guideGelinAlma>."
+        ]
+      },
+      {
+        "title": "Halay, Roman havası, Arabesk and charts",
+        "paragraphs": [
+          "Grandparents, cousins and colleagues often share one room. So the music runs in blocks. A halay gets enough time, then pop or German favourites follow.",
+          "Before the day you list the songs you want and the ones you never want to hear. Tell us where your families come from as well. That decides which dances fill the floor. The <guideSongs>wedding song list</guideSongs> has ideas for both sides.",
+          "For mixed families, look at the <germanTurkishWedding>German-Turkish wedding</germanTurkishWedding> page. The customs and their order are on the <turkishWedding>Turkish wedding</turkishWedding> page."
+        ]
+      },
+      {
+        "title": "What shapes the price and what you get",
+        "paragraphs": [
+          "The price depends on playing time, guest numbers and equipment. For typical market ranges, which are not DJ Veys’s prices, read <guideCost>what a wedding DJ costs</guideCost>. Your own quote follows the planning call. The <packages>three packages</packages> include the following."
+        ],
+        "points": [
+          "Essential: up to 6 hours, up to 80 guests, basic dance floor lights and a wireless microphone",
+          "Signature: up to 10 hours, up to 150 guests, floor uplighters, a second speaker set, ceremony and reception music",
+          "Prestige: no fixed limit, 150 guests and more, moving lights, haze, a technician on site and a site visit",
+          "Travel: included within 50 km of Stuttgart, with spare equipment always on hand",
+          "Live orchestra and davul zurna: on request, listed in the quote"
+        ]
+      },
+      {
+        "title": "Halls and finishing times around Stuttgart",
+        "paragraphs": [
+          "Your guest number decides the hall. These figures come from the venues themselves and are for orientation only. We do not recommend any of them.",
+          "Ask each hall when the music has to stop. Licensed premises in Baden-Württemberg have closing hours, and your hire contract may end sooner. The rules are set out in the <guideNoise>noise and closing-time guide</guideNoise>. The guide to <guideAcoustics>acoustics in a wedding hall</guideAcoustics> shows how you can test the sound yourself."
+        ],
+        "points": [
+          "Mahrem Eventlocation, Stuttgart-Ost: 150 seated or 300 standing according to its own site, with stage and sound system",
+          "Masaal Eventlocation, Filderstadt: Palace hall up to 1,000 and Suite up to 400 guests according to its own site",
+          "White Event Palast, Kirchheim unter Teck: 100 to 1,000 guests and 165 parking spaces according to its own site"
+        ]
+      }
+    ]
   },
   "turkishDjBw": {
     "meta": {
@@ -1143,35 +1575,35 @@
     "hero": {
       "eyebrow": "Turkish DJ · Baden-Württemberg",
       "title": "Turkish DJ across Baden-Württemberg",
-      "subtitle": "Halay in Karlsruhe, kına gecesi in Heilbronn, a German-Turkish wedding by Lake Constance: the same repertoire, the same equipment and hosting that moves between Turkish and German — in every city of the state. {years}+ years, {events}+ celebrations."
+      "subtitle": "A Turkish wedding DJ from Stuttgart for all of Baden-Württemberg. Travel is included up to 50 km; beyond that the quote shows it up front."
     },
     "intro": {
       "eyebrow": "At home across the state",
-      "title": "Why a Turkish wedding here doesn't depend on the city",
-      "body": "Turkish families in Baden-Württemberg don't only live in Stuttgart — celebrations happen in Mannheim and Karlsruhe just as much as in Heilbronn, Reutlingen or Pforzheim. What changes with the city is the venue and the travel; what stays the same is the standard: the grand entrance, halay circles spanning three generations, a kına moment that gives you goosebumps, and guests who expect German and international music alongside. Veysel covers the whole state from Stuttgart — as a DJ, as a live musician on saz and guitar, and with a live orchestra including horns, for over {years} years."
+      "title": "What changes when you celebrate outside Stuttgart",
+      "body": "You book halay, kına and hosting in two languages for Ulm in the same way as for Heilbronn. The differences are the journey, the hall and the town’s rules. Settle all three before you commit."
     },
     "pillars": {
       "eyebrow": "What holds across the state",
-      "title": "The same Turkish programme, whatever the city",
+      "title": "Journey, programme and hall",
       "items": {
         "reach": {
-          "title": "Travel across the state",
-          "text": "Within 50 km of Stuttgart, travel is included in the packages; beyond that it appears as its own line in the quote before you sign. Bookings run from Ludwigsburg to Lake Constance — the commitment covers the whole state, not just the neighbouring towns."
+          "title": "Travel in writing first",
+          "text": "If your hall is more than 50 km away, the quote lists the distance and any overnight stay as separate items."
         },
         "program": {
-          "title": "Traditions travel along",
-          "text": "Gelin çıkarma, davul-zurna moments, the kına ceremony: the dramaturgy of a Turkish celebration depends on preparation, not on the city. The running order is planned to the minute in the planning call — in Mannheim as in Esslingen, with live orchestra if you wish."
+          "title": "Nişan, kına and wedding",
+          "text": "Book one evening or several. For each date you set the music, ceremonies and announcements separately."
         },
         "families": {
-          "title": "Both families, one evening",
-          "text": "When one family arrives from the Stuttgart region and the other from Karlsruhe, the room still ends the night dancing together. Hosting switches fluently between Turkish and German — English on request — and carries both halves through every part of the programme."
+          "title": "His own system for your hall",
+          "text": "The large sound and light system travels by van. A second laptop, a spare controller and a reserve amplifier come along."
         }
       }
     },
     "cities": {
       "eyebrow": "Cities",
       "title": "A Turkish DJ in your city",
-      "lead": "Each of these cities has its own wedding page covering venues, travel and the questions that come up there — and Stuttgart has a dedicated page on the Turkish offer.",
+      "lead": "Each of these cities has its own wedding page on venues, travel and the questions that come up there. Stuttgart has a dedicated page on the Turkish offer. Distances are as the crow flies from Stuttgart.",
       "stuttgartLink": "Turkish DJ Stuttgart — see the dedicated page",
       "note": "Your town not listed? That doesn't mean it's too far — just ask about the date directly."
     },
@@ -1205,7 +1637,7 @@
           "towns": "Ravensburg, Singen, Radolfzell, Überlingen, Weingarten"
         }
       ],
-      "note": "Your town not named? The list is examples, not a boundary — what matters is the distance, and that is always in the quote up front.",
+      "note": "Is your town missing? The list only gives examples. What counts is the distance, and the quote shows it up front.",
       "deLink": "Outside Baden-Württemberg too — see the Germany page"
     },
     "faq": {
@@ -1213,20 +1645,20 @@
       "title": "A Turkish DJ statewide — what couples ask",
       "items": [
         {
-          "q": "What makes a Turkish DJ different — isn't a regular wedding DJ enough?",
-          "a": "The difference is repertoire and dramaturgy: halay circles, gelin çıkarma and kına moments call for their own musical knowledge and their own timing, and the hosting has to move between Turkish and German. A DJ who brings both has nothing to improvise on the night — which is why this offer stands as its own page next to the classic wedding DJ."
+          "q": "Will you look at our hall beforehand?",
+          "a": "A site visit is part of the Prestige package. For the other packages, photos, a floor plan and a contact at the venue help. Ask the hall about power points and the loading route too."
         },
         {
-          "q": "Kına gecesi and the wedding are in different cities — does that work?",
-          "a": "Yes. The henna night in one city, the wedding in another — for the planning that is simply two dates and two journeys, and both appear in the quote up front. Music, equipment and hosting stay in one hand on both evenings, planned in the same call."
+          "q": "Do we need to hire equipment from the venue?",
+          "a": "No, sound and lights come with the packages. If your venue requires you to use its built-in system, say so in your enquiry. The connection is then checked in advance."
         },
         {
-          "q": "Our town doesn't have its own page on this site — is it outside the service area?",
-          "a": "No. Dedicated pages exist for the largest cities; bookings cover the whole state. Without its own page, a town only lacks the local detail — the process and the quote work exactly the same: name the place, and the exact distance appears in the written quote."
+          "q": "Is the system big enough for 300 guests or more?",
+          "a": "The Prestige package is meant for more than 150 guests. It covers several sound zones and keeps a technician there all evening. Give the guest number and the hall in your enquiry."
         },
         {
-          "q": "How early should you book a Turkish DJ in Baden-Württemberg?",
-          "a": "Popular summer Saturdays go early — the sooner the date is fixed, the better. The date, the city and a rough guest count are enough for the enquiry; you usually hear back on availability within 24 hours."
+          "q": "When should we enquire for a date in Baden-Württemberg?",
+          "a": "Get in touch once your date and hall are fixed, ideally a year or more ahead for summer Saturdays. The date, the place and a rough guest count are enough to start."
         }
       ]
     },
@@ -1235,38 +1667,86 @@
       "title": "From Stuttgart to Lake Constance — is your date still free?",
       "subtitle": "The date, the city and a rough guest count are enough to start. Languages, traditions and the running order are settled in the planning call.",
       "button": "Check availability"
-    }
+    },
+    "sections": [
+      {
+        "title": "Travel: up to 50 km and beyond",
+        "paragraphs": [
+          "The starting point is Stuttgart-Obertürkheim. Travel up to 50 km is included in the <packages>packages</packages>. Further out, the quote shows the distance before you commit. The figures below are road distances to the town centre, without traffic. Your hall may be nearer or further."
+        ],
+        "points": [
+          "Esslingen: about 5 km, inside the included distance",
+          "Ludwigsburg: about 20 km, also included",
+          "Reutlingen: about 46 km, still under the limit",
+          "Karlsruhe: about 90 km, travel appears in the quote",
+          "Mannheim: about 138 km, any overnight stay is agreed in advance. For the steps, see <process>how booking works</process>"
+        ]
+      },
+      {
+        "title": "Closing hours and quiet hours in Baden-Württemberg",
+        "paragraphs": [
+          "For bars and restaurants, closing hours begin at 3 am on weeknights. On the nights into Saturday and Sunday they begin at 5 am. Both end at 6 am. This is only the outer frame, as your hall contract decides. Going on longer is only possible if the venue applies to the city for extended hours. More answers are in the <questions>common questions</questions>.",
+          "Towns add their own rules. These can call for closed windows or quieter music in the evening."
+        ],
+        "points": [
+          "Heilbronn: quiet hours start at 11 pm from April to September, otherwise at 10 pm",
+          "Pforzheim: indoor music must not disturb outside, especially after 10 pm, or 11 pm on Fridays and Saturdays",
+          "Karlsruhe: in residential areas, windows and doors stay shut after 10 pm if music carries outside",
+          "More detail: the <guideNoise>closing hours and noise guide</guideNoise>"
+        ]
+      },
+      {
+        "title": "Large halls outside Stuttgart",
+        "paragraphs": [
+          "Turkish weddings often have long guest lists. These venues state their own capacity. The list is for orientation and is not a recommendation."
+        ],
+        "points": [
+          "Harmonie Heilbronn, Theodor-Heuss-Saal: 1,000 banquet seats according to its own site, partial hall 500",
+          "Osterfeldhalle, Esslingen-Berkheim: 500 banquet seats according to its own site, 669 with the extension",
+          "Achalm Hof, Reutlingen: about 280 at tables according to its own site, finish at 3 am, no confetti",
+          "For more than 150 guests there is <packages>Prestige with a site visit</packages>. Send your questions with your <booking>enquiry</booking>"
+        ]
+      },
+      {
+        "title": "Kına night in one town, wedding in another",
+        "paragraphs": [
+          "Say the bride lives in Karlsruhe and the wedding is in Stuttgart. A plan like this works well. For the booking it counts as two dates and two journeys. The quote shows travel for each.",
+          "For each evening, note who is organising it and which songs matter. A kına night often includes the henna ceremony and dance tunes for the women of both families. To prepare, read the <guideKina>kına night guide</guideKina>.",
+          "If one family is German, the host explains the customs briefly. Ideas are in <guideTwoFamilies>two families, one wedding</guideTwoFamilies>. If you are only celebrating in Stuttgart, the <turkishDj>Turkish DJ Stuttgart</turkishDj> page covers halls and the offer."
+        ]
+      }
+    ]
   },
   "turkishDjDe": {
     "meta": {
-      "title": "Turkish Wedding DJ Germany – Kına & Nişan | DJ Veys",
-      "description": "Turkish and German-Turkish wedding DJ, bookable across Germany: weddings, kına and nişan, hosted in Turkish and German. Request your date now."
+      "title": "Turkish DJ Germany: Wedding, Kına & Nişan | DJ Veys",
+      "description": "Turkish DJ for weddings, Kına and Nişan across Germany: halay, davul zurna, hosting in Turkish and German. Travel from Stuttgart. Enquire now."
     },
     "hero": {
       "eyebrow": "Turkish DJ · Germany-wide",
-      "title": "Turkish DJ for all of Germany",
-      "subtitle": "Munich or Berlin, Frankfurt or Hamburg: halay, gelin çıkarma and hosting in Turkish and German all travel with him — from Stuttgart, backed by {years}+ years and {events}+ celebrations."
+      "title": "Turkish DJ for all of Germany: wedding, Kına & Nişan",
+      "subtitle": "You can book DJ Veys anywhere in Germany. Travel and, if needed, an overnight stay are in the quote before you commit."
     },
     "intro": {
       "eyebrow": "One niche, a whole country",
-      "title": "Why couples book a Turkish DJ from another city",
-      "body": "Turkish and German-Turkish weddings are celebrated all over Germany — from Berlin via Cologne and the Ruhr to Frankfurt and Munich. Couples searching for that kind of DJ rarely want \"whoever is local\"; they want someone who can read a halay circle, knows the kına dramaturgy and hosts fluently in Turkish and German. That is exactly what gets booked across city limits: Veysel lives in Stuttgart and is bookable Germany-wide — as a DJ, live musician on saz and guitar, and with a live orchestra, for over {years} years."
+      "title": "A Turkish wedding DJ, even far from Stuttgart",
+      "body": "Your party is in Bavaria, on the Rhine or up north. Veysel travels from Stuttgart to DJ, play saz and guitar and host in Turkish and German. You know in advance which equipment he brings and which is hired locally."
     },
     "pillars": {
       "eyebrow": "Across long distances",
-      "title": "What makes booking from afar practical",
+      "title": "Quote, equipment and contact",
       "items": {
         "logistics": {
-          "title": "Travel and overnight stay are in the quote",
-          "text": "Whether Munich or Berlin: the journey appears as its own line in the written quote — together with an overnight stay when the party runs into the night. For very long distances, equipment can be hired locally instead of hauling the rig across the country; that too is decided before you sign, not after."
+          "title": "Travel listed separately",
+          "text": "Distance and accommodation appear apart from the package price. You can see what the journey adds."
         },
         "program": {
-          "title": "The programme doesn't shrink with distance",
-          "text": "Halay alongside the charts, gelin çıkarma before the first dance, the kına ceremony with its own dramaturgy: the running order is planned to the minute in the planning call and is the same in Hamburg as in Stuttgart — with live orchestra and horns if you wish."
+          "title": "His system or local hire",
+          "text": "Depending on the distance, the equipment comes by van or from a hire firm near you. You decide this before booking."
         },
         "oneSupplier": {
-          "title": "One supplier instead of three",
-          "text": "DJ, live music on saz and guitar, hosting in German, Turkish and English, and the event equipment come from one supplier. For a celebration far from home that means one planning call, one contract, one point of contact — instead of coordinating three separate vendors from a distance."
+          "title": "One contract for everything",
+          "text": "You arrange the DJ set, live saz and guitar, hosting and equipment with one person."
         }
       }
     },
@@ -1304,7 +1784,7 @@
           "towns": "Strasbourg, Colmar, Basel, Zurich"
         }
       ],
-      "note": "Your city not named? The list is examples — what matters is the date, not the postcode.",
+      "note": "Is your city missing? These are only examples. Send your date and venue.",
       "bwLink": "Baden-Württemberg with all its city pages — see the state page",
       "stuttgartLink": "Turkish DJ Stuttgart — see the home-base page",
       "germanTurkishLink": "DJ for German-Turkish weddings — to the dedicated page"
@@ -1314,16 +1794,24 @@
       "title": "Booking from another city — what couples ask",
       "items": [
         {
-          "q": "How does a booking in Munich or Berlin work when the DJ is based in Stuttgart?",
-          "a": "Exactly like one in Stuttgart — only the logistics are added. The planning call happens by video or phone anyway; travel, an overnight stay where needed, and local equipment hire for very long distances all appear as their own lines in the written quote before you commit."
+          "q": "How far does DJ Veys travel?",
+          "a": "All over Germany and elsewhere in Europe. For scale, by road from Stuttgart it is about 220 km to Munich, 370 km to Cologne and 670 km to Hamburg."
         },
         {
-          "q": "Is the full Turkish programme available in Hamburg or Cologne too?",
-          "a": "Yes — that is the point of booking across city limits. Halay, gelin çıkarma, the kına dramaturgy and hosting in Turkish and German depend on preparation, not on the city. What gets played where is set in the planning call; distance changes none of it."
+          "q": "How late can the party go on?",
+          "a": "Your hall contract decides first, then state law and the local council. Essential includes up to 6 hours of playing time and Signature up to 10. Prestige has no fixed limit."
         },
         {
-          "q": "Why book a DJ from Stuttgart instead of a local one?",
-          "a": "If a local DJ covers the programme you want, that is a fine choice. Booking from afar makes sense when the combination counts: Turkish and international repertoire, live music on saz and guitar, a live orchestra and trilingual hosting from one supplier — with travel that sits transparently in the quote."
+          "q": "What is added to the package over a long distance?",
+          "a": "Travel beyond 50 km and, if needed, an overnight stay. If sound or lights are hired locally, that appears in the quote as well. You decide after seeing it."
+        },
+        {
+          "q": "Do we have to meet in Stuttgart first?",
+          "a": "No, planning works by video or phone. Send photos of the hall, your timings and your song wishes. Open points are settled on the call."
+        },
+        {
+          "q": "What happens if equipment fails far from home?",
+          "a": "Spares always travel: a second laptop, a spare controller and a reserve amplifier. With hired equipment, you agree beforehand whom to reach at the hire firm."
         }
       ]
     },
@@ -1332,7 +1820,59 @@
       "title": "From Stuttgart to your city — is your date still free?",
       "subtitle": "The date, the city and a rough guest count are enough to start. Logistics, languages and the running order are settled in the planning call.",
       "button": "Check availability"
-    }
+    },
+    "sections": [
+      {
+        "title": "How booking works outside the Stuttgart region",
+        "paragraphs": [
+          "Send the date, city, venue and rough guest number through the <booking>enquiry form</booking>. Within 24 hours you hear whether the day is free.",
+          "A video or phone call follows. It covers the running order, music, languages and the hall. You then receive a written quote with every item. The contract fixes the date.",
+          "The four steps are shown on the <process>booking process</process> page. To match playing time to your day, compare the <packages>packages</packages>. For a long journey, agree the set-up time with your venue. Set-up happens two to three hours before the first guests and does not count as playing time."
+        ]
+      },
+      {
+        "title": "How late you may celebrate, state by state",
+        "paragraphs": [
+          "Closing hours apply to licensed premises and differ between states. Local councils may set other times. Your hire contract says how long the hall stays open. There is a separate guide for <guideNoise>Baden-Württemberg</guideNoise>."
+        ],
+        "points": [
+          "Baden-Württemberg: from 3 am, or 5 am on nights into Saturday and Sunday, until 6 am",
+          "Bavaria: 5 am to 6 am, with none on New Year’s night",
+          "North Rhine-Westphalia: 5 am to 6 am unless the town rules otherwise",
+          "Hamburg: 5 am to 6 am on Sunday to Thursday nights, none on Friday and Saturday nights",
+          "Elsewhere, ask the venue or the public order office. More answers are in the <questions>common questions</questions>"
+        ]
+      },
+      {
+        "title": "His own system or hire on the spot",
+        "paragraphs": [
+          "DJ Veys’s large system is driven in a van. It can come to places reached by road. On very long journeys, hiring nearby may make more sense. The quote states which applies.",
+          "If Veysel flies, he brings the essentials. Sound and lights are then hired locally. So ask your venue early what is built in.",
+          "Veysel also rents out sound and light equipment, listed under <services>services</services>. If you are celebrating abroad, see <europe>wedding DJ in Europe</europe>. Travel and lodging are covered in <guideTravel>booking a DJ for a destination wedding</guideTravel>. A few photos of the power points and the loading door make this easier."
+        ]
+      },
+      {
+        "title": "Planning from a distance",
+        "paragraphs": [
+          "The evening can be prepared in detail without meeting. You get a list for must-play songs, wishes and songs to avoid. The timings for the entrance, meal, takı and cake go in as well.",
+          "Also name the people who may decide things on the day. It could be a bridesmaid or an uncle. Then nobody has to ask the couple.",
+          "For timings, use the <guideTimeline>sample wedding timeline</guideTimeline>. The order of customs is in <guideSchedule>Turkish wedding schedule and music</guideSchedule>. If an engagement comes first, read the <guideNisan>nişan guide</guideNisan>. If anything changes, send a short written note. Then everyone works from the same plan."
+        ]
+      },
+      {
+        "title": "Weddings DJ Veys has played",
+        "paragraphs": [
+          "Here are four examples with date, place and guest number. Photos and details are on the <weddings>real weddings</weddings> page. For your city, enquire with the date and venue."
+        ],
+        "points": [
+          "Aalen, Ostertag: 70 guests, 12 December 2026",
+          "Stuttgart, Masaal: 200 guests, 7 November 2026",
+          "Ludwigsburg, Hochberg Location: 350 guests, 8 November 2025",
+          "Hostivice near Prague: 40 guests, 25 January 2025",
+          "More photos and videos are in the <gallery>gallery</gallery>, and you can meet the person at the decks on the page about <about>Veysel Durmuş</about>"
+        ]
+      }
+    ]
   },
   "answers": {
     "hero": {
@@ -1342,8 +1882,8 @@
     },
     "entity": "DJ Veys is the wedding-DJ, live-music and hosting service of {owner}, based in {city}, Germany. For over {years} years he has accompanied weddings and events across Baden-Württemberg, Germany and Europe, hosting live in German, Turkish and English, with a focus on German-Turkish, Turkish and multicultural weddings. He has played over {events}+ celebrations so far — as a DJ, a live musician on saz and guitar, and with a live band including horns.",
     "meta": {
-      "title": "Wedding DJ FAQ: Price, Timeline & Booking | DJ Veys",
-      "description": "{count} answers about your wedding DJ: what it costs, how the evening runs, which music and equipment are included, also for Turkish weddings."
+      "title": "Wedding DJ: {count} Questions Answered | DJ Veys",
+      "description": "{count} short answers about your wedding DJ: booking, contract, equipment, song requests and travel, plus Turkish and Kurdish weddings."
     },
     "updated": "Last updated: {date}",
     "seeAlso": "Ten shorter, additional questions about the day itself are answered on the",
@@ -1381,7 +1921,7 @@
     "hero": {
       "eyebrow": "Enquiry",
       "title": "Is your date still free?",
-      "subtitle": "Three short steps, under two minutes. You receive a personal reply within 24 hours — no obligation."
+      "subtitle": "Three short steps, under two minutes. Within 24 hours you hear whether your date is free. No obligation."
     },
     "stepLabel": "Step {current} of {total}",
     "steps": {
@@ -1508,27 +2048,79 @@
       "title": "Prefer to talk directly?",
       "text": "For short-notice dates and open questions, WhatsApp is the fastest route.",
       "responseTime": "Usually answered within 24 hours."
-    }
+    },
+    "sections": [
+      {
+        "title": "Booking a wedding DJ: what should you have ready?",
+        "paragraphs": [
+          "The more exact your details, the fewer questions follow. Leave open whatever you have not decided. The <packages>packages</packages> show which playing time and guest numbers go together. When you view a venue, our <guideVenues>list of 15 questions</guideVenues> can help. You can already note the songs you do not want."
+        ],
+        "points": [
+          "Date of the celebration",
+          "Town and venue, if known",
+          "Approximate number of guests",
+          "Which evenings: kına, nişan, wedding",
+          "Languages for hosting"
+        ]
+      },
+      {
+        "title": "What happens after you send it?",
+        "paragraphs": [
+          "You receive a confirmation by email. Within 24 hours you hear whether your date is free.",
+          "Then comes the planning call by video or phone. You discuss running order, music and venue. The written quote follows. The date is only booked once the contract is signed.",
+          "The steps up to the wedding day are on the <process>process page</process>. Other points are covered in the <questions>frequently asked questions</questions>."
+        ]
+      },
+      {
+        "title": "No fixed date yet, or two evenings?",
+        "paragraphs": [
+          "The form needs a date. If yours is not settled, send us the possible days on WhatsApp.",
+          "If you are celebrating on two evenings, choose the first date in the form. Add the second in the message box, with place and guest numbers. Both evenings can then be discussed together. Our guide to the <guideKina>henna night</guideKina> helps you prepare. More answers are in the <questions>frequently asked questions</questions>."
+        ]
+      }
+    ]
   },
   "gallery": {
     "hero": {
       "eyebrow": "Gallery",
-      "title": "Stills & motion",
-      "subtitle": "Aftermovies, reels and photos from weddings and events."
+      "title": "Photos of the wedding DJ at work",
+      "subtitle": "Photos from weddings and events: DJ booth in the hall, live musicians, saz, hosting and equipment."
     },
     "filterAll": "All",
     "filterPhoto": "Photos",
     "filterVideo": "Videos",
-    "empty": "The gallery is being built."
+    "empty": "The gallery is being built.",
+    "sections": [
+      {
+        "title": "What do the pictures show?",
+        "paragraphs": [
+          "The pictures show DJ Veys at work in the room. You can see how the decks, lights and speakers may look at a celebration.",
+          "The services behind them are described under <services>weddings and events</services>. There is more about him on the <about>page about DJ Veys</about>."
+        ],
+        "points": [
+          "DJ desk in banqueting halls",
+          "Saz played live",
+          "Hosting with a microphone alongside live musicians",
+          "Light effects and low fog",
+          "Equipment set up before the celebration"
+        ]
+      },
+      {
+        "title": "Are there videos of real weddings?",
+        "paragraphs": [
+          "Yes. Videos from weddings that have taken place are on the <weddings>real weddings</weddings> page. Each entry also gives the date, town, venue and number of guests.",
+          "As you watch, listen to the announcements and to how one song leads into the next. Think about which parts you want at your own wedding. Mention them in your <booking>enquiry</booking> and they can be discussed on the planning call."
+        ]
+      }
+    ]
   },
   "epk": {
     "hero": {
-      "eyebrow": "Press kit",
-      "title": "EPK & partners",
-      "subtitle": "Material for venues, planners, agencies and press — ready to download."
+      "eyebrow": "About DJ Veys",
+      "title": "Veysel Durmuş: DJ, musician and host",
+      "subtitle": "The person at the decks on the night of your celebration, who picks up the saz and holds the microphone."
     },
-    "bioShort": "Short biography",
-    "bioLong": "Long version",
+    "bioShort": "At a glance",
     "bio": {
       "short": "Veysel Durmuş has spent over 12 years as a DJ, musician and host for German-Turkish, Turkish and multicultural weddings and events. He has accompanied more than 200 celebrations, performed live on saz and guitar, and hosted trilingually in German, Turkish and English.",
       "long": [
@@ -1536,12 +2128,13 @@
         "By day he works as an IT specialist (Informatiker) — the precision and planning discipline from that profession carries straight into every event: a considered run of show, clean technology, no surprises.",
         "Off duty he's a marathon runner and triathlete. It's not unusual for him to run 10 kilometres on the morning of a wedding, to step onto the dance floor that evening full of energy. After the wedding season, he recharges by camping in the Alps.",
         "His own words put it best: “My goal isn't just to play music. My goal is to create emotions.” And: “Only someone who is full of energy themselves can pass that energy on to others.”"
+      ],
+      "headings": [
+        "A musician since childhood",
+        "An IT specialist by day",
+        "Ten kilometres on the wedding morning",
+        "In his own words"
       ]
-    },
-    "stats": {
-      "years": "{years}+ years of experience as a DJ & musician",
-      "events": "{events}+ weddings & events accompanied",
-      "languages": "Hosting in German, Turkish & English"
     },
     "downloads": "Downloads",
     "downloadPress": "Press photos (ZIP)",
@@ -1550,7 +2143,31 @@
     "downloadPending": "Coming soon",
     "partnersTitle": "Venues & partners",
     "pressTitle": "Press & mentions",
-    "contactTitle": "Booking contact"
+    "contactTitle": "Direct contact",
+    "personalStoryAlt": "Veysel Durmuş playing the bağlama on a bench outdoors, vineyards and a village in the background",
+    "roles": {
+      "title": "What he does at your celebration",
+      "items": [
+        {
+          "title": "DJ",
+          "text": "Halay, Roman havası and Turkish pop alongside German and international charts. He mixes for your guests, not from a ready-made list."
+        },
+        {
+          "title": "Live music",
+          "text": "He plays saz and guitar himself; on request the live orchestra with brass joins in."
+        },
+        {
+          "title": "Host",
+          "text": "In German, Turkish and English, so both families follow every part of the evening."
+        },
+        {
+          "title": "Religious part",
+          "text": "At Islamic weddings he recites from the Qur'an himself and then leads over to the party."
+        }
+      ]
+    },
+    "contactText": "Questions from venues, planners or the press go to the same address as wedding enquiries.",
+    "setupDetailAlt": "Veysel Durmuş at his lit DJ booth, low fog and mood lighting in the hall"
   },
   "city": {
     "eyebrow": "Wedding DJ on location",
@@ -1592,13 +2209,14 @@
       "weddingsTitle": "Real weddings in {city}",
       "venuesTitle": "Venues in {city} where DJ Veys has played",
       "viewWedding": "View the wedding",
-      "allWeddings": "All real weddings"
+      "allWeddings": "All real weddings",
+      "recentTitle": "Real weddings with DJ Veys"
     },
     "venues": {
       "eyebrow": "Venues",
       "title": "Well-known wedding venues in and around {city}",
       "note": "Note: none of these venues is an official partner — they're well-known places in and around the town, listed for orientation. Where a venue lies outside it, the entry says so.",
-      "empty": "Rather than fill this list with unverified names, we're carefully researching venues for {city}. Tell us about your chosen venue — the setup is adapted to it."
+      "empty": "We don’t name any venues for {city} yet, because we only list places whose details we have checked. Tell us where you are celebrating: the sound, lighting and set-up depend on it."
     },
     "venueKind": {
       "saal": "Hall",
@@ -1625,6 +2243,12 @@
       "title": "Is your date in {city} still free?",
       "subtitle": "Check availability for {city} in under two minutes and receive a no-obligation quote.",
       "button": "Enquire for {city}"
+    },
+    "local": {
+      "eyebrow": "On the ground",
+      "title": "Good to know for your celebration in {city}",
+      "source": "Source: {label}",
+      "note": "Checked in December 2026. Please confirm times and rules with the venue or the city before you book. Venues are named for orientation only; they are neither partners nor references."
     }
   },
   "contact": {
@@ -1637,12 +2261,39 @@
     "emailText": "For detailed enquiries and documents",
     "phoneText": "Mon – Fri, 10 am – 6 pm",
     "areaTitle": "Where we play",
-    "areaText": "Regularly booked in {areas} — and wherever there's a celebration.",
+    "areaText": "DJ Veys travels to celebrations in {areas} and to other places too. Travel is included within 50 km of Stuttgart.",
     "formCta": "Go to the enquiry form",
     "formSectionEyebrow": "Write a message",
     "socialTitle": "Follow",
     "instagramCta": "Follow on Instagram",
-    "youtubeCta": "Subscribe on YouTube"
+    "youtubeCta": "Subscribe on YouTube",
+    "sections": [
+      {
+        "title": "WhatsApp, phone or email?",
+        "paragraphs": [
+          "For a date enquiry the <booking>enquiry form</booking> is the clearest, because it already holds date, place and guest numbers. Many answers are also in the <questions>frequently asked questions</questions>. It helps to give the date and place in your first message."
+        ],
+        "points": [
+          "WhatsApp: quick questions and short-notice dates",
+          "Phone: Monday to Friday, 10 am to 6 pm",
+          "Email: longer enquiries and documents such as a running order or floor plan"
+        ]
+      },
+      {
+        "title": "From Stuttgart-Obertürkheim to your venue",
+        "paragraphs": [
+          "DJ Veys is based in Stuttgart-Obertürkheim. He can be booked across Baden-Württemberg, Germany and Europe. Beyond 50 km, travel is a separate item in the quote. So give the location of your venue in your enquiry.",
+          "You can write and speak in German, Turkish or English. For the region, see <turkishDjBw>Turkish DJ in Baden-Württemberg</turkishDjBw>. For weddings abroad, see <europe>wedding DJ in Europe</europe>."
+        ]
+      },
+      {
+        "title": "Venues, planners, press and equipment hire",
+        "paragraphs": [
+          "Are you planning for a couple, running a venue or writing about weddings? Use the form on this page and choose the matching subject. That way your question arrives under the right heading.",
+          "Background about him is on the <about>page about DJ Veys</about>. If you only want to hire equipment, first read the section under <services>weddings and events</services>. Then send the date, place and size of the room."
+        ]
+      }
+    ]
   },
   "contactForm": {
     "title": "A different question?",
@@ -1947,8 +2598,7 @@
     "youtubeStrip": {
       "eyebrow": "YouTube",
       "title": "Latest videos",
-      "cta": "Subscribe to the channel",
-      "empty": "New videos coming soon. Subscribe right now."
+      "cta": "Subscribe to the channel"
     }
   },
   "regions": {
@@ -1960,44 +2610,44 @@
       },
       "hero": {
         "title": "Wedding DJ for Destination Weddings in Europe",
-        "subtitle": "German-Turkish, hosted in multiple languages, with travel calculated transparently — bookable beyond Baden-Württemberg, with no compromise on the Stuttgart standard."
+        "subtitle": "DJ Veys travels from Stuttgart to German-Turkish and international weddings across Europe. Hosting is in German, Turkish and English, and travel is itemised in the quote."
       },
       "intent": {
         "eyebrow": "Frequently searched",
-        "title": "Even without a city name: the right answers",
+        "title": "A DJ for your wedding abroad: short answers",
         "items": [
           {
-            "q": "Is there a Turkish wedding DJ who books Germany-wide?",
-            "a": "Yes. DJ Veys is based in Stuttgart and Baden-Württemberg and books Germany-wide — from Munich to Hamburg. Travel and equipment are calculated individually per location in the quote; hosting stays the same everywhere: German, Turkish, English."
+            "q": "Is there a Turkish wedding DJ who plays all over Germany?",
+            "a": "Yes. DJ Veys is based in Stuttgart and can be booked throughout Germany, from Munich to Hamburg. Travel and equipment are priced for each venue, and hosting is in German, Turkish and English everywhere."
           },
           {
             "q": "Can I book a wedding DJ for a destination wedding abroad?",
-            "a": "Yes. Five countries are prepared in depth — Austria, Switzerland, the Netherlands, Belgium, France — each with its own travel logistics and technical specifics. Other European countries are bookable too, with travel calculated individually."
+            "a": "Yes. For Austria, Switzerland, the Netherlands, Belgium and France we describe travel, customs and equipment on separate pages. Other European countries can be booked too, with travel priced individually."
           },
           {
             "q": "Is there a DJ for a Turkish wedding abroad?",
-            "a": "Yes, that's one of the core strengths: German-Turkish, purely Turkish and multicultural weddings outside Germany, with Halay, live-orchestra elements and trilingual hosting — the same standard as in Stuttgart, just with travel itemised separately in the quote."
+            "a": "Yes. DJ Veys plays at Turkish, German-Turkish and international weddings outside Germany, with halay, live music and hosting in three languages. Travel and accommodation are itemised in the quote."
           },
           {
             "q": "How far do you travel for weddings?",
-            "a": "Within the core radius around Stuttgart, travel is usually included; enquiries arrive regularly from across Germany and Europe, and we are bookable there just the same. Distance affects lead time and cost, not willingness."
+            "a": "Travel is included within 50 kilometres of Stuttgart. Beyond that, DJ Veys can be booked anywhere in Germany and Europe. Distance affects lead time and cost, not willingness."
           }
         ]
       },
       "countries": {
-        "eyebrow": "Five countries in detail",
-        "title": "Written in depth, not templated",
-        "subtitle": "Each country with its own travel logistics, its own technical specifics and its own diaspora angle — deliberately not city pages, see the FAQ below."
+        "eyebrow": "Country by country",
+        "title": "Austria, Switzerland, the Netherlands, Belgium, France",
+        "subtitle": "Routes, technical conditions and the Turkish community differ from country to country. The details are on the country pages."
       },
       "more": {
-        "eyebrow": "Beyond these five countries",
-        "title": "More countries bookable Europe-wide",
-        "text": "The following countries don't have a dedicated page yet — they're still bookable, with the same care. Travel, accommodation and equipment are itemised in your individual quote. For destinations outside the EU customs union (e.g. Norway, like Switzerland), equipment clearance adds an extra step via an ATA Carnet — that's factored into the quote too.",
+        "eyebrow": "More countries",
+        "title": "Also bookable in these countries",
+        "text": "These countries do not have their own page yet, but you can book us there too. Travel, accommodation and equipment are itemised in the quote. Outside the EU customs union, for example in Norway, the equipment also needs an ATA Carnet.",
         "cta": "Enquire for {country}"
       },
       "languages": {
         "eyebrow": "To be upfront",
-        "title": "Which languages are actually hosted live",
+        "title": "Which languages the evening is hosted in",
         "text": "Live hosting is in German, Turkish and English — in every country listed here, regardless of the national language. This site exists in several languages so as many couples as possible can read it and get in touch; that's a different thing from the language spoken on the wedding night itself."
       },
       "faq": {
@@ -2005,8 +2655,8 @@
         "title": "Questions about destination weddings",
         "items": [
           {
-            "q": "Why aren't there dedicated pages for individual European cities?",
-            "a": "Because local Google results require proximity and a Google Business Profile in that area — neither of which a Stuttgart-based provider has in Oslo or Amsterdam. Country pages with real, distinct content are more honest and actually work; dozens of near-identical city pages would be exactly what Google's spam policies define as doorway pages."
+            "q": "Which European cities do you travel to?",
+            "a": "Vienna, Graz, Zurich, Bern, Amsterdam, Rotterdam, Brussels, Antwerp, Paris, Strasbourg, Copenhagen, Stockholm and Oslo, among others. Each city page gives the distance from Stuttgart and the route. If your city is not listed, write to us anyway."
           },
           {
             "q": "How far in advance should I enquire for a wedding abroad?",
@@ -2014,11 +2664,11 @@
           },
           {
             "q": "How is travel abroad calculated?",
-            "a": "Always itemised individually and transparently in your quote: mileage or a flight for lightweight gear, accommodation, and — for destinations outside the EU customs union (e.g. Switzerland, Norway) — an extra customs step for the equipment via an ATA Carnet."
+            "a": "Always listed separately in the quote: the drive or flight, accommodation and, for destinations outside the EU customs union (e.g. Switzerland, Norway), an extra customs step for the equipment with an ATA Carnet."
           },
           {
             "q": "Do you also play countries not listed here?",
-            "a": "Yes. The five featured countries are prepared in the most depth; other European destinations are generally bookable too, with travel calculated individually."
+            "a": "Yes. Other European countries can be booked as well, with travel priced individually."
           }
         ]
       },
@@ -2032,41 +2682,41 @@
     "country": {
       "meta": {
         "title": "Wedding DJ {country} — Destination Wedding | DJ Veys",
-        "description": "Wedding DJ bookable in {country}: German-Turkish, hosted in German, Turkish and English. Travel and equipment calculated transparently."
+        "description": "Wedding DJ {inCountry}: German-Turkish celebrations, hosted in German, Turkish and English. Travel and equipment are itemised in your quote."
       },
       "eyebrow": "Destination Wedding",
       "hero": {
-        "title": "Wedding DJ for {country}",
+        "title": "Wedding DJ {forCountry}",
         "ctaNote": "No-obligation enquiry — reply within 24 hours."
       },
       "availability": {
         "verifiedTitle": "Already played",
-        "verifiedText": "DJ Veys has already played in {city} — so far the only verifiable booking outside Germany.",
-        "availableTitle": "Bookable in {country}",
-        "availableText": "No dedicated reference event in {country} yet — but enquiries are welcome any time, handled with the same care as any other booking."
+        "verifiedText": "DJ Veys has already played in {city}. Footage from there is on Instagram.",
+        "availableTitle": "Bookable {inCountry}",
+        "availableText": "We do not have a wedding from this country to show yet. You can enquire at any time."
       },
       "logistics": {
         "eyebrow": "Travel & transparency",
-        "title": "Travel to {country}"
+        "title": "Travel {toCountry}"
       },
       "distance": {
         "label": "roughly {km} km from Stuttgart (straight line, {city})"
       },
       "whatChanges": {
         "eyebrow": "What changes abroad",
-        "title": "Equipment, power and venue rules in {country}"
+        "title": "Equipment, power and venue rules {inCountry}"
       },
       "diaspora": {
         "eyebrow": "Two cultures, one night",
-        "title": "The German-Turkish strength — in {country} too"
+        "title": "Turkish and German-Turkish weddings {inCountry}"
       },
       "languages": {
         "eyebrow": "To be upfront",
-        "title": "Hosting languages for {country}"
+        "title": "Hosting languages {inCountry}"
       },
       "faq": {
         "eyebrow": "Frequently asked questions",
-        "title": "Questions about weddings in {country}"
+        "title": "Questions about weddings {inCountry}"
       },
       "nearby": {
         "eyebrow": "Also bookable Europe-wide",
@@ -2075,9 +2725,9 @@
       },
       "cta": {
         "eyebrow": "Next step",
-        "title": "Your wedding in {country} — let's talk",
-        "subtitle": "Check date and scope for {country} with no obligation.",
-        "button": "Enquire for {country}"
+        "title": "Your wedding {inCountry} — let’s talk",
+        "subtitle": "Check date and scope with no obligation.",
+        "button": "Enquire {forCountry}"
       }
     }
   },
@@ -2112,7 +2762,7 @@
     "hero": {
       "eyebrow": "Turkish DJ · {country}",
       "title": "Turkish DJ for {city}",
-      "subtitle": "Wedding, Kına and Nişan in {city}: Halay, Gelin Çıkarma and hosting in Turkish and German – from DJ Veys in Stuttgart, about {km} km away."
+      "subtitle": "Wedding, Kına and Nişan in {city}: halay, gelin çıkarma, live saz and hosting in Turkish and German. DJ Veys travels from Stuttgart, about {km} km in a straight line."
     },
     "intro": {
       "eyebrow": "{country}",
@@ -2135,31 +2785,32 @@
       "eyebrow": "What travels",
       "title": "The programme for a Turkish celebration",
       "items": [
-        "Halay, Davul-Zurna moments and a repertoire that mixes Turkish classics with current hits",
-        "Staging for Gelin Çıkarma, Kına and Nişan – not as an obligation but as part of the evening",
-        "Hosting in Turkish, German and English, mixed within one evening if wanted",
-        "On request live music with Saz, plus Qur’an recitation, Dua and İlahi for religiously shaped celebrations"
+        "Halay, davul and zurna on request, Turkish classics and current hits",
+        "Gelin çıkarma, Kına and Nişan: we go through music and running order with your family beforehand",
+        "Hosting in Turkish, German and English, switching within one evening if you like",
+        "Live music with saz and guitar on request. For religious celebrations, Qur’an recitation, dua and ilahi"
       ],
-      "more": "More about the offer for Turkish celebrations"
+      "more": "Turkish DJ Germany: all cities",
+      "packages": "Packages and what they include"
     },
     "languages": {
       "title": "Languages on the night",
-      "text": "Live hosting is in German, Turkish and English – in {country} as in Stuttgart. We do not offer other languages, and we say so before you commit."
+      "text": "Live hosting is in German, Turkish and English – in {city} as in Stuttgart. We do not offer other languages, and we say so before you commit."
     },
     "faq": {
       "eyebrow": "Questions",
       "title": "Frequently asked about {city}",
       "availabilityQ": "How quickly will I know whether the date in {city} is free?",
-      "availabilityA": "Within 24 hours of your enquiry. We check the date and get back to you with availability and a non-binding quote.",
+      "availabilityA": "Within 24 hours. We check the calendar and write to you whether the date is free. The written quote comes after the planning call.",
       "costQ": "What does travel to {city} cost?",
-      "costA": "That depends on distance and effort and appears in the quote as its own item – transparently and before you commit. We deliberately do not name a flat figure here because it cannot be right without your venue."
+      "costA": "That depends on the route and on whether an overnight stay is needed. The amount is a separate item in the quote before you commit. We give no flat figure here, because without your venue it would not be right."
     },
     "related": {
       "eyebrow": "Read on",
       "title": "More cities and overview",
       "parentGermany": "Turkish DJ across Germany",
       "parentEurope": "Wedding DJ in Europe",
-      "country": "All information on {country}",
+      "country": "Wedding DJ {forCountry}",
       "city": "Turkish DJ {city}"
     },
     "list": {
@@ -2169,7 +2820,7 @@
     },
     "cta": {
       "title": "Your celebration in {city}?",
-      "text": "Name the date and place, have availability checked, get a non-binding quote with travel itemised openly – reply within 24 hours.",
+      "text": "Write to us with the date and venue. Within 24 hours you hear whether the date is free. Travel is a separate item in the written quote you receive after the call.",
       "button": "Check my date"
     }
   },
@@ -2206,7 +2857,7 @@
     },
     "cta": {
       "title": "Your celebration at {venue}?",
-      "text": "Share your date, check availability, get a no-obligation quote — a reply within 24 hours."
+      "text": "Give us your date and guest count. Within 24 hours you hear whether the date is free."
     }
   },
   "blog": {
@@ -2227,7 +2878,11 @@
         "body": "Our in-depth guides currently exist in German, Turkish and English. Until the translation is ready, we're happy to answer your questions directly.",
         "questionsCta": "See frequently asked questions",
         "requestCta": "Send a free enquiry"
-      }
+      },
+      "intro": [
+        "When you plan a wedding, the music is easily left until last. Yet this is where the running order, the closing time of the hall and the wishes of both families meet. No date yet? Start with <guideCost>what a wedding DJ costs in Germany</guideCost> and when to book. Once you have a venue, a <guideTimeline>sample timeline</guideTimeline> helps you plan the day hour by hour. Turkish and German-Turkish weddings have guides of their own: the <guideSchedule>order of the evening</guideSchedule>, the <guideKina>henna night</guideKina>, the <guideNisan>engagement</guideNisan> and <guideGelinAlma>collecting the bride</guideGelinAlma>.",
+        "Most guides assume that you are celebrating in Germany. That is why they also cover the register office, <guideNoise>noise rules and closing times in Baden-Württemberg</guideNoise> and announcements in two languages. Have you been invited to one? Read <guideGuest>what guests can expect at a Turkish wedding</guideGuest>. Where a guide quotes a law or a market price, the sources are listed at the end."
+      ]
     },
     "categories": {
       "planung": "Planning",
@@ -2258,7 +2913,9 @@
         "eyebrow": "Not ready to stop reading?",
         "title": "Let's talk about your date",
         "subtitle": "Check availability for your date with no obligation — reply within 24 hours."
-      }
+      },
+      "sourcesTitle": "Sources",
+      "sourceChecked": "checked on {date}"
     }
   }
 }

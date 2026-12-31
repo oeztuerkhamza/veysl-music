@@ -4,12 +4,14 @@ import type { Locale } from '@/i18n/routing';
 import { absoluteUrl } from '@/lib/seo';
 import { JsonLd } from '@/lib/json-ld';
 import { formatDate } from '@/lib/utils';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { PageHero } from '@/components/pages/page-hero';
+import { proseLinkTags } from '@/components/pages/prose-sections';
 import { Reveal } from '@/components/motion/reveal';
-import { getPublishedGuides, postModifiedAt, resolveBlogLocale } from '@/content/blog';
+import { BLOG_LOCALES, getPublishedGuides, postModifiedAt, resolveBlogLocale } from '@/content/blog';
 import { PostGrid } from '@/components/blog/post-grid';
 import { BlogEmptyState } from '@/components/blog/blog-empty-state';
 import { BlogCta } from '@/components/blog/blog-cta';
@@ -46,6 +48,7 @@ export default async function RatgeberIndexPage({ params }: PageProps) {
   const tCategory = await getTranslations('blog.categories');
   const posts = postsForLocale(locale);
   const hasArticles = posts.length > 0;
+  const intro = t.has('index.intro') ? (t.raw('index.intro') as string[]) : [];
 
   const groups = BLOG_CATEGORY_ORDER.map((category) => ({
     category,
@@ -54,7 +57,7 @@ export default async function RatgeberIndexPage({ params }: PageProps) {
 
   const latestUpdate = posts.reduce<string | null>(
     (latest, post) => {
-      const modified = postModifiedAt(post);
+      const modified = postModifiedAt(post, locale);
       return latest === null || modified > latest ? modified : latest;
     },
     null
@@ -86,6 +89,14 @@ export default async function RatgeberIndexPage({ params }: PageProps) {
             <>
               {latestUpdate ? <p className="text-sm text-ink-faint">{t('index.updated', { date: formatDate(latestUpdate, locale) })}</p> : null}
 
+              {intro.length > 0 ? (
+                <div className="mt-6 max-w-3xl space-y-4 leading-relaxed text-ink-muted">
+                  {intro.map((_, index) => (
+                    <p key={index}>{t.rich(`index.intro.${index}`, proseLinkTags(locale))}</p>
+                  ))}
+                </div>
+              ) : null}
+
               <nav aria-label={t('index.eyebrow')} className="mt-6 flex flex-wrap gap-3 border-y border-line py-6">
                 {groups.map(({ category }) => (
                   <a
@@ -116,6 +127,7 @@ export default async function RatgeberIndexPage({ params }: PageProps) {
       ))}
 
       {hasArticles ? <BlogCta /> : null}
+      <PageLanguages locale={locale} pathname="/ratgeber" availableLocales={BLOG_LOCALES} />
     </>
   );
 }

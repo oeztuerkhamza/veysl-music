@@ -10,12 +10,16 @@ import { getAllCities, hasCityProse } from '@/content/cities';
 import { site } from '@/content/site';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
+import { ProseSections } from '@/components/pages/prose-sections';
+import { RecentWeddings } from '@/components/pages/recent-weddings';
+import { HeroProof } from '@/components/cro/hero-proof';
 import { AnswerBlock } from '@/components/geo/answer-block';
 import { GuideLinks, GUIDE_LINKS_BY_PAGE } from '@/components/blog/guide-links';
 
@@ -64,7 +68,8 @@ interface FaqItem {
  * Inhaltlich bewusst *nicht* „warum DJ Veys gut ist" (das steht auf der
  * Startseite), sondern das, was ausschließlich auf Landesebene eine Frage ist:
  * Anfahrt über Distanz, gleiche Technik unabhängig vom Ort, ein Ansprechpartner
- * statt regionaler Subunternehmer. Sonst wäre es eine Dublette der Startseite
+ * statt regionaler Subunternehmer, Preisrahmen im Land, Fragen an eine Location,
+ * die der DJ noch nicht kennt. Sonst wäre es eine Dublette der Startseite
  * mit ausgetauschter Ortsangabe — genau der Fehler, den die Wettbewerbsanalyse
  * bei `tuerkischerdj.com` als Schwäche notiert.
  */
@@ -114,6 +119,7 @@ export default async function BadenWuerttembergPage({ params }: PageProps) {
 
       <PageHero eyebrow={t('hero.eyebrow')} title={t('hero.title')} subtitle={t('hero.subtitle')}>
         <p className="mt-4 text-sm text-ink-faint">{site.serviceAreas.join(' · ')}</p>
+        <HeroProof locale={locale} />
       </PageHero>
 
       <Section>
@@ -146,6 +152,9 @@ export default async function BadenWuerttembergPage({ params }: PageProps) {
           </ul>
         </Container>
       </Section>
+
+      <RecentWeddings locale={locale} />
+      <ProseSections namespace="bw" locale={locale} />
 
       <Section>
         <Container>
@@ -206,6 +215,11 @@ export default async function BadenWuerttembergPage({ params }: PageProps) {
           </Reveal>
         </Container>
       </Section>
+      <PageLanguages
+        locale={locale}
+        pathname="/hochzeits-dj-baden-wuerttemberg"
+        availableLocales={BW_SUPPORTED_LOCALES}
+      />
     </>
   );
 }

@@ -2,660 +2,613 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "eröffnungstanz lied auswählen" / "hochzeitstanz songauswahl". */
 export const eroeffnungstanzDe = `
-## Der Eröffnungstanz ist der Moment, den die meisten Gäste am längsten im Kopf behalten
+Nehmen Sie ein Lied, das Sie beide mögen und zu dem Sie sich bewegen können, ohne nachzudenken. Zwei
+bis drei Minuten reichen fast immer. Legen Sie am selben Tag fest, was direkt danach läuft. An
+diesem Wechsel hängt, ob die Tanzfläche voll wird.
 
-Von allen Programmpunkten einer Hochzeit ist der Eröffnungstanz meist der, der am
-längsten geplant und am genauesten erinnert wird. Genau deshalb lohnt es sich, die
-Songauswahl nicht erst zwei Wochen vorher zu treffen, sondern mit echtem Vorlauf — die
-Wahl beeinflusst nicht nur die Stimmung des Moments, sondern auch, wie gut sich der Tanz
-üben lässt und wie sauber der Übergang in den Rest des Abends gelingt.
+## Lieder für den Eröffnungstanz
 
-## Drei Fragen vor der Songauswahl
-
-Bevor überhaupt einzelne Titel diskutiert werden, helfen drei Fragen, die Auswahl
-einzugrenzen:
-
-1. **Soll der Song eine persönliche Bedeutung haben** — etwa der Song des ersten
-   Dates — oder eher stimmungsvoll und für alle Gäste zugänglich sein?
-2. **Wird tatsächlich choreografiert getanzt**, oder ist es ein freierer, gefühlvoller
-   Moment ohne einstudierte Schritte?
-3. **Wie soll der Übergang zum Rest des Abends aussehen** — endet der Song, und die
-   Party beginnt sofort, oder gibt es einen fließenden Wechsel in ein zweites,
-   tanzbareres Stück?
-
-## Songlänge und -version: oft übersehen, aber entscheidend
-
-Die Originalversion eines Liedes ist selten optimal für den Eröffnungstanz. Ein
-vierminütiger Popsong mit langem Intro oder Outro kann den Moment ziehen lassen oder zu
-abrupt enden. In der Praxis bewährt sich häufig:
-
-- **Ein gekürzter Edit** von etwa zwei bis drei Minuten, der Intro und Bridge strafft.
-- **Ein sauberes Fade-in und Fade-out**, damit der Moment nicht mitten im Song endet.
-- **Ein Mashup aus zwei Songs**, wenn beide Partner unterschiedliche Musikvorlieben
-  haben — etwa ein langsamer Einstieg, der in ein tanzbareres zweites Stück übergeht.
-
-## Musikalische Kategorien, die häufig funktionieren
-
-| Kategorie | Wirkung | Beispielhafter Charakter |
+| Titel | Interpret | So lässt es sich tanzen |
 |---|---|---|
-| Klassischer Liebessong | Emotional, oft ruhiger, klassischer "erster Tanz"-Charakter | Balladen, Akustikversionen |
-| Persönlicher Bezug | Höchste emotionale Wirkung, aber nicht jedem Gast bekannt | Song des Kennenlernens, gemeinsamer Lieblingskünstler |
-| Live-Version mit Saz oder Gitarre | Einzigartig, nicht reproduzierbar, sehr persönlich | Akustische Interpretation eines bekannten Songs |
-| Genre-Mix bei bikulturellen Paaren | Verbindet beide musikalischen Welten sichtbar | Ein deutscher/internationaler Song, der in ein türkisches Motiv übergeht, oder umgekehrt |
+| Das Beste | Silbermond | Walzer |
+| Wie schön du bist | Sarah Connor | Langsamer Walzer |
+| Weil ich dich liebe | Westernhagen | Walzer |
+| Für immer ab jetzt | Johannes Oerding | Rumba |
+| Perfect | Ed Sheeran | Walzer |
+| A Thousand Years | Christina Perri | Walzer |
+| Can’t Help Falling in Love | Elvis Presley | Walzer |
+| All of Me | John Legend | ruhige Schritte auf vier |
+| Thinking Out Loud | Ed Sheeran | ruhige Schritte auf vier |
 
-## Der Übergang zur Party
+Türkische Titel, die Paare gern nehmen, sind Pervane von Özdemir Erdoğan, Olmazsan Olmaz von Güliz
+Ayla und Ömrümün Sahibi von Rafet El Roman. Auch ein ruhiges Stück der Türk Sanat Müziği passt, wenn
+die Eltern damit etwas verbinden. Sehen Sie die Listen als Anfang. Oft ist das Lied besser, das in
+Ihrem ersten gemeinsamen Sommer lief.
 
-Ein häufig unterschätzter Punkt: Was passiert unmittelbar nach dem letzten Ton des
-Eröffnungstanzes? Ohne Plan entsteht hier oft eine unangenehme Stille, während Gäste
-noch auf die Tanzfläche strömen. Bewährt hat sich ein klar getimter zweiter Song mit
-höherem Tempo, der die Energie sofort weiterträgt — entweder nahtlos ineinander gemixt
-oder mit einer kurzen, bewusst gesetzten Pause für Applaus.
+## Walzer oder nicht? Ein Test von zehn Sekunden
 
-## Wenn Live-Musik ins Spiel kommt
+Zählen Sie beim Hören mit. Kommt die Betonung nach drei Zahlen wieder, also eins, zwei, drei, eins,
+zwei, drei, dann passt ein Walzer. Müssen Sie bis vier zählen, nehmen Sie Rumba, Discofox oder
+kleine Schritte zur Seite.
 
-Ein Eröffnungstanz zu Live-Musik — etwa auf Saz oder Gitarre gespielt statt von der
-Konserve — ist ein Moment, den keine andere Feier exakt reproduzieren kann. Wichtig ist,
-das rechtzeitig zu planen: welche Version des Songs sich instrumental umsetzen lässt,
-wie lange die Live-Fassung dauert, und wie der Übergang zur restlichen, aufgelegten
-Musik klingt.
+Tanzen Sie das Lied einmal in der Küche, bevor Sie sich entscheiden. Hören Sie dabei auf den Text.
+Manche schöne Melodie handelt von einer Trennung, gerade bei Liedern in einer Sprache, die einer von
+Ihnen nicht spricht.
 
-## Der richtige Zeitpunkt im Ablauf
+## Wie lang sollte der Eröffnungstanz sein?
 
-Neben der Songwahl selbst lohnt sich eine bewusste Entscheidung, wann der
-Eröffnungstanz im Ablauf stattfindet: direkt nach dem Dinner, als eigener,
-zeremonieller Moment vor der Peaktime, oder erst später am Abend, wenn bereits
-getanzt wurde. Jede Variante hat einen anderen Charakter — ein früher Eröffnungstanz
-wirkt intimer und konzentrierter, ein späterer fühlt sich oft organischer an, weil die
-Tanzfläche schon in Bewegung ist. Es gibt keine objektiv richtige Antwort, aber die
-Entscheidung sollte bewusst getroffen und nicht dem Zufall des Abends überlassen werden.
+Viele Lieder dauern vier Minuten. Zu zweit, mit allen Blicken auf Ihnen, ist das lang. Drei Wege
+helfen:
 
-## Praktische Timeline für die Vorbereitung
+- **Kürzen.** Der DJ blendet nach dem zweiten Refrain aus.
+- **Andere dazuholen.** Nach einer Minute kommen die Eltern, danach alle, die möchten.
+- **Zwei Lieder verbinden.** Erst ruhig, dann schneller. Das löst auch den Streit, wessen Lied es
+  wird.
 
-- **6 bis 3 Monate vorher:** grobe Songrichtung festlegen, gemeinsam mehrere Optionen
-  anhören.
-- **3 bis 1 Monat vorher:** finale Songwahl, Version und Länge mit dem DJ oder
-  Musiker abstimmen.
-- **Letzte Wochen:** falls choreografiert wird, die finale Schnittfassung für die
-  Proben nutzen, nicht mehr wechseln.
+## Was läuft direkt nach dem Eröffnungstanz?
 
-## Wenn beide Partner unterschiedliche musikalische Vorstellungen haben
+| Übergang | So geht es | Gut, wenn |
+|---|---|---|
+| Alle auf die Fläche | kurze Ansage, dann ein Lied, das jeder kennt | Ihr Freundeskreis gern tanzt |
+| Tanz mit den Eltern | ein Lied mit Mutter und Vater, danach für alle | die Familie dabei sein soll |
+| Direkt in den Halay | am Ende des Liedes setzt die Davul ein | türkische oder kurdische Gäste da sind |
 
-Nicht selten haben Braut und Bräutigam unterschiedliche Lieblingssongs oder sogar
-unterschiedliche Musikgeschmäcker im Kopf, wenn es um den Eröffnungstanz geht. Statt
-einen Kompromiss zu suchen, der am Ende niemandem richtig gefällt, funktioniert oft ein
-bewusst gebautes Mashup besser: eine Hälfte des Tanzes zu dem einen Song, ein klar
-erkennbarer Wechsel, dann die zweite Hälfte zum anderen. So kommt jede musikalische
-Vorliebe zu ihrem eigenen Moment, statt sich gegenseitig zu verwässern.
+Verabreden Sie sich mit drei oder vier Freunden, die beim zweiten Lied sofort mittanzen. Die anderen
+folgen dann schneller.
 
-## Tanzunterricht: sinnvoll oder überbewertet?
+## Wann findet der Eröffnungstanz statt?
 
-Nicht jedes Paar braucht professionellen Tanzunterricht für den Eröffnungstanz — viele
-Momente wirken gerade dann am persönlichsten, wenn sie nicht durchchoreografiert sind,
-sondern aus einfachen, immer wiederkehrenden Grundschritten und echten Emotionen
-bestehen. Wer sich dennoch für Unterricht entscheidet, sollte das gewählte Lied
-möglichst früh an die Tanzlehrerin oder den Tanzlehrer weitergeben — Version und Länge
-beeinflussen direkt, welche Schrittfolgen überhaupt zeitlich passen.
+Auf deutschen Hochzeiten meist nach dem Essen. Danach ist die Tanzfläche offen. Auf türkischen
+Hochzeiten tanzt das Paar oft gleich nach dem Einzug, weil dann alle stehen und zuschauen. Fragen
+Sie auch die Fotografin. Bei Tageslicht oder hellem Saallicht entstehen andere Bilder als im
+Dunkeln.
 
-## Was, wenn Lampenfieber den Moment überschattet?
+## Live gespielt oder als Aufnahme?
 
-Ein häufig unterschätzter Faktor: Viele Paare sind beim Eröffnungstanz nervöser, als sie
-erwartet hatten, selbst wenn sie geübt haben. Ein bewusst gewähltes, vertrautes Lied mit
-persönlicher Bedeutung hilft hier oft mehr als ein technisch perfekt getanzter, aber
-emotional distanzierter Auftritt. Auch die Position der Gäste — ob eng um die Tanzfläche
-oder mit etwas mehr Abstand — lässt sich mit dem DJ oder der Location vorab absprechen,
-um den Druck des Moments etwas zu nehmen.
+Die Aufnahme klingt am Abend so wie beim Üben. Das hilft, wenn Sie Schritte gelernt haben. Live wird
+das Lied persönlicher, Tempo und Tonart können aber anders sein. Hören Sie die Fassung deshalb
+vorher an. DJ Veys spielt Saz und Gitarre. Ob er Ihr Lied begleiten kann, klären Sie im
+Planungsgespräch.
 
-## Fazit
+## Diese Angaben braucht der DJ
 
-Der Eröffnungstanz verdient mehr Vorbereitung, als ihm meist zugestanden wird — nicht,
-weil der Song selbst kompliziert wäre, sondern weil Version, Länge, Übergang und
-mögliche Live-Umsetzung gemeinsam über die Wirkung des Moments entscheiden. Wer diese
-Punkte frühzeitig klärt, hat am Hochzeitstag selbst eine Sorge weniger. Die konkrete
-Abstimmung — inklusive einer möglichen Live-Fassung auf Saz oder Gitarre — ist fester
-Bestandteil des Planungsgesprächs, das sich über die Anfrageseite unverbindlich starten
-lässt.
+- Titel, Interpret und ein Link zur genauen Fassung
+- Startpunkt und Ende in Minuten und Sekunden
+- Zeitpunkt im Ablauf
+- Licht: hell für Fotos oder gedimmt
+- das Lied direkt danach
+- wer den Tanz ansagt und in welcher Sprache
+
+## Häufige Fragen
+
+### Muss der Eröffnungstanz ein Walzer sein?
+
+Nein. Der Walzer ist ein Brauch. Bewegen Sie sich so, wie es zu Ihrem Lied passt.
+
+### Brauchen wir einen Tanzkurs?
+
+Nur wenn Sie Lust darauf haben. Für zwei Minuten genügen ein Grundschritt und eine Drehung. Geben
+Sie der Tanzschule die gekürzte Fassung, und üben Sie in den Schuhen vom Hochzeitstag.
+
+### Was hilft gegen Lampenfieber?
+
+Bitten Sie die Gäste, einen engen Kreis zu bilden, und holen Sie nach einer Minute andere dazu. Dann
+sind Sie nicht mehr allein auf der Fläche.
+
+### Können wir den Eröffnungstanz weglassen?
+
+Ja. Öffnen Sie die Tanzfläche mit einem Lied für alle oder mit einem Halay, den die Eltern anführen.
 `.trim();
 
 export const eroeffnungstanzNl = `
-## De openingsdans is het moment dat de meeste gasten het langst onthouden
+Kies een nummer dat u allebei mooi vindt en waarop u kunt bewegen zonder na te denken. Twee tot drie
+minuten is bijna altijd genoeg. Leg op dezelfde dag vast wat er direct daarna klinkt. Van die
+overgang hangt af of de dansvloer volloopt.
 
-Van alle programmaonderdelen van een bruiloft is de openingsdans meestal het onderdeel dat
-het langst wordt voorbereid en het scherpst wordt onthouden. Juist daarom loont het om de
-songkeuze niet pas twee weken van tevoren te maken, maar met echte voorbereidingstijd — de
-keuze bepaalt niet alleen de sfeer van het moment, maar ook hoe goed de dans te oefenen is
-en hoe soepel de overgang naar de rest van de avond verloopt.
+## Nummers voor de openingsdans
 
-## Drie vragen vóór de songkeuze
-
-Nog voordat losse titels ter sprake komen, helpen drie vragen om de keuze af te bakenen:
-
-1. **Moet het nummer een persoonlijke betekenis hebben** — bijvoorbeeld het nummer van
-   de eerste date — of eerder sfeervol en voor alle gasten toegankelijk zijn?
-2. **Wordt er daadwerkelijk gechoreografeerd gedanst**, of is het een vrijer, gevoelig
-   moment zonder ingestudeerde passen?
-3. **Hoe moet de overgang naar de rest van de avond eruitzien** — eindigt het nummer en
-   begint het feest meteen, of komt er een vloeiende wissel naar een tweede, dansbaarder
-   stuk?
-
-## Songlengte en -versie: vaak over het hoofd gezien, maar bepalend
-
-De originele versie van een nummer is zelden ideaal voor de openingsdans. Een popsong van
-vier minuten met een lange intro of outro kan het moment laten uitlopen of te abrupt
-eindigen. In de praktijk werkt vaak:
-
-- **Een ingekorte edit** van ongeveer twee tot drie minuten, die intro en bridge inkort.
-- **Een nette fade-in en fade-out**, zodat het moment niet middenin het nummer eindigt.
-- **Een mashup van twee nummers**, als beide partners andere muziekvoorkeuren hebben —
-  bijvoorbeeld een langzame start die overgaat in een dansbaarder tweede stuk.
-
-## Muzikale categorieën die vaak werken
-
-| Categorie | Effect | Karakter |
+| Titel | Artiest | Zo danst u erop |
 |---|---|---|
-| Klassieke liefdessong | Emotioneel, meestal rustiger, klassiek "eerste dans"-karakter | Ballads, akoestische versies |
-| Persoonlijke betekenis | Grootste emotionele werking, maar niet elke gast kent het | Het nummer van de kennismaking, een gedeelde favoriete artiest |
-| Live versie met saz of gitaar | Uniek, niet reproduceerbaar, zeer persoonlijk | Akoestische interpretatie van een bekend nummer |
-| Genremix bij biculturele paren | Verbindt beide muzikale werelden zichtbaar | Een Duits/internationaal nummer dat overgaat in een Turks motief, of andersom |
+| Das Beste | Silbermond | wals |
+| Wie schön du bist | Sarah Connor | Engelse wals |
+| Weil ich dich liebe | Westernhagen | wals |
+| Für immer ab jetzt | Johannes Oerding | rumba |
+| Perfect | Ed Sheeran | wals |
+| A Thousand Years | Christina Perri | wals |
+| Can’t Help Falling in Love | Elvis Presley | wals |
+| All of Me | John Legend | rustige passen op vier tellen |
+| Thinking Out Loud | Ed Sheeran | rustige passen op vier tellen |
 
-## De overgang naar het feest
+Turkse nummers die paren graag kiezen, zijn Pervane van Özdemir Erdoğan, Olmazsan Olmaz van Güliz
+Ayla en Ömrümün Sahibi van Rafet El Roman. Ook een rustig stuk Türk Sanat Müziği, klassiek Turks
+repertoire, past als de ouders er iets bij voelen. Zie de lijsten als beginpunt. Vaak is het nummer
+van uw eerste gezamenlijke zomer beter.
 
-Een vaak onderschat punt: wat gebeurt er direct na de laatste noot van de openingsdans?
-Zonder plan ontstaat hier vaak een ongemakkelijke stilte terwijl gasten nog naar de
-dansvloer komen. Beproefd is een strak getimed tweede nummer met hoger tempo dat de
-energie meteen doortrekt — ofwel naadloos in elkaar gemixt, ofwel met een korte, bewust
-geplaatste pauze voor applaus.
+## Wals of niet? Een test van tien seconden
 
-## Als live muziek in het spel komt
+Tel mee terwijl u luistert. Komt de nadruk na drie tellen terug, dus een, twee, drie, een, twee,
+drie, dan past een wals. Moet u tot vier tellen, neem dan rumba, discofox of kleine zijwaartse
+passen.
 
-Een openingsdans op live muziek — bijvoorbeeld gespeeld op saz of gitaar in plaats van van
-plaat — is een moment dat geen ander feest exact kan reproduceren. Belangrijk is om dat op
-tijd te plannen: welke versie van het nummer instrumentaal uitvoerbaar is, hoe lang de
-liveversie duurt, en hoe de overgang naar de overige, gedraaide muziek klinkt.
+Dans het nummer een keer in de keuken voordat u beslist. Luister daarbij naar de tekst. Sommige
+mooie melodieën gaan over een breuk, zeker bij nummers in een taal die een van u niet spreekt.
 
-## Het juiste moment in het verloop
+## Hoe lang moet de openingsdans duren?
 
-Naast de songkeuze zelf loont een bewuste beslissing over wanneer de openingsdans
-plaatsvindt: direct na het diner, als eigen ceremonieel moment vóór de piektijd, of pas
-later op de avond, als er al gedanst is. Elke variant heeft een ander karakter — een
-vroege openingsdans voelt intiemer en geconcentreerder, een latere vaak organischer omdat
-de dansvloer al in beweging is. Er is geen objectief juist antwoord, maar de beslissing
-hoort bewust genomen te worden en niet aan het toeval van de avond te worden overgelaten.
+Veel nummers duren vier minuten. Met zijn tweeën, met alle ogen op u, is dat lang. Drie manieren
+helpen:
 
-## Praktische tijdlijn voor de voorbereiding
+- **Inkorten.** De dj draait het na het tweede refrein weg.
+- **Anderen erbij halen.** Na een minuut komen de ouders, daarna iedereen die wil.
+- **Twee nummers verbinden.** Eerst rustig, dan sneller. Dat lost ook de ruzie op over wiens nummer
+  het wordt.
 
-- **6 tot 3 maanden vooraf:** globale muzikale richting bepalen, samen meerdere opties
-  beluisteren.
-- **3 tot 1 maand vooraf:** definitieve keuze, versie en lengte afstemmen met de dj of
-  muzikant.
-- **Laatste weken:** wordt er gechoreografeerd, gebruik dan de definitieve montage voor de
-  repetities en wissel niet meer.
+## Wat klinkt er direct na de openingsdans?
 
-## Als beide partners andere muzikale ideeën hebben
+| Overgang | Zo gaat het | Goed als |
+|---|---|---|
+| Iedereen de vloer op | korte aankondiging, dan een nummer dat iedereen kent | uw vrienden graag dansen |
+| Dans met de ouders | een nummer met moeder en vader, daarna voor iedereen | de familie erbij moet zijn |
+| Meteen naar de halay | aan het slot zet de davul in | er Turkse of Koerdische gasten zijn |
 
-Het komt regelmatig voor dat bruid en bruidegom verschillende lievelingsnummers of zelfs
-verschillende muzieksmaken in gedachten hebben voor de openingsdans. In plaats van een
-compromis te zoeken dat uiteindelijk niemand echt bevalt, werkt een bewust gebouwde mashup
-vaak beter: de ene helft van de dans op het ene nummer, een duidelijk hoorbare wissel, dan
-de tweede helft op het andere. Zo krijgt elke voorkeur zijn eigen moment in plaats van
-elkaar te verwateren.
+De halay is een dans in een rij, de davul een grote trom. Spreek met drie of vier vrienden af dat
+zij bij het tweede nummer meteen meedansen. De anderen volgen dan sneller.
 
-## Dansles: zinvol of overschat?
+## Wanneer is de openingsdans?
 
-Niet elk paar heeft professionele dansles nodig voor de openingsdans — veel momenten
-werken juist het persoonlijkst als ze niet doorgechoreografeerd zijn, maar bestaan uit
-eenvoudige, steeds terugkerende basispassen en echte emotie. Wie toch voor les kiest, geeft
-het gekozen nummer het best zo vroeg mogelijk door aan de dansdocent: versie en lengte
-bepalen direct welke passenreeksen qua tijd überhaupt passen.
+Op Duitse bruiloften meestal na het eten. Daarna is de dansvloer open. Op Turkse bruiloften danst
+het paar vaak meteen na de binnenkomst, omdat dan iedereen staat te kijken. Vraag het ook aan de
+fotograaf. Bij daglicht of fel zaallicht ontstaan andere beelden dan in het donker.
 
-## En als plankenkoorts het moment overschaduwt?
+## Live gespeeld of een opname?
 
-Een vaak onderschatte factor: veel paren zijn bij de openingsdans zenuwachtiger dan
-verwacht, ook als ze geoefend hebben. Een bewust gekozen, vertrouwd nummer met
-persoonlijke betekenis helpt hier vaak meer dan een technisch perfect gedanst maar
-emotioneel afstandelijk optreden. Ook de positie van de gasten — dicht om de dansvloer of
-juist met wat meer afstand — kan vooraf met de dj of de locatie worden afgesproken, om wat
-druk van het moment te halen.
+De opname klinkt op de avond zoals tijdens het oefenen. Dat helpt als u passen hebt geleerd. Live
+wordt het nummer persoonlijker, maar tempo en toonsoort kunnen anders zijn. Beluister die versie
+daarom vooraf. DJ Veys speelt saz en gitaar. Of hij uw nummer kan begeleiden, bespreekt u in het
+planningsgesprek.
 
-## Conclusie
+## Deze gegevens heeft de dj nodig
 
-De openingsdans verdient meer voorbereiding dan hem meestal wordt gegund — niet omdat het
-nummer zelf ingewikkeld zou zijn, maar omdat versie, lengte, overgang en een eventuele
-live-uitvoering samen bepalen hoe het moment werkt. Wie die punten vroeg regelt, heeft op
-de trouwdag zelf één zorg minder. De concrete afstemming, inclusief een mogelijke
-liveversie op saz of gitaar, hoort vast bij het planningsgesprek, dat via de
-aanvraagpagina vrijblijvend te starten is.
+- titel, artiest en een link naar de juiste versie
+- begin- en eindpunt in minuten en seconden
+- het moment in het programma
+- licht: fel voor foto’s of gedimd
+- het nummer direct daarna
+- wie de dans aankondigt en in welke taal
+
+## Veelgestelde vragen
+
+### Moet de openingsdans een wals zijn?
+
+Nee. De wals is een gewoonte. Beweeg zoals het bij uw nummer past.
+
+### Hebben wij dansles nodig?
+
+Alleen als u daar zin in hebt. Voor twee minuten zijn een basispas en een draai genoeg. Geef de
+dansschool de ingekorte versie en oefen in uw trouwschoenen.
+
+### Wat helpt tegen zenuwen?
+
+Vraag de gasten een kleine kring te vormen en haal er na een minuut anderen bij. Dan staat u niet
+meer alleen op de vloer.
+
+### Mogen wij de openingsdans overslaan?
+
+Ja. Open de dansvloer met een nummer voor iedereen of met een halay die de ouders aanvoeren.
 `.trim();
 
 export const eroeffnungstanzFr = `
-## L'ouverture de bal est le moment que la plupart des invités retiennent le plus longtemps
+Choisissez une chanson que vous aimez tous les deux et sur laquelle vous bougez sans réfléchir. Deux
+à trois minutes suffisent presque toujours. Décidez le même jour ce qui passe juste après : de cet
+enchaînement dépend le remplissage de la piste.
 
-De toutes les étapes d'un mariage, l'ouverture de bal est généralement celle qu'on prépare
-le plus longtemps et dont on se souvient le plus précisément. C'est justement pour cela
-qu'il vaut la peine de choisir le morceau non pas quinze jours avant, mais avec une vraie
-anticipation : ce choix influence non seulement l'émotion du moment, mais aussi la facilité
-à répéter la danse et la propreté de l'enchaînement vers le reste de la soirée.
+## Quelle chanson pour l’ouverture de bal ?
 
-## Trois questions avant de choisir le morceau
-
-Avant même de discuter de titres précis, trois questions aident à cadrer le choix :
-
-1. **Le morceau doit-il avoir une signification personnelle** — celui du premier
-   rendez-vous, par exemple — ou plutôt créer une ambiance accessible à tous les invités ?
-2. **La danse sera-t-elle réellement chorégraphiée**, ou s'agit-il d'un moment plus libre
-   et sensible, sans pas appris ?
-3. **À quoi doit ressembler la transition vers la suite** — le morceau se termine et la
-   fête démarre aussitôt, ou passe-t-on en fondu vers un second titre plus dansant ?
-
-## Durée et version du morceau : souvent négligées, pourtant décisives
-
-La version originale d'une chanson est rarement idéale pour l'ouverture de bal. Un titre
-pop de quatre minutes avec une longue intro ou outro peut faire traîner le moment ou le
-couper trop brutalement. En pratique, on retient souvent :
-
-- **Un edit raccourci** d'environ deux à trois minutes, qui resserre l'intro et le pont.
-- **Un fondu d'entrée et de sortie propre**, pour que le moment ne s'arrête pas au milieu
-  du morceau.
-- **Un mashup de deux titres**, quand les deux partenaires ont des goûts différents — par
-  exemple un début lent qui bascule vers un second morceau plus dansant.
-
-## Des catégories musicales qui fonctionnent souvent
-
-| Catégorie | Effet | Caractère |
+| Titre | Interprète | Comment la danser |
 |---|---|---|
-| Chanson d'amour classique | Émotionnel, souvent plus calme, caractère « première danse » classique | Ballades, versions acoustiques |
-| Référence personnelle | Effet émotionnel maximal, mais pas connue de tous les invités | Le morceau de la rencontre, un artiste commun |
-| Version live au saz ou à la guitare | Unique, non reproductible, très personnel | Interprétation acoustique d'un titre connu |
-| Mélange de genres pour les couples biculturels | Relie visiblement les deux mondes musicaux | Un titre allemand/international qui glisse vers un motif turc, ou l'inverse |
+| Das Beste | Silbermond | valse |
+| Wie schön du bist | Sarah Connor | valse lente |
+| Weil ich dich liebe | Westernhagen | valse |
+| Für immer ab jetzt | Johannes Oerding | rumba |
+| Perfect | Ed Sheeran | valse |
+| A Thousand Years | Christina Perri | valse |
+| Can’t Help Falling in Love | Elvis Presley | valse |
+| All of Me | John Legend | pas tranquilles à quatre temps |
+| Thinking Out Loud | Ed Sheeran | pas tranquilles à quatre temps |
 
-## La transition vers la fête
+Parmi les titres turcs souvent choisis : Pervane d’Özdemir Erdoğan, Olmazsan Olmaz de Güliz Ayla et
+Ömrümün Sahibi de Rafet El Roman. Un morceau calme de Türk Sanat Müziği, la musique classique
+turque, convient aussi s’il compte pour les parents. Ces listes sont un point de départ. La chanson
+de votre premier été ensemble est souvent un meilleur choix.
 
-Un point souvent sous-estimé : que se passe-t-il immédiatement après la dernière note de
-l'ouverture de bal ? Sans plan, un silence gênant s'installe souvent pendant que les
-invités affluent encore sur la piste. Ce qui fonctionne : un second morceau au tempo plus
-élevé, calé précisément, qui prolonge l'énergie sans rupture — mixé sans couture, ou
-séparé par une courte pause délibérée pour les applaudissements.
+## Valse ou pas ? Le test en dix secondes
 
-## Quand la musique live entre en jeu
+Comptez en écoutant. Si l’accent revient tous les trois temps, un, deux, trois, un, deux, trois, la
+valse convient. S’il faut compter jusqu’à quatre, prenez la rumba, le discofox (danse à deux sur
+musique pop) ou de petits pas de côté.
 
-Une ouverture de bal en live — jouée au saz ou à la guitare plutôt que diffusée — est un
-moment qu'aucune autre fête ne reproduira à l'identique. L'essentiel est de le préparer à
-temps : quelle version du morceau se transpose à l'instrument, combien de temps dure la
-version live, et comment sonne la transition vers la musique diffusée ensuite.
+Dansez une fois sur la chanson dans la cuisine avant de décider, et écoutez les paroles. Certaines
+belles mélodies racontent une rupture, surtout dans une langue que l’un de vous ne parle pas.
 
-## Le bon moment dans le déroulé
+## Combien de temps doit durer l’ouverture de bal ?
 
-Au-delà du choix du titre, il vaut la peine de décider consciemment quand placer
-l'ouverture de bal : juste après le dîner, comme moment cérémoniel avant le peak time, ou
-plus tard dans la soirée, quand on a déjà dansé. Chaque variante a un caractère différent —
-une ouverture précoce paraît plus intime et plus concentrée, une ouverture tardive semble
-souvent plus organique parce que la piste est déjà en mouvement. Il n'y a pas de réponse
-objectivement juste, mais la décision doit être prise sciemment et non laissée au hasard.
+Beaucoup de chansons durent quatre minutes. À deux, avec tous les regards sur vous, c’est long.
+Trois solutions :
 
-## Calendrier pratique de préparation
+- **Raccourcir.** Le DJ fait un fondu après le deuxième refrain.
+- **Faire venir du monde.** Après une minute arrivent les parents, puis tous ceux qui le souhaitent.
+- **Enchaîner deux chansons.** D’abord calme, puis plus rapide. Cela règle aussi la dispute sur le
+  choix.
 
-- **6 à 3 mois avant :** définir la direction musicale générale, écouter ensemble
-  plusieurs options.
-- **3 à 1 mois avant :** choix définitif, version et durée à caler avec le DJ ou le
-  musicien.
-- **Dernières semaines :** en cas de chorégraphie, répéter sur le montage final et ne plus
-  en changer.
+## Qu’est-ce qui passe juste après l’ouverture de bal ?
 
-## Quand les deux partenaires n'ont pas les mêmes envies musicales
+| Enchaînement | Comment faire | Idéal quand |
+|---|---|---|
+| Tous sur la piste | courte annonce, puis un titre connu de tous | vos amis aiment danser |
+| Danse avec les parents | une chanson avec mère et père, puis pour tous | la famille doit être de la partie |
+| Halay direct | à la fin de la chanson, le davul (tambour) démarre | des invités turcs ou kurdes sont là |
 
-Il n'est pas rare que la mariée et le marié aient en tête des morceaux préférés, voire des
-goûts musicaux, différents pour l'ouverture de bal. Plutôt que de chercher un compromis qui
-ne plaira vraiment à personne, un mashup construit exprès fonctionne souvent mieux : une
-moitié de la danse sur un morceau, un changement clairement audible, puis la seconde moitié
-sur l'autre. Chaque préférence a ainsi son propre moment au lieu de se diluer.
+Entendez-vous avec trois ou quatre amis qui viendront danser dès la deuxième chanson. Les autres
+suivront plus vite.
 
-## Cours de danse : utile ou surestimé ?
+## À quel moment ouvrir le bal ?
 
-Tous les couples n'ont pas besoin de cours de danse pour l'ouverture de bal — beaucoup de
-moments sont justement les plus personnels quand ils ne sont pas entièrement chorégraphiés,
-mais reposent sur des pas de base simples et répétés et une émotion sincère. Qui choisit
-malgré tout de prendre des cours a intérêt à transmettre le morceau retenu au professeur
-le plus tôt possible : la version et la durée déterminent directement quelles séquences de
-pas tiennent dans le temps imparti.
+Dans les mariages allemands, le plus souvent après le repas, et la piste est ensuite ouverte. Dans
+les mariages turcs, le couple danse souvent juste après son entrée, quand tout le monde est debout
+et regarde. Demandez aussi l’avis de la photographe. En plein jour ou sous la lumière de la salle,
+les images ne sont pas les mêmes que dans le noir.
 
-## Et si le trac gâche le moment ?
+## En direct ou enregistrée ?
 
-Un facteur fréquemment sous-estimé : beaucoup de couples sont plus nerveux qu'ils ne
-l'imaginaient lors de l'ouverture de bal, même après avoir répété. Un morceau familier,
-choisi pour sa signification personnelle, aide souvent davantage qu'une prestation
-techniquement parfaite mais émotionnellement distante. La position des invités — serrés
-autour de la piste ou un peu à distance — peut également se convenir à l'avance avec le DJ
-ou le lieu, pour alléger un peu la pression du moment.
+L’enregistrement sonne le soir comme aux répétitions, un avantage si vous avez appris des pas. En
+direct, la chanson devient plus personnelle, mais le tempo et la tonalité peuvent changer. Écoutez
+donc cette version avant. DJ Veys joue du saz (luth turc) et de la guitare. Vérifiez avec lui, lors
+de l’entretien de préparation, s’il peut accompagner votre chanson.
 
-## Conclusion
+## De quelles informations le DJ a-t-il besoin ?
 
-L'ouverture de bal mérite plus de préparation qu'on ne lui en accorde d'ordinaire — non
-parce que le morceau serait compliqué, mais parce que version, durée, transition et
-éventuelle exécution live décident ensemble de l'effet produit. Régler ces points tôt,
-c'est un souci de moins le jour J. La mise au point concrète, y compris une éventuelle
-version live au saz ou à la guitare, fait partie intégrante de l'entretien de préparation,
-que la page de demande permet d'engager sans engagement.
+- titre, interprète et lien vers la version exacte
+- début et fin en minutes et secondes
+- moment dans le déroulé
+- lumière : forte pour les photos ou tamisée
+- la chanson qui suit
+- qui annonce la danse, et dans quelle langue
+
+## Questions fréquentes
+
+### Faut-il forcément une valse ?
+
+Non. La valse est une habitude. Bougez comme votre chanson vous y invite.
+
+### Avons-nous besoin de cours de danse ?
+
+Seulement si vous en avez envie. Pour deux minutes, un pas de base et un tour suffisent. Donnez à
+l’école de danse la version raccourcie et répétez avec vos chaussures du mariage.
+
+### Que faire contre le trac ?
+
+Demandez aux invités de former un cercle serré, puis invitez-en d’autres après une minute. Vous
+n’êtes alors plus seuls sur la piste.
+
+### Peut-on se passer d’ouverture de bal ?
+
+Oui. Ouvrez la piste avec une chanson pour tous ou un halay mené par les parents.
 `.trim();
 
 export const eroeffnungstanzEs = `
-## El primer baile es el momento que la mayoría de los invitados recuerda más tiempo
+Elijan una canción que les guste a los dos y con la que puedan moverse sin pensar. Casi siempre
+bastan dos o tres minutos. Decidan el mismo día qué sonará justo después, porque de ese cambio
+depende que la pista se llene.
 
-De todos los momentos de una boda, el primer baile suele ser el que más tiempo se prepara y
-con más precisión se recuerda. Precisamente por eso conviene elegir la canción no dos
-semanas antes, sino con verdadera antelación: la elección influye no solo en la emoción del
-momento, sino también en lo bien que se puede ensayar el baile y en lo limpia que resulta
-la transición hacia el resto de la noche.
+## ¿Qué canciones sirven para el primer baile?
 
-## Tres preguntas antes de elegir la canción
-
-Antes incluso de discutir títulos concretos, tres preguntas ayudan a acotar la elección:
-
-1. **¿Debe la canción tener un significado personal** —la de la primera cita, por
-   ejemplo— o más bien crear ambiente y resultar accesible a todos los invitados?
-2. **¿Se bailará realmente con coreografía**, o será un momento más libre y emotivo, sin
-   pasos ensayados?
-3. **¿Cómo debe ser la transición al resto de la noche?** ¿Termina la canción y la fiesta
-   empieza de inmediato, o hay un paso fluido a un segundo tema más bailable?
-
-## Duración y versión: a menudo se pasan por alto y son decisivas
-
-La versión original de una canción rara vez es la ideal para el primer baile. Un tema pop
-de cuatro minutos con una intro o un final largos puede alargar el momento o cortarlo de
-forma demasiado abrupta. En la práctica suele funcionar:
-
-- **Una edición recortada** de unos dos a tres minutos, que ajusta la intro y el puente.
-- **Un fundido de entrada y salida limpio**, para que el momento no termine a mitad de la
-  canción.
-- **Un mashup de dos canciones**, si cada miembro de la pareja tiene gustos distintos: por
-  ejemplo una entrada lenta que da paso a un segundo tema más bailable.
-
-## Categorías musicales que suelen funcionar
-
-| Categoría | Efecto | Carácter |
+| Título | Intérprete | Cómo se baila |
 |---|---|---|
-| Canción de amor clásica | Emotiva, normalmente más tranquila, carácter clásico de «primer baile» | Baladas, versiones acústicas |
-| Referencia personal | Máximo efecto emocional, aunque no todos los invitados la conozcan | La canción de cuando se conocieron, un artista compartido |
-| Versión en directo con saz o guitarra | Única, irrepetible, muy personal | Interpretación acústica de un tema conocido |
-| Mezcla de géneros en parejas biculturales | Une de forma visible ambos mundos musicales | Un tema alemán/internacional que pasa a un motivo turco, o al revés |
+| Das Beste | Silbermond | vals |
+| Wie schön du bist | Sarah Connor | vals lento |
+| Weil ich dich liebe | Westernhagen | vals |
+| Für immer ab jetzt | Johannes Oerding | rumba |
+| Perfect | Ed Sheeran | vals |
+| A Thousand Years | Christina Perri | vals |
+| Can’t Help Falling in Love | Elvis Presley | vals |
+| All of Me | John Legend | pasos tranquilos en cuatro tiempos |
+| Thinking Out Loud | Ed Sheeran | pasos tranquilos en cuatro tiempos |
 
-## La transición a la fiesta
+Entre los títulos turcos que muchas parejas eligen están Pervane, de Özdemir Erdoğan, Olmazsan
+Olmaz,
+de Güliz Ayla, y Ömrümün Sahibi, de Rafet El Roman. También encaja una pieza tranquila de música
+clásica turca si a los padres les trae recuerdos. Tomen las listas como punto de partida. A menudo
+es
+mejor la canción que sonaba en su primer verano juntos.
 
-Un punto habitualmente subestimado: ¿qué ocurre justo después de la última nota del primer
-baile? Sin un plan suele producirse un silencio incómodo mientras los invitados todavía se
-acercan a la pista. Lo que funciona es un segundo tema de tempo más alto, medido con
-precisión, que mantiene la energía de inmediato: mezclado sin costuras o con una pausa
-breve y deliberada para el aplauso.
+## ¿Vals o no? Una prueba de diez segundos
 
-## Cuando entra la música en directo
+Cuenten mientras escuchan. Si el acento vuelve cada tres, es decir, uno, dos, tres, uno, dos, tres,
+encaja un vals. Si tienen que contar hasta cuatro, elijan rumba, discofox (un baile de pareja muy
+común en Alemania) o pasos cortos de lado a lado.
 
-Un primer baile con música en directo —tocado al saz o a la guitarra en lugar de
-reproducido— es un momento que ninguna otra celebración puede reproducir igual. Lo
-importante es planificarlo a tiempo: qué versión de la canción se puede llevar a
-instrumento, cuánto dura la versión en vivo y cómo suena la transición hacia la música
-pinchada posterior.
+Bailen la canción una vez en la cocina antes de decidirse y presten atención a la letra. Alguna
+melodía bonita habla de una ruptura, sobre todo en un idioma que uno de los dos no habla.
 
-## El momento adecuado dentro del desarrollo
+## ¿Cuánto debe durar el primer baile?
 
-Además de la elección de la canción, conviene decidir conscientemente cuándo tiene lugar el
-primer baile: justo después de la cena, como momento ceremonial propio antes del peak time,
-o más tarde, cuando ya se ha bailado. Cada variante tiene un carácter distinto: un primer
-baile temprano resulta más íntimo y concentrado; uno más tardío suele sentirse más orgánico
-porque la pista ya está en movimiento. No hay una respuesta objetivamente correcta, pero la
-decisión debería tomarse a conciencia y no dejarse al azar de la noche.
+Muchas canciones duran cuatro minutos. Para dos personas, con todas las miradas encima, es mucho.
+Hay
+tres soluciones:
 
-## Cronología práctica para la preparación
+- **Acortar.** El DJ baja la música tras el segundo estribillo.
+- **Sumar gente.** Al minuto entran los padres y después quien quiera.
+- **Unir dos canciones.** Primero una lenta y luego otra más rápida. Así se resuelve también la
+  discusión sobre cuál elegir.
 
-- **De 6 a 3 meses antes:** fijar la dirección musical aproximada y escuchar juntos varias
-  opciones.
-- **De 3 a 1 mes antes:** elección definitiva; acordar versión y duración con el DJ o el
-  músico.
-- **Últimas semanas:** si hay coreografía, ensayar con el montaje definitivo y no volver a
-  cambiarlo.
+## ¿Qué suena justo después?
 
-## Cuando cada miembro de la pareja tiene una idea musical distinta
+| Transición | Cómo se hace | Funciona cuando |
+|---|---|---|
+| Todos a la pista | anuncio breve y una canción que todos conozcan | a sus amigos les gusta bailar |
+| Baile con los padres | una canción con la madre y el padre, luego para todos | quieren que la familia participe |
+| Directo al halay (baile en fila) | al acabar la canción entra el davul (tambor) | hay invitados turcos o kurdos |
 
-No es raro que novia y novio tengan en mente canciones favoritas —o incluso gustos
-musicales— distintos para el primer baile. En lugar de buscar un compromiso que al final no
-convence a nadie, suele funcionar mejor un mashup construido a propósito: una mitad del
-baile con una canción, un cambio claramente audible y la segunda mitad con la otra. Así
-cada preferencia tiene su propio momento en lugar de diluirse mutuamente.
+Pónganse de acuerdo con tres o cuatro amigos para que salgan a bailar en la segunda canción. Así
+los demás se animarán antes.
 
-## Clases de baile: ¿útiles o sobrevaloradas?
+## ¿En qué momento se hace?
 
-No toda pareja necesita clases profesionales para el primer baile: muchos momentos resultan
-precisamente más personales cuando no están del todo coreografiados, sino que se apoyan en
-pasos básicos sencillos y repetidos y en emoción auténtica. Quien aun así opte por las
-clases hará bien en pasar la canción elegida al profesor cuanto antes: la versión y la
-duración determinan directamente qué secuencias de pasos caben en el tiempo disponible.
+En las bodas alemanas, normalmente después de la cena, y entonces queda abierta la pista. En las
+bodas turcas, la pareja suele bailar justo tras entrar, porque todos están de pie y mirando.
+Pregunten también a la fotógrafa. Con luz de día o con la sala iluminada salen fotos distintas que
+en
+la penumbra.
 
-## ¿Y si los nervios ensombrecen el momento?
+## ¿En directo o grabada?
 
-Un factor a menudo subestimado: muchas parejas están más nerviosas de lo que esperaban en
-el primer baile, incluso habiendo ensayado. Una canción familiar, elegida a conciencia por
-su significado personal, ayuda aquí más que una actuación técnicamente perfecta pero
-emocionalmente distante. También la posición de los invitados —muy cerca de la pista o algo
-más apartados— puede acordarse de antemano con el DJ o con el lugar, para quitar algo de
-presión al momento.
+La grabación suena esa noche igual que en los ensayos, lo que ayuda si han aprendido pasos. En
+directo, la canción resulta más personal, pero el ritmo y la tonalidad pueden cambiar. Escuchen
+antes
+esa versión. DJ Veys toca saz (laúd turco) y guitarra. Si puede acompañar su canción, se aclara en
+la
+conversación de planificación.
 
-## Conclusión
+## ¿Qué datos necesita el DJ?
 
-El primer baile merece más preparación de la que suele concedérsele, no porque la canción
-en sí sea complicada, sino porque versión, duración, transición y una posible ejecución en
-directo deciden en conjunto el efecto del momento. Quien resuelve esos puntos con
-antelación tiene una preocupación menos el día de la boda. El ajuste concreto, incluida una
-posible versión en vivo con saz o guitarra, forma parte fija de la reunión de
-planificación, que puede iniciarse sin compromiso desde la página de solicitud.
+- Título, intérprete y enlace a la versión exacta
+- Punto de inicio y final, en minutos y segundos
+- Momento dentro del programa
+- Luz: clara para las fotos o atenuada
+- La canción que va justo después
+- Quién anuncia el baile y en qué idioma
+
+## Preguntas frecuentes
+
+### ¿Tiene que ser un vals?
+
+No. El vals es una costumbre. Muévanse como pida su canción.
+
+### ¿Necesitamos un curso de baile?
+
+Solo si les apetece. Para dos minutos bastan un paso básico y un giro. Entreguen a la academia la
+versión acortada y ensayen con los zapatos de la boda.
+
+### ¿Qué ayuda contra los nervios?
+
+Pidan a los invitados que formen un círculo cerrado y, al cabo de un minuto, saquen a otros a
+bailar. Así dejarán de estar
+solos en la pista.
+
+### ¿Podemos prescindir del primer baile?
+
+Sí. Abran la pista con una canción para todos o con un halay encabezado por los padres.
 `.trim();
 
 export const eroeffnungstanzTr = `
-## Açılış dansı, davetlilerin en uzun süre hatırladığı andır
+İlk dans için ikinizin de sevdiği ve ritmine rahatça adım atabildiğiniz bir şarkı seçin. İki üç
+dakika çoğu çifte yeter. Dans bittiğinde hangi müziğin geleceğini de baştan kararlaştırın.
 
-Bir düğünün tüm programı arasında açılış dansı genellikle en uzun planlanan ve en net
-hatırlanandır. Tam da bu yüzden şarkı seçimini son iki haftaya bırakmamak, gerçek bir
-zaman payıyla ele almakta fayda var — seçim sadece anın atmosferini değil, dansın ne
-kadar iyi çalışılabileceğini ve akşamın geri kalanına geçişin ne kadar sorunsuz
-olacağını da etkiler.
+## İlk dans şarkısı nasıl seçilir?
 
-## Şarkı seçiminden önce üç soru
+Şarkıyı seçmeden önce evde bir kez üzerinde dans edin. Kulağa güzel gelen her parça dans etmeye
+uygun değildir. Şu dört soru eleme yapmanıza yardım eder:
 
-Tek tek parçaları konuşmadan önce, üç soru seçimi daraltmaya yardımcı olur:
+- Ritim size rahat mı, yoksa adımlarınızı şaşırtıyor mu?
+- Sözler ayrılık ya da özlem anlatıyor mu? Melodisi romantik olan bazı şarkıların konusu hüzünlüdür.
+- Giriş kısmı uzun mu? Pistte otuz saniye beklemek uzun gelir.
+- Anne babanızın ve misafirlerin tanıması sizin için önemli mi?
 
-1. **Şarkının kişisel bir anlamı mı olsun** — ilk buluşmanın şarkısı gibi — yoksa daha
-   atmosferik ve tüm davetliler için ulaşılabilir mi olsun?
-2. **Gerçekten koreografili bir dans mı yapılacak**, yoksa provası yapılmamış, daha
-   duygusal, serbest bir an mı olacak?
-3. **Akşamın geri kalanına geçiş nasıl olsun** — şarkı bitiyor ve parti hemen mi
-   başlıyor, yoksa ikinci, daha dans edilebilir bir parçaya akıcı bir geçiş mi var?
+Yabancı dilde bir şarkı seçtiyseniz sözlerinin çevirisine de bakın.
 
-## Şarkı süresi ve versiyonu: sık gözden kaçan ama belirleyici bir nokta
+## Örnek ilk dans şarkıları
 
-Bir şarkının orijinal versiyonu açılış dansı için nadiren idealdir. Uzun bir girişi ya
-da çıkışı olan dört dakikalık bir pop şarkısı, anı gereksiz uzatabilir ya da çok ani
-bitebilir. Pratikte genellikle işe yarayan:
+Aşağıdaki parçalar yalnızca örnektir. Çoğu, düğün önerisi yayımlayan sitelerde de geçiyor.
 
-- Girişi ve köprüyü kısaltan **yaklaşık iki ila üç dakikalık kısaltılmış bir düzenleme**.
-- An, şarkının ortasında bitmesin diye **temiz bir giriş-çıkış geçişi**.
-- Çiftin farklı müzik zevkleri varsa **iki şarkının birleştirildiği bir mashup** —
-  örneğin yavaş bir girişten daha dans edilebilir ikinci bir parçaya geçiş.
-
-## Genellikle işe yarayan müzikal kategoriler
-
-| Kategori | Etki | Örnek karakter |
+| Şarkı | Şarkıcı | Dil |
 |---|---|---|
-| Klasik aşk şarkısı | Duygusal, genellikle daha sakin, klasik "ilk dans" karakteri | Baladlar, akustik versiyonlar |
-| Kişisel bağlantı | En yüksek duygusal etki, ama her davetli tanımıyor olabilir | Tanışma şarkısı, ortak favori sanatçı |
-| Saz veya gitarla canlı versiyon | Benzersiz, tekrarlanamaz, çok kişisel | Bilinen bir şarkının akustik yorumu |
-| İki kültürlü çiftlerde tür karışımı | İki müzik dünyasını görünür şekilde birleştirir | Türkçe bir motife geçen Alman/uluslararası bir şarkı ya da tersi |
+| Pervane | Özdemir Erdoğan | Türkçe |
+| Olmazsan Olmaz | Güliz Ayla | Türkçe |
+| Ömrümün Sahibi | Rafet El Roman | Türkçe |
+| Perfect | Ed Sheeran | İngilizce |
+| All of Me | John Legend | İngilizce |
+| A Thousand Years | Christina Perri | İngilizce |
+| At Last | Etta James | İngilizce |
+| Can’t Help Falling in Love | Elvis Presley | İngilizce |
 
-## Partiye geçiş
+Listede kendinizi bulamadıysanız tanıştığınız dönemde dinlediğiniz şarkıları düşünün. Ailede sevilen
+bir Türk Sanat Müziği eseri de güzel bir seçimdir.
 
-Sık gözden kaçan bir nokta: açılış dansının son notasından hemen sonra ne oluyor? Bir
-plan olmadan, davetliler henüz dans pistine akarken rahatsız edici bir sessizlik oluşur.
-Enerjiyi hemen taşıyan, net zamanlanmış, daha yüksek tempolu ikinci bir şarkı işe yarar
-— ya kesintisiz bir geçişle ya da alkış için bilinçli kısa bir ara ile.
+## İlk dans kaç dakika sürmeli?
 
-## Canlı müzik devreye girdiğinde
+Çoğu şarkı üç dört dakikadır ve iki kişi için pistte bu uzun gelebilir. İki ila üç dakika iyi bir
+ölçüdür. DJ şarkıyı nakarattan sonra yumuşakça kısabilir ya da ortadaki bölümü atlayabilir.
 
-Konserve müzik yerine saz veya gitarla çalınan bir açılış dansı, başka hiçbir kutlamanın
-birebir tekrarlayamayacağı bir andır. Bunu zamanında planlamak önemli: şarkının hangi
-versiyonunun enstrümantal olarak uygulanabileceği, canlı versiyonun ne kadar süreceği
-ve geri kalan çalınan müziğe geçişin nasıl olacağı.
+Alternatif olarak ilk dakikayı baş başa dans edin, sonra anne babaları ve diğer çiftleri piste
+çağırın. Böylece şarkıyı kesmeye gerek kalmaz ve gözler yalnız sizin üzerinizde kalmaz.
 
-## Hazırlık için pratik zaman çizelgesi
+## Canlı mı, kayıttan mı?
 
-- **6-3 ay önce:** genel şarkı yönünü belirleyin, birlikte birkaç seçeneği dinleyin.
-- **3-1 ay önce:** final şarkı seçimini, versiyonu ve süresini DJ ya da müzisyenle
-  netleştirin.
-- **Son haftalar:** koreografi yapılıyorsa, provalarda final kesim versiyonunu kullanın,
-  artık değiştirmeyin.
+Kayıt, provada duyduğunuz şarkının aynısıdır. Adım çalışacaksanız bu büyük rahatlıktır.
 
-## Çiftin farklı müzikal beklentileri olduğunda
+Canlı yorum ise daha kişiseldir. Tempo ve ton orijinalden farklı olabilir, bu yüzden önceden
+konuşun. DJ Veys saz ve gitar çalıyor; uygun bir parçayı canlı çalıp çalamayacağını görüşmede
+sorabilirsiniz. Orkestralı bir akşam planlıyorsanız solistin şarkıyı bilip bilmediğini de erkenden
+netleştirin.
 
-Gelin ve damadın açılış dansı söz konusu olduğunda farklı favori şarkıları, hatta farklı
-müzik zevkleri olması hiç de nadir değildir. Sonunda kimseyi tam olarak memnun etmeyen
-bir uzlaşma aramak yerine, bilinçli hazırlanmış bir mashup genellikle daha iyi işler:
-dansın bir yarısı bir şarkıya, net bir geçiş, ardından ikinci yarısı diğer şarkıya. Böylece
-her müzikal tercih birbirini sulandırmak yerine kendi anını yaşar.
+## İlk danstan halaya geçiş
 
-## Dans dersi: gerekli mi, abartılıyor mu?
+Türk düğününde asıl mesele çoğu zaman bu geçiştir. Romantik parça biter, salon bekler, kimse ilk
+adımı atmaz. Üç yol işe yarar:
 
-Her çiftin açılış dansı için profesyonel dans dersine ihtiyacı yok — birçok an, tam da
-aşırı koreografili olmadığında, basit ve tekrar eden temel adımlar ile gerçek duygulardan
-oluştuğunda en kişisel hissettiriyor. Yine de ders almaya karar veren çiftler, seçtikleri
-şarkıyı mümkün olduğunca erken dans öğretmenine iletmeli — versiyon ve süre, hangi adım
-dizilerinin zaman olarak uyduğunu doğrudan etkiler.
+1. **Kısa anonsla geçiş:** Şarkı biter, alkış alınır, sunucu aileleri piste çağırır ve halay başlar.
+2. **Aile dansıyla geçiş:** İlk danstan sonra anne babalarla bir parça, ardından biraz daha
+   hareketli bir şarkı, sonra halay.
+3. **Doğrudan geçiş:** Romantik şarkının sonuna davul girer. Arkadaşlarınız hazır bekliyorsa etkisi
+   güçlüdür.
 
-## Sahne heyecanı anı gölgelerse ne olur?
+Hangi yolu seçerseniz seçin, halayın başına geçecek kişiyi önceden belirleyin. Gelinlikle halaya
+girecekseniz eteğin ve ayakkabının buna uygun olduğunu provada deneyin.
 
-Sık gözden kaçan bir etken: birçok çift, prova yapmış olsalar bile açılış dansında
-beklediklerinden daha gergin oluyor. Bilinçli seçilmiş, kişisel anlamı olan tanıdık bir
-şarkı, burada genellikle teknik olarak kusursuz ama duygusal olarak mesafeli bir
-performanstan daha çok yardımcı olur.
+## İlk dans akşamın neresinde olmalı?
 
-## Akıştaki doğru zamanlama
+Bazı çiftler salona girer girmez dans eder. Misafirler o anda ayaktadır ve dikkatleri sizdedir.
+Bazıları yemekten sonrayı tercih eder, böylece dans programı doğrudan açılır. Fotoğrafçınıza da
+sorun; ışık ve pistin boş olması fotoğrafları etkiler.
 
-Şarkı seçiminin yanı sıra, açılış dansının akışta ne zaman gerçekleşeceğine dair bilinçli
-bir karar vermekte fayda var: yemekten hemen sonra, zirveden önce kendi başına törensel
-bir an olarak, ya da zaten dans edilmeye başlanmış akşamın ilerleyen bir saatinde. Her
-seçeneğin farklı bir karakteri var — erken bir açılış dansı daha mahrem ve odaklı
-hissettirir, geç bir tanesi dans pisti zaten hareketliyken genellikle daha organik
-hissettirir. Objektif olarak doğru bir cevap yok, ama bu karar bilinçli verilmeli, akşamın
-tesadüfüne bırakılmamalı.
+## DJ’e hangi bilgileri vermelisiniz?
 
-## Sonuç
+Aşağıdaki satırları doldurup mesaj olarak gönderin.
 
-Açılış dansı, genellikle verilenden daha fazla hazırlık hak ediyor — şarkının kendisi
-karmaşık olduğu için değil, versiyon, süre, geçiş ve olası canlı uygulamanın birlikte
-anın etkisini belirlediği için. Bu noktaları erkenden netleştirenler, düğün gününde bir
-endişeden daha az taşır. Saz ya da gitarla olası bir canlı versiyon dahil somut
-koordinasyon, talep sayfası üzerinden ücretsiz başlatılabilecek planlama görüşmesinin
-sabit bir parçasıdır.
+- Şarkı adı ve şarkıcı
+- Hangi versiyon: albüm, akustik, canlı ya da sözsüz
+- Başlangıç noktası: en baştan mı, nakarattan mı
+- Dansın kaç dakika süreceği
+- Bitişte ne olacağı: alkış, aile dansı ya da halay
+- Piste ne zaman ve kimin anonsuyla çağrılacağınız
+
+İnternetteki videoda duyduğunuz sürüm ile DJ’in bulduğu sürüm farklı olabilir. Bağlantıyı da
+eklerseniz karışıklık çıkmaz.
+
+## Dans bilmiyorsanız
+
+Karmaşık figür gerekmez. Yavaşça sağa sola adım atmak ve bir iki dönüş yeter. Ders alacaksanız
+öğretmene şarkının kullanacağınız kısaltılmış hâlini verin. Son provaları düğünde giyeceğiniz
+ayakkabılarla yapın.
+
+## Sık sorulanlar
+
+### İlk dansta iki şarkı birleştirilebilir mi?
+
+Evet. Örneğin biriniz için Türkçe, diğeriniz için yabancı bir parça seçip ortada yumuşak bir geçiş
+isteyebilirsiniz. Toplam süre yine üç dört dakikayı geçmesin.
+
+### Şarkıyı DJ’e ne zaman bildirmeliyiz?
+
+Seçer seçmez, en geç birkaç hafta önce. Şarkı adı, şarkıcı ve istediğiniz versiyonu yazın.
+
+### İlk dans yapmak zorunlu mu?
+
+Hayır. İsterseniz akşamı ailelerle birlikte oynanan bir halayla da açabilirsiniz.
 `.trim();
 
 export const eroeffnungstanzEn = `
-## The first dance is the moment most guests remember longest
+Choose a song you both like and can move to without thinking about it. Two to three minutes are
+nearly always enough. On the same day, decide what comes next, because that handover determines
+whether the dance floor fills up.
 
-Of every programme point at a wedding, the first dance is usually the one planned
-longest in advance and remembered most precisely. That's exactly why the song choice
-deserves real lead time, not a decision made two weeks before — it affects not just the
-mood of the moment, but how well the dance can be rehearsed and how cleanly the evening
-transitions afterward.
+## Which songs work for a first dance?
 
-## Three questions before picking a song
-
-Before discussing individual tracks, three questions narrow the field:
-
-1. **Should the song carry personal meaning** — the song from your first date — or be
-   more atmospheric and accessible to every guest?
-2. **Will it be a genuinely choreographed dance**, or a freer, more emotional moment
-   without rehearsed steps?
-3. **What should the transition into the rest of the evening look like** — does the
-   song end and the party start immediately, or is there a smooth shift into a second,
-   more danceable track?
-
-## Song length and version: often overlooked, but decisive
-
-The original version of a song is rarely ideal for a first dance. A four-minute pop
-track with a long intro or outro can drag the moment out or end too abruptly. In
-practice, what usually works is:
-
-- **A shortened edit**, around two to three minutes, tightening the intro and bridge.
-- **A clean fade-in and fade-out**, so the moment doesn't end mid-song.
-- **A mashup of two songs** if the couple has different musical tastes — a slow opening
-  moving into a more danceable second track, for example.
-
-## Musical categories that often work
-
-| Category | Effect | Example character |
+| Title | Artist | How to dance it |
 |---|---|---|
-| Classic love song | Emotional, usually calmer, the classic "first dance" feel | Ballads, acoustic versions |
-| Personal connection | Highest emotional impact, but not every guest will recognise it | The song from when you met, a shared favourite artist |
-| Live version on saz or guitar | Unique, unrepeatable, deeply personal | An acoustic interpretation of a well-known song |
-| Genre blend for bicultural couples | Visibly connects both musical worlds | A German/international song shifting into a Turkish motif, or vice versa |
+| Das Beste | Silbermond | waltz |
+| Wie schön du bist | Sarah Connor | slow waltz |
+| Weil ich dich liebe | Westernhagen | waltz |
+| Für immer ab jetzt | Johannes Oerding | rumba |
+| Perfect | Ed Sheeran | waltz |
+| A Thousand Years | Christina Perri | waltz |
+| Can’t Help Falling in Love | Elvis Presley | waltz |
+| All of Me | John Legend | gentle steps in four |
+| Thinking Out Loud | Ed Sheeran | gentle steps in four |
 
-## The transition into the party
+Turkish titles that couples like to choose are Pervane by Özdemir Erdoğan, Olmazsan Olmaz by Güliz
+Ayla and Ömrümün Sahibi by Rafet El Roman. A quiet piece of Turkish classical music also works if it
+means something to your parents.
 
-An often-underrated point: what happens right after the last note of the first dance?
-Without a plan, an awkward silence can open up while guests are still gathering on the
-floor. A clearly timed, higher-tempo second song that carries the energy forward
-usually works well — either mixed seamlessly, or with a short, deliberate pause for
-applause.
+Treat these lists as a starting point. The song from your first summer together is often the better
+choice.
 
-## When live music comes into play
+## Is your song a waltz? A ten-second test
 
-A first dance played live on saz or guitar rather than from a recording is a moment no
-other celebration can exactly reproduce. Planning it in advance matters: which version
-of the song translates well instrumentally, how long the live version runs, and how the
-transition into the rest of the recorded music sounds.
+Count while you listen. If the stress comes back every three beats, one, two, three, one, two,
+three, a waltz will fit. If you have to count to four, take a rumba, a discofox (a simple partner
+dance popular in Germany) or small side steps.
 
-## A practical preparation timeline
+Try dancing to the song once in your kitchen before you decide. Listen to the words as well. Some
+lovely melodies are about a break-up, especially in a language that one of you does not speak.
 
-- **6 to 3 months out:** settle on a general song direction, listen to options together.
-- **3 to 1 month out:** finalise the song, version and length with the DJ or musician.
-- **Final weeks:** if choreographed, use the final edit for rehearsals and stop
-  changing it.
+## How long should the first dance be?
 
-## When both partners have different musical ideas
+Many songs run for four minutes. That is long when there are two of you and everyone is watching.
+Three things help:
 
-It's not unusual for the bride and groom to have different favourite songs, or even
-different musical tastes, in mind for the first dance. Rather than searching for a
-compromise that ends up satisfying neither, a deliberately built mashup often works
-better: one half of the dance to one song, a clearly marked switch, then the second half
-to the other. That way each musical preference gets its own moment instead of diluting
-the other.
+- **Cut it.** The DJ fades out after the second chorus.
+- **Bring others in.** After a minute your parents join, then anyone who likes.
+- **Join two songs.** Start slow, then speed up. This also ends any argument about whose song it
+  will be.
 
-## Dance lessons: worthwhile or overrated?
+## What plays right after the first dance?
 
-Not every couple needs professional dance lessons for the first dance — many moments
-feel most personal precisely when they aren't fully choreographed, built instead from
-simple, repeated basic steps and genuine emotion. Couples who do opt for lessons should
-hand the chosen song to the instructor as early as possible — version and length
-directly affect which step sequences fit the timing at all.
+| Next step | How it works | Good if |
+|---|---|---|
+| Everyone on the floor | a short announcement, then a song everyone knows | your friends like dancing |
+| Dance with parents | a song with mother and father, then for all | family should be part of it |
+| Straight into halay | the davul, a large drum, comes in as your song ends | you have Turkish or Kurdish guests |
 
-## What if nerves overshadow the moment?
+Ask three or four friends to start dancing as soon as the second song begins. The others will follow
+sooner.
 
-An often-underrated factor: many couples feel more nervous during the first dance than
-they expected, even after rehearsing. A deliberately chosen, familiar song with personal
-meaning often helps more here than a technically flawless but emotionally distant
-performance.
+## When does the first dance happen?
 
-## The right timing in the running order
+At German weddings it is usually after dinner, and the floor is open from then on. At Turkish
+weddings the couple often dance right after their entrance, because everybody is standing and
+watching.
 
-Beyond the song choice itself, it's worth deciding deliberately when the first dance
-happens in the running order: right after dinner, as its own ceremonial moment before
-peak time, or later in the evening once dancing is already underway. Each option has a
-different character — an early first dance feels more intimate and focused, a later one
-often feels more organic because the dance floor is already moving. There's no
-objectively right answer, but the decision should be made deliberately, not left to the
-evening's chance.
+Ask your photographer too. Daylight or bright hall lighting gives different pictures from a dark
+room.
 
-## Conclusion
+## Live or recorded?
 
-The first dance deserves more preparation than it usually gets — not because the song
-choice itself is complicated, but because version, length, transition and a possible
-live arrangement together decide how the moment lands. Sorting these out early is one
-less thing to worry about on the day. Coordinating all of it, including a possible live
-version on saz or guitar, is a standard part of the planning call, which can be started
-for free through the enquiry page.
+A recording sounds on the night just as it did when you practised. That helps if you have learned
+steps. Live music makes the song more personal, but tempo and key can differ, so listen to that
+version first.
+
+DJ Veys plays saz, a long-necked lute, and guitar. Whether he can accompany your song is something
+to settle in the planning call.
+
+## What does the DJ need from you?
+
+- Title, artist and a link to the exact version
+- Start and end point in minutes and seconds
+- When it happens in the running order
+- Light: bright for photos or dimmed
+- The song straight after
+- Who announces the dance, and in which language
+
+## Frequently asked questions
+
+### Does the first dance have to be a waltz?
+
+No. The waltz is a custom. Move in the way that suits your song.
+
+### Do you need dance lessons?
+
+Only if you feel like it. One basic step and one turn will carry you through two minutes. Give the
+dance school the shortened version and practise in your wedding shoes.
+
+### What helps against nerves?
+
+Ask your guests to form a close circle and bring others in after a minute. Then you are no longer
+alone on the floor.
+
+### Can you skip the first dance?
+
+Yes. Open the floor with a song for everyone, or with a halay led by your parents.
 `.trim();
 
 export const eroeffnungstanzPost: BlogPost = {
@@ -667,81 +620,107 @@ export const eroeffnungstanzPost: BlogPost = {
   publishedAt: '2026-08-18',
   updatedAt: '2026-07-25',
   tags: ['musik', 'eroeffnungstanz', 'songauswahl', 'planung'],
-  readingTimeMinutes: 6,
+  readingTimeMinutes: 4,
   links: ['/pakete'],
   relatedAnswers: ['first-dance', 'planning-call'],
   relatedPosts: ['musikwuensche-no-go-liste', 'dramaturgie-hochzeitsabend'],
   translations: {
     de: {
-      title: 'Der Eröffnungstanz: die richtige Songauswahl',
+      title: 'Eröffnungstanz: Welches Lied passt, und wie lang sollte er sein?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Der Eröffnungstanz ist der Moment, den Gäste am längsten erinnern — Songwahl, Version, Länge und der Übergang zur Party entscheiden über die Wirkung. Dieser Guide zeigt, wie die Auswahl mit echtem Vorlauf gelingt, auch mit Live-Musik auf Saz oder Gitarre.',
+        'Nehmen Sie ein Lied, das Sie beide mögen und zu dem Sie sich ohne Nachdenken bewegen. Zwei bis drei Minuten reichen. Mit Liederliste, Walzer-Test und einer Vorlage für den DJ.',
       body: eroeffnungstanzDe,
       seo: {
-        metaTitle: 'Eröffnungstanz: Songauswahl & Timing | DJ Veys',
+        metaTitle: 'Eröffnungstanz: Lieder, Länge und Ideen | DJ Veys',
         metaDescription:
-          'Welcher Song passt zum Eröffnungstanz? Version, Länge, Übergang zur Party und Live-Musik auf Saz oder Gitarre — der praktische Guide.',
+          'Lieder für den Eröffnungstanz auf Deutsch, Türkisch und Englisch, mit Tanzstil. Dazu die passende Länge und der Übergang zur Party.',
       },
+      sources: [
+        { label: 'Superprof: Lieder für den Hochzeitstanz mit Tanzstil', url: 'https://www.superprof.de/blog/hochzeitstanz-lieder/', checkedAt: '2026-12-31' },
+        { label: 'Wikipedia: Perfect, Takt und Tempo (englisch)', url: 'https://en.wikipedia.org/wiki/Perfect_(Ed_Sheeran_song)', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'acilis-dansi-sarki-secimi',
-      title: 'Açılış dansı: doğru şarkı seçimi',
+      title: 'İlk dans şarkısı nasıl seçilir ve halaya nasıl geçilir?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Açılış dansı, davetlilerin en uzun süre hatırladığı andır — şarkı seçimi, versiyon, süre ve partiye geçiş anın etkisini belirler. Bu rehber, saz ya da gitarla canlı müzik dahil, seçimin gerçek bir zaman payıyla nasıl yapılacağını gösteriyor.',
+        'İkinizin de sevdiği, ritmine rahatça sallanabildiğiniz bir şarkı seçin ve iki üç dakikaya kısaltın. Halaya nasıl geçileceğini de aynı gün kararlaştırın.',
       body: eroeffnungstanzTr,
       seo: {
-        metaTitle: 'Açılış Dansı: Şarkı Seçimi & Zamanlama | DJ Veys',
+        metaTitle: 'İlk Dans Şarkıları ve Halaya Geçiş | DJ Veys',
         metaDescription:
-          'Açılış dansına hangi şarkı yakışır? Versiyon, süre, partiye geçiş ve saz ya da gitarla canlı müzik — pratik rehber.',
+          'Düğünde ilk dans şarkısı seçimi: Türkçe ve yabancı örnekler, ideal süre, canlı mı kayıttan mı ve ilk danstan halaya geçiş nasıl yapılır.',
       },
     },
     en: {
       slug: 'first-dance-song-choice',
-      title: 'The first dance: choosing the right song',
+      title: 'First dance songs: which one fits, and how long should it last?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'The first dance is the moment guests remember longest — song choice, version, length and the transition into the party all decide how it lands. This guide shows how to plan it with real lead time, including live music on saz or guitar.',
+        'Pick a song you both like and can move to without thinking. Two to three minutes are enough, and you should decide what plays straight afterwards.',
       body: eroeffnungstanzEn,
       seo: {
-        metaTitle: 'First Dance: Song Choice & Timing | DJ Veys',
+        metaTitle: 'First Dance Songs: Length and Ideas | DJ Veys',
         metaDescription:
-          'Which song suits a first dance? Version, length, the transition into the party and live music on saz or guitar — a practical guide.',
+          'First dance songs in German, Turkish and English with a dance style for each, how long the dance should last and what to play straight after.',
       },
+      sources: [
+        { label: 'Superprof: wedding dance songs with dance styles (German)', url: 'https://www.superprof.de/blog/hochzeitstanz-lieder/', checkedAt: '2026-12-31' },
+        { label: 'Wikipedia: Perfect, time signature and tempo', url: 'https://en.wikipedia.org/wiki/Perfect_(Ed_Sheeran_song)', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'openingsdans-nummer-kiezen',
-      title: 'De openingsdans: het juiste nummer kiezen',
+      title: 'Openingsdans: welk nummer past, en hoe lang moet hij duren?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'De openingsdans is het moment dat gasten het langst onthouden — songkeuze, versie, lengte en de overgang naar het feest bepalen samen hoe hij landt. Deze gids laat zien hoe u dat met echte voorbereidingstijd plant, inclusief live muziek op saz of gitaar.',
+        'Kies een nummer dat u allebei mooi vindt en waarop u zonder nadenken beweegt. Twee tot drie minuten is genoeg. Met nummerlijst, walstest en een briefje voor de dj.',
       body: eroeffnungstanzNl,
       seo: {
-        metaTitle: 'Openingsdans: nummerkeuze & timing | DJ Veys',
+        metaTitle: 'Openingsdans: nummers, lengte en ideeën | DJ Veys',
         metaDescription:
-          'Welk nummer past bij een openingsdans? Versie, lengte, de overgang naar het feest en live muziek op saz of gitaar — een praktische gids.',
+          'Nummers voor de openingsdans in het Duits, Turks en Engels, met dansstijl. Plus de juiste lengte en de overgang naar het feest.',
       },
+      sources: [
+        { label: 'Superprof: nummers voor de bruidsdans met dansstijl (Duits)', url: 'https://www.superprof.de/blog/hochzeitstanz-lieder/', checkedAt: '2026-12-31' },
+        { label: 'Wikipedia: Perfect, maatsoort en tempo (Engels)', url: 'https://en.wikipedia.org/wiki/Perfect_(Ed_Sheeran_song)', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'ouverture-de-bal-choix-du-morceau',
-      title: 'L\'ouverture de bal : choisir le bon morceau',
+      title: 'Ouverture de bal : quelle chanson choisir et quelle durée ?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'L\'ouverture de bal est le moment dont les invités se souviennent le plus longtemps — choix du morceau, version, durée et transition vers la fête décident ensemble de son effet. Ce guide montre comment la préparer avec de l\'avance, musique live au saz ou à la guitare comprise.',
+        'Prenez une chanson que vous aimez tous les deux et sur laquelle vous bougez sans réfléchir. Deux à trois minutes suffisent. Avec une liste de titres, le test de la valse et les infos pour le DJ.',
       body: eroeffnungstanzFr,
       seo: {
-        metaTitle: 'Ouverture de bal : choix du morceau | DJ Veys',
+        metaTitle: 'Ouverture de bal : chansons et durée | DJ Veys',
         metaDescription:
-          'Quel morceau pour une ouverture de bal ? Version, durée, transition vers la fête et musique live au saz ou à la guitare — un guide pratique.',
+          'Des chansons pour l’ouverture de bal en allemand, turc et anglais, avec le style de danse, la bonne durée et l’enchaînement vers la fête.',
       },
+      sources: [
+        { label: 'Superprof : chansons pour la danse des mariés, avec le style (en allemand)', url: 'https://www.superprof.de/blog/hochzeitstanz-lieder/', checkedAt: '2026-12-31' },
+        { label: 'Wikipedia : Perfect, mesure et tempo (en anglais)', url: 'https://en.wikipedia.org/wiki/Perfect_(Ed_Sheeran_song)', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'primer-baile-eleccion-cancion',
-      title: 'El primer baile: elegir la canción adecuada',
+      title: 'Primer baile de boda: ¿qué canción elegir y cuánto debe durar?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'El primer baile es el momento que los invitados recuerdan más tiempo: la elección de la canción, la versión, la duración y la transición a la fiesta deciden en conjunto cómo funciona. Esta guía muestra cómo planificarlo con antelación real, incluida la música en directo con saz o guitarra.',
+        'Elijan una canción que les guste a los dos y con la que se muevan sin pensar. Bastan dos o tres minutos. Con lista de canciones, prueba de vals y datos para el DJ.',
       body: eroeffnungstanzEs,
       seo: {
-        metaTitle: 'Primer baile: elegir canción y momento | DJ Veys',
+        metaTitle: 'Primer baile de boda: canciones y duración | DJ Veys',
         metaDescription:
-          '¿Qué canción encaja en un primer baile? Versión, duración, la transición a la fiesta y música en directo con saz o guitarra: una guía práctica.',
+          'Canciones para el primer baile en alemán, turco e inglés, con estilo de baile. Además, la duración adecuada y cómo pasar a la fiesta.',
       },
+      sources: [
+        { label: 'Superprof: canciones para el baile de boda con estilo de baile (en alemán)', url: 'https://www.superprof.de/blog/hochzeitstanz-lieder/', checkedAt: '2026-12-31' },
+        { label: 'Wikipedia: Perfect, compás y tempo (en inglés)', url: 'https://en.wikipedia.org/wiki/Perfect_(Ed_Sheeran_song)', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

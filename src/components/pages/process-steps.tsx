@@ -19,7 +19,7 @@ export function ProcessSteps({ steps }: ProcessStepsProps) {
             <span aria-hidden="true" className="font-display text-4xl text-gold">
               {String(step.index).padStart(2, '0')}
             </span>
-            <h3 className="font-display text-2xl text-ink">{step.title}</h3>
+            <h2 className="font-display text-2xl text-ink">{step.title}</h2>
             <p className="leading-relaxed text-ink-muted">{step.text}</p>
           </div>
         </Reveal>

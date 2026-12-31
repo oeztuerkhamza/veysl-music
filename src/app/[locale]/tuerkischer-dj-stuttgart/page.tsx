@@ -16,12 +16,17 @@ import { getAllCities, hasCityProse } from '@/content/cities';
 import { site } from '@/content/site';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
+import { ProseSections } from '@/components/pages/prose-sections';
+import { RecentWeddings } from '@/components/pages/recent-weddings';
+import { HeroProof } from '@/components/cro/hero-proof';
+import { GoogleReviews } from '@/components/home/google-reviews';
 import { AnswerBlock } from '@/components/geo/answer-block';
 import { GuideLinks, GUIDE_LINKS_BY_PAGE } from '@/components/blog/guide-links';
 
@@ -132,8 +137,14 @@ export default async function TurkishDjPage({ params }: PageProps) {
     <>
       <JsonLd data={jsonLd} />
 
-      <PageHero eyebrow={t('hero.eyebrow')} title={t('hero.title')} subtitle={t('hero.subtitle', statValues)}>
+      <PageHero
+        eyebrow={t('hero.eyebrow')}
+        title={t('hero.title')}
+        subtitle={t('hero.subtitle', statValues)}
+        imageSlot="epk.pressPhoto.hosting"
+      >
         <p className="mt-4 text-sm text-ink-faint">{site.serviceAreas.join(' · ')}</p>
+        <HeroProof locale={locale} />
       </PageHero>
 
       <Section>
@@ -166,6 +177,13 @@ export default async function TurkishDjPage({ params }: PageProps) {
           </ul>
         </Container>
       </Section>
+
+      <ProseSections
+        namespace="turkishDj"
+        locale={locale}
+        values={statValues}
+        images={{ 0: 'musik.hero.performance', 3: 'packages.signature.image' }}
+      />
 
       <Section>
         <Container>
@@ -229,6 +247,9 @@ export default async function TurkishDjPage({ params }: PageProps) {
         </Container>
       </Section>
 
+      <RecentWeddings locale={locale} />
+      <GoogleReviews locale={locale} />
+
       <Section>
         <Container size="narrow">
           <Reveal>
@@ -258,6 +279,11 @@ export default async function TurkishDjPage({ params }: PageProps) {
           </Reveal>
         </Container>
       </Section>
+      <PageLanguages
+        locale={locale}
+        pathname="/tuerkischer-dj-stuttgart"
+        availableLocales={TURKISH_DJ_SUPPORTED_LOCALES}
+      />
     </>
   );
 }

@@ -102,15 +102,17 @@ export type TurkishDjDePillarIcon = (typeof turkishDjDePillars)[number]['icon'];
  * Bekannte Säle und Eventlocations in Stuttgart und Umgebung — Namen und Ort
  * wie vom Kunden geliefert, ohne Telefonnummern oder Straßen Dritter. Weder
  * Partnerschaft noch Empfehlung (die Fußnote steht in `turkishDj.venues.note`).
+ * Am 31.12.2026 gegen die Websites der Betreiber geprüft und deshalb entfernt:
+ * „Arslan Event Stuttgart" (der Betreiber nennt nur Schwieberdingen und
+ * Pforzheim) und „Melodi Events Böblingen" (die Adresse leitet auf einen Saal
+ * mit anderem Namen um). Die Website von „Star" antwortete nicht.
  * Hintergrund: Search Console zeigt Saal-Abfragen („hochzeitssaal mannheim
  * türkisch", „mannheim dügün salonu"), die Seite bot bisher keine Adressen.
  */
 export const turkishDjVenues: readonly { name: string; place: string }[] = [
-  { name: 'Arslan Event Stuttgart', place: 'Stuttgart-Wangen' },
   { name: 'Ehrenwert', place: 'Stuttgart-Ost' },
   { name: 'Mahrem Eventlocation', place: 'Stuttgart-Ost' },
   { name: 'Masaal Eventlocation', place: 'Filderstadt' },
-  { name: 'Melodi Events Böblingen', place: 'Böblingen' },
   { name: 'Schwieberdingen Eventlocation', place: 'Schwieberdingen' },
   { name: 'Kral Düğün Salonu', place: 'Remseck am Neckar' },
   { name: 'Star Düğün Salonu', place: 'Steinheim an der Murr' },

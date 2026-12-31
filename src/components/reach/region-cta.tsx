@@ -4,12 +4,12 @@ import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
-import { resolveLocalized, type PublishedRegion } from '@/content/regions';
+import { countryValues, type PublishedRegion } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 
 export function RegionCta({ region, locale }: { region: PublishedRegion; locale: Locale }) {
   const t = useTranslations('regions.country');
-  const countryName = resolveLocalized(region.name, locale) ?? region.name.de;
+  const values = countryValues(region, locale);
 
   return (
     <Section id="anfrage">
@@ -19,12 +19,12 @@ export function RegionCta({ region, locale }: { region: PublishedRegion; locale:
             <SectionHeading
               align="center"
               eyebrow={t('cta.eyebrow')}
-              title={t('cta.title', { country: countryName })}
-              lead={t('cta.subtitle', { country: countryName })}
+              title={t('cta.title', values)}
+              lead={t('cta.subtitle', values)}
             />
             <div className="mt-8 flex justify-center">
               <Button href="/anfrage" variant="gold" size="lg">
-                {t('cta.button', { country: countryName })}
+                {t('cta.button', values)}
               </Button>
             </div>
           </div>

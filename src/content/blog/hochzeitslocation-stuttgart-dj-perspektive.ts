@@ -16,7 +16,7 @@ import type { BlogPost } from './types';
  *
  * Deliberate keyword split, see docs/BLOG-PLAN.md "cannibalization notes":
  * `location-akustik-checkliste` owns "location akustik" and goes deep on room sound —
- * this post touches acoustics as *one* of eight criteria and hands off by name.
+ * this post asks the questions and hands off by name for the sound of the room.
  * `laermschutz-sperrzeiten-baden-wuerttemberg` owns every legal figure; nothing about
  * Sperrzeiten is restated here, only the questions to ask the venue about them.
  *
@@ -25,664 +25,605 @@ import type { BlogPost } from './types';
  * wedding portals for Germany rank for. EN slug keeps "wedding venue Stuttgart".
  */
 export const hochzeitslocationDe = `
-## Warum hier bewusst keine einzelne Halle empfohlen wird
+Drei Angaben brauchen Sie vor dem Mietvertrag: den Bestuhlungsplan für Ihre Gästezahl, die Uhrzeit,
+zu der die Musik enden muss, und den Beginn des Aufbaus. Das meiste andere lässt sich später noch
+lösen. Namen von Sälen stehen hier bewusst nicht, weder als Empfehlung noch als Warnung. Welcher
+Raum passt, hängt von Ihrer Feier ab.
 
-Dieser Artikel nennt keine konkrete Location — weder als Empfehlung noch als Warnung. Das
-hat einen sachlichen Grund: Partnerschaften mit Sälen werden hier nicht behauptet, und ein
-Raum, der für eine Feier genau richtig ist, kann für die nächste der falsche sein. Was
-sich dagegen ehrlich weitergeben lässt, sind die Kriterien, die unabhängig vom Haus immer
-gelten. Aus zwölf Jahren und über 200 Veranstaltungen ist eine Prüfliste geworden,
-die sich bei einer Besichtigung in etwa zwanzig Minuten abarbeiten lässt.
-
-## Kapazität ist nicht gleich Tanzfläche
-
-Die Zahl im Exposé beschreibt, wie viele Personen bestuhlt in den Raum passen — nicht, wie
-viele gleichzeitig tanzen können. Entscheidend sind zwei andere Größen: die tatsächlich
-freie Fläche, wenn alle Tische stehen, und wo diese Fläche liegt. Eine Tanzfläche am Ende
-eines langen Saals zieht den Abend auseinander, weil die hinteren Tische akustisch und
-optisch abgehängt sind. Eine mittig gelegene Fläche mit Tischen ringsum hält die Feier
-zusammen. Lassen Sie sich deshalb den Bestuhlungsplan für Ihre eigene Gästezahl zeigen und
-beurteilen Sie nie den leeren Raum.
-
-## Akustik: Deckenhöhe, Glas, harte Flächen
-
-Hohe Decken, große Glasfronten und blanke Wände erzeugen Nachhall, der sich mit Technik
-nur begrenzt korrigieren lässt — mehr Lautstärke macht ihn schlimmer, nicht besser.
-Vorhänge, Teppich, Holz und ein voller Raum dämpfen. Für die Details dazu gibt es in
-diesem Ratgeber einen eigenen Beitrag: "Location-Akustik: worauf man bei der Besichtigung
-achtet". Bei der Location-Auswahl selbst reicht ein grober Test — einmal in die Hände
-klatschen und hören, wie lange es nachklingt.
-
-## Strom: der Punkt, der am häufigsten unterschätzt wird
-
-Ton, Licht, Nebelmaschine, Küche und Kaffeemaschinen hängen in vielen Häusern am selben
-Stromkreis. Fällt eine Sicherung, ist es fast nie die Küche, die still wird. Zu klären ist
-deshalb: Wie viele getrennte Stromkreise stehen auf der Bühnenseite zur Verfügung, mit
-welcher Absicherung, und lässt sich einer davon exklusiv für die Technik reservieren?
-Diese Frage beantwortet der Hausmeister oder Haustechniker zuverlässig, die Vermietung
-oft nicht.
-
-## Anlieferung, Wege und der Platz für die Technik
-
-Wie weit ist es vom Parkplatz zur Tür, gibt es Stufen, einen Aufzug, ausreichend breite
-Türen — und darf während Auf- und Abbau überhaupt nah am Eingang gehalten werden? Eigene
-Ton- und Lichttechnik inklusive Auf- und Abbau ist bei DJ Veys Teil der Buchung, aber die
-dafür nötige Zeit muss der Mietvertrag hergeben. Für die Stellfläche selbst gilt:
-Sichtachse zur Tanzfläche, Steckdose in der Nähe, und keine Kabelwege quer über Flucht-
-oder Gästewege.
-
-## Sperrzeit und Lärmschutz — drinnen und draußen getrennt betrachten
-
-Für den Innenraum und für den Außenbereich gelten in der Regel unterschiedliche Regeln,
-und die entscheidenden Punkte stehen im Mietvertrag, nicht im Gesetzbuch. Zu fragen ist,
-bis wann drinnen gefeiert werden darf, ab wann draußen Ruhe herrschen muss, ob ein
-Pegelbegrenzer verbaut ist und wer im Haus über Ausnahmen entscheidet. Die rechtliche
-Einordnung dazu steht ausführlich im Beitrag "Lärmschutz, Sperrstunde und Sperrzeiten in
-Baden-Württemberg".
-
-## Haustechnik oder eigene Anlage
-
-Hier trennen sich zwei Typen von Häusern. Gemeinde- und Bürgerhäuser bringen häufig eine
-einfache Grundbeschallung mit, die für Reden reicht und für eine Tanzfläche nicht. Größere
-Hotelsäle haben oft eine fest installierte Anlage — und manchmal die vertragliche
-Bedingung, dass genau diese benutzt werden muss. Die Frage lautet daher nicht "gibt es
-Technik", sondern: Darf eigene Technik betrieben werden, und wenn ja, an welchem
-Anschlusspunkt?
-
-## Catering-Timing
-
-Der Übergang vom Essen zur Tanzfläche ist der empfindlichste Moment des Abends. Wenn das
-Dessert kommt, während die Musik hochfährt, verliert man beides. Sinnvoll ist deshalb, bei
-der Besichtigung zu klären, ob die Küche feste Ausgabezeiten hat oder flexibel bleibt, und
-ob eine Abstimmung zwischen Service und Musik vorgesehen ist. Ein Haus, das diese Frage
-routiniert beantwortet, hat sie schon oft gelöst.
-
-## Was bei großen türkischen Hochzeiten dazukommt
-
-Bei türkischen und deutsch-türkischen Feiern verschieben sich einige Kriterien deutlich.
-Halay wird im Kreis oder in der Kette getanzt, und eine Kette wächst nach außen — sie
-braucht eine zusammenhängende Fläche ohne Säule, Stufe oder Podest mittendrin. Der Einzug
-des Paares braucht einen freien Weg von der Tür bis zur Fläche; kommen Live-Elemente dazu,
-laufen weitere Personen denselben Weg, was bei der Bestuhlung eingeplant und vorab
-koordiniert wird. Und weil mehrere Generationen gleichzeitig feiern, zählt die Balance
-zwischen Sitzplatz und Tanzfläche: Die ältere Verwandtschaft möchte das Geschehen sehen,
-aber nicht direkt neben einem Lautsprecher sitzen. Ein Raum, der beides zulässt, ist mehr
-wert als der schönere Saal ohne diese Möglichkeit.
-
-## Die Fragenliste für die Besichtigung
+## Welche Fragen stellt man bei der Besichtigung?
 
 | Thema | Frage an das Haus |
 |---|---|
-| Fläche | Wie sieht der Bestuhlungsplan für unsere Gästezahl aus, und wie groß bleibt die Tanzfläche? |
-| Strom | Wie viele getrennte Stromkreise gibt es an der Bühnenseite? |
-| Technik | Darf eigene Ton- und Lichttechnik betrieben werden? |
-| Pegel | Ist ein Pegelbegrenzer installiert, und auf welchen Wert? |
-| Zeiten | Bis wann drinnen, bis wann draußen? |
-| Aufbau | Ab welcher Uhrzeit ist Zutritt für den Aufbau möglich? |
-| Anlieferung | Stufen, Aufzug, Türbreiten, Halten am Eingang? |
-| Catering | Feste Ausgabezeiten oder Abstimmung mit dem Ablauf? |
+| Plätze | Wie sieht der Bestuhlungsplan für unsere Gästezahl aus? |
+| Tanzfläche | Wie viele Quadratmeter bleiben frei, wenn alle Tische stehen? |
+| Musikende | Bis wann darf drinnen Musik laufen, bis wann draußen? |
+| Lautstärke | Gibt es einen Begrenzer oder einen vereinbarten Höchstwert? |
+| Aufbau | Ab wann dürfen Technik und Dekoration hinein, wann muss alles wieder draußen sein? |
+| Andere Feiern | Ist am Vorabend oder am selben Tag noch jemand im Haus? |
+| Strom | Welche Steckdosen an der Tanzfläche haben eine eigene Sicherung? |
+| Anlage | Darf unser DJ seine Anlage aufbauen, oder ist Ihre vorgeschrieben? |
+| Wege | Wie weit ist es vom Parkplatz zur Tanzfläche, gibt es Stufen oder einen Aufzug? |
+| Catering | Sind wir an eine Küche gebunden, und kocht sie auch halal oder vegetarisch? |
+| Getränke | Wird pauschal oder nach Verbrauch abgerechnet, und was gilt nach Mitternacht? |
+| Kerzen und Nebel | Was ist erlaubt, und wie reagieren die Rauchmelder? |
+| Außenbereich | Dürfen Trauung, Empfang oder Davul und Zurna draußen stattfinden? |
+| Ansprechpartner | Wer ist am Abend vor Ort und darf entscheiden? |
+| Kosten | Was kommt zur Miete dazu, zum Beispiel Reinigung, Personal und Kaution? |
 
-Diese acht Punkte vor der Unterschrift schriftlich zu klären, kostet eine E-Mail und
-erspart am Hochzeitstag die meisten Improvisationen.
+Lassen Sie sich die Antworten per E-Mail bestätigen. Dann gibt es am Hochzeitstag keine zwei
+Erinnerungen.
 
-## Fazit
+## Wie groß muss die Tanzfläche sein?
 
-Eine Location wird selten wegen ihrer Technik ausgesucht, und das ist auch richtig so —
-der erste Eindruck, die Lage und das Gefühl entscheiden zu Recht zuerst. Die technischen
-Kriterien sind aber diejenigen, die sich später nicht mehr ändern lassen, und genau
-deshalb gehören sie in die Besichtigung und nicht in die Woche vor der Feier. Wer den
-Raum bereits im Blick hat, kann ihn im Planungsgespräch einfach durchgehen; die
-Stadtseiten zu Esslingen, Ludwigsburg und Heilbronn und die Übersichtsseite für
-Baden-Württemberg zeigen, wo Anfahrt und Ortskenntnis ohnehin gegeben sind — Anfahrt
-innerhalb von 50 Kilometern rund um Stuttgart ist eingerechnet. Über die Anfrageseite
-kommt die Rückmeldung in der Regel innerhalb von 24 Stunden.
+Der Rechner des amerikanischen Portals Giggster geht davon aus, dass 40 bis 50 Prozent der Gäste
+gleichzeitig tanzen. Umgerechnet setzt er rund 0,42 Quadratmeter für jede Person an, die tanzt. Bei
+150 Gästen sind das etwa 25 bis 32 Quadratmeter.
+
+Für einen Halay ist das knapp. Stehen 40 Menschen in einer Reihe und braucht jeder 60 Zentimeter,
+ist die Reihe 24 Meter lang. Sie muss sich im Kreis bewegen können, ohne Säule oder Stufe im Weg.
+Zeigen Sie dem Haus deshalb, was Sie vorhaben.
+
+## Was prüfen Sie selbst im Raum?
+
+1. Stellen Sie sich an den Platz des Brautpaars. Sehen Sie die Tanzfläche und die Tür?
+2. Gehen Sie zum hintersten Tisch. Was bekommt man dort vom Abend mit?
+3. Laufen Sie den Einzug ab. Ist der Weg breit genug, wenn Tische und Stühle stehen?
+4. Fotografieren Sie Steckdosen, Sicherungskasten und Zufahrt, und schicken Sie die Bilder Ihrem DJ.
+5. Schauen Sie, wo ältere Gäste sitzen könnten: mit Blick zur Fläche, aber nicht vor einem
+   Lautsprecher.
+
+Wie Sie den Klang testen, steht im Ratgeber zur Akustik.
+
+## Was unterscheidet die Arten von Häusern?
+
+| Haus | Spricht dafür | Vorher klären |
+|---|---|---|
+| Stadt- oder Gemeindehalle | viel Platz, feste Nutzungsordnung | Endzeit, Küche, Reinigung |
+| Hotel | Zimmer im Haus, geübtes Personal | eigener DJ erlaubt, Rücksicht auf Hotelgäste |
+| Kelter oder Weingut | Ausblick und Atmosphäre | Strom, Zufahrt, Ruhe im Freien |
+| Hochzeits- oder Eventsaal | Bühne und Licht vorhanden | Pflichtpakete, zweite Feier am selben Tag |
+| Restaurant | kurze Wege zur Küche | Platz zum Tanzen, andere Gäste |
+
+## Was ändert sich bei einer großen türkischen Hochzeit?
+
+- Vor dem Paar braucht es Platz, damit sich die Gäste zur Takı anstellen können.
+- Zum Einzug laufen oft Familie, Musiker und Kamera mit. Der Weg muss breiter sein als für zwei
+  Personen.
+- Fragen Sie, ob Davul und Zurna im Saal gespielt werden dürfen oder der Begrenzer dann abschaltet.
+- Soll die Kına am Vorabend im selben Haus sein, fragen Sie nach einem Preis für beide Tage.
+
+## Was gehört in den Mietvertrag?
+
+- Uhrzeiten für Zutritt, Musikende und Räumung
+- alle Nebenkosten mit Betrag
+- der Satz, dass Ihr DJ eigene Technik aufbauen darf
+- Regeln für Verlängerung und Absage
+- Name und Handynummer der Person, die am Abend zuständig ist
+
+Welche gesetzlichen Schlusszeiten in Baden-Württemberg gelten, steht im Ratgeber zu Sperrzeit und
+Lärmschutz.
+
+## Häufige Fragen
+
+### Zuerst die Location oder zuerst der DJ?
+
+Zuerst die Location, denn sie bestimmt das Datum. Fragen Sie den DJ an, sobald Sie zwei mögliche
+Termine haben.
+
+### Darf der DJ zur Besichtigung mitkommen?
+
+Meist ja, fragen Sie das Haus. Im Prestige-Paket von DJ Veys ist ein Besuch der Location enthalten.
+Sonst genügen Grundriss, Fotos und eine Telefonnummer.
+
+### Was tun, wenn die Anlage des Hauses Pflicht ist?
+
+Lassen Sie sich Marke, Modell und eine Kontaktperson nennen, und geben Sie das an den DJ weiter. Er
+kann einschätzen, ob sie für Ihre Gästezahl reicht.
+
+### Kostet die Anfahrt zu Sälen außerhalb von Stuttgart extra?
+
+Bei DJ Veys sind 50 Kilometer rund um Stuttgart enthalten. Weitere Strecken stehen als eigener
+Posten im Angebot.
 `.trim();
 
 export const hochzeitslocationTr = `
-## Neden burada tek bir salon önerilmiyor
+Stuttgart ve çevresinde düğün salonu tutarken fiyat ve tarih kadar şunları da sorun: müzik kaçta
+bitiyor, dışarıdan DJ getirilebiliyor mu, ses sınırlayıcı var mı ve halay için ne kadar yer kalıyor?
+Bu yazı salona ses ve ışık kuran kişinin gözünden hazırlandı.
 
-Bu yazıda bilinçli olarak hiçbir salonun adı geçmiyor — ne tavsiye olarak ne de uyarı
-olarak. Bunun somut bir nedeni var: burada hiçbir salonla ortaklık iddia edilmiyor ve bir
-düğün için tam isabet olan bir mekân, bir sonraki için yanlış tercih olabilir. Buna
-karşılık dürüstçe aktarılabilecek şey, hangi salon olursa olsun geçerli olan ölçütlerdir.
-On iki yılı aşkın deneyim ve 200'ün üzerinde organizasyondan çıkan bu kontrol listesi, bir
-keşif ziyaretinde yaklaşık yirmi dakikada gözden geçirilebilir.
+## Mietvertrag imzalamadan önce hangi sorular sorulmalı?
 
-## Kapasite, dans alanı demek değildir
+Keşfe giderken bu tabloyu telefonunuza alın. Cevapları sözleşmeye ya da bir e-postaya yazdırın.
 
-Broşürdeki sayı, salona sandalyeli düzende kaç kişinin sığdığını söyler — aynı anda kaç
-kişinin dans edebileceğini değil. Belirleyici olan iki başka ölçüdür: tüm masalar
-kurulduğunda gerçekten boş kalan alan ve bu alanın nerede olduğu. Uzun bir salonun ucunda
-kalan dans alanı akşamı ikiye böler, çünkü arkadaki masalar hem sesten hem görüntüden
-kopar. Ortada konumlanmış, çevresi masalarla sarılı bir alan ise kutlamayı bir arada
-tutar. Bu yüzden kendi davetli sayınıza göre hazırlanmış oturma planını isteyin ve boş
-salona bakarak karar vermeyin.
-
-## Akustik: tavan yüksekliği, cam, sert yüzeyler
-
-Yüksek tavanlar, geniş cam cepheler ve çıplak duvarlar yankı üretir; bu, teknikle ancak
-sınırlı ölçüde düzeltilebilir — sesi açmak yankıyı iyileştirmez, kötüleştirir. Perde,
-halı, ahşap ve dolu bir salon sesi yumuşatır. Ayrıntılar için bu rehberde ayrı bir yazı
-var: "Mekân akustiği: keşifte nelere dikkat edilmeli". Salon seçimi aşamasında kaba bir
-test yeter — bir kez el çırpın ve sesin ne kadar sürdüğünü dinleyin.
-
-## Elektrik: en sık hafife alınan başlık
-
-Ses, ışık, sis makinesi, mutfak ve kahve makineleri birçok binada aynı hat üzerindedir.
-Sigorta attığında susan neredeyse hiçbir zaman mutfak olmaz. Bu yüzden netleştirilmesi
-gereken şudur: sahne tarafında kaç ayrı elektrik hattı var, kaç amperle korunuyor ve
-bunlardan biri yalnızca teknik ekipmana ayrılabilir mi? Bu soruyu binanın teknik
-sorumlusu güvenilir biçimde yanıtlar, kiralama biriminin çoğu zaman bilgisi yoktur.
-
-## Yükleme, yollar ve tekniğin duracağı alan
-
-Otoparktan kapıya mesafe ne kadar, basamak var mı, asansör var mı, kapılar yeterince
-geniş mi — ve kurulum ile toplama sırasında girişe yakın durulabiliyor mu? DJ Veys'te
-kendi ses ve ışık sistemi, kurulum ve sökümü dahil olmak üzere rezervasyona dahildir,
-ancak bunun için gereken zamanın kira sözleşmesinde karşılığı olmalıdır. Ekipmanın
-duracağı yer için kural nettir: dans alanını gören bir açı, yakında priz ve kabloların
-kaçış yollarını ya da davetli geçişlerini kesmemesi.
-
-## Kapanış saati ve gürültü koruması — içerisi ve dışarısı ayrı değerlendirilir
-
-Kapalı alan ile açık alan için genellikle farklı kurallar geçerlidir ve belirleyici
-maddeler kanun kitabında değil, kira sözleşmesinde durur. Sorulması gerekenler: içeride
-saat kaça kadar kutlanabilir, dışarıda ne zaman sessizlik başlar, ses seviyesi sınırlayıcı
-bir cihaz kurulu mu ve istisnalara binada kim karar veriyor? Hukuki çerçeve için
-"Baden-Württemberg'de gürültü koruması ve kapanış saatleri" yazısına bakılabilir.
-
-## Binanın kendi sistemi mi, kendi ekipmanımız mı
-
-Burada iki tür bina ayrışır. Belediye ve mahalle salonlarında çoğu zaman konuşmalara yeten
-ama dans alanına yetmeyen basit bir ses düzeni bulunur. Büyük otel balo salonlarında ise
-sıklıkla sabit bir sistem vardır — ve bazen sözleşmede tam olarak o sistemin kullanılması
-şartı yer alır. Dolayısıyla soru "teknik var mı" değil, şudur: kendi ekipmanımız
-çalıştırılabiliyor mu, çalıştırılabiliyorsa hangi bağlantı noktasından?
-
-## Yemek servisinin zamanlaması
-
-Yemekten dans alanına geçiş, akşamın en hassas anıdır. Tatlı servisi müzik yükselirken
-gelirse ikisi de kaybedilir. Bu yüzden keşif sırasında mutfağın sabit servis saatleri mi
-olduğunu yoksa esnek kalıp kalmadığını ve servis ile müzik arasında bir koordinasyonun
-öngörülüp öngörülmediğini netleştirmek gerekir. Bu soruyu rahatlıkla yanıtlayan bir bina,
-onu daha önce defalarca çözmüştür.
-
-## Kalabalık Türk düğünlerinde ek olarak neye bakılır
-
-Türk ve Alman-Türk düğünlerinde bazı ölçütler belirgin biçimde değişir. Halay daire ya da
-zincir hâlinde oynanır ve zincir dışa doğru büyür — ortasında kolon, basamak ya da podyum
-olmayan, bütünlüklü bir alana ihtiyaç duyar. Çiftin girişi için kapıdan alana kadar boş
-bir güzergâh gerekir; canlı unsurlar eklendiğinde aynı güzergâhı başka kişiler de
-kullanır, bu da oturma planında hesaba katılır ve önceden koordine edilir. Aynı anda
-birden fazla kuşak kutladığı için oturma düzeni ile dans alanı arasındaki denge önem
-kazanır: yaşlı akrabalar olan biteni görmek ister ama doğrudan bir hoparlörün yanında
-oturmak istemez. Bu ikisine birden izin veren bir salon, bu imkânı sunmayan, daha
-gösterişli bir salondan daha değerlidir.
-
-## Keşif ziyareti için soru listesi
-
-| Konu | Binaya sorulacak soru |
+| Konu | Salona sorulacak soru |
 |---|---|
-| Alan | Davetli sayımıza göre oturma planı nasıl, geriye ne kadar dans alanı kalıyor? |
-| Elektrik | Sahne tarafında kaç ayrı elektrik hattı var? |
-| Teknik | Kendi ses ve ışık sistemimiz çalıştırılabilir mi? |
-| Ses sınırı | Ses seviyesi sınırlayıcı kurulu mu, hangi değerde? |
-| Saatler | İçeride saat kaça kadar, dışarıda saat kaça kadar? |
-| Kurulum | Kurulum için binaya kaçta girilebiliyor? |
-| Yükleme | Basamak, asansör, kapı genişliği, girişte durma imkânı? |
-| İkram | Sabit servis saatleri mi, akışa göre koordinasyon mu? |
+| Müzik | Kendi DJ’imizi ve ses sistemimizi getirebilir miyiz, ek ücreti var mı? |
+| Saat | Müzik kaçta susmalı, salon kaçta boşalmalı? |
+| Ses | Ses sınırlayıcı cihaz var mı, aşılınca ne oluyor? |
+| Kurulum | Ekipman aracı kaçta yanaşabilir, giriş hangi kapıdan? |
+| Elektrik | Sahne tarafında kaç ayrı hat var, DJ için biri ayrılabilir mi? |
+| Alan | Bizim misafir sayımızla dans alanı kaç metrekare kalıyor? |
+| Davul zurna | Girişte ve salonun içinde çalınabilir mi? |
+| Sis ve efekt | Sis makinesine izin var mı, yangın alarmı etkilenir mi? |
+| Ertesi gün | Ekipman ve süsleme aynı gece mi çıkmalı? |
 
-Bu sekiz maddeyi imzadan önce yazılı olarak netleştirmek bir e-posta kadar zaman alır ve
-düğün günü doğaçlama çözüm arama ihtiyacının çoğunu ortadan kaldırır.
+## Salonun türüne göre ne değişir?
 
-## Sonuç
+| Salon | İyi yanı | Önceden sorun |
+|---|---|---|
+| Düğün salonu | sahne ve ışık hazırdır | paket zorunluluğu, aynı gün ikinci düğün |
+| Belediye salonu | geniş alan, yazılı kullanım kuralları | bitiş saati, mutfak, temizlik |
+| Otel | uzaktan gelenler aynı yerde kalır | dışarıdan DJ, otel müşterileri için ses sınırı |
+| Bağ evi ya da Kelter | manzara ve bahçe | elektrik, araç yolu, dışarıda sessizlik saati |
+| Restoran | mutfak yanınızdadır | oynayacak yer, diğer müşteriler |
 
-Bir salon nadiren tekniği yüzünden seçilir ve bu da doğrudur — ilk izlenim, konum ve
-atmosfer haklı olarak önce gelir. Ne var ki teknik ölçütler, sonradan değiştirilemeyen
-ölçütlerdir; tam da bu yüzden düğünden önceki haftaya değil, keşif ziyaretine aittirler.
-Salonu zaten görmüş olan çiftler, planlama görüşmesinde listeyi birlikte gözden
-geçirebilir; Esslingen, Ludwigsburg ve Heilbronn şehir sayfaları ile Baden-Württemberg
-genel sayfası, ulaşımın ve bölge bilgisinin zaten mevcut olduğu yerleri gösteriyor —
-Stuttgart çevresinde 50 kilometreye kadar ulaşım dahildir. Talep sayfası üzerinden gelen
-sorulara geri dönüş genellikle 24 saat içinde yapılır.
+Burada bilerek salon adı yazmıyoruz, ne öneri ne de uyarı olarak. Hangi salonun uyduğu sizin
+düğününüze bağlıdır.
+
+## Kapasite yazan sayı sizin düğününüze yeter mi?
+
+Salonun söylediği sayı çoğu zaman oturma düzeni içindir. Sahne, orkestra, DJ masası, pasta ve hediye
+masası bu alandan yer alır. Halay ise zincir uzadıkça genişler.
+
+Bu yüzden kendi davetli sayınızla çizilmiş bir oturma planı isteyin. Planda şunlara bakın:
+
+- Dans alanı salonun ortasında mı, yoksa bir ucunda mı?
+- Arka masalar gelin damat girişini görebiliyor mu?
+- Halay alanında kolon ya da basamak var mı?
+- Büyüklerin masaları hoparlörlerden uzakta durabiliyor mu?
+
+## Ses ve ışık için salonda neye bakılır?
+
+Yüksek tavan, geniş cam cephe ve çıplak duvar sesi yankılandırır. Yankılı salonda sesi açmak
+anonsları daha da anlaşılmaz yapar. Boş salonda bir kez el çırpın ve sesin ne kadar uzadığını
+dinleyin.
+
+Salonun kendi ses sistemi varsa ne için kurulduğunu sorun. Konuşmaya yeten tavan hoparlörleri halay
+için yetmeyebilir. Sistemi kullanmak zorunlu mu, ücreti kiraya dahil mi, bunu da öğrenin.
+
+Elektrik sorusunu atlamayın. Mutfak cihazları, kahve makinesi ve ses sistemi aynı hatta olursa akşam
+ortasında sigorta atabilir. Cevabı en iyi binanın teknik sorumlusu bilir.
+
+## Müzik kaçta susmalı?
+
+Kapalı salon ile bahçe ya da teras için farklı saatler geçerli olabilir. Sperrzeit yasal çerçevedir,
+sizin için salonla yaptığınız sözleşme belirleyicidir. “Gece geç saate kadar” gibi bir ifade yerine
+net bir saat yazdırın.
+
+Uzatma mümkünse ücretini ve buna o akşam kimin karar vereceğini de sorun.
+
+## Keşfe ne zaman ve kimle gitmeli?
+
+Mümkünse salonu bir düğün günü kurulu haldeyken görün. Masalar, ışık ve sahne yerindeyken mesafeleri
+anlamak kolaylaşır. Ses sınırlayıcı ve kurulum saati gibi teknik soruları DJ’iniz de salona
+iletebilir.
+
+DJ Veys kendi ses ve ışık sistemiyle gelir. Stuttgart merkezli 50 kilometre içinde ulaşım pakete
+dahildir. Prestige paketine salonda yerinde keşif de dahildir.
+
+## Sık sorulanlar
+
+### Önce salon mu, önce DJ mi ayarlanmalı?
+
+Çoğu aile önce salonu tutar, çünkü tarihi salon belirler. Tarih netleşir netleşmez DJ’e sorun.
+
+### Salon yalnızca kendi DJ’ini kabul ediyorsa ne yapılır?
+
+Bunu imzadan önce öğrenmeniz gerekir. Başka bir DJ istiyorsanız maddeyi değiştirmelerini isteyin ya
+da başka salona bakın.
+
+### Belediye salonu tutmak daha mı kolay?
+
+Kurallar salondan salona değişir. Belediye salonlarında bitiş saati, temizlik ve dışarıdan catering
+için ayrı şartlar olabilir; kullanım koşullarını isteyin.
 `.trim();
 
 export const hochzeitslocationEn = `
-## Why no single venue is recommended here
+Before you sign the hire contract you need three things: the seating plan for your guest numbers,
+the time the music must end and the time set-up can start. Most other points can still be solved
+later. This guide names no venues, either to recommend them or to warn you off, because the right
+room depends on your party.
 
-This article deliberately names no venue — not as a recommendation, not as a warning.
-There is a straightforward reason for that: no partnership with any hall is claimed here,
-and a room that is exactly right for one wedding can be the wrong one for the next. What
-can honestly be passed on are the criteria that apply regardless of the building. Twelve
-years and more than 200 events have turned those into a checklist that can be worked
-through in about twenty minutes during a viewing.
-
-## Capacity is not the same as dance floor
-
-The number in the brochure describes how many people fit into the room seated — not how
-many can dance at the same time. Two other measurements decide that: the floor area that
-genuinely stays free once all the tables are in place, and where that area sits. A dance
-floor at the far end of a long hall pulls the evening apart, because the back tables are
-cut off both acoustically and visually. A central area with tables around it holds the
-celebration together. So ask to see the seating plan for your own guest count, and never
-judge an empty room.
-
-## Acoustics: ceiling height, glass, hard surfaces
-
-High ceilings, large glass fronts and bare walls produce reverb that equipment can only
-correct so far — turning the volume up makes it worse, not better. Curtains, carpet, wood
-and a full room absorb it. There is a dedicated article on the detail in this guide:
-"Venue acoustics: what to check during a viewing". At the venue-selection stage a rough
-test is enough — clap once and listen to how long the room rings.
-
-## Power: the point most often underestimated
-
-Sound, lighting, haze, the kitchen and the coffee machines run off the same circuit in
-plenty of buildings. When a fuse trips, it is almost never the kitchen that goes quiet.
-So the thing to establish is: how many separate circuits are available on the stage side,
-at what rating, and can one of them be reserved exclusively for the technical setup? The
-caretaker or building technician answers this reliably; the letting office often cannot.
-
-## Load-in, routes and where the equipment stands
-
-How far is it from the car park to the door, are there steps, is there a lift, are the
-doors wide enough — and is stopping near the entrance permitted during setup and
-teardown? With DJ Veys the sound and lighting equipment, including setup and teardown, is
-part of the booking, but the rental agreement has to allow the time that takes. For the
-stand position itself the rule is simple: a clear sightline to the dance floor, a socket
-nearby, and no cable runs crossing escape routes or guest walkways.
-
-## Closing times and noise rules — indoors and outdoors are separate questions
-
-Indoor and outdoor areas are usually governed by different rules, and the decisive clauses
-sit in the rental agreement rather than in any statute. The questions to ask: how late may
-the celebration run indoors, from when does quiet apply outside, is a volume limiter
-installed, and who in the building decides on exceptions? The legal framework is covered
-in detail in the article "Noise protection and closing times in Baden-Württemberg".
-
-## In-house system or bringing your own
-
-This is where two types of building diverge. Community and village halls often come with a
-basic sound system that is fine for speeches and not for a dance floor. Larger hotel
-ballrooms frequently have a permanently installed system — and sometimes a contractual
-condition that this specific system must be used. So the question is not "is there
-equipment", but: may our own equipment be operated, and if so, from which connection
-point?
-
-## Catering timing
-
-The transition from dinner to the dance floor is the most delicate moment of the evening.
-If dessert arrives while the music is ramping up, you lose both. It is worth clarifying at
-the viewing whether the kitchen works to fixed service times or stays flexible, and whether
-any coordination between service and music is foreseen. A venue that answers this
-routinely has solved it many times before.
-
-## What changes for large Turkish weddings
-
-At Turkish and German-Turkish celebrations several criteria shift noticeably. Halay is
-danced in a circle or a chain, and a chain grows outwards — it needs one continuous area
-with no pillar, step or platform in the middle of it. The couple's entrance needs a clear
-route from the door to the floor; where live elements are involved, further people use
-that same route, which has to be accounted for in the seating plan and coordinated in
-advance. And because several generations celebrate at once, the balance between seating
-and dance floor matters: older relatives want to see what is happening, but not sit
-directly beside a speaker. A room that allows both is worth more than a handsomer hall
-that does not.
-
-## The question list for the viewing
+## What should you ask a wedding venue?
 
 | Topic | Question for the venue |
 |---|---|
-| Floor area | What does the seating plan look like for our guest count, and how much dance floor is left? |
-| Power | How many separate circuits are there on the stage side? |
-| Equipment | May our own sound and lighting equipment be operated? |
-| Volume | Is a limiter installed, and at what level? |
-| Times | How late indoors, how late outdoors? |
-| Setup | From what time is access for setup possible? |
-| Load-in | Steps, lift, door widths, stopping at the entrance? |
-| Catering | Fixed service times, or coordinated with the running order? |
+| Seating | What does the seating plan look like for our guest numbers? |
+| Dance floor | How many square metres stay free once all tables are in? |
+| End of music | How late may music play indoors, and how late outdoors? |
+| Volume | Is there a sound limiter or an agreed maximum level? |
+| Set-up | From when can equipment and decoration come in, and when must everything be out? |
+| Other events | Is anyone else in the building the evening before or on the day? |
+| Power | Which sockets by the dance floor have their own fuse? |
+| Sound system | May our DJ set up their own, or must we use yours? |
+| Access | How far is it from the car park to the dance floor, and are there steps or a lift? |
+| Catering | Are we tied to one kitchen, and does it cook halal or vegetarian food? |
+| Drinks | Is it a flat rate or charged by consumption, and what applies after midnight? |
+| Candles and haze | What is allowed, and how do the smoke alarms react? |
+| Outdoors | Can the ceremony, drinks or davul and zurna take place outside? |
+| Contact | Who is there on the night and allowed to decide? |
+| Costs | What comes on top of the hire fee, such as cleaning, staff and a damage deposit? |
 
-Settling these eight points in writing before signing costs one email and removes most of
-the improvisation from the wedding day itself.
+Davul and zurna are the large drum and reed pipe of Turkish and Kurdish weddings. Ask for the
+answers by email. Then nobody remembers them differently on the wedding day.
 
-## Conclusion
+## How big should the dance floor be?
 
-A venue is rarely chosen for its technical qualities, and rightly so — the first
-impression, the location and the feeling come first for good reason. But the technical
-criteria are the ones that cannot be changed later, which is exactly why they belong in
-the viewing rather than in the week before the celebration. Couples who already have a
-room in mind can simply go through the list during the planning call; the city pages for
-Esslingen, Ludwigsburg and Heilbronn and the Baden-Württemberg overview show where travel
-and local knowledge are already in place — travel within 50 kilometres of Stuttgart is
-included. Enquiries sent through the enquiry page are usually answered within 24 hours.
+The calculator on the American site Giggster assumes that 40 to 50 per cent of guests dance at the
+same time. In metric terms, it allows about 0.42 square metres for each person dancing. For 150
+guests that is roughly 25 to 32 square metres.
+
+For a halay, the line dance, that is tight. Picture 40 people in a row, each needing 60 centimetres.
+The line is then 24 metres long. It has to move round in a circle with no pillar or step in the way,
+so show the venue what you have in mind.
+
+## What should you check in the room yourself?
+
+1. Stand where the couple will sit. Can you see the dance floor and the door?
+2. Walk to the table furthest back. How much of the evening would someone there see and hear?
+3. Walk your entrance. Is the path wide enough with tables and chairs in place?
+4. Photograph sockets, fuse box and delivery access, and send the pictures to your DJ.
+5. Look for seats for older guests: facing the floor, but not in front of a speaker.
+
+Our acoustics guide shows how to test the sound.
+
+## How do the types of venue differ?
+
+| Venue | In its favour | Clear up first |
+|---|---|---|
+| Town or village hall | lots of space, fixed rules of use | end time, kitchen, cleaning |
+| Hotel | rooms on site, experienced staff | own DJ allowed, hotel guests to consider |
+| Kelter (old wine press house) or wine estate | views and atmosphere | power, access, quiet outdoors |
+| Wedding or event hall | stage and lights in place | compulsory packages, a second party the same day |
+| Restaurant | short way to the kitchen | space to dance, other diners |
+
+## What changes for a large Turkish wedding?
+
+- Guests need room in front of the couple to queue for the takı, the giving of gold and money.
+- Family, musicians and camera crew often walk in with the couple. The path must be wider than for
+  two.
+- Ask whether davul and zurna may play in the hall, or whether the limiter will then cut the power.
+- If the kına, the henna night, is in the same building the evening before, ask for a price for both
+  days.
+
+## What belongs in the hire contract?
+
+- Times for access, end of music and clearing out
+- Every extra cost with its amount
+- A sentence saying your DJ may set up their own equipment
+- Rules for extending and cancelling
+- Name and mobile number of the person in charge on the night
+
+Our guide to how late a wedding can go on in Baden-Württemberg covers the legal limits.
+
+## Frequently asked questions
+
+### Do you book the venue or the DJ first?
+
+The venue, because it fixes the date. Contact the DJ once you have two possible dates.
+
+### Can the DJ come to the viewing?
+
+Usually yes, but ask the venue. DJ Veys’s Prestige package includes a site visit. Otherwise a floor
+plan, photos and a phone number will do.
+
+### What if the venue’s sound system is compulsory?
+
+Ask for make, model and a contact person, and pass this on to the DJ, who can judge whether it is
+enough for your guest numbers.
+
+### Does travel outside Stuttgart cost extra?
+
+With DJ Veys, 50 kilometres around Stuttgart are included. Longer distances appear as a separate
+item in the quote.
 `.trim();
 
 export const hochzeitslocationStuttgartEs = `
-## Por qué aquí no se recomienda ningún lugar concreto
+Antes de firmar el alquiler necesitan tres datos: el plano de mesas para su número de invitados, la
+hora a la que debe terminar la música y cuándo empieza el montaje. Casi todo lo demás tiene arreglo
+después. Aquí no se nombra ningún salón, ni para recomendarlo ni para desaconsejarlo. El que les
+conviene
+depende de su fiesta.
 
-Este artículo no nombra deliberadamente ningún lugar: ni como recomendación ni como advertencia.
-Hay un motivo sencillo: aquí no se afirma ninguna colaboración con ningún salón, y una sala que
-es exactamente la adecuada para una boda puede ser la equivocada para la siguiente. Lo que sí
-puede transmitirse con honestidad son los criterios que se aplican con independencia del
-edificio. Doce años y más de 200 eventos los han convertido en una lista de comprobación que
-puede repasarse en unos veinte minutos durante una visita.
+## ¿Qué preguntar en la visita?
 
-## La capacidad no es lo mismo que la pista de baile
-
-La cifra del folleto describe cuántas personas caben sentadas en la sala, no cuántas pueden
-bailar a la vez. Eso lo deciden otras dos medidas: la superficie que realmente queda libre una
-vez colocadas todas las mesas, y dónde está esa superficie. Una pista al fondo de un salón
-alargado divide la noche, porque las mesas del fondo quedan desconectadas acústica y
-visualmente. Una zona central con las mesas alrededor mantiene unida la celebración. Por eso
-conviene pedir el plano de mesas para el propio número de invitados y no juzgar nunca una sala
-vacía.
-
-## Acústica: altura del techo, cristal, superficies duras
-
-Los techos altos, las grandes cristaleras y las paredes desnudas producen una reverberación que
-el equipo solo puede corregir hasta cierto punto: subir el volumen la empeora, no la mejora.
-Las cortinas, las alfombras, la madera y una sala llena la absorben. Esta guía dedica un
-artículo propio al detalle: «Acústica del lugar: qué comprobar en una visita». En la fase de
-elección del lugar basta con una prueba aproximada: dar una palmada y escuchar cuánto tiempo
-resuena la sala.
-
-## Electricidad: el punto que más a menudo se subestima
-
-En muchos edificios, el sonido, la iluminación, la máquina de humo, la cocina y las cafeteras
-funcionan con el mismo circuito. Cuando salta un fusible, casi nunca es la cocina la que se
-queda en silencio. Lo que hay que aclarar es: cuántos circuitos separados hay disponibles en el
-lado del escenario, con qué potencia, y si uno de ellos puede reservarse exclusivamente para la
-técnica. Esto lo responde con fiabilidad el conserje o el técnico del edificio; la oficina de
-alquiler a menudo no.
-
-## Acceso, recorridos y ubicación del equipo
-
-¿Qué distancia hay del aparcamiento a la puerta, hay escalones, hay ascensor, son las puertas lo
-bastante anchas y se permite parar cerca de la entrada durante el montaje y el desmontaje? Con
-DJ Veys, el equipo de sonido e iluminación, incluidos montaje y desmontaje, forma parte de la
-contratación, pero el contrato de alquiler tiene que permitir el tiempo que eso requiere. Para
-la ubicación en sí, la regla es sencilla: visión directa de la pista, un enchufe cerca y ningún
-cable que cruce vías de evacuación o zonas de paso de los invitados.
-
-## Horarios de cierre y normas de ruido: interior y exterior son cuestiones distintas
-
-Las zonas interiores y exteriores suelen regirse por normas distintas, y las cláusulas
-decisivas están en el contrato de alquiler más que en cualquier ley. Las preguntas que hay que
-hacer: hasta qué hora puede durar la celebración en el interior, desde cuándo rige el silencio
-en el exterior, si hay instalado un limitador de volumen y quién decide en el edificio sobre las
-excepciones. El marco legal se trata en detalle en el artículo «Protección contra el ruido y
-horarios de cierre en Baden-Württemberg».
-
-## Sistema propio del local o equipo traído
-
-Aquí se separan dos tipos de edificio. Los salones municipales y de pueblo suelen contar con un
-sistema de sonido básico que sirve para los discursos, pero no para una pista de baile. Los
-salones de banquetes de hoteles más grandes tienen a menudo un sistema instalado de forma fija,
-y a veces una condición contractual que obliga a usar precisamente ese sistema. Por eso la
-pregunta no es «¿hay equipo?», sino: ¿puede utilizarse nuestro propio equipo y, en ese caso,
-desde qué punto de conexión?
-
-## El horario del catering
-
-La transición de la cena a la pista de baile es el momento más delicado de la noche. Si el
-postre llega mientras la música está subiendo, se pierden las dos cosas. Conviene aclarar en la
-visita si la cocina trabaja con horarios de servicio fijos o es flexible, y si está prevista
-alguna coordinación entre el servicio y la música. Un lugar que responde a esto con soltura lo
-ha resuelto ya muchas veces.
-
-## Qué cambia en las grandes bodas turcas
-
-En las celebraciones turcas y germano-turcas, varios criterios se desplazan de forma notable.
-El halay se baila en círculo o en cadena, y una cadena crece hacia fuera: necesita una
-superficie continua sin columnas, escalones ni tarimas en medio. La entrada de los novios
-necesita un recorrido despejado desde la puerta hasta la pista; cuando hay elementos en
-directo, más personas utilizan ese mismo recorrido, lo que debe tenerse en cuenta en el plano
-de mesas y coordinarse de antemano. Y como celebran varias generaciones a la vez, importa el
-equilibrio entre asientos y pista: los familiares mayores quieren ver lo que pasa, pero no
-sentarse justo al lado de un altavoz. Una sala que permite ambas cosas vale más que un salón más
-bonito que no lo permite.
-
-## La lista de preguntas para la visita
-
-| Tema | Pregunta para el lugar |
+| Tema | Pregunta al local |
 |---|---|
-| Superficie | ¿Cómo queda el plano de mesas para nuestro número de invitados y cuánta pista queda libre? |
-| Electricidad | ¿Cuántos circuitos separados hay en el lado del escenario? |
-| Equipo | ¿Puede utilizarse nuestro propio equipo de sonido e iluminación? |
-| Volumen | ¿Hay un limitador instalado y a qué nivel? |
-| Horarios | ¿Hasta qué hora en el interior y hasta qué hora en el exterior? |
-| Montaje | ¿Desde qué hora es posible el acceso para montar? |
-| Acceso | ¿Escalones, ascensor, anchura de las puertas, parada en la entrada? |
-| Catering | ¿Horarios de servicio fijos o coordinados con el programa? |
+| Aforo | ¿Cómo quedan las mesas para nuestro número de invitados? |
+| Pista | ¿Cuántos metros cuadrados libres quedan con todas las mesas puestas? |
+| Fin de la música | ¿Hasta qué hora puede sonar dentro y hasta qué hora fuera? |
+| Volumen | ¿Hay un limitador o un máximo acordado? |
+| Montaje | ¿Desde cuándo entran equipo y decoración y cuándo debe salir todo? |
+| Otras fiestas | ¿Habrá alguien más la víspera o el mismo día? |
+| Electricidad | ¿Qué enchufes junto a la pista tienen fusible propio? |
+| Equipo de sonido | ¿Puede montar nuestro DJ el suyo o es obligatorio el de la casa? |
+| Accesos | ¿Qué distancia hay del aparcamiento a la pista y hay escalones o ascensor? |
+| Catering | ¿Estamos obligados a una cocina concreta y prepara halal o vegetariano? |
+| Bebidas | ¿Se cobra tarifa fija o por consumo, y qué rige pasada la medianoche? |
+| Velas y humo | ¿Qué se permite y cómo reaccionan los detectores? |
+| Exterior | ¿Pueden hacerse fuera la ceremonia, el cóctel o el davul y la zurna (tambor y oboe)? |
+| Contacto | ¿Quién estará esa noche y podrá decidir? |
+| Costes | ¿Qué se suma al alquiler, como limpieza, personal y fianza? |
 
-Dejar por escrito estos ocho puntos antes de firmar cuesta un correo electrónico y elimina la
-mayor parte de la improvisación del propio día de la boda.
+Pidan las respuestas confirmadas por correo electrónico. Así no habrá dos versiones el día de la
+boda.
 
-## Conclusión
+## ¿Qué tamaño debe tener la pista?
 
-Un lugar rara vez se elige por sus cualidades técnicas, y con razón: la primera impresión, la
-ubicación y la sensación van primero por buenos motivos. Pero los criterios técnicos son los que
-no pueden cambiarse después, y precisamente por eso deben formar parte de la visita y no de la
-semana anterior a la celebración. Las parejas que ya tienen una sala en mente pueden repasar la
-lista en la reunión de planificación; las páginas de Esslingen, Ludwigsburg y Heilbronn y la
-visión general de Baden-Württemberg muestran dónde ya hay desplazamiento y conocimiento local
-asegurados: el desplazamiento dentro de 50 kilómetros de Stuttgart está incluido. Las consultas
-enviadas a través de la página de solicitud suelen responderse en un plazo de 24 horas.
+La calculadora del portal estadounidense Giggster parte de que baila a la vez entre el 40 y el 50
+por
+ciento de los invitados. Convertido a metros, calcula unos 0,42 metros cuadrados
+por persona que baila. Con 150 invitados son aproximadamente de 25 a 32 metros cuadrados.
+
+Para un halay, el baile turco en fila, se queda justo. Con 40 personas en fila y 60 centímetros cada
+una, la
+fila mide 24 metros. Debe poder moverse en círculo sin columnas ni escalones en medio. Expliquen al
+local lo que piensan hacer.
+
+## ¿Qué comprobar ustedes mismos en la sala?
+
+1. Colóquense en el sitio de los novios. ¿Ven la pista y la puerta?
+2. Vayan a la mesa más alejada. ¿Qué se percibe desde allí?
+3. Recorran el camino de la entrada. ¿Es ancho con mesas y sillas puestas?
+4. Fotografíen enchufes, cuadro eléctrico y acceso, y envíen las imágenes a su DJ.
+5. Busquen dónde sentar a los mayores: viendo la pista, pero no delante de un altavoz.
+
+Cómo probar el sonido se explica en la guía de acústica.
+
+## ¿En qué se diferencian los tipos de local?
+
+| Local | A favor | Aclarar antes |
+|---|---|---|
+| Sala municipal | mucho espacio y normas de uso fijas | hora de cierre, cocina, limpieza |
+| Hotel | habitaciones y personal con práctica | si admiten su DJ, respeto a los huéspedes |
+| Antiguo lagar o bodega | vistas y ambiente | electricidad, acceso, silencio fuera |
+| Salón de bodas o eventos | ya tiene escenario y luces | paquetes obligatorios, otra fiesta el mismo día |
+| Restaurante | cocina cerca | sitio para bailar, otros clientes |
+
+## ¿Qué cambia en una boda turca grande?
+
+- Delante de la pareja hace falta sitio para la cola del takı, la entrega de regalos.
+- A la entrada suelen acompañar familia, músicos y cámara. El paso debe ser más ancho que para dos.
+- Pregunten si se permite tocar davul y zurna dentro o si salta el limitador.
+- Si quieren la kına, la noche de la henna, en el mismo local la víspera, pidan precio por los dos
+  días.
+
+## ¿Qué debe recoger el contrato de alquiler?
+
+- Horas de acceso, fin de la música y desalojo
+- Todos los gastos extra con su importe
+- Una cláusula que diga que su DJ puede montar su propio equipo
+- Condiciones de prolongación y cancelación
+- Nombre y móvil de la persona responsable esa noche
+
+Los horarios legales de cierre en Baden-Württemberg se tratan en la guía sobre la Sperrzeit, la hora
+de cierre obligatoria, y la protección contra el ruido.
+
+## Preguntas frecuentes
+
+### ¿Primero el local o primero el DJ?
+
+Primero el local, porque fija la fecha. Consulten al DJ en cuanto tengan dos fechas posibles.
+
+### ¿Puede venir el DJ a la visita?
+
+Normalmente sí, pregunten al local. El paquete Prestige de DJ Veys incluye una visita. En los demás
+casos bastan un plano, fotos y un teléfono.
+
+### ¿Y si el equipo de la casa es obligatorio?
+
+Pidan marca, modelo y una persona de contacto y pásenlos al DJ. Él podrá valorar si basta para sus
+invitados.
+
+### ¿Se paga aparte el desplazamiento fuera de Stuttgart?
+
+Con DJ Veys están incluidos 50 kilómetros alrededor de Stuttgart. Los trayectos más largos figuran
+como partida propia en el presupuesto.
 `.trim();
 
 export const hochzeitslocationStuttgartFr = `
-## Pourquoi aucun lieu précis n'est recommandé ici
+Avant de signer la location, obtenez trois informations : le plan de table pour votre nombre
+d’invités, l’heure à laquelle la musique doit s’arrêter et le début de l’installation. Presque tout
+le reste peut se régler plus tard. Ce guide ne cite aucune salle, ni pour la recommander ni pour la
+déconseiller. La salle qui convient dépend de votre fête.
 
-Cet article ne cite délibérément aucun lieu, ni comme recommandation ni comme mise en garde. La
-raison est simple : aucun partenariat avec une salle n'est revendiqué ici, et une salle parfaitement
-adaptée à un mariage peut être la mauvaise pour le suivant. Ce que l'on peut transmettre honnêtement,
-ce sont les critères qui s'appliquent quel que soit le bâtiment. Douze ans et plus de 200 événements
-en ont fait une check-list que l'on peut parcourir en une vingtaine de minutes lors d'une visite.
+## Quelles questions poser pendant la visite ?
 
-## La capacité n'est pas la même chose que la piste de danse
+Ces questions visent une salle à Stuttgart ou dans les environs, en Allemagne.
 
-Le chiffre de la brochure indique combien de personnes tiennent assises dans la salle, pas combien
-peuvent danser en même temps. Deux autres mesures en décident : la surface qui reste réellement libre
-une fois toutes les tables installées, et l'endroit où se trouve cette surface. Une piste au fond
-d'une longue salle coupe la soirée en deux, car les tables du fond sont isolées acoustiquement et
-visuellement. Une zone centrale entourée de tables maintient la fête soudée. Demandez donc à voir le
-plan de table pour votre nombre d'invités, et ne jugez jamais une salle vide.
-
-## L'acoustique : hauteur sous plafond, verre, surfaces dures
-
-Les plafonds hauts, les grandes baies vitrées et les murs nus produisent une réverbération que le
-matériel ne peut corriger que jusqu'à un certain point : monter le volume l'aggrave au lieu de
-l'améliorer. Les rideaux, la moquette, le bois et une salle pleine l'absorbent. Ce guide consacre un
-article spécifique au détail : « Acoustique du lieu : que vérifier lors d'une visite ». Au stade du
-choix du lieu, un test approximatif suffit : frappez une fois dans vos mains et écoutez combien de
-temps la salle résonne.
-
-## L'électricité : le point le plus souvent sous-estimé
-
-Dans de nombreux bâtiments, la sono, l'éclairage, la machine à brouillard, la cuisine et les machines
-à café fonctionnent sur le même circuit. Quand un fusible saute, ce n'est presque jamais la cuisine
-qui se tait. Il faut donc établir : combien de circuits séparés sont disponibles côté scène, avec
-quelle puissance, et l'un d'eux peut-il être réservé exclusivement à la technique ? Le gardien ou le
-technicien du bâtiment répond à cela de façon fiable ; le service de location souvent pas.
-
-## Accès, trajets et emplacement du matériel
-
-Quelle distance sépare le parking de la porte, y a-t-il des marches, un ascenseur, les portes
-sont-elles assez larges, et le stationnement près de l'entrée est-il autorisé pendant le montage et
-le démontage ? Chez DJ Veys, le matériel de sonorisation et d'éclairage, montage et démontage
-compris, fait partie de la réservation, mais le contrat de location doit permettre le temps
-nécessaire. Pour l'emplacement lui-même, la règle est simple : une vue dégagée sur la piste, une
-prise à proximité, et aucun câble qui traverse les issues de secours ou les passages des invités.
-
-## Heures de fermeture et règles sur le bruit : l'intérieur et l'extérieur sont deux questions distinctes
-
-Les espaces intérieurs et extérieurs sont généralement soumis à des règles différentes, et les
-clauses décisives figurent dans le contrat de location plutôt que dans une loi. Les questions à poser
-: jusqu'à quelle heure la fête peut-elle durer à l'intérieur, à partir de quand le calme s'impose-t-il
-à l'extérieur, un limiteur de volume est-il installé, et qui décide des exceptions dans le bâtiment ?
-Le cadre légal est traité en détail dans l'article « Protection contre le bruit et heures de
-fermeture dans le Bade-Wurtemberg ».
-
-## Système de la salle ou matériel apporté
-
-C'est ici que deux types de bâtiments se distinguent. Les salles communales et des fêtes disposent
-souvent d'une sonorisation de base qui convient aux discours, mais pas à une piste de danse. Les
-grandes salles de réception d'hôtels ont fréquemment un système installé à demeure, et parfois une
-condition contractuelle imposant l'utilisation de ce système précis. La question n'est donc pas « y
-a-t-il du matériel ? », mais : pouvons-nous utiliser notre propre matériel, et si oui, à partir de
-quel point de raccordement ?
-
-## Le timing du traiteur
-
-Le passage du dîner à la piste de danse est le moment le plus délicat de la soirée. Si le dessert
-arrive pendant que la musique monte en puissance, on perd les deux. Il vaut la peine de clarifier lors
-de la visite si la cuisine travaille avec des horaires de service fixes ou reste flexible, et si une
-coordination entre le service et la musique est prévue. Un lieu qui répond à cela avec aisance l'a
-déjà résolu de nombreuses fois.
-
-## Ce qui change pour les grands mariages turcs
-
-Lors des fêtes turques et germano-turques, plusieurs critères évoluent sensiblement. Le halay se
-danse en cercle ou en chaîne, et une chaîne grandit vers l'extérieur : il lui faut une surface
-continue sans pilier, marche ni estrade au milieu. L'entrée du couple nécessite un passage dégagé de
-la porte jusqu'à la piste ; lorsqu'il y a des éléments live, d'autres personnes empruntent ce même
-passage, ce qui doit être pris en compte dans le plan de table et coordonné à l'avance. Et comme
-plusieurs générations font la fête en même temps, l'équilibre entre places assises et piste compte :
-les parents âgés veulent voir ce qui se passe, mais pas être assis juste à côté d'une enceinte. Une
-salle qui permet les deux vaut plus qu'une salle plus belle qui ne le permet pas.
-
-## La liste de questions pour la visite
-
-| Thème | Question pour le lieu |
+| Sujet | Question à la salle |
 |---|---|
-| Surface | À quoi ressemble le plan de table pour notre nombre d'invités, et combien de piste reste-t-il ? |
-| Électricité | Combien de circuits séparés y a-t-il côté scène ? |
-| Matériel | Pouvons-nous utiliser notre propre matériel de sonorisation et d'éclairage ? |
-| Volume | Un limiteur est-il installé, et à quel niveau ? |
-| Horaires | Jusqu'à quelle heure à l'intérieur, jusqu'à quelle heure à l'extérieur ? |
-| Montage | À partir de quelle heure l'accès pour le montage est-il possible ? |
-| Accès | Marches, ascenseur, largeur des portes, arrêt devant l'entrée ? |
-| Traiteur | Horaires de service fixes, ou coordonnés avec le programme ? |
+| Places | Quel est le plan de table pour notre nombre d’invités ? |
+| Piste de danse | Combien de mètres carrés restent libres avec toutes les tables ? |
+| Fin de la musique | Jusqu’à quelle heure à l’intérieur, et à l’extérieur ? |
+| Volume | Y a-t-il un limiteur ou un niveau maximal convenu ? |
+| Installation | À partir de quand le matériel et la décoration peuvent-ils entrer, et quand tout doit-il être sorti ? |
+| Autres fêtes | Y a-t-il quelqu’un d’autre la veille ou le jour même ? |
+| Courant | Quelles prises près de la piste ont leur propre fusible ? |
+| Sono | Notre DJ peut-il installer la sienne, ou la vôtre est-elle imposée ? |
+| Accès | Quelle distance du parking à la piste, avec marches ou ascenseur ? |
+| Traiteur | Sommes-nous liés à une cuisine, et fait-elle du halal ou du végétarien ? |
+| Boissons | Forfait ou consommation réelle, et que se passe-t-il après minuit ? |
+| Bougies et brouillard | Qu’est-ce qui est autorisé, et comment réagissent les détecteurs ? |
+| Extérieur | Cérémonie, vin d’honneur ou davul et zurna (tambour et hautbois) peuvent-ils avoir lieu dehors ? |
+| Contact | Qui est présent le soir et peut décider ? |
+| Frais | Qu’est-ce qui s’ajoute au loyer, comme ménage, personnel et caution ? |
 
-Régler ces huit points par écrit avant de signer coûte un e-mail et supprime la majeure partie de
-l'improvisation le jour du mariage.
+Faites confirmer les réponses par e-mail. Ainsi, le jour du mariage, personne n’aura une version
+différente.
 
-## Conclusion
+## Quelle taille pour la piste de danse ?
 
-On choisit rarement un lieu pour ses qualités techniques, et c'est normal : la première impression,
-l'emplacement et le ressenti passent en premier pour de bonnes raisons. Mais les critères techniques
-sont ceux que l'on ne peut plus changer ensuite, et c'est précisément pour cela qu'ils ont leur place
-lors de la visite et non la semaine précédant la fête. Les couples qui ont déjà une salle en tête
-peuvent simplement parcourir la liste lors de l'entretien de préparation ; les pages consacrées à
-Esslingen, Ludwigsburg et Heilbronn ainsi que la vue d'ensemble du Bade-Wurtemberg montrent où le
-déplacement et la connaissance locale sont déjà acquis : le déplacement dans un rayon de 50
-kilomètres autour de Stuttgart est inclus. Les demandes envoyées via la page de demande reçoivent
-généralement une réponse sous 24 heures.
+Le calculateur du site américain Giggster part du principe que 40 à 50 % des invités dansent en même
+temps. Après conversion, il prévoit environ 0,42 mètre carré par personne qui danse. Pour 150
+invités, cela fait environ 25 à 32 mètres carrés.
+
+Pour un halay, la danse en ligne turque, c’est juste. Quarante personnes à 60 centimètres chacune
+font une ligne de 24 mètres. Elle doit pouvoir tourner en rond sans pilier ni marche sur son chemin.
+Montrez donc à la salle ce que vous prévoyez.
+
+## Que vérifier vous-mêmes sur place ?
+
+1. Placez-vous à l’endroit prévu pour les mariés. Voyez-vous la piste et la porte ?
+2. Allez à la table la plus éloignée. Que perçoit-on de la soirée depuis là ?
+3. Refaites le trajet de l’entrée. Est-il assez large avec tables et chaises ?
+4. Photographiez les prises, le tableau électrique et l’accès, puis envoyez les images à votre DJ.
+5. Cherchez une place pour les aînés : avec vue sur la piste, mais pas devant une enceinte.
+
+Le guide sur l’acoustique explique comment tester le son.
+
+## Quelles différences entre les types de lieux ?
+
+| Lieu | Atout | À régler avant |
+|---|---|---|
+| Salle municipale ou communale | beaucoup de place, règlement fixe | heure de fin, cuisine, ménage |
+| Hôtel | chambres sur place, personnel rodé | DJ extérieur autorisé, respect des clients de l’hôtel |
+| Ancien pressoir ou domaine viticole | vue et ambiance | courant, accès, calme dehors |
+| Salle de mariage ou d’événements | scène et lumières en place | forfaits imposés, seconde fête le même jour |
+| Restaurant | cuisine toute proche | place pour danser, autres clients |
+
+## Et pour un grand mariage turc ?
+
+- Il faut de la place devant le couple pour la file de la takı, la remise des cadeaux.
+- À l’entrée, famille, musiciens et caméra accompagnent souvent. Le passage doit dépasser la largeur
+  de deux personnes.
+- Demandez si davul et zurna peuvent jouer dans la salle ou si le limiteur coupe alors.
+- Si la kına, la soirée du henné, a lieu la veille au même endroit, demandez un prix pour les deux
+  jours.
+
+## Que doit contenir le contrat de location ?
+
+- les heures d’accès, de fin de la musique et de libération des lieux
+- tous les frais annexes avec leur montant
+- la phrase autorisant votre DJ à installer son matériel
+- les règles de prolongation et d’annulation
+- le nom et le numéro de portable du responsable le soir
+
+Les horaires légaux de fermeture dans le Bade-Wurtemberg sont traités dans le guide sur la Sperrzeit
+(heure de fermeture obligatoire) et le bruit.
+
+## Questions fréquentes
+
+### Faut-il réserver d’abord la salle ou le DJ ?
+
+D’abord la salle, qui fixe la date. Contactez le DJ dès que vous avez deux dates possibles.
+
+### Le DJ peut-il venir à la visite ?
+
+Le plus souvent oui, demandez à la salle. La formule Prestige de DJ Veys comprend une visite du
+lieu. Sinon, un plan, des photos et un numéro de téléphone suffisent.
+
+### Que faire si la sono de la salle est imposée ?
+
+Demandez la marque, le modèle et un contact, et transmettez-les au DJ. Il pourra juger si elle
+suffit pour vos invités.
+
+### Le déplacement hors de Stuttgart est-il en supplément ?
+
+Chez DJ Veys, un rayon de 50 kilomètres autour de Stuttgart est compris. Au-delà, le trajet figure
+sur une ligne à part dans le devis.
 `.trim();
 
 export const hochzeitslocationStuttgartNl = `
-## Waarom hier geen specifieke locatie wordt aanbevolen
+Drie gegevens hebt u nodig voor u het huurcontract tekent: de tafelopstelling voor uw aantal gasten,
+het tijdstip waarop de muziek moet stoppen en het begin van de opbouw. Het meeste andere lost u
+later nog op. We noemen hier bewust geen namen van zalen, niet als aanrader en niet als
+waarschuwing. Welke ruimte past, hangt van uw feest af.
 
-Dit artikel noemt bewust geen enkele locatie, niet als aanbeveling en niet als waarschuwing. Daar is
-een eenvoudige reden voor: hier wordt geen samenwerking met welke zaal dan ook geclaimd, en een ruimte
-die voor de ene bruiloft precies goed is, kan voor de volgende de verkeerde zijn. Wat wel eerlijk kan
-worden doorgegeven, zijn de criteria die los van het gebouw gelden. Twaalf jaar en meer dan 200
-evenementen hebben die omgevormd tot een checklist die tijdens een bezichtiging in ongeveer twintig
-minuten kan worden doorlopen.
+## Welke vragen stelt u bij de bezichtiging?
 
-## Capaciteit is niet hetzelfde als een dansvloer
-
-Het getal in de brochure beschrijft hoeveel mensen zittend in de zaal passen, niet hoeveel er tegelijk
-kunnen dansen. Twee andere maten bepalen dat: de vloeroppervlakte die echt vrij blijft zodra alle tafels
-zijn neergezet, en waar die oppervlakte ligt. Een dansvloer aan het uiteinde van een lange zaal trekt de
-avond uit elkaar, omdat de achterste tafels akoestisch en visueel worden afgesneden. Een centrale ruimte
-met tafels eromheen houdt het feest bij elkaar. Vraag dus om de tafelindeling voor uw eigen aantal
-gasten, en beoordeel nooit een lege zaal.
-
-## Akoestiek: plafondhoogte, glas, harde oppervlakken
-
-Hoge plafonds, grote glazen puien en kale muren veroorzaken nagalm die apparatuur maar tot op zekere
-hoogte kan corrigeren: het volume hoger zetten maakt het erger, niet beter. Gordijnen, vloerbedekking,
-hout en een volle zaal absorberen het. Deze gids heeft een apart artikel over de details: «Akoestiek van
-de locatie: wat u bij een bezichtiging controleert». In de fase van locatiekeuze is een grove test
-genoeg: klap één keer in uw handen en luister hoe lang de ruimte naklinkt.
-
-## Stroom: het punt dat het vaakst wordt onderschat
-
-In veel gebouwen draaien geluid, licht, rookmachine, keuken en koffiemachines op dezelfde groep. Als er
-een zekering springt, is het bijna nooit de keuken die stil valt. Vast te stellen is dus: hoeveel aparte
-groepen zijn er aan de podiumkant beschikbaar, met welke capaciteit, en kan één ervan exclusief voor de
-techniek worden gereserveerd? De beheerder of gebouwtechnicus beantwoordt dit betrouwbaar; het
-verhuurkantoor vaak niet.
-
-## Laden, looproutes en de plek van de apparatuur
-
-Hoe ver is het van de parkeerplaats naar de deur, zijn er treden, is er een lift, zijn de deuren breed
-genoeg, en mag er tijdens op- en afbouw bij de ingang worden gestopt? Bij DJ Veys zijn de geluids- en
-lichtapparatuur, inclusief op- en afbouw, onderdeel van de boeking, maar het huurcontract moet de tijd
-toelaten die dat kost. Voor de plek zelf geldt een eenvoudige regel: vrij zicht op de dansvloer, een
-stopcontact in de buurt en geen kabels die vluchtwegen of looproutes van gasten kruisen.
-
-## Sluitingstijden en geluidsregels: binnen en buiten zijn aparte vragen
-
-Binnen- en buitenruimtes vallen meestal onder verschillende regels, en de beslissende bepalingen staan
-in het huurcontract in plaats van in een wet. De vragen die u moet stellen: hoe laat mag het feest binnen
-doorgaan, vanaf wanneer geldt buiten stilte, is er een volumebegrenzer geïnstalleerd, en wie beslist in
-het gebouw over uitzonderingen? Het juridische kader wordt uitgebreid behandeld in het artikel
-«Geluidsbescherming en sluitingstijden in Baden-Württemberg».
-
-## Huisinstallatie of eigen apparatuur
-
-Hier lopen twee soorten gebouwen uiteen. Gemeenschaps- en dorpshuizen hebben vaak een eenvoudige
-geluidsinstallatie die prima is voor speeches, maar niet voor een dansvloer. Grotere feestzalen in
-hotels hebben vaak een vast geïnstalleerd systeem, en soms een contractuele voorwaarde dat juist dat
-systeem moet worden gebruikt. De vraag is dus niet «is er apparatuur», maar: mag onze eigen apparatuur
-worden gebruikt, en zo ja, vanaf welk aansluitpunt?
-
-## De timing van de catering
-
-De overgang van het diner naar de dansvloer is het meest delicate moment van de avond. Als het dessert
-komt terwijl de muziek aan het opbouwen is, verliest u allebei. Het loont om bij de bezichtiging op te
-helderen of de keuken met vaste serveertijden werkt of flexibel blijft, en of er afstemming tussen
-bediening en muziek is voorzien. Een locatie die hier routineus op antwoordt, heeft het al vaak
-opgelost.
-
-## Wat er verandert bij grote Turkse bruiloften
-
-Bij Turkse en Duits-Turkse feesten verschuiven meerdere criteria merkbaar. Halay wordt in een kring of
-ketting gedanst, en een ketting groeit naar buiten: die heeft één doorlopende ruimte nodig zonder pilaar,
-trede of podium in het midden. De binnenkomst van het bruidspaar vraagt om een vrije route van de deur
-naar de dansvloer; bij live-elementen gebruiken nog meer mensen diezelfde route, waar in de
-tafelindeling rekening mee moet worden gehouden en wat vooraf moet worden afgestemd. En omdat meerdere
-generaties tegelijk feestvieren, telt de balans tussen zitplaatsen en dansvloer: oudere familieleden
-willen zien wat er gebeurt, maar niet pal naast een speaker zitten. Een ruimte die beide mogelijk maakt,
-is meer waard dan een mooiere zaal die dat niet doet.
-
-## De vragenlijst voor de bezichtiging
-
-| Onderwerp | Vraag aan de locatie |
+| Onderwerp | Vraag aan de zaal |
 |---|---|
-| Vloeroppervlakte | Hoe ziet de tafelindeling eruit voor ons aantal gasten, en hoeveel dansvloer blijft er over? |
-| Stroom | Hoeveel aparte groepen zijn er aan de podiumkant? |
-| Apparatuur | Mag onze eigen geluids- en lichtapparatuur worden gebruikt? |
-| Volume | Is er een begrenzer geïnstalleerd, en op welk niveau? |
-| Tijden | Hoe laat binnen, hoe laat buiten? |
-| Opbouw | Vanaf hoe laat is toegang voor de opbouw mogelijk? |
-| Laden | Treden, lift, deurbreedtes, stoppen bij de ingang? |
-| Catering | Vaste serveertijden, of afgestemd op het draaiboek? |
+| Plaatsen | Hoe ziet de tafelopstelling voor ons aantal gasten eruit? |
+| Dansvloer | Hoeveel vierkante meter blijft vrij als alle tafels staan? |
+| Muziekstop | Tot hoe laat mag er binnen muziek zijn, en tot hoe laat buiten? |
+| Volume | Is er een geluidsbegrenzer of een afgesproken maximum? |
+| Opbouw | Vanaf wanneer mogen techniek en versiering naar binnen, wanneer moet alles weg zijn? |
+| Andere feesten | Zijn er de avond ervoor of dezelfde dag nog anderen in het pand? |
+| Stroom | Welke stopcontacten bij de dansvloer hebben een eigen zekering? |
+| Installatie | Mag onze dj zijn apparatuur opbouwen, of is die van u verplicht? |
+| Looproute | Hoe ver is het van de parkeerplaats naar de dansvloer, zijn er treden of een lift? |
+| Catering | Zitten wij vast aan een keuken, en kookt die ook halal of vegetarisch? |
+| Dranken | Rekent u een vast bedrag of naar verbruik, en wat geldt na middernacht? |
+| Kaarsen en rook | Wat is toegestaan, en hoe reageren de rookmelders? |
+| Buiten | Mogen ceremonie, ontvangst of davul en zurna buiten? |
+| Contactpersoon | Wie is er die avond ter plaatse en mag beslissen? |
+| Kosten | Wat komt bij de huur, zoals schoonmaak, personeel en borg? |
 
-Deze acht punten vóór het tekenen schriftelijk vastleggen kost één e-mail en haalt het grootste deel van
-de improvisatie van de trouwdag zelf weg.
+Laat de antwoorden per e-mail bevestigen. Dan bestaan er op de trouwdag geen twee versies van wat is
+afgesproken. De davul uit de tabel is een trom, de zurna een blaasinstrument.
 
-## Conclusie
+## Hoe groot moet de dansvloer zijn?
 
-Een locatie wordt zelden gekozen om haar technische kwaliteiten, en terecht: de eerste indruk, de ligging
-en het gevoel gaan om goede redenen voor. Maar de technische criteria zijn de criteria die later niet
-meer te veranderen zijn, en juist daarom horen ze bij de bezichtiging en niet in de week vóór het feest.
-Bruidsparen die al een ruimte op het oog hebben, kunnen de lijst gewoon tijdens het voorgesprek
-doorlopen; de stadspagina's voor Esslingen, Ludwigsburg en Heilbronn en het overzicht van
-Baden-Württemberg laten zien waar reis en lokale kennis al geregeld zijn: reizen binnen 50 kilometer van
-Stuttgart is inbegrepen. Aanvragen via de aanvraagpagina worden meestal binnen 24 uur beantwoord.
+De rekenhulp van het Amerikaanse platform Giggster gaat ervan uit dat 40 tot 50 procent van de
+gasten tegelijk danst. Omgerekend gaat die uit van ongeveer 0,42 vierkante meter per persoon die
+danst. Bij 150 gasten is dat circa 25 tot 32 vierkante meter.
+
+Voor een halay, de Turkse rijdans, is dat krap. Staan er 40 mensen in een rij en heeft ieder 60
+centimeter nodig, dan is de rij 24 meter lang. Ze moet in een cirkel kunnen bewegen, zonder pilaar
+of trede in de weg. Laat de zaal daarom zien wat u van plan bent.
+
+## Wat controleert u zelf in de zaal?
+
+1. Ga op de plek van het bruidspaar staan. Ziet u de dansvloer en de deur?
+2. Loop naar de achterste tafel. Wat krijgt u daar van de avond mee?
+3. Loop de route van de binnenkomst na. Is de weg breed genoeg als tafels en stoelen staan?
+4. Fotografeer stopcontacten, zekeringkast en oprit, en stuur de foto’s naar uw dj.
+5. Kijk waar oudere gasten kunnen zitten: met zicht op de vloer, maar niet voor een speaker.
+
+Hoe u de klank test, staat in de gids over akoestiek.
+
+## Wat is het verschil tussen de soorten locaties?
+
+| Soort | Pluspunt | Vooraf regelen |
+|---|---|---|
+| Stadshal of gemeentezaal | veel ruimte, vaste gebruiksregels | eindtijd, keuken, schoonmaak |
+| Hotel | kamers in huis, ervaren personeel | eigen dj toegestaan, rekening houden met hotelgasten |
+| Wijnpershuis of wijngoed | uitzicht en sfeer | stroom, oprit, rust buiten |
+| Trouw- of feestzaal | podium en licht aanwezig | verplichte pakketten, tweede feest dezelfde dag |
+| Restaurant | korte lijnen met de keuken | ruimte om te dansen, andere gasten |
+
+## Wat verandert er bij een grote Turkse bruiloft?
+
+- Voor het paar is ruimte nodig, zodat gasten in de rij kunnen staan voor de takı, het geven van
+  goud of geld.
+- Bij de binnenkomst lopen vaak familie, muzikanten en camera mee. De weg moet breder zijn dan voor
+  twee personen.
+- Vraag of davul en zurna in de zaal mogen spelen, of dat de begrenzer dan afslaat.
+- Wilt u de kına, de hennaavond, een dag eerder in hetzelfde pand, vraag dan een prijs voor beide
+  dagen.
+
+## Wat hoort in het huurcontract?
+
+- tijden voor toegang, einde van de muziek en ontruiming
+- alle bijkomende kosten met bedrag
+- de zin dat uw dj eigen apparatuur mag opbouwen
+- regels voor verlenging en annulering
+- naam en mobiel nummer van wie die avond verantwoordelijk is
+
+Welke wettelijke sluitingstijden in Baden-Württemberg gelden, staat in de gids over Sperrzeit, het
+Duitse sluitingsuur, en geluidsregels.
+
+## Veelgestelde vragen
+
+### Eerst de locatie of eerst de dj?
+
+Eerst de locatie, want die bepaalt de datum. Benader de dj zodra u twee mogelijke data hebt.
+
+### Mag de dj mee naar de bezichtiging?
+
+Meestal wel, vraag het aan de zaal. In het Prestige-pakket van DJ Veys zit een locatiebezoek. Anders
+zijn een plattegrond, foto’s en een telefoonnummer genoeg.
+
+### Wat als de installatie van de zaal verplicht is?
+
+Vraag merk, type en een contactpersoon, en geef die aan de dj door. Hij kan inschatten of ze voor uw
+aantal gasten voldoet.
+
+### Kost de reis naar zalen buiten Stuttgart extra?
+
+Bij DJ Veys is 50 kilometer rond Stuttgart inbegrepen. Langere afstanden staan als aparte post in de
+offerte.
 `.trim();
 
 export const hochzeitslocationStuttgartPost: BlogPost = {
@@ -694,82 +635,103 @@ export const hochzeitslocationStuttgartPost: BlogPost = {
   publishedAt: '2026-08-23',
   updatedAt: '2026-08-23',
   tags: ['location', 'planung', 'besichtigung', 'technik', 'stuttgart'],
-  readingTimeMinutes: 5,
-  links: ['/hochzeits-dj-baden-wuerttemberg', '/anfrage'],
+  readingTimeMinutes: 4,
+  links: ['/hochzeits-dj-baden-wuerttemberg', '/tuerkischer-dj-stuttgart', '/anfrage'],
   relatedAnswers: ['power-requirements', 'venue-site-visit', 'outdoor-weather'],
   relatedCities: ['esslingen', 'ludwigsburg', 'heilbronn'],
   relatedPosts: ['location-akustik-checkliste', 'laermschutz-sperrzeiten-baden-wuerttemberg'],
   translations: {
     de: {
-      title: 'Hochzeitslocation in Stuttgart und Region: worauf Sie aus DJ-Sicht achten sollten',
+      title: 'Hochzeitslocation in Stuttgart: 15 Fragen für die Besichtigung',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Kapazität, Tanzfläche, Strom, Akustik und Sperrzeit entscheiden über den Abend, lange bevor die Deko steht. Dieser Guide fasst die acht Kriterien zusammen, die ein DJ bei einer Hochzeitslocation im Raum Stuttgart tatsächlich prüft — samt Fragenliste für die Besichtigung. Eine konkrete Halle wird bewusst nicht empfohlen.',
+        'Fragen Sie bei der Besichtigung zuerst nach Bestuhlungsplan, Musikende und Aufbauzeit. Diese drei Punkte lassen sich nach der Unterschrift kaum noch ändern. Mit Fragenliste zum Kopieren.',
       body: hochzeitslocationDe,
       seo: {
-        metaTitle: 'Hochzeitslocation Stuttgart: DJ-Checkliste | DJ Veys',
+        metaTitle: 'Hochzeitslocation Stuttgart: Fragenliste | DJ Veys',
         metaDescription:
-          'Kapazität, Tanzfläche, Strom, Akustik und Sperrzeit: die Kriterien, die ein DJ bei einer Hochzeitslocation im Raum Stuttgart wirklich prüft.',
+          'Hochzeitssaal in Stuttgart und Umgebung besichtigen: 15 Fragen zu Tanzfläche, Musikende, Strom, Aufbau und Kosten. Zum Kopieren, aus DJ-Sicht.',
       },
+      sources: [
+        { label: 'Giggster: Rechner für die Größe der Tanzfläche (englisch)', url: 'https://giggster.com/guide/portions/dance-floor/', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'stuttgart-dugun-salonu-secimi',
-      title: 'Stuttgart\'ta düğün salonu seçimi: bir DJ neye bakar',
+      title: 'Stuttgart’ta düğün salonu tutarken ne sorulmalı?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Kapasite, dans alanı, elektrik, akustik ve kapanış saati, daha dekor kurulmadan akşamın kaderini belirler. Bu rehber, bir DJ\'in Stuttgart bölgesinde bir düğün salonunda gerçekten kontrol ettiği sekiz ölçütü ve keşif ziyareti için bir soru listesini bir araya getiriyor. Belirli bir salon bilinçli olarak önerilmiyor.',
+        'Mietvertrag imzalamadan önce müziğin bitiş saatini, dışarıdan DJ kabul edilip edilmediğini, ses sınırlayıcıyı ve halay alanını yazılı olarak sorun. Aşağıdaki liste keşif ziyareti için hazır.',
       body: hochzeitslocationTr,
       seo: {
-        metaTitle: 'Stuttgart\'ta Düğün Salonu Seçimi | DJ Veys',
+        metaTitle: 'Stuttgart Düğün Salonları: Tutarken Ne Sorulmalı? | DJ Veys',
         metaDescription:
-          'Kapasite, dans alanı, elektrik, akustik ve kapanış saati: bir DJ, Stuttgart bölgesinde düğün salonu seçerken gerçekte neye bakar?',
+          'Stuttgart ve çevresinde düğün salonu tutmadan önce ses, ışık, elektrik, bitiş saati ve halay alanı için sorulacak sorular ve salon örnekleri.',
       },
     },
     en: {
       slug: 'wedding-venue-stuttgart-dj-perspective',
-      title: 'Choosing a wedding venue near Stuttgart: what a DJ checks',
+      title: 'Wedding venues in Stuttgart: 15 questions to ask at the viewing',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Capacity, dance floor, power, acoustics and closing times shape the evening long before the decor goes up. This guide collects the eight criteria a DJ actually checks at a wedding venue in the Stuttgart region, plus a question list for the viewing. No specific hall is recommended, on purpose.',
+        'At the viewing, ask first for the seating plan, the time the music has to stop and when set-up can begin. These three are hard to change once you have signed.',
       body: hochzeitslocationEn,
       seo: {
-        metaTitle: 'Wedding Venue Stuttgart: DJ Checklist | DJ Veys',
+        metaTitle: 'Wedding Venue Stuttgart: Viewing Questions | DJ Veys',
         metaDescription:
-          'Capacity, dance floor, power, acoustics and closing times: the criteria a DJ actually checks when you choose a wedding venue near Stuttgart.',
+          'Viewing a wedding venue in or near Stuttgart? 15 questions on dance floor, music curfew, power, set-up and extra costs, from a DJ’s point of view.',
       },
+      sources: [
+        { label: 'Giggster: dance floor size calculator', url: 'https://giggster.com/guide/portions/dance-floor/', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'elegir-lugar-de-boda-stuttgart-perspectiva-dj',
-      title: 'Elegir el lugar de la boda cerca de Stuttgart: lo que comprueba un DJ',
+      title: 'Salón de boda en Stuttgart: 15 preguntas para la visita',
+      updatedAt: '2026-12-31',
       excerpt:
-        'La capacidad, la pista de baile, la electricidad, la acústica y los horarios de cierre dan forma a la noche mucho antes de que se coloque la decoración. Esta guía reúne los ocho criterios que un DJ comprueba de verdad en un lugar de boda de la región de Stuttgart, junto con una lista de preguntas para la visita. A propósito, no se recomienda ningún salón concreto.',
+        'En la visita pregunten primero por el plano de mesas, la hora en que debe parar la música y desde cuándo se puede montar. Con lista de preguntas para copiar.',
       body: hochzeitslocationStuttgartEs,
       seo: {
-        metaTitle: 'Lugar de boda cerca de Stuttgart: la visión del DJ | DJ Veys',
+        metaTitle: 'Salón de boda en Stuttgart: preguntas | DJ Veys',
         metaDescription:
-          'Qué comprobar al elegir un lugar de boda cerca de Stuttgart: pista, acústica, electricidad, horarios y preguntas para la visita.',
+          'Visitar un salón de boda en Stuttgart y alrededores: 15 preguntas sobre pista, fin de la música, electricidad, montaje y costes, vistas por un DJ.',
       },
+      sources: [
+        { label: 'Giggster: calculadora del tamaño de la pista de baile (en inglés)', url: 'https://giggster.com/guide/portions/dance-floor/', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'choisir-lieu-mariage-stuttgart-regard-dj',
-      title: 'Choisir un lieu de mariage près de Stuttgart : ce que vérifie un DJ',
+      title: 'Salle de mariage à Stuttgart : 15 questions pour la visite',
+      updatedAt: '2026-12-31',
       excerpt:
-        'La capacité, la piste de danse, l\'électricité, l\'acoustique et les heures de fermeture façonnent la soirée bien avant l\'installation de la décoration. Ce guide rassemble les huit critères qu\'un DJ vérifie réellement dans un lieu de mariage de la région de Stuttgart, avec une liste de questions pour la visite. Aucune salle précise n\'est recommandée, délibérément.',
+        'Pendant la visite, demandez d’abord le plan de table, l’heure de fin de la musique et l’heure d’installation. Ces trois points ne se changent presque plus après la signature. Avec les questions à copier.',
       body: hochzeitslocationStuttgartFr,
       seo: {
-        metaTitle: 'Lieu de mariage à Stuttgart : le regard du DJ | DJ Veys',
+        metaTitle: 'Salle de mariage à Stuttgart : les questions | DJ Veys',
         metaDescription:
-          'Que vérifier en choisissant un lieu de mariage près de Stuttgart : piste, acoustique, électricité, horaires et questions pour la visite.',
+          'Visiter une salle de mariage près de Stuttgart : 15 questions à copier sur la piste, la fin de la musique, le courant, l’installation et les frais.',
       },
+      sources: [
+        { label: 'Giggster : calculateur de surface de piste de danse (en anglais)', url: 'https://giggster.com/guide/portions/dance-floor/', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'trouwlocatie-kiezen-stuttgart-dj-perspectief',
-      title: 'Een trouwlocatie kiezen bij Stuttgart: wat een dj controleert',
+      title: 'Trouwlocatie in Stuttgart: 15 vragen voor de bezichtiging',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Capaciteit, dansvloer, stroom, akoestiek en sluitingstijden bepalen de avond lang voordat de decoratie wordt opgehangen. Deze gids verzamelt de acht criteria die een dj bij een trouwlocatie in de regio Stuttgart echt controleert, plus een vragenlijst voor de bezichtiging. Er wordt bewust geen specifieke zaal aanbevolen.',
+        'Vraag bij de bezichtiging eerst naar de tafelopstelling, het einde van de muziek en de opbouwtijd. Na de handtekening zijn die nauwelijks nog te veranderen. Met vragenlijst.',
       body: hochzeitslocationStuttgartNl,
       seo: {
-        metaTitle: 'Trouwlocatie bij Stuttgart: het dj-perspectief | DJ Veys',
+        metaTitle: 'Trouwlocatie Stuttgart: vragenlijst | DJ Veys',
         metaDescription:
-          'Wat u controleert bij het kiezen van een trouwlocatie bij Stuttgart: dansvloer, akoestiek, stroom, tijden en vragen voor de bezichtiging.',
+          'Trouwzaal in en rond Stuttgart bezichtigen: 15 vragen over dansvloer, muziekstop, stroom, opbouw en kosten. Om over te nemen, vanuit de dj.',
       },
+      sources: [
+        { label: 'Giggster: rekenhulp voor de grootte van de dansvloer (Engels)', url: 'https://giggster.com/guide/portions/dance-floor/', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

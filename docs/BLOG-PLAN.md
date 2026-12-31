@@ -70,7 +70,7 @@ near-overlap and why it's safe.
 ## 3. Why these 15 topics, not the brief's list verbatim
 
 The brief's suggested topic list is followed closely; the one adjustment is splitting
-"Vom Sektempfang bis zur Peaktime" (post 8, the evening's dramaturgy) clearly apart from
+"Vom Sektempfang bis zur Peaktime" (post 8, since December 2026 "Welche Musik läuft wann auf der Hochzeit?") clearly apart from
 "Die Hochzeits-Timeline" (post 12, a concrete example schedule) — the brief lists both,
 and they read as near-duplicates on paper. They're kept distinct on purpose: post 8 is
 about *why* energy should rise and fall the way it does (the reasoning), post 12 is a
@@ -292,7 +292,8 @@ AI answer engines than simply not having that locale yet.
    Baden-Württemberg) come from a live web search across independent sources in July
    2026, not from Veysel's own legal knowledge — worth a quick confirmation given the
    state's Gaststättenrechts-Reform took effect 1 January 2026 and procedural details may
-   keep shifting.
+   keep shifting. **Done on 31 December 2026:** the article now cites § 8 of the
+   Landesgaststättengesetz and lists every page it relies on under `sources`.
 3. **Real material for both recap templates** — see §5's consent checklist. Zero events
    currently qualify; the two templates exist so the first two that do can go from event
    to published post quickly.

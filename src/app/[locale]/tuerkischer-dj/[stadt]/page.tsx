@@ -12,15 +12,18 @@ import {
   getRelatedDestinationCities,
   isDestinationLocale,
 } from '@/content/destination-cities';
-import { getRegionBySlug } from '@/content/regions';
+import { countryValues, getRegionBySlug } from '@/content/regions';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
+import { LocalFacts } from '@/components/city/local-facts';
+import { HeroProof } from '@/components/cro/hero-proof';
 import { AnswerBlock } from '@/components/geo/answer-block';
 import { GuideLinks, GUIDE_LINKS_BY_PAGE } from '@/components/blog/guide-links';
 import { buildDestinationJsonLd } from '@/components/destination/destination-json-ld';
@@ -52,6 +55,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     pathname: '/tuerkischer-dj/[stadt]',
     params: { stadt: city.slug },
     values: messageValues(city, locale),
+    title: city.seo?.title?.[locale],
+    description: city.seo?.description?.[locale],
     availableLocales: [...DESTINATION_LOCALES],
   });
 }
@@ -73,6 +78,7 @@ export default async function DestinationCityPage({ params }: PageProps) {
   const t = await getTranslations('destination');
   const tDe = await getTranslations('turkishDjDe');
   const tEu = await getTranslations('regions.hub');
+  const tNav = await getTranslations('nav');
 
   const values = messageValues(city, locale);
   const country = destinationCountries[city.country];
@@ -86,8 +92,10 @@ export default async function DestinationCityPage({ params }: PageProps) {
 
   const faqItems = [
     { q: city.faq.q[locale], a: city.faq.a[locale] },
+    city.faq2
+      ? { q: city.faq2.q[locale], a: city.faq2.a[locale] }
+      : { q: t('faq.costQ', values), a: t('faq.costA', values) },
     { q: t('faq.availabilityQ', values), a: t('faq.availabilityA', values) },
-    { q: t('faq.costQ', values), a: t('faq.costA', values) },
   ];
 
   const jsonLd = buildDestinationJsonLd({
@@ -110,7 +118,13 @@ export default async function DestinationCityPage({ params }: PageProps) {
     <>
       <JsonLd data={jsonLd} />
 
-      <PageHero eyebrow={t('hero.eyebrow', values)} title={t('hero.title', values)} subtitle={t('hero.subtitle', values)} />
+      <PageHero
+        eyebrow={t('hero.eyebrow', values)}
+        title={city.seo?.h1?.[locale] ?? t('hero.title', values)}
+        subtitle={t('hero.subtitle', values)}
+      >
+        <HeroProof locale={locale} />
+      </PageHero>
 
       <Section>
         <Container size="narrow">
@@ -129,6 +143,8 @@ export default async function DestinationCityPage({ params }: PageProps) {
           </Reveal>
         </Container>
       </Section>
+
+      <LocalFacts facts={city.local} city={city.name[locale]} locale={locale} />
 
       <Section>
         <Container size="narrow">
@@ -152,7 +168,13 @@ export default async function DestinationCityPage({ params }: PageProps) {
                 </li>
               ))}
             </ul>
-            <p className="mt-6 text-sm">
+            <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+              <Link href="/pakete" className={linkClass}>
+                {t('bring.packages')}
+              </Link>
+              <Link href="/tuerkischer-dj-stuttgart" className={linkClass}>
+                {tNav('turkishDj')}
+              </Link>
               <Link href="/tuerkischer-dj-deutschland" className={linkClass}>
                 {t('bring.more')}
               </Link>
@@ -201,7 +223,7 @@ export default async function DestinationCityPage({ params }: PageProps) {
                     href={{ pathname: '/hochzeits-dj-europa/[land]', params: { land: regionInLocale.slug } }}
                     className={linkClass}
                   >
-                    {t('related.country', { country: country.name[locale] })}
+                    {t('related.country', countryValues(regionInLocale, locale))}
                   </Link>
                 </li>
               ) : null}
@@ -221,7 +243,7 @@ export default async function DestinationCityPage({ params }: PageProps) {
         </Container>
       </Section>
 
-      <GuideLinks ids={GUIDE_LINKS_BY_PAGE.destination} locale={locale} />
+      <GuideLinks ids={abroad ? GUIDE_LINKS_BY_PAGE.destination : GUIDE_LINKS_BY_PAGE.turkishDjCityDe} locale={locale} />
 
       <Section>
         <Container>
@@ -237,6 +259,12 @@ export default async function DestinationCityPage({ params }: PageProps) {
           </Reveal>
         </Container>
       </Section>
+      <PageLanguages
+        locale={locale}
+        pathname="/tuerkischer-dj/[stadt]"
+        params={{ stadt: city.slug }}
+        availableLocales={DESTINATION_LOCALES}
+      />
     </>
   );
 }

@@ -31,14 +31,20 @@ unmeasured.
 | `hochzeits dj preise`, `dj hochzeit preise`, `dj für hochzeit preise`, `preise dj hochzeit` | 500 each | Mittel | 0,6–1,6 € | `/pakete` | Unchanged ("Hochzeits-DJ Preise & Pakete Stuttgart"). Pakete keeps "Preise", the blog keeps "Kosten" — one head word each, no cannibalization. |
 | `hochzeits dj stuttgart`, `dj stuttgart`, `dj aus stuttgart` | 500 each | Mittel | 0,9–3,1 € | `/` | Confirmed as the local primary. `dj hochzeit stuttgart` / `dj stuttgart hochzeit` only 50. |
 | `dj buchen hochzeit`, `dj für hochzeit buchen`, `dj buchen für hochzeit` | 500 each | Mittel (66) | 1,0–2,9 € | `/anfrage` | Was untargeted ("Termin prüfen & Angebot anfragen"). Now "Hochzeits-DJ buchen – …"; `/ablauf` drops its claim on "buchen". |
-| `dj für hochzeit finden`, `hochzeits dj finden`, `dj finden hochzeit` | 500 each | Hoch | 1,0–2,9 € | `/anfrage`, `/` | Same intent as "buchen"; covered by description copy. |
+| `dj für hochzeit finden`, `hochzeits dj finden`, `dj finden hochzeit` | 500 each | Hoch | 1,0–2,9 € | `/anfrage`, `/`, Ratgeber `hochzeits-dj-checkliste` | Couples who are ready to ask land on `/anfrage` (description copy). Since 2026-12-31 the checklist guide answers "how do we find one" and carries "Hochzeits-DJ finden" in its title. |
 | `hochzeits dj in der nähe`, `dj umgebung` | 500 / 50 | Hoch | 0,8–2,8 € | Google Business Profile, `/` | "Near me" is won by Maps, not by a title — see `docs/GOOGLE-BUSINESS-PROFILE.md`. Home H2 "für Stuttgart und Umgebung" stays. |
 | `party dj` | 500 | Niedrig | 0,9–5,1 € | `/hochzeit-events` | Title now "Party- & Event-DJ Stuttgart". "event dj" itself does not appear in the export. |
 | `musik hochzeit`, `musik für (die) hochzeit`, `hochzeit musik`, `musik bei/auf hochzeit` | 500 each | Mittel | 0,7–1,8 € | Ratgeber `musik-fuer-die-hochzeit-lieder` | Was the only cluster with volume and no page. Closed 2026-10-27: song lists per wedding culture (türkisch / kurdisch / deutsch), metaTitle "Hochzeitslieder: …". Also targets `lieder bei hochzeit` (5 000, Niedrig) and `hochzeit party lieder` (500). **Song lists still need Veysel's check against his own sets.** |
-| `ablauf hochzeit`, `ablauf einer hochzeit`, `ablauf hochzeitsfeier` | 500 each | Hoch | 0,5–2,4 € | Ratgeber `hochzeits-timeline-musterablauf` | metaTitle now "Ablauf einer Hochzeit mit DJ – Muster-Timeline". |
+| `ablauf hochzeit`, `ablauf einer hochzeit`, `ablauf hochzeitsfeier` | 500 each | Hoch | 0,5–2,4 € | Ratgeber `hochzeits-timeline-musterablauf` | metaTitle "Ablauf einer Hochzeit: Muster-Timeline" (without "mit DJ" since 2026-12-31, because `/ablauf` owns "Ablauf einer DJ-begleiteten Hochzeit"). |
 | `dj esslingen`, `hochzeits dj esslingen` | 50 each | Mittel | 0,5–2,8 € | `/hochzeits-dj/esslingen` | Exists. |
-| `dj hochzeit baden württemberg` | 50 | Hoch | 0,8–1,2 € | `/hochzeits-dj-baden-wuerttemberg` | Exists, low volume — keep, don't expand. |
+| `dj hochzeit baden württemberg` | 50 | Hoch | 0,8–1,2 € | `/hochzeits-dj-baden-wuerttemberg` | Planner volume is low, but the page is shown for `hochzeit dj in baden-württemberg`, `firmenfeier dj in …` and `event dj in …` without earning clicks (Search Console, December 2026). Text extended on 2026-12-31 with market prices, venue questions and company events. |
 | `karaoke hochzeit`, `dj silberhochzeit`, `dj für familienfeier` | 50 each | — | — | none | Too small for a page; answer in `/fragen` only if Veysel actually offers it (check `.claude/BRAND-FACTS.md` first). |
+
+**Three Turkish-wedding pages, one intent each (checked 2026-12-31, not merged):** `/tuerkische-hochzeit` explains the
+celebration and what DJ Veys does on the day, `/deutsch-tuerkische-hochzeit` is for couples with two languages, and
+`/ratgeber/tuerkische-hochzeit-ablauf-musik-timing` answers `türkische hochzeit ablauf` with times and customs. Search
+Console had never crawled `/tuerkische-hochzeit` by 28.12.2026. It was weakly linked and competed for crawling with
+several hundred wrong addresses from the `Link` header. The home page now links to it.
 
 ### Not ours — negative-keyword list for Google Ads
 

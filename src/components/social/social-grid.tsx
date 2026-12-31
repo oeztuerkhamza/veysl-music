@@ -39,7 +39,6 @@ export async function SocialGrid({ limit = DEFAULT_FEED_LIMIT, placement, id = '
           <SocialPostGrid
             posts={posts}
             labels={labels}
-            locale={locale}
             columns={4}
             emptyIcon={InstagramIcon}
             emptyTitle={t('grid.empty.title')}

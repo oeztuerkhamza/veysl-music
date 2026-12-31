@@ -4,6 +4,7 @@ import { getPathname } from '@/i18n/navigation';
 import { defaultLocale, type Locale } from '@/i18n/routing';
 import { buildMetadata, siteBaseUrl } from '@/lib/seo';
 import { site } from '@/content/site';
+import { dynamicSlotKey, getSlotFallback, resolveSlot } from '@/content/site-images';
 import { BLOG_LOCALES, getPostSlug, postModifiedAt, type BlogLocaleContent, type BlogPost } from '@/content/blog';
 
 /**
@@ -89,6 +90,23 @@ export async function buildRatgeberIndexMetadata(locale: Locale, postCount: numb
 }
 
 /**
+ * Absolute URL of the article's cover photo, for the share image and
+ * `BlogPosting.image`. Served through the image optimizer, because the
+ * original upload lives under `/api/`, which robots.txt blocks for crawlers.
+ */
+export async function postCoverUrl(post: Pick<BlogPost, 'slug'>, locale: Locale): Promise<string | null> {
+  const key = dynamicSlotKey('blog.cover', post.slug);
+  const image = (await resolveSlot(key, locale)) ?? getSlotFallback(key, locale);
+  if (!image) return null;
+  return new URL(`/_next/image?url=${encodeURIComponent(image.src)}&w=1200&q=75`, siteBaseUrl()).toString();
+}
+
+/** Der Slug des Artikels in jeder angegebenen Sprache, für hreflang und `<PageLanguages>`. */
+export function postParamsByLocale(post: BlogPost, postLocales: readonly Locale[]): Partial<Record<Locale, { slug: string }>> {
+  return Object.fromEntries(postLocales.map((l) => [l, { slug: getPostSlug(post, l) }]));
+}
+
+/**
  * Per-post metadata. `title`/`description` (and their OG/Twitter mirrors)
  * come from `content.seo` — real content, not UI chrome — overridden onto
  * `buildMetadata()`'s base result. `openGraph.type` is upgraded to
@@ -114,14 +132,13 @@ export async function buildRatgeberPostMetadata(
     // `/en/guide/wedding-dj-checklist`, not the German slug under an English
     // prefix. Built for every locale this post exists in, so hreflang, the
     // canonical and the sitemap all agree.
-    paramsByLocale: Object.fromEntries(
-      availableLocales.map((l) => [l, { slug: getPostSlug(post, l) }]),
-    ) as Partial<Record<Locale, { slug: string }>>,
+    paramsByLocale: postParamsByLocale(post, availableLocales),
     availableLocales,
   });
 
   const title = content.seo.metaTitle;
   const description = content.seo.metaDescription;
+  const coverUrl = await postCoverUrl(post, locale);
 
   return {
     ...base,
@@ -140,10 +157,13 @@ export async function buildRatgeberPostMetadata(
       title,
       description,
       publishedTime: post.publishedAt,
-      modifiedTime: postModifiedAt(post),
+      modifiedTime: postModifiedAt(post, locale),
       authors: [site.name],
       tags: post.tags,
+      ...(coverUrl && { images: [{ url: coverUrl, alt: content.title }] }),
     },
-    twitter: base.twitter ? { ...base.twitter, title, description } : base.twitter,
+    twitter: base.twitter
+      ? { ...base.twitter, title, description, ...(coverUrl && { images: [coverUrl] }) }
+      : base.twitter,
   };
 }

@@ -293,16 +293,17 @@ It does **not** turn on `AggregateRating` schema, and that is deliberate.
 Google's review-snippet guidelines require ratings to be sourced directly from
 your own users and explicitly forbid aggregating reviews from another platform
 — copying Google's own aggregate back onto your site as your `aggregateRating`
-is one of the documented ways to earn a manual action. `aggregateRatingSchema()`
-therefore stays gated, and the star rich snippet remains reserved for
-first-party testimonials collected through this site's own form.
+is one of the documented ways to earn a manual action. First-party testimonials
+do not help either: Google shows no stars for reviews of a business on that
+business's own pages. `aggregateRatingSchema()` was therefore removed on
+2026-12-31, and the site outputs no rating markup at all.
 
 So the two things are separate, and mixing them up is the mistake to avoid:
 
 | | Source | What it powers |
 |---|---|---|
 | Google reviews | Places API, live | Visible review section with attribution and a link to Google |
-| Own testimonials | Couples, via this site | `AggregateRating` schema → star rich snippet |
+| Own testimonials | Couples, via this site | Visible quotes, without any rating markup |
 
 **How to ask:** one client at a time, right after the event, with the direct
 link. Never a batch blast — review spikes trip Google's abuse detection. Never

@@ -289,7 +289,7 @@ export const site = {
    * `isPublishable` schaltet damit den sichtbaren Badge und den
    * Rezensionsabschnitt frei — und sonst nichts.
    *
-   * ⚠️ Diese Zahlen dürfen NICHT in `aggregateRatingSchema()` landen.
+   * ⚠️ Diese Zahlen dürfen NICHT als `aggregateRating` ausgezeichnet werden.
    * Googles Review-Snippet-Richtlinien verlangen, dass eine ausgezeichnete
    * Bewertung von den eigenen Nutzern der Seite stammt, und untersagen
    * ausdrücklich, die Aggregation einer anderen Plattform zu übernehmen —
@@ -299,7 +299,9 @@ export const site = {
    * ausführlich in docs/GOOGLE-BUSINESS-PROFILE.md §12.
    *
    *   Google-Bewertungen  → sichtbarer Abschnitt, mit Attribution und Link
-   *   Eigene Stimmen      → `aggregateRating`-Schema, Stern-Rich-Snippet
+   *   Eigene Stimmen      → sichtbarer Abschnitt, ebenfalls ohne Auszeichnung:
+   *                         Für Bewertungen über das eigene Unternehmen auf der
+   *                         eigenen Seite zeigt Google keine Sterne
    *
    * Die zweite Zeile ist noch leer: `src/content/testimonials.ts` enthält
    * bewusst keine Einträge, solange keine freigegebenen Zitate vorliegen.

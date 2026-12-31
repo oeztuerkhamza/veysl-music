@@ -1,14 +1,16 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { absoluteUrl, buildMetadata } from '@/lib/seo';
 import { JsonLd } from '@/lib/json-ld';
 import { cities, getCityBySlug, resolveLocalized } from '@/content/cities';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { CityHero } from '@/components/city/city-hero';
 import { CityOffer } from '@/components/city/city-offer';
 import { CityAngle } from '@/components/city/city-angle';
 import { CityVenues } from '@/components/city/city-venues';
+import { LocalFacts } from '@/components/city/local-facts';
 import { CityProof } from '@/components/city/city-proof';
 import { CityTravel } from '@/components/city/city-travel';
 import { CityTrust } from '@/components/city/city-trust';
@@ -35,27 +37,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const city = getCityBySlug(stadt);
   if (!city || !city.locales.includes(locale)) return {};
 
-  const metadata = await buildMetadata({
+  return buildMetadata({
     locale,
     pathname: '/hochzeits-dj/[stadt]',
     params: { stadt: city.slug },
     values: { city: city.name },
+    // Titel-Ersatz für Städte mit langem Namen (`City.metaTitle`); die H1
+    // behält den vollen Namen.
+    title: resolveLocalized(city.metaTitle, locale),
+    description: resolveLocalized(city.metaDescription, locale),
     availableLocales: city.locales,
   });
-
-  // Titel-Ersatz für Städte mit langem Namen (`City.metaTitle`) — dem
-  // Blog-Muster folgend, das seine Titel genauso über das
-  // `buildMetadata`-Ergebnis legt. OG/Twitter ziehen mit, damit Head und
-  // Share-Karten nicht auseinanderlaufen; H1 und Beschreibung behalten den
-  // vollen Namen.
-  const titleOverride = resolveLocalized(city.metaTitle, locale);
-  if (!titleOverride) return metadata;
-  return {
-    ...metadata,
-    title: { absolute: titleOverride },
-    openGraph: { ...metadata.openGraph, title: titleOverride },
-    twitter: { ...metadata.twitter, title: titleOverride },
-  };
 }
 
 export default async function CityPage({ params }: PageProps) {
@@ -68,7 +60,9 @@ export default async function CityPage({ params }: PageProps) {
 
   const pageUrl = absoluteUrl('/hochzeits-dj/[stadt]', locale, { stadt: city.slug });
   const homeUrl = absoluteUrl('/', locale);
-  const jsonLd = buildCityJsonLd({ city, locale, pageUrl, homeUrl });
+  const tNav = await getTranslations('nav');
+  const region = { name: tNav('badenWuerttemberg'), url: absoluteUrl('/hochzeits-dj-baden-wuerttemberg', locale) };
+  const jsonLd = buildCityJsonLd({ city, locale, pageUrl, homeUrl, region });
 
   return (
     <>
@@ -78,12 +72,19 @@ export default async function CityPage({ params }: PageProps) {
       <CityOffer city={city} />
       <CityAngle city={city} locale={locale} />
       <CityVenues city={city} locale={locale} />
+      <LocalFacts facts={city.local} city={city.name} locale={locale} />
       <CityProof city={city} locale={locale} />
       <CityTravel city={city} locale={locale} />
       <CityTrust city={city} />
       <CityFaq city={city} locale={locale} />
       <CityNearby city={city} />
       <CityCta city={city} />
+      <PageLanguages
+        locale={locale}
+        pathname="/hochzeits-dj/[stadt]"
+        params={{ stadt: city.slug }}
+        availableLocales={city.locales}
+      />
     </>
   );
 }

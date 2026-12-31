@@ -7,6 +7,7 @@ import { site } from '@/content/site';
 import { HUB_SUPPORTED_LOCALES } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
@@ -91,7 +92,7 @@ export default async function HochzeitsDjEuropaPage({ params }: PageProps) {
 
       <RegionIntent />
       <RegionGrid locale={locale} />
-      <RegionMoreCountries />
+      <RegionMoreCountries locale={locale} />
       <DestinationCityLinks cities={getDestinationCities().filter((city) => city.country !== 'de')} locale={locale} />
 
       <Section>
@@ -143,6 +144,7 @@ export default async function HochzeitsDjEuropaPage({ params }: PageProps) {
           </div>
         </Container>
       </Section>
+      <PageLanguages locale={locale} pathname="/hochzeits-dj-europa" availableLocales={HUB_SUPPORTED_LOCALES} />
     </>
   );
 }

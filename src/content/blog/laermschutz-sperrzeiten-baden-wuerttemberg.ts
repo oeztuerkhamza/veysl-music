@@ -5,546 +5,552 @@ import type { BlogPost } from './types';
  *
  * Legal-adjacent content — written as general orientation from public sources, not as
  * legal advice, per the brief's "never invent... statistics without a source" rule
- * applied to law too. Facts cited below (§ 9 GastVO Baden-Württemberg: Sperrzeit 3–6 Uhr,
- * Vorabende Sa/So 5–6 Uhr; BW as one of only two German states — with Bremen — still
- * applying a real Sperrzeit; the Gaststättenrechts-Reform effective 1 January 2026
- * moving toward a notification-based procedure) come from a live web search across
- * multiple independent sources in July 2026 (IHK Stuttgart, IHK Ulm, Stadt Heilbronn,
- * Stadt Mannheim, landesrecht-bw.de, gaststaettenunterrichtung-bw.de) — not invented,
- * not DJ Veys's own legal opinion. The article explicitly disclaims that it is not legal
+ * applied to law too. The closing times are § 8 of the
+ * Landesgaststättengesetz in force since 1 January 2026; it replaced § 9 GastVO, which
+ * this article cited until December 2026. The night-rest rules come from each city's own
+ * police ordinance. Every page was read on 31 December 2026 and is listed under
+ * `sources` — not invented, not DJ Veys's own legal opinion. The article explicitly disclaims that it is not legal
  * advice and recommends confirming specifics with the venue and the local Ordnungsamt.
  */
 export const laermschutzDe = `
-## Kurz zusammengefasst
+In einer Gaststätte in Baden-Württemberg darf am Wochenende bis 5 Uhr gefeiert werden, unter der
+Woche bis 3 Uhr. Draußen muss es meist ab 22 Uhr leise sein. Die Grenze, die Sie am Abend wirklich
+spüren, steht aber oft im Saalvertrag. Dieser Artikel ist eine Orientierung und keine
+Rechtsberatung, Stand ist der 31. Dezember 2026.
 
-Baden-Württemberg ist neben Bremen eines der letzten beiden deutschen Bundesländer mit
-einer echten gesetzlichen Sperrzeit für Gaststätten: regulär von 3 bis 6 Uhr, in den
-Nächten vor Samstag und Sonntag von 5 bis 6 Uhr. Für Hochzeitsfeiern lässt sich diese
-Sperrzeit über eine sogenannte Sperrzeitverkürzung beim örtlichen Ordnungsamt verlängern
-oder aufheben — das ist der entscheidende Hebel, nicht die gesetzliche Regel selbst.
-Dieser Artikel ist eine allgemeine Orientierung aus öffentlich zugänglichen Quellen,
-keine Rechtsberatung.
+## Sperrstunde: diese Zeiten gelten
 
-## Die gesetzliche Ausgangslage in Baden-Württemberg
+Seit dem 1. Januar 2026 regelt das neue Landesgaststättengesetz die Sperrzeit. Sie gilt für Schank-
+und Speisewirtschaften und für öffentliche Vergnügungsstätten.
 
-Nach § 9 der baden-württembergischen Gaststättenverordnung (GastVO) beginnt die
-allgemeine Sperrzeit für Gaststätten und ähnliche Betriebe um 3 Uhr und endet um 6 Uhr —
-in den Nächten vor Samstag und Sonntag beginnt sie erst um 5 Uhr. Das bedeutet: Anders
-als in den meisten anderen Bundesländern, wo eine feste Sperrzeit inzwischen weitgehend
-abgeschafft wurde, gilt in Baden-Württemberg grundsätzlich noch eine echte gesetzliche
-Grenze für den Gaststättenbetrieb.
+| Nacht | Sperrzeit beginnt | Sperrzeit endet |
+|---|---|---|
+| unter der Woche | 3 Uhr | 6 Uhr |
+| zum Samstag und zum Sonntag | 5 Uhr | 6 Uhr |
+| unter der Woche in Kur- und Erholungsorten | 2 Uhr | 6 Uhr |
+| zum 1. Januar | keine Sperrzeit | – |
 
-Zum 1. Januar 2026 ist zudem eine Reform des Gaststättenrechts in Baden-Württemberg in
-Kraft getreten, die unter anderem Verfahren vereinfacht und von einem
-Erlaubnisverfahren stärker in Richtung eines Anzeigeverfahrens verschiebt. Für die
-praktische Planung einer Hochzeit bedeutet das vor allem eines: Details ändern sich, und
-eine aktuelle Bestätigung bei der zuständigen Gemeinde ist wichtiger als je zuvor.
+Städte und Gemeinden dürfen andere Zeiten festlegen. Heidelberg hat zum Beispiel für die Altstadt
+eine eigene Regelung. Mieten Sie eine Halle ohne Gastronomie, zählt zuerst deren Hausordnung.
 
-## Sperrzeitverkürzung: der praktisch relevante Hebel
+## Länger feiern: wer den Antrag stellt und was er kostet
 
-Die gute Nachricht für Brautpaare: Die gesetzliche Sperrzeit lässt sich für einzelne
-Anlässe verkürzen oder aufheben — eine sogenannte Sperrzeitverkürzung. Diese wird beim
-Ordnungsamt der jeweiligen Gemeinde beantragt, in der Regel mit ausreichendem Vorlauf
-vor der Veranstaltung. Für private Feiern in gemieteten Sälen, Hotels oder
-Eventlocations ist das ein gängiger, etablierter Vorgang — kein Sonderfall.
+Die Gemeinde kann die Sperrzeit für einen einzelnen Betrieb verkürzen. Den Antrag stellt der
+Betrieb, also Ihre Location, nicht das Brautpaar. Nötig ist ein öffentliches Bedürfnis oder eine
+besondere örtliche Lage. Eine Zusage gibt es also nicht automatisch.
 
-Wichtig: Die Zuständigkeit und die genauen Fristen unterscheiden sich von Gemeinde zu
-Gemeinde. Wer bis in die frühen Morgenstunden feiern möchte, sollte diesen Antrag
-frühzeitig klären, statt sich erst kurz vor der Feier darum zu kümmern — im besten Fall
-bereits bei der Locationbuchung, damit genug Zeit für Rückfragen bleibt.
+In Stuttgart nimmt das Amt für öffentliche Ordnung den Antrag entgegen. Die Stadt nennt zwei bis
+vier Wochen Bearbeitungszeit und eine Gebühr von 65 bis 500 Euro für eine einmalige Verkürzung.
+Fragen Sie deshalb schon bei der Besichtigung, ob das Haus eine Verkürzung hat oder für Ihren Termin
+eine beantragt.
 
-## Sperrzeit ist nicht dasselbe wie Lärmschutz
+## Nachtruhe: das gilt in sieben Städten der Region
 
-Ein häufiges Missverständnis: Die Sperrzeit regelt, bis wann ein gaststättenähnlicher
-Betrieb geöffnet sein darf — sie ist aber nicht die einzige rechtliche Grenze für Musik
-und Lautstärke. Zusätzlich greifen allgemeine Regelungen zum Schutz der Nachtruhe und
-zum Immissionsschutz, die unabhängig von der Sperrzeit gelten können, etwa bei
-Freiluft-Feiern, Zelten im Garten oder Locations ohne klassische Gaststättenkonzession.
-Beide Ebenen — Sperrzeit und allgemeiner Lärmschutz — sollten für die eigene Location
-getrennt geprüft werden.
+Die Sperrzeit sagt, wann der Betrieb schließt. Wie laut es bis dahin sein darf, regeln die Städte
+selbst. Das steht in ihren Polizeiverordnungen:
 
-## Praktische Checkliste für die Planung
+| Stadt | Nachtruhe | Wichtig für Ihre Feier |
+|---|---|---|
+| Ludwigsburg | 22 bis 6 Uhr | Aus Sälen darf kein störender Lärm nach außen dringen. |
+| Esslingen | 22 bis 6 Uhr | Säle und Gaststätten müssen Fenster und Türen schließen. Unnötiges Hupen ist verboten. |
+| Böblingen | 22 bis 6 Uhr | Säle und Außengastronomie dürfen nach außen nicht erheblich stören. |
+| Heilbronn | April bis September 23 bis 7 Uhr, sonst 22 bis 6 Uhr | Wer die Feier veranstaltet, ist mitverantwortlich. |
+| Pforzheim | besondere Rücksicht ab 22 Uhr, freitags und samstags ab 23 Uhr | Öffentliche Musik im Freien oder im Zelt, die erheblich stören kann, braucht eine Genehmigung. |
+| Karlsruhe | 22 bis 6 Uhr, auch in Gärten und Höfen | In Wohngebieten müssen Säle ab 22 Uhr Fenster und Türen schließen, wenn Musik nach außen dringt. |
+| Mannheim | besondere Rücksicht von 22 bis 6 Uhr, auch in Gärten | Bußgelder reichen von 5 bis 5.000 Euro. |
 
-| Frage | Warum wichtig |
-|---|---|
-| Hat die Location eine eigene, vertraglich festgelegte Endzeit? | Oft die relevantere Grenze als das Gesetz selbst |
-| Ist eine Sperrzeitverkürzung nötig, und wurde sie beantragt? | Bestimmt, wie lange legal gefeiert werden darf |
-| Gilt für die Location eine gesonderte Lärmschutzauflage? | Besonders relevant bei Freiluft- oder Zeltfeiern |
-| Wie weit liegt die nächste Wohnbebauung entfernt? | Beeinflusst, wie kritisch Nachbarn und Behörde reagieren |
-| Wer ist die zuständige Ansprechperson bei der Gemeinde? | Für kurzfristige Rückfragen am Veranstaltungstag |
+Im Saal dürfen Sie also auch nach 22 Uhr tanzen. Entscheidend ist, was draußen ankommt.
 
-## Warum die Location-Endzeit oft wichtiger ist als das Gesetz
+## Feier im Garten oder im Zelt
 
-In der Praxis ist häufig gar nicht die gesetzliche Sperrzeit die eigentliche Grenze,
-sondern die vertraglich vereinbarte Endzeit der gemieteten Location — viele Säle,
-Hotels und Eventlocations setzen eigene, oft frühere Schlusszeiten, unabhängig davon,
-was rechtlich noch möglich wäre. Diese Zeit sollte bereits bei der Locationbuchung
-konkret erfragt und mit dem gewünschten Ablauf abgeglichen werden.
+Im eigenen Garten gibt es keinen Betrieb, der schließen muss. Die Sperrzeit greift dort in der Regel
+nicht, die Nachtruhe dafür umso direkter, denn ein Zelt hält kaum Schall zurück. Drei Dinge helfen:
 
-## Feiern im privaten Garten: ein besonderer Fall
+- Legen Sie Davul und Zurna, den Einzug und alles andere Laute vor 22 Uhr.
+- Planen Sie für die Zeit danach einen Raum im Haus, in dem weiter getanzt wird.
+- Sagen Sie den Nachbarn vorher, wann die Musik endet, und geben Sie ihnen eine Telefonnummer.
 
-Findet die Feier nicht in einer gewerblich betriebenen Location, sondern im privaten
-Garten oder auf einem privaten Grundstück statt, greift die Sperrzeit der
-Gaststättenverordnung meist nicht direkt — dafür rücken die allgemeinen Regelungen zum
-Schutz der Nachtruhe stärker in den Vordergrund. In der Praxis bedeutet das: Auch ohne
-gewerbliche Sperrzeit ist Lautstärke ab einem bestimmten Zeitpunkt, häufig ab 22 Uhr,
-gegenüber der Nachbarschaft ein sensibles Thema, das im Streitfall vom örtlichen
-Ordnungsamt beurteilt wird. Wer im eigenen oder gemieteten Garten feiert, ist gut
-beraten, Nachbarn frühzeitig über die Feier zu informieren, statt sie am Abend selbst zu
-überraschen.
+## Den Ablauf vom Ende her planen
 
-## Warum ein kurzes Gespräch mit den Nachbarn oft mehr bringt als jede Regelung
+Steht im Vertrag 2 Uhr, fragen Sie nach: Muss dann die Musik aus sein oder der Saal leer? Dazwischen
+liegt schnell eine Stunde, für den letzten Halay, den Abschied, die Geschenke und den Abbau.
 
-Ein praktischer, häufig unterschätzter Punkt: Die meisten Lärmbeschwerden bei privaten
-Feiern entstehen nicht, weil eine gesetzliche Grenze überschritten wird, sondern weil
-sich Nachbarn übergangen fühlen. Eine kurze, persönliche Vorab-Information — mit
-ungefährer Uhrzeit des voraussichtlichen Endes und einer direkten Kontaktmöglichkeit für
-den Notfall — entschärft in der Praxis viele Situationen, die sonst in einer
-Lärmbeschwerde und einem Einsatz des Ordnungsamts enden könnten.
+Diese fünf Fragen beantwortet Ihnen die Location am besten schriftlich:
 
-## Was, wenn die Location selbst keine klaren Angaben macht
+1. Bis wann darf Musik laufen, und bis wann muss der Saal leer sein?
+2. Hat das Haus eine Sperrzeitverkürzung, oder beantragt es eine für unseren Termin?
+3. Gibt es einen Pegelbegrenzer oder eine feste Lautstärkegrenze?
+4. Ab wann müssen Fenster, Türen und die Terrasse geschlossen sein?
+5. Was kostet jede Stunde nach dem vereinbarten Ende?
 
-Nicht jede Location kann auf Nachfrage sofort präzise Auskunft zu Sperrzeit und
-Lärmschutzauflagen geben. In diesem Fall lohnt sich eine direkte Nachfrage beim
-zuständigen Ordnungsamt der Gemeinde, in der gefeiert wird — im Zweifel lieber einmal zu
-viel gefragt als am Hochzeitsabend selbst mit einer unerwarteten Grenze konfrontiert zu
-werden.
+## Häufige Fragen
 
-## Fazit
+### Darf im Saal nach 22 Uhr noch laute Musik laufen?
 
-Baden-Württemberg hat als eines von zwei Bundesländern noch eine echte gesetzliche
-Sperrzeit, aber mit einem klaren, etablierten Weg, sie für die eigene Hochzeit
-anzupassen: der Sperrzeitverkürzung beim örtlichen Ordnungsamt. Wer frühzeitig plant —
-Location-Endzeit klären, bei Bedarf eine Verkürzung beantragen, Lärmschutz getrennt von
-der Sperrzeit betrachten — vermeidet unangenehme Überraschungen am Hochzeitsabend
-selbst. Dieser Artikel ersetzt keine Rechtsberatung; die genauen Regelungen und
-Zuständigkeiten variieren von Gemeinde zu Gemeinde und sollten für die eigene Location
-direkt bestätigt werden. Bei der technischen Planung rund um Lautstärke und Location
-hilft ein Blick auf die Leistungen für Hochzeit und Events.
+Ja, solange draußen niemand erheblich gestört wird. In Esslingen und in Karlsruher Wohngebieten
+müssen dafür Fenster und Türen geschlossen sein.
+
+### Gibt es an Silvester eine Sperrstunde?
+
+Nein. In der Nacht zum 1. Januar ist die Sperrzeit aufgehoben. Die Regeln des Saals gelten trotzdem.
+
+### Kümmert sich der DJ darum?
+
+DJ Veys fragt Endzeit und Lautstärke vor der Feier bei der Location ab und plant den Ablauf danach.
+Eine Sperrzeitverkürzung kann nur das Haus beantragen.
 `.trim();
 
 export const laermschutzTr = `
-## Kısaca özet
+Baden-Württemberg’de restoran ve benzeri işletmelerde hafta sonu 05.00’e, hafta içi 03.00’e kadar
+eğlenebilirsiniz. Dışarıda ise çoğu şehirde 22.00’den sonra ses kısılır. Ama o akşam sizi asıl
+bağlayan saat çoğu zaman salon sözleşmesinde yazar. Bu yazı yol göstermek içindir, hukuki
+danışmanlık değildir. Bilgiler 31 Aralık 2026 tarihlidir.
 
-Baden-Württemberg, Bremen ile birlikte, restoran ve mekânlar için gerçek anlamda yasal
-bir kapanış saati (Sperrzeit) uygulayan son iki Alman eyaletinden biridir: normalde
-03:00-06:00 arası, cumartesi ve pazar gecelerinden önceki gecelerde ise 05:00-06:00
-arası. Düğün kutlamaları için bu kapanış saati, yerel Ordnungsamt'a (düzen dairesi)
-yapılan bir "Sperrzeitverkürzung" (kapanış saati kısaltması/kaldırılması) başvurusuyla
-uzatılabilir ya da kaldırılabilir — asıl belirleyici olan bu, yasal kuralın kendisi
-değil. Bu yazı, kamuya açık kaynaklardan derlenmiş genel bir yönlendirmedir, hukuki
-danışmanlık değildir.
+## Sperrzeit: yasadaki kapanış saati
 
-## Baden-Württemberg'deki yasal durum
+1 Ocak 2026’dan beri kapanış saatini (Almancası Sperrzeit) yeni eyalet yasası
+Landesgaststättengesetz belirliyor. Kural, yeme içme işletmeleri ve halka açık eğlence yerleri için
+geçerli.
 
-Baden-Württemberg Gaststättenverordnung'unun (GastVO) 9. maddesine göre, restoran ve
-benzeri işletmeler için genel kapanış saati 03:00'te başlar ve 06:00'da sona erer —
-cumartesi ve pazar gecelerinden önceki gecelerde ise ancak 05:00'te başlar. Bu, çoğu
-diğer eyaletin aksine, Baden-Württemberg'de hâlâ gerçek bir yasal sınırın geçerli olduğu
-anlamına gelir.
+| Gece | Kapanış başlar | Kapanış biter |
+|---|---|---|
+| Hafta içi | 03.00 | 06.00 |
+| Cuma ve cumartesi geceleri | 05.00 | 06.00 |
+| Kaplıca ve tatil beldelerinde hafta içi | 02.00 | 06.00 |
+| Yılbaşı gecesi | kapanış saati yok | – |
 
-1 Ocak 2026'da Baden-Württemberg'de gaststätte hukukunda bir reform yürürlüğe girdi;
-bu reform süreçleri sadeleştiriyor ve izin usulünden bildirim usulüne doğru bir kaymayı
-içeriyor. Düğün planlaması açısından bunun pratik anlamı şu: detaylar değişiyor, ilgili
-belediyeden güncel teyit almak her zamankinden daha önemli.
+Belediyeler başka saatler koyabilir. Örneğin Heidelberg’in eski şehir bölgesinde ayrı bir kural var.
+Restoran işletmesi olmayan bir salon kiralıyorsanız önce salonun kendi kuralları geçerlidir.
 
-## Sperrzeitverkürzü: pratikte önemli olan araç
+## Daha geç bitirmek: başvuruyu kim yapar, ne kadar tutar
 
-Çiftler için iyi haber: yasal kapanış saati, belirli etkinlikler için kısaltılabilir ya
-da kaldırılabilir. Bu, ilgili belediyenin Ordnungsamt'ına, genellikle etkinlikten
-yeterince önce başvurularak yapılır. Kiralık salonlarda, otellerde ya da etkinlik
-mekânlarındaki özel kutlamalar için bu, istisna değil, yerleşik bir uygulamadır.
+Belediye, tek bir işletme için kapanış saatini erteleyebilir. Bunun adı Sperrzeitverkürzung.
+Başvuruyu çift değil, işletme yani salon yapar. Kamusal bir ihtiyaç ya da özel bir yerel durum
+olması gerekir; yani izin kendiliğinden çıkmaz.
 
-## Kapanış saati ile gürültü koruması aynı şey değil
+Stuttgart’ta başvuru Amt für öffentliche Ordnung’a yapılır. Şehir, işlemin iki ile dört hafta
+sürdüğünü ve tek seferlik izin için 65 ile 500 euro arası harç alındığını yazıyor. Salonu gezerken
+sorun: Böyle bir izniniz var mı, yoksa bizim tarihimiz için başvurur musunuz?
 
-Sık yapılan bir yanlış anlama: kapanış saati, bir işletmenin ne zamana kadar açık
-kalabileceğini düzenler — ama müzik ve ses seviyesi için tek yasal sınır bu değildir.
-Ayrıca gece huzurunun korunmasına ve emisyon kontrolüne ilişkin genel düzenlemeler de
-geçerli olabilir, özellikle açık hava kutlamalarında, bahçedeki çadırlarda ya da
-klasik bir gaststätte ruhsatı olmayan mekânlarda.
+## Gece sessizliği: bölgedeki yedi şehirde kural
 
-## Planlama için pratik kontrol listesi
+Kapanış saati, işletmenin ne zaman kapanacağını söyler. O saate kadar sesin ne kadar açık
+olabileceğini ise şehirler kendi yönetmelikleriyle belirler:
 
-| Soru | Neden önemli |
-|---|---|
-| Mekânın sözleşmeyle belirlenmiş kendi bitiş saati var mı? | Genellikle kanundan daha belirleyici olan sınır |
-| Bir Sperrzeitverkürzü gerekli mi, başvuruldu mu? | Yasal olarak ne kadar süre kutlanabileceğini belirler |
-| Mekân için ayrı bir gürültü koruma şartı var mı? | Özellikle açık hava ya da çadır kutlamalarında önemli |
-| En yakın yerleşim ne kadar uzakta? | Komşuların ve makamların ne kadar hassas tepki vereceğini etkiler |
-| Belediyede yetkili irtibat kişisi kim? | Etkinlik günü kısa sürede soru sormak için |
+| Şehir | Gece sessizliği | Düğününüz için önemli olan |
+|---|---|---|
+| Ludwigsburg | 22.00–06.00 | Salondan dışarıya rahatsız edici ses çıkmamalı. |
+| Esslingen | 22.00–06.00 | Salonlar ve restoranlar kapı ve pencereleri kapatmak zorunda. Gereksiz korna yasak. |
+| Böblingen | 22.00–06.00 | Salonlar ve açık alanda servis yapan işletmeler çevreyi ciddi biçimde rahatsız edemez. |
+| Heilbronn | Nisan–eylül 23.00–07.00, diğer aylar 22.00–06.00 | Düğünü düzenleyen de sorumludur. |
+| Pforzheim | 22.00’den, cuma ve cumartesi 23.00’ten sonra özel dikkat | Dışarıda ya da çadırda, çevreyi ciddi biçimde rahatsız edebilecek halka açık müzik izne bağlı. |
+| Karlsruhe | 22.00–06.00, bahçe ve avlularda da | Konut bölgelerinde müzik dışarı taşıyorsa salonlar 22.00’den sonra kapı ve pencereleri kapatır. |
+| Mannheim | 22.00–06.00 arası özel dikkat, bahçelerde de | Para cezası 5 ile 5.000 euro arasında. |
 
-## Özel bahçede kutlama: özel bir durum
+Yani salonda 22.00’den sonra da halay çekebilirsiniz. Önemli olan, dışarıdan ne duyulduğu.
 
-Kutlama ticari işletilen bir mekânda değil, özel bir bahçede ya da özel bir arazide
-yapılıyorsa, GastVO'nun kapanış saati genellikle doğrudan geçerli olmaz — bunun yerine
-gece huzurunun korunmasına ilişkin genel düzenlemeler ön plana çıkar. Pratikte bu şu
-anlama gelir: ticari bir kapanış saati olmasa bile, belirli bir saatten sonra —
-genellikle 22:00'den itibaren — ses seviyesi komşulara karşı hassas bir konudur ve
-anlaşmazlık durumunda yerel Ordnungsamt tarafından değerlendirilir.
+## Bahçede ya da çadırda düğün
 
-## Neden komşularla kısa bir konuşma çoğu zaman her düzenlemeden daha faydalı
+Kendi bahçenizde kapanacak bir işletme yoktur, bu yüzden Sperrzeit orada genellikle geçerli olmaz.
+Gece sessizliği ise doğrudan sizi bağlar, çünkü çadır sesi neredeyse hiç tutmaz. Üç şey işe yarar:
 
-Pratik ve sık hafife alınan bir nokta: özel kutlamalardaki gürültü şikayetlerinin çoğu,
-yasal bir sınırın aşılmasından değil, komşuların göz ardı edilmiş hissetmesinden doğar.
-Beklenen bitiş saatiyle birlikte kısa, kişisel bir önceden bilgilendirme ve acil durum
-için doğrudan bir iletişim imkânı, aksi hâlde bir gürültü şikayeti ve Ordnungsamt
-müdahalesiyle sonuçlanabilecek birçok durumu pratikte yumuşatır.
+- Davul zurnayı, girişi ve gürültülü olan her şeyi 22.00’den önceye alın.
+- Sonrası için evin içinde dansın süreceği bir yer ayarlayın.
+- Komşulara müziğin kaçta biteceğini önceden söyleyin ve bir telefon numarası verin.
 
-## Mekân net bilgi vermiyorsa ne olmalı
+## Akışı bitiş saatinden geriye doğru kurun
 
-Her mekân, sorulduğunda kapanış saati ve gürültü koruması konusunda hemen kesin bilgi
-veremeyebilir. Bu durumda kutlamanın yapılacağı belediyenin yetkili Ordnungsamt'ına
-doğrudan sormakta fayda var — şüphe durumunda bir kez fazla sormak, düğün akşamı
-beklenmedik bir sınırla karşılaşmaktan iyidir.
+Sözleşmede 02.00 yazıyorsa şunu sorun: O saatte müzik mi susacak, yoksa salon mu boş olacak?
+İkisinin arası bir saati bulabilir: son halay, vedalaşma, hediyelerin toplanması, ekipmanın
+sökülmesi.
 
-## Sonuç
+Salonun yazılı yanıtlamasını isteyeceğiniz beş soru:
 
-Baden-Württemberg, hâlâ gerçek bir yasal kapanış saati uygulayan iki eyaletten biri, ama
-kendi düğününüz için bunu uyarlamanın net, yerleşik bir yolu var: yerel Ordnungsamt'a
-yapılan Sperrzeitverkürzü başvurusu. Erken planlayan çiftler — mekânın bitiş saatini
-netleştiren, gerekirse uzatma başvurusu yapan, gürültü korumasını kapanış saatinden ayrı
-değerlendiren — düğün akşamı hoş olmayan sürprizlerden kaçınır. Bu yazı hukuki
-danışmanlığın yerini tutmaz; kesin düzenlemeler ve yetkiler belediyeden belediyeye
-değişir ve kendi mekânınız için doğrudan teyit edilmelidir.
+1. Müzik kaça kadar çalabilir, salon kaçta boş olmalı?
+2. Kapanış saati için izniniz var mı, yoksa bizim tarihimiz için başvurur musunuz?
+3. Ses sınırlayıcı (Pegelbegrenzer) ya da sabit bir ses sınırı var mı?
+4. Kapı, pencere ve teras saat kaçta kapanıyor?
+5. Kararlaştırılan saatten sonraki her saat ne kadar?
+
+## Sık sorulanlar
+
+### Salonda 22.00’den sonra yüksek sesle müzik çalınabilir mi?
+
+Evet, dışarıda kimse ciddi biçimde rahatsız olmuyorsa. Esslingen’de ve Karlsruhe’nin konut
+bölgelerinde bunun için kapı ve pencerelerin kapalı olması gerekir.
+
+### Yılbaşı gecesi kapanış saati var mı?
+
+Hayır. 31 Aralık’ı 1 Ocak’a bağlayan gece Sperrzeit uygulanmaz. Salonun kendi kuralları yine
+geçerlidir.
+
+### Bununla DJ mi ilgileniyor?
+
+DJ Veys bitiş saatini ve ses sınırını düğünden önce salona sorar, akışı da buna göre planlar. Geç
+bitiş iznine ise yalnızca salon başvurabilir.
 `.trim();
 
 export const laermschutzEn = `
-## In short
+In a restaurant in Baden-Württemberg you can celebrate until 5 am at the weekend and until 3 am on
+weekdays. Outdoors it mostly has to be quiet from 10 pm. The limit you really feel on the night,
+though, is often the one in the hall contract. This article is general guidance, not legal advice,
+and reflects the position on 31 December 2026.
 
-Along with Bremen, Baden-Württemberg is one of the last two German states with a real
-statutory closing time ("Sperrzeit") for venues: normally 3am to 6am, and on the nights
-before Saturday and Sunday from 5am to 6am. For wedding celebrations, this closing time
-can be extended or lifted through a so-called "Sperrzeitverkürzung" application to the
-local regulatory office (Ordnungsamt) — that's the practically relevant lever, not the
-statutory rule itself. This article is general orientation from public sources, not
-legal advice.
+## Closing time: what the law says
 
-## The legal starting point in Baden-Württemberg
+Since 1 January 2026 the new state law on restaurants, the Landesgaststättengesetz, has set the
+closing time, called Sperrzeit in German. It applies to bars and restaurants and to public
+entertainment venues.
 
-Under § 9 of the Baden-Württemberg Gaststättenverordnung (GastVO), the general closing
-time for venues and similar establishments begins at 3am and ends at 6am — on the
-nights before Saturday and Sunday it only begins at 5am. Unlike most other German
-states, where a fixed closing time has largely been abolished, Baden-Württemberg still
-applies a genuine statutory limit in principle.
+| Night | Closing time starts | Closing time ends |
+|---|---|---|
+| Weekdays | 3 am | 6 am |
+| Friday and Saturday nights | 5 am | 6 am |
+| Weekdays in spa and resort towns | 2 am | 6 am |
+| New Year’s Eve | no closing time | – |
 
-On 1 January 2026, a reform of the state's restaurant/venue law also took effect,
-simplifying procedures and shifting from a permit-based process toward a notification-
-based one. For practical wedding planning, this mainly means: details are shifting, and
-confirming the current status with the relevant municipality matters more than ever.
+Towns and cities may set other times. Heidelberg, for example, has its own rule for the old town. If
+you hire a hall without a restaurant, its house rules come first.
 
-## The Sperrzeitverkürzung: the practically relevant lever
+## Celebrating longer: who applies and what it costs
 
-The good news for couples: the statutory closing time can be shortened or lifted for
-individual occasions — a so-called Sperrzeitverkürzung. This is applied for at the
-local municipality's Ordnungsamt, usually with sufficient lead time before the event.
-For private celebrations in rented halls, hotels or event venues, this is an
-established, routine process, not a special case.
+The municipality can shorten the closing time for a single business. This is called a
+Sperrzeitverkürzung. The business applies, meaning your venue, not the couple. There has to be a
+public need or a special local situation, so approval is not automatic.
 
-## Closing time is not the same as noise protection
+In Stuttgart the application goes to the Amt für öffentliche Ordnung, the city’s public order
+office. The city states a processing time of two to four weeks and a fee of 65 to 500 euros for a
+one-off extension. So ask during the viewing whether the hall already has a permit or will apply for
+your date.
 
-A common misunderstanding: the closing time governs how late a venue-like operation may
-stay open — it isn't the only legal limit on music and volume. General rules protecting
-night-time quiet and immission control can also apply independently of the closing
-time, especially for outdoor celebrations, garden tents, or venues without a classic
-Gaststätte licence.
+## Night rest: the rules in seven cities of the region
 
-## A practical planning checklist
+The closing time says when the business has to shut. How loud it may be until then is up to the
+cities, in their own bylaws:
 
-| Question | Why it matters |
-|---|---|
-| Does the venue have its own contractual end time? | Often the more relevant limit than the law itself |
-| Is a Sperrzeitverkürzung needed, and has it been applied for? | Determines how late it's legally possible to celebrate |
-| Does the venue carry a separate noise-protection condition? | Especially relevant for outdoor or tent celebrations |
-| How close is the nearest residential building? | Affects how sensitively neighbours and authorities react |
-| Who is the responsible contact at the municipality? | For quick questions on the day of the event |
+| City | Night rest | What matters for your party |
+|---|---|---|
+| Ludwigsburg | 10 pm to 6 am | No disturbing noise may leave a hall. |
+| Esslingen | 10 pm to 6 am | Halls and restaurants have to close windows and doors. Unnecessary horn use is banned. |
+| Böblingen | 10 pm to 6 am | Halls and outdoor restaurants must not cause considerable disturbance outside. |
+| Heilbronn | April to September 11 pm to 7 am, otherwise 10 pm to 6 am | Whoever hosts the party shares responsibility. |
+| Pforzheim | special care from 10 pm, Fridays and Saturdays from 11 pm | Public music outdoors or in a tent that can disturb considerably needs a permit. |
+| Karlsruhe | 10 pm to 6 am, gardens and yards included | In residential areas halls must close windows and doors from 10 pm if music can be heard outside. |
+| Mannheim | special care from 10 pm to 6 am, gardens included | Fines range from 5 to 5,000 euros. |
 
-## Celebrating in a private garden: a special case
+So you can go on dancing in the hall after 10 pm. What counts is how much arrives outside.
 
-If the celebration takes place not at a commercially operated venue but in a private
-garden or on private property, the GastVO closing time usually doesn't apply directly —
-instead, general rules protecting night-time quiet move to the foreground. In practice
-this means: even without a commercial closing time, volume past a certain point,
-often 10pm, is a sensitive topic with neighbours and gets judged by the local
-regulatory office in a dispute.
+## Parties in a garden or a tent
 
-## Why a short chat with neighbours often helps more than any regulation
+In your own garden there is no business that has to close, so the Sperrzeit usually does not apply.
+Night rest applies all the more directly, because a tent holds back hardly any sound. Three things
+help:
 
-A practical, often-underrated point: most noise complaints at private celebrations
-don't arise because a legal limit was exceeded, but because neighbours feel overlooked.
-A short, personal heads-up in advance — with a rough expected end time and a direct
-contact for emergencies — defuses many situations in practice that would otherwise end
-in a noise complaint and a visit from the regulatory office.
+- Put davul and zurna, the entrance and everything else that is loud before 10 pm.
+- Plan a room in the house where the dancing can continue afterwards.
+- Tell the neighbours beforehand when the music ends, and give them a phone number.
 
-## What if the venue itself has no clear answers
+## Plan the evening backwards from the end
 
-Not every venue can immediately give a precise answer about closing times and noise
-conditions when asked. In that case, it's worth asking the relevant municipality's
-Ordnungsamt directly — better to ask once too often than to run into an unexpected
-limit on the wedding night itself.
+If the contract says 2 am, ask what that means: music off, or hall empty? There can easily be an
+hour between the two, for the last halay, the goodbyes, the gifts and the teardown.
 
-## Conclusion
+Ask the venue to answer these five questions in writing:
 
-Baden-Württemberg is one of two states that still applies a real statutory closing
-time, but there's a clear, established way to adapt it for your own wedding: the
-Sperrzeitverkürzung application at the local Ordnungsamt. Couples who plan ahead —
-clarifying the venue's end time, applying for an extension if needed, and treating
-noise protection separately from the closing time — avoid unpleasant surprises on the
-night itself. This article does not replace legal advice; exact rules and
-responsibilities vary by municipality and should be confirmed directly for your venue.
+1. Until when may music play, and by when does the hall have to be empty?
+2. Do you have a permit for a later closing time, or will you apply for our date?
+3. Is there a sound limiter or a fixed volume limit?
+4. From when do windows, doors and the terrace have to be closed?
+5. What does each hour after the agreed end cost?
+
+## Common questions
+
+### Can loud music play in the hall after 10 pm?
+
+Yes, as long as nobody outside is considerably disturbed. In Esslingen and in residential areas of
+Karlsruhe, windows and doors have to be closed for that.
+
+### Is there a closing time on New Year’s Eve?
+
+No. The Sperrzeit is lifted for the night to 1 January. The rules of the hall still apply.
+
+### Does the DJ take care of this?
+
+DJ Veys asks the venue about the end time and volume before the party and plans the evening around
+them. Only the venue can apply for a later closing time.
 `.trim();
 
 export const laermschutzEs = `
-## En resumen
+En un restaurante de Baden-Württemberg se puede celebrar hasta las 5 h el fin de semana y hasta las
+3 h entre semana. Fuera suele exigirse silencio desde las 22 h. El límite que de verdad notarán esa
+noche, sin embargo, suele estar en el contrato del salón. Este artículo es una orientación, no
+asesoramiento jurídico, y refleja la situación a 31 de diciembre de 2026.
 
-Junto con Bremen, Baden-Württemberg es uno de los dos últimos estados federados alemanes con un
-horario de cierre legal real («Sperrzeit») para los locales: normalmente de 3 a 6 de la mañana, y
-en las noches previas al sábado y al domingo de 5 a 6 de la mañana. Para las celebraciones de
-boda, este horario de cierre puede ampliarse o suprimirse mediante una solicitud de la llamada
-«Sperrzeitverkürzung» ante la oficina de orden público local (Ordnungsamt): esa es la palanca
-relevante en la práctica, no la norma legal en sí. Este artículo es una orientación general
-basada en fuentes públicas, no asesoramiento jurídico.
+## Hora de cierre: lo que dice la ley
 
-## El punto de partida legal en Baden-Württemberg
+Desde el 1 de enero de 2026, la nueva ley regional de hostelería, el Landesgaststättengesetz, regula
+la hora de cierre, que en alemán se llama Sperrzeit. Se aplica a bares, restaurantes y locales de
+ocio abiertos al público.
 
-Según el § 9 del reglamento de hostelería de Baden-Württemberg (Gaststättenverordnung, GastVO),
-el horario de cierre general para locales y establecimientos similares empieza a las 3 de la
-mañana y termina a las 6; en las noches previas al sábado y al domingo solo empieza a las 5. A
-diferencia de la mayoría de los demás estados federados alemanes, donde el horario de cierre
-fijo se ha suprimido en gran medida, Baden-Württemberg sigue aplicando en principio un límite
-legal real.
+| Noche | Empieza el cierre | Termina el cierre |
+|---|---|---|
+| Entre semana | 3 h | 6 h |
+| Noches de viernes y sábado | 5 h | 6 h |
+| Entre semana en localidades termales y de descanso | 2 h | 6 h |
+| Nochevieja | sin hora de cierre | – |
 
-El 1 de enero de 2026 entró además en vigor una reforma de la legislación de hostelería del
-estado, que simplifica los procedimientos y pasa de un sistema basado en autorizaciones a otro
-basado en comunicaciones. Para la planificación práctica de una boda significa sobre todo que
-los detalles están cambiando y que confirmar la situación actual con el municipio competente
-importa más que nunca.
+Los municipios pueden fijar otros horarios. Heidelberg, por ejemplo, tiene una norma propia para el
+casco antiguo. Si alquilan una sala sin restaurante, cuenta primero su reglamento interno.
 
-## La Sperrzeitverkürzung: la palanca relevante en la práctica
+## Celebrar más tiempo: quién lo solicita y cuánto cuesta
 
-La buena noticia para las parejas: el horario de cierre legal puede acortarse o suprimirse para
-ocasiones concretas, mediante la llamada Sperrzeitverkürzung. Se solicita en el Ordnungsamt del
-municipio local, normalmente con suficiente antelación al evento. Para celebraciones privadas en
-salones alquilados, hoteles o espacios para eventos es un procedimiento consolidado y rutinario,
-no un caso especial.
+El municipio puede retrasar el cierre de un establecimiento concreto. Se llama Sperrzeitverkürzung.
+La solicitud la presenta el establecimiento, es decir, su salón, no la pareja. Tiene que haber una
+necesidad pública o una situación local especial, así que el permiso no es automático.
 
-## El horario de cierre no es lo mismo que la protección contra el ruido
+En Stuttgart la solicitud se presenta en el Amt für öffentliche Ordnung, la oficina de orden
+público. La ciudad indica un plazo de dos a cuatro semanas y una tasa de 65 a 500 euros para un
+permiso puntual. Pregunten ya en la visita si el salón tiene permiso o si lo pedirá para su fecha.
 
-Un malentendido frecuente: el horario de cierre regula hasta qué hora puede permanecer abierto un
-negocio de tipo hostelero; no es el único límite legal para la música y el volumen. Las normas
-generales de protección del descanso nocturno y de control de emisiones pueden aplicarse
-también con independencia del horario de cierre, sobre todo en celebraciones al aire libre,
-carpas en jardines o lugares sin una licencia de hostelería clásica.
+## Descanso nocturno: las normas en siete ciudades de la región
 
-## Una lista de comprobación práctica para la planificación
+La hora de cierre dice cuándo cierra el establecimiento. El volumen permitido hasta entonces lo
+deciden las ciudades en sus ordenanzas:
 
-| Pregunta | Por qué importa |
-|---|---|
-| ¿Tiene el lugar una hora de finalización contractual propia? | A menudo es un límite más relevante que la propia ley |
-| ¿Hace falta una Sperrzeitverkürzung y se ha solicitado? | Determina hasta qué hora se puede celebrar legalmente |
-| ¿Impone el lugar una condición aparte de protección contra el ruido? | Especialmente relevante en celebraciones al aire libre o en carpa |
-| ¿A qué distancia está el edificio residencial más cercano? | Influye en lo sensible que reaccionan los vecinos y las autoridades |
-| ¿Quién es la persona de contacto responsable en el municipio? | Para consultas rápidas el día del evento |
+| Ciudad | Descanso nocturno | Importante para su fiesta |
+|---|---|---|
+| Ludwigsburg | de 22 a 6 h | De las salas no debe salir ruido molesto. |
+| Esslingen | de 22 a 6 h | Salas y restaurantes deben cerrar puertas y ventanas. Está prohibido tocar el claxon sin necesidad. |
+| Böblingen | de 22 a 6 h | Las salas y las terrazas no deben causar molestias graves al vecindario. |
+| Heilbronn | de abril a septiembre de 23 a 7 h, el resto del año de 22 a 6 h | Quien organiza la fiesta también es responsable. |
+| Pforzheim | especial cuidado desde las 22 h, viernes y sábados desde las 23 h | La música pública al aire libre o en una carpa que pueda molestar gravemente necesita permiso. |
+| Karlsruhe | de 22 a 6 h, también en jardines y patios | En zonas residenciales, las salas cierran puertas y ventanas desde las 22 h si la música se oye fuera. |
+| Mannheim | especial cuidado de 22 a 6 h, también en jardines | Las multas van de 5 a 5.000 euros. |
 
-## Celebrar en un jardín privado: un caso especial
+Dentro del salón pueden seguir bailando después de las 22 h. Lo que cuenta es lo que se oye fuera.
 
-Si la celebración no tiene lugar en un local de explotación comercial, sino en un jardín o una
-propiedad privada, el horario de cierre de la GastVO no suele aplicarse directamente; en su
-lugar pasan a primer plano las normas generales de protección del descanso nocturno. En la
-práctica significa que, incluso sin horario de cierre comercial, el volumen a partir de cierta
-hora, a menudo las 10 de la noche, es un tema sensible con los vecinos y, en caso de conflicto,
-lo valora la oficina de orden público local.
+## Fiesta en el jardín o en una carpa
 
-## Por qué una breve conversación con los vecinos suele ayudar más que cualquier norma
+En su propio jardín no hay ningún establecimiento que tenga que cerrar, así que la Sperrzeit no
+suele aplicarse. El descanso nocturno, en cambio, les afecta directamente, porque una carpa apenas
+frena el sonido. Tres cosas ayudan:
 
-Un punto práctico y a menudo infravalorado: la mayoría de las quejas por ruido en celebraciones
-privadas no surgen porque se haya superado un límite legal, sino porque los vecinos se sienten
-ignorados. Un breve aviso personal de antemano, con una hora de finalización aproximada y un
-contacto directo para emergencias, desactiva en la práctica muchas situaciones que de otro modo
-acabarían en una queja por ruido y una visita de la oficina de orden público.
+- Pongan el davul y la zurna, la entrada y todo lo ruidoso antes de las 22 h.
+- Preparen para después una habitación en la casa donde se pueda seguir bailando.
+- Avisen antes a los vecinos de cuándo termina la música y denles un número de teléfono.
 
-## Qué hacer si el propio lugar no tiene respuestas claras
+## Planificar la noche desde el final
 
-No todos los lugares pueden dar de inmediato una respuesta precisa sobre horarios de cierre y
-condiciones de ruido cuando se les pregunta. En ese caso conviene preguntar directamente al
-Ordnungsamt del municipio competente: mejor preguntar una vez de más que encontrarse con un
-límite inesperado la misma noche de la boda.
+Si en el contrato pone las 2 h, pregunten qué significa: ¿música apagada o salón vacío? Entre una
+cosa y otra pasa fácilmente una hora, con el último halay, las despedidas, los regalos y el
+desmontaje.
 
-## Conclusión
+Pidan al salón que conteste por escrito a estas cinco preguntas:
 
-Baden-Württemberg es uno de los dos estados que todavía aplican un horario de cierre legal real,
-pero existe una vía clara y consolidada para adaptarlo a la propia boda: la solicitud de
-Sperrzeitverkürzung ante el Ordnungsamt local. Las parejas que planifican con antelación
-(aclarando la hora de finalización del lugar, solicitando una ampliación si es necesario y
-tratando la protección contra el ruido por separado del horario de cierre) evitan sorpresas
-desagradables la misma noche. Este artículo no sustituye el asesoramiento jurídico; las normas y
-competencias exactas varían según el municipio y deben confirmarse directamente para su lugar.
+1. ¿Hasta qué hora puede sonar la música y a qué hora debe estar vacío el salón?
+2. ¿Tienen permiso para cerrar más tarde o lo solicitarán para nuestra fecha?
+3. ¿Hay un limitador de sonido o un volumen máximo fijo?
+4. ¿Desde qué hora deben estar cerradas las ventanas, las puertas y la terraza?
+5. ¿Cuánto cuesta cada hora después del final acordado?
+
+## Preguntas frecuentes
+
+### ¿Puede sonar música alta en el salón después de las 22 h?
+
+Sí, mientras no se moleste gravemente a nadie fuera. En Esslingen y en las zonas residenciales de
+Karlsruhe, para eso tienen que estar cerradas las puertas y las ventanas.
+
+### ¿Hay hora de cierre en Nochevieja?
+
+No. En la noche del 31 de diciembre al 1 de enero no se aplica la Sperrzeit. Las normas del salón
+siguen siendo válidas.
+
+### ¿Se ocupa de esto el DJ?
+
+DJ Veys pregunta al salón la hora de fin y el volumen permitido antes de la fiesta y planifica la
+noche en función de ello. Solo el salón puede solicitar un cierre más tardío.
 `.trim();
 
 export const laermschutzFr = `
-## En bref
+Dans un restaurant du Bade-Wurtemberg, on peut faire la fête jusqu’à 5 h le week-end et jusqu’à 3 h
+en semaine. Dehors, le calme s’impose le plus souvent dès 22 h. La limite que vous sentirez vraiment
+ce soir-là figure toutefois souvent dans le contrat de la salle. Cet article donne des repères et ne
+remplace pas un conseil juridique. Il reflète la situation au 31 décembre 2026.
 
-Avec Brême, le Bade-Wurtemberg est l'un des deux derniers Länder allemands à appliquer une véritable
-heure de fermeture légale (« Sperrzeit ») pour les établissements : normalement de 3 h à 6 h du
-matin, et les nuits précédant le samedi et le dimanche de 5 h à 6 h. Pour les fêtes de mariage, cette
-heure de fermeture peut être prolongée ou levée grâce à une demande de « Sperrzeitverkürzung »
-(réduction de l'heure de fermeture) auprès du service d'ordre public local (Ordnungsamt) : c'est le
-levier pertinent en pratique, et non la règle légale elle-même. Cet article est une orientation
-générale fondée sur des sources publiques, pas un conseil juridique.
+## L’heure de fermeture : ce que dit la loi
 
-## Le point de départ juridique dans le Bade-Wurtemberg
+Depuis le 1er janvier 2026, la nouvelle loi régionale sur la restauration, le
+Landesgaststättengesetz, fixe l’heure de fermeture, appelée Sperrzeit en allemand. Elle s’applique
+aux débits de boissons, aux restaurants et aux lieux de divertissement ouverts au public.
 
-Selon le § 9 du règlement sur la restauration du Bade-Wurtemberg (Gaststättenverordnung, GastVO),
-l'heure de fermeture générale des établissements et structures similaires commence à 3 h et se
-termine à 6 h ; les nuits précédant le samedi et le dimanche, elle ne commence qu'à 5 h.
-Contrairement à la plupart des autres Länder allemands, où l'heure de fermeture fixe a largement été
-supprimée, le Bade-Wurtemberg applique encore en principe une véritable limite légale.
+| Nuit | Début de la fermeture | Fin de la fermeture |
+|---|---|---|
+| En semaine | 3 h | 6 h |
+| Nuits de vendredi et de samedi | 5 h | 6 h |
+| En semaine dans les villes thermales et de villégiature | 2 h | 6 h |
+| Nuit du Nouvel An | pas de fermeture | – |
 
-Le 1er janvier 2026, une réforme du droit de la restauration du Land est également entrée en
-vigueur : elle simplifie les procédures et passe d'un régime d'autorisation à un régime de
-déclaration. Pour la préparation concrète d'un mariage, cela signifie surtout que les détails
-évoluent et qu'il est plus important que jamais de vérifier la situation actuelle auprès de la
-commune compétente.
+Les communes peuvent fixer d’autres horaires. Heidelberg a par exemple une règle propre pour la
+vieille ville. Si vous louez une salle sans restaurant, c’est d’abord son règlement intérieur qui
+compte.
 
-## La Sperrzeitverkürzung : le levier pertinent en pratique
+## Fêter plus longtemps : qui fait la demande et combien cela coûte
 
-La bonne nouvelle pour les couples : l'heure de fermeture légale peut être réduite ou levée pour des
-occasions particulières, grâce à la Sperrzeitverkürzung. La demande se fait auprès de l'Ordnungsamt
-de la commune, généralement avec une avance suffisante avant l'événement. Pour les fêtes privées dans
-des salles louées, des hôtels ou des lieux événementiels, c'est une procédure établie et courante, pas
-un cas exceptionnel.
+La commune peut repousser la fermeture pour un établissement précis. C’est ce qu’on appelle une
+Sperrzeitverkürzung. La demande vient de l’établissement, donc de votre salle, et non des mariés. Il
+faut un besoin public ou une situation locale particulière : l’accord n’est donc pas automatique.
 
-## L'heure de fermeture n'est pas la même chose que la protection contre le bruit
+À Stuttgart, la demande est adressée à l’Amt für öffentliche Ordnung, le service de l’ordre public.
+La ville indique un délai de deux à quatre semaines et des frais de 65 à 500 euros pour une
+autorisation unique. Demandez donc dès la visite si la salle a déjà une autorisation ou si elle en
+demandera une pour votre date.
 
-Un malentendu fréquent : l'heure de fermeture régit jusqu'à quelle heure un établissement de type
-restauration peut rester ouvert ; ce n'est pas la seule limite légale pour la musique et le volume.
-Les règles générales de protection du repos nocturne et de lutte contre les nuisances peuvent
-s'appliquer indépendamment de l'heure de fermeture, en particulier pour les fêtes en plein air, les
-tentes dans un jardin ou les lieux sans licence de restauration classique.
+## Repos nocturne : les règles dans sept villes de la région
 
-## Une check-list pratique de préparation
+L’heure de fermeture dit quand l’établissement ferme. Le volume autorisé jusque-là dépend des
+villes, qui le fixent dans leurs règlements :
 
-| Question | Pourquoi c'est important |
-|---|---|
-| Le lieu a-t-il sa propre heure de fin contractuelle ? | C'est souvent une limite plus déterminante que la loi elle-même |
-| Une Sperrzeitverkürzung est-elle nécessaire, et a-t-elle été demandée ? | Détermine jusqu'à quelle heure on peut légalement faire la fête |
-| Le lieu impose-t-il une condition distincte de protection contre le bruit ? | Particulièrement pertinent pour les fêtes en plein air ou sous tente |
-| À quelle distance se trouve l'habitation la plus proche ? | Influe sur la sensibilité des voisins et des autorités |
-| Qui est l'interlocuteur responsable à la commune ? | Pour les questions rapides le jour de l'événement |
+| Ville | Repos nocturne | Important pour votre fête |
+|---|---|---|
+| Ludwigsburg | 22 h à 6 h | Aucun bruit gênant ne doit sortir d’une salle. |
+| Esslingen | 22 h à 6 h | Salles et restaurants doivent fermer portes et fenêtres. Klaxonner sans nécessité est interdit. |
+| Böblingen | 22 h à 6 h | Les salles et les terrasses ne doivent pas gêner fortement le voisinage. |
+| Heilbronn | d’avril à septembre 23 h à 7 h, sinon 22 h à 6 h | La personne qui organise la fête est aussi responsable. |
+| Pforzheim | attention particulière dès 22 h, dès 23 h le vendredi et le samedi | La musique publique en plein air ou sous tente qui peut gêner fortement exige une autorisation. |
+| Karlsruhe | 22 h à 6 h, jardins et cours compris | Dans les quartiers d’habitation, les salles ferment portes et fenêtres dès 22 h si la musique s’entend dehors. |
+| Mannheim | attention particulière de 22 h à 6 h, jardins compris | Les amendes vont de 5 à 5 000 euros. |
 
-## Faire la fête dans un jardin privé : un cas particulier
+Dans la salle, vous pouvez donc continuer à danser après 22 h. Ce qui compte, c’est ce que l’on
+entend dehors.
 
-Si la fête n'a pas lieu dans un établissement commercial mais dans un jardin privé ou sur un terrain
-privé, l'heure de fermeture de la GastVO ne s'applique généralement pas directement ; ce sont alors
-les règles générales de protection du repos nocturne qui passent au premier plan. En pratique, cela
-signifie que même sans heure de fermeture commerciale, le volume au-delà d'une certaine heure,
-souvent 22 h, est un sujet sensible avec les voisins et qu'en cas de litige, c'est le service d'ordre
-public local qui en juge.
+## Fête dans un jardin ou sous une tente
 
-## Pourquoi une courte discussion avec les voisins aide souvent plus que n'importe quel règlement
+Dans votre jardin, aucun établissement ne doit fermer : la Sperrzeit ne s’y applique en général pas.
+Le repos nocturne, lui, vous concerne directement, car une tente ne retient presque aucun son. Trois
+choses aident :
 
-Un point pratique souvent sous-estimé : la plupart des plaintes pour bruit lors de fêtes privées ne
-naissent pas du dépassement d'une limite légale, mais du sentiment des voisins d'être ignorés. Un
-court préavis personnel, avec une heure de fin approximative et un contact direct en cas de besoin,
-désamorce en pratique de nombreuses situations qui se termineraient sinon par une plainte et une
-visite du service d'ordre public.
+- Placez le davul et la zurna, l’entrée et tout ce qui est bruyant avant 22 h.
+- Prévoyez une pièce dans la maison où la danse pourra continuer ensuite.
+- Dites aux voisins à l’avance quand la musique s’arrête et donnez-leur un numéro de téléphone.
 
-## Que faire si le lieu lui-même n'a pas de réponses claires
+## Planifier la soirée en partant de la fin
 
-Tous les lieux ne peuvent pas répondre immédiatement avec précision aux questions sur les heures de
-fermeture et les conditions de bruit. Dans ce cas, il vaut la peine de s'adresser directement à
-l'Ordnungsamt de la commune compétente : mieux vaut demander une fois de trop que de se heurter à une
-limite inattendue le soir même du mariage.
+Si le contrat indique 2 h, demandez ce que cela veut dire : musique arrêtée ou salle vide ? Entre
+les deux, une heure passe vite, avec le dernier halay, les au revoir, les cadeaux et le démontage.
 
-## Conclusion
+Demandez à la salle de répondre par écrit à ces cinq questions :
 
-Le Bade-Wurtemberg est l'un des deux Länder qui appliquent encore une véritable heure de fermeture
-légale, mais il existe une voie claire et établie pour l'adapter à son propre mariage : la demande de
-Sperrzeitverkürzung auprès de l'Ordnungsamt local. Les couples qui anticipent (en clarifiant l'heure
-de fin du lieu, en demandant une prolongation si nécessaire et en traitant la protection contre le
-bruit séparément de l'heure de fermeture) évitent les mauvaises surprises le soir même. Cet article ne
-remplace pas un conseil juridique ; les règles et compétences exactes varient selon les communes et
-doivent être vérifiées directement pour votre lieu.
+1. Jusqu’à quelle heure la musique peut-elle jouer, et à quelle heure la salle doit-elle être vide ?
+2. Avez-vous une autorisation de fermeture tardive, ou en demanderez-vous une pour notre date ?
+3. Y a-t-il un limiteur de son ou un volume maximal fixe ?
+4. À partir de quand les fenêtres, les portes et la terrasse doivent-elles être fermées ?
+5. Combien coûte chaque heure après la fin convenue ?
+
+## Questions fréquentes
+
+### Peut-on jouer de la musique forte dans la salle après 22 h ?
+
+Oui, tant que personne dehors n’est fortement gêné. À Esslingen et dans les quartiers d’habitation
+de Karlsruhe, il faut pour cela fermer portes et fenêtres.
+
+### Y a-t-il une heure de fermeture la nuit du Nouvel An ?
+
+Non. La Sperrzeit est levée pour la nuit du 31 décembre au 1er janvier. Les règles de la salle
+restent valables.
+
+### Le DJ s’en occupe-t-il ?
+
+DJ Veys demande l’heure de fin et le volume autorisé au lieu avant la fête et planifie la soirée en
+conséquence. Seule la salle peut demander une fermeture plus tardive.
 `.trim();
 
 export const laermschutzNl = `
-## In het kort
+In een horecazaak in Baden-Württemberg mag u in het weekend tot 5 uur feesten en door de week tot 3
+uur. Buiten moet het meestal vanaf 22 uur stil zijn. De grens die u die avond echt merkt, staat vaak
+in het zaalcontract. Dit artikel is bedoeld als oriëntatie en is geen juridisch advies. De stand is
+31 december 2026.
 
-Samen met Bremen is Baden-Württemberg een van de laatste twee Duitse deelstaten met een echte wettelijke
-sluitingstijd («Sperrzeit») voor horeca: normaal van 3 tot 6 uur 's ochtends, en in de nachten vóór
-zaterdag en zondag van 5 tot 6 uur. Voor bruiloften kan deze sluitingstijd worden verlengd of opgeheven
-via een aanvraag voor een zogeheten «Sperrzeitverkürzung» bij de lokale afdeling openbare orde
-(Ordnungsamt): dat is de praktisch relevante hefboom, niet de wettelijke regel zelf. Dit artikel is een
-algemene oriëntatie op basis van openbare bronnen, geen juridisch advies.
+## Sluitingstijd: dit zegt de wet
 
-## Het juridische uitgangspunt in Baden-Württemberg
+Sinds 1 januari 2026 regelt de nieuwe horecawet van de deelstaat, het Landesgaststättengesetz, de
+sluitingstijd. In het Duits heet die Sperrzeit. De regel geldt voor cafés, restaurants en openbare
+uitgaansgelegenheden.
 
-Volgens § 9 van de horecaverordening van Baden-Württemberg (Gaststättenverordnung, GastVO) begint de
-algemene sluitingstijd voor horecagelegenheden en vergelijkbare inrichtingen om 3 uur en eindigt ze om 6
-uur; in de nachten vóór zaterdag en zondag begint ze pas om 5 uur. Anders dan in de meeste andere Duitse
-deelstaten, waar een vaste sluitingstijd grotendeels is afgeschaft, hanteert Baden-Württemberg in principe
-nog een echte wettelijke grens.
+| Nacht | Sluitingstijd begint | Sluitingstijd eindigt |
+|---|---|---|
+| Door de week | 3 uur | 6 uur |
+| Nacht van vrijdag en van zaterdag | 5 uur | 6 uur |
+| Door de week in kuur- en vakantieplaatsen | 2 uur | 6 uur |
+| Nieuwjaarsnacht | geen sluitingstijd | – |
 
-Op 1 januari 2026 is bovendien een hervorming van het horecarecht van de deelstaat in werking getreden,
-die procedures vereenvoudigt en verschuift van een vergunningsplicht naar een meldingsplicht. Voor de
-praktische bruiloftsplanning betekent dit vooral: details veranderen, en de actuele stand bij de
-bevoegde gemeente nagaan is belangrijker dan ooit.
+Gemeenten mogen andere tijden vaststellen. Heidelberg heeft bijvoorbeeld een eigen regeling voor de
+oude binnenstad. Huurt u een hal zonder horeca, dan geldt eerst het huisreglement.
 
-## De Sperrzeitverkürzung: de praktisch relevante hefboom
+## Langer feesten: wie vraagt het aan en wat kost het
 
-Het goede nieuws voor bruidsparen: de wettelijke sluitingstijd kan voor afzonderlijke gelegenheden
-worden ingekort of opgeheven, via de zogeheten Sperrzeitverkürzung. Die wordt aangevraagd bij het
-Ordnungsamt van de gemeente, meestal met voldoende aanlooptijd vóór het evenement. Voor besloten feesten
-in gehuurde zalen, hotels of evenementenlocaties is dit een gevestigde, routinematige procedure, geen
-uitzondering.
+De gemeente kan de sluitingstijd voor één zaak verkorten. Dat heet een Sperrzeitverkürzung. De
+aanvraag komt van de zaak, dus van uw locatie, niet van het bruidspaar. Er moet een openbaar belang
+of een bijzondere plaatselijke situatie zijn. Toestemming komt dus niet vanzelf.
 
-## Sluitingstijd is niet hetzelfde als geluidsbescherming
+In Stuttgart gaat de aanvraag naar het Amt für öffentliche Ordnung, de afdeling openbare orde. De
+stad noemt een behandeltijd van twee tot vier weken en kosten van 65 tot 500 euro voor een eenmalige
+toestemming. Vraag daarom al bij de bezichtiging of de zaal toestemming heeft of die voor uw datum
+aanvraagt.
 
-Een veelvoorkomend misverstand: de sluitingstijd regelt hoe laat een horeca-achtig bedrijf open mag
-blijven; ze is niet de enige wettelijke grens voor muziek en volume. Algemene regels ter bescherming van
-de nachtrust en ter beperking van geluidsoverlast kunnen ook los van de sluitingstijd gelden, vooral bij
-feesten in de buitenlucht, tenten in de tuin of locaties zonder klassieke horecavergunning.
+## Nachtrust: de regels in zeven steden van de regio
 
-## Een praktische planningschecklist
+De sluitingstijd zegt wanneer de zaak dichtgaat. Hoe luid het tot dan mag zijn, bepalen de steden
+zelf in hun verordeningen:
 
-| Vraag | Waarom het belangrijk is |
-|---|---|
-| Heeft de locatie een eigen contractuele eindtijd? | Vaak een relevantere grens dan de wet zelf |
-| Is een Sperrzeitverkürzung nodig, en is die aangevraagd? | Bepaalt hoe laat er wettelijk gefeest mag worden |
-| Hanteert de locatie een aparte geluidsvoorwaarde? | Vooral relevant bij feesten buiten of in een tent |
-| Hoe dichtbij staat de dichtstbijzijnde woning? | Bepaalt hoe gevoelig buren en instanties reageren |
-| Wie is het verantwoordelijke aanspreekpunt bij de gemeente? | Voor snelle vragen op de dag van het evenement |
+| Stad | Nachtrust | Belangrijk voor uw feest |
+|---|---|---|
+| Ludwigsburg | 22 tot 6 uur | Uit zalen mag geen storend geluid naar buiten komen. |
+| Esslingen | 22 tot 6 uur | Zalen en restaurants moeten ramen en deuren sluiten. Onnodig toeteren is verboden. |
+| Böblingen | 22 tot 6 uur | Zalen en terrassen mogen de omgeving niet ernstig storen. |
+| Heilbronn | april tot en met september 23 tot 7 uur, anders 22 tot 6 uur | Wie het feest organiseert, is medeverantwoordelijk. |
+| Pforzheim | extra rekening houden vanaf 22 uur, op vrijdag en zaterdag vanaf 23 uur | Voor openbare muziek buiten of in een tent die ernstig kan storen, is een vergunning nodig. |
+| Karlsruhe | 22 tot 6 uur, ook in tuinen en op binnenplaatsen | In woonwijken moeten zalen vanaf 22 uur ramen en deuren sluiten als er muziek naar buiten komt. |
+| Mannheim | extra rekening houden van 22 tot 6 uur, ook in tuinen | Boetes lopen van 5 tot 5.000 euro. |
 
-## Feestvieren in een privétuin: een bijzonder geval
+In de zaal mag u dus ook na 22 uur dansen. Het gaat erom wat er buiten te horen is.
 
-Als het feest niet op een commercieel uitgebate locatie plaatsvindt, maar in een privétuin of op
-privéterrein, geldt de sluitingstijd van de GastVO meestal niet direct; dan komen de algemene regels ter
-bescherming van de nachtrust op de voorgrond. In de praktijk betekent dit: ook zonder commerciële
-sluitingstijd is volume na een bepaald tijdstip, vaak 22 uur, een gevoelig onderwerp bij de buren en
-wordt het bij een geschil door de lokale afdeling openbare orde beoordeeld.
+## Feest in de tuin of in een tent
 
-## Waarom een kort gesprek met de buren vaak meer helpt dan welke regel ook
+In uw eigen tuin is er geen zaak die dicht moet, dus de Sperrzeit geldt daar meestal niet. De
+nachtrust geldt des te directer, want een tent houdt nauwelijks geluid tegen. Drie dingen helpen:
 
-Een praktisch, vaak onderschat punt: de meeste geluidsklachten bij besloten feesten ontstaan niet omdat
-een wettelijke grens werd overschreden, maar omdat buren zich gepasseerd voelen. Een korte persoonlijke
-waarschuwing vooraf, met een globale verwachte eindtijd en een direct contact voor noodgevallen,
-ontmijnt in de praktijk veel situaties die anders zouden eindigen in een geluidsklacht en een bezoek van
-de afdeling openbare orde.
+- Plan davul en zurna, de intocht en alles wat luid is vóór 22 uur.
+- Regel voor daarna een ruimte in huis waar verder gedanst kan worden.
+- Vertel de buren vooraf wanneer de muziek stopt en geef ze een telefoonnummer.
 
-## Wat als de locatie zelf geen duidelijke antwoorden heeft
+## De avond plannen vanaf het einde
 
-Niet elke locatie kan op vragen over sluitingstijden en geluidsvoorwaarden meteen een precies antwoord
-geven. In dat geval loont het om het Ordnungsamt van de bevoegde gemeente direct te vragen: liever één
-keer te veel vragen dan op de trouwavond zelf tegen een onverwachte grens aanlopen.
+Staat er 2 uur in het contract, vraag dan door: moet de muziek dan uit zijn of de zaal leeg? Daar
+zit al snel een uur tussen, voor de laatste halay, het afscheid, de cadeaus en de afbouw.
 
-## Conclusie
+Laat de locatie deze vijf vragen het liefst schriftelijk beantwoorden:
 
-Baden-Württemberg is een van de twee deelstaten die nog een echte wettelijke sluitingstijd hanteren,
-maar er is een duidelijke, gevestigde manier om die voor uw eigen bruiloft aan te passen: de aanvraag
-voor een Sperrzeitverkürzung bij het lokale Ordnungsamt. Bruidsparen die vooruit plannen (de eindtijd
-van de locatie ophelderen, indien nodig een verlenging aanvragen en geluidsbescherming los van de
-sluitingstijd bekijken), voorkomen onaangename verrassingen op de avond zelf. Dit artikel vervangt geen
-juridisch advies; precieze regels en bevoegdheden verschillen per gemeente en moeten direct voor uw
-locatie worden nagegaan.
+1. Tot hoe laat mag er muziek klinken en hoe laat moet de zaal leeg zijn?
+2. Heeft u toestemming voor een latere sluitingstijd, of vraagt u die voor onze datum aan?
+3. Is er een geluidsbegrenzer of een vaste geluidslimiet?
+4. Vanaf hoe laat moeten ramen, deuren en het terras dicht zijn?
+5. Wat kost elk uur na het afgesproken einde?
+
+## Veelgestelde vragen
+
+### Mag er in de zaal na 22 uur nog harde muziek klinken?
+
+Ja, zolang niemand buiten er ernstig last van heeft. In Esslingen en in woonwijken van Karlsruhe
+moeten ramen en deuren daarvoor dicht zijn.
+
+### Is er een sluitingstijd in de nieuwjaarsnacht?
+
+Nee. In de nacht naar 1 januari vervalt de Sperrzeit. De regels van de zaal gelten wel.
+
+### Regelt de dj dit?
+
+DJ Veys vraagt de eindtijd en de geluidslimiet vóór het feest na bij de locatie en plant de avond
+daarop. Alleen de zaal kan een latere sluitingstijd aanvragen.
 `.trim();
 
 export const laermschutzPost: BlogPost = {
@@ -556,82 +562,154 @@ export const laermschutzPost: BlogPost = {
   publishedAt: '2026-09-01',
   updatedAt: '2026-07-25',
   tags: ['recht', 'laermschutz', 'sperrzeit', 'baden-wuerttemberg'],
-  readingTimeMinutes: 6,
+  readingTimeMinutes: 4,
   links: ['/hochzeits-dj-baden-wuerttemberg', '/hochzeit-events', '/kontakt'],
   relatedAnswers: ['outdoor-weather', 'power-requirements'],
-  relatedCities: ['pforzheim', 'karlsruhe', 'mannheim'],
+  relatedCities: ['ludwigsburg', 'esslingen', 'boeblingen', 'heilbronn', 'pforzheim', 'karlsruhe', 'mannheim'],
   relatedPosts: ['location-akustik-checkliste', 'freie-trauung-beschallung-mikrofone-wetter'],
   translations: {
     de: {
-      title: 'Lärmschutz, Sperrstunde und Sperrzeiten in Baden-Württemberg',
+      title: 'Sperrstunde und Lärmschutz bei Hochzeiten in Baden-Württemberg',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Baden-Württemberg ist eines von zwei Bundesländern mit echter gesetzlicher Sperrzeit (regulär 3–6 Uhr, Vorabend Sa/So 5–6 Uhr) — für Hochzeiten lässt sie sich per Sperrzeitverkürzung beim Ordnungsamt anpassen. Dieser Artikel ist Orientierung aus öffentlichen Quellen, keine Rechtsberatung.',
+        'Unter der Woche beginnt die Sperrzeit in Baden-Württemberg um 3 Uhr, in den Nächten zum Samstag und Sonntag um 5 Uhr. Draußen muss es meist ab 22 Uhr leise sein. Oft endet die Feier trotzdem früher, weil es so im Saalvertrag steht.',
       body: laermschutzDe,
       seo: {
-        metaTitle: 'Sperrzeit & Lärmschutz Hochzeit Baden-Württemberg | DJ Veys',
+        metaTitle: 'Sperrstunde bei Hochzeiten in Baden-Württemberg | DJ Veys',
         metaDescription:
-          'Wie lange darf bei einer Hochzeit in Baden-Württemberg gefeiert werden? Sperrzeit, Sperrzeitverkürzung und Lärmschutz einfach erklärt, keine Rechtsberatung.',
+          'Wie lange darf die Hochzeit gehen? Sperrzeit ab 3 oder 5 Uhr, Nachtruhe meist ab 22 Uhr. Mit Tabelle für sieben Städte und fünf Fragen an den Saal.',
       },
+      sources: [
+        { label: 'Stadt Heidelberg: Fragen und Antworten zum neuen Landesgaststättengesetz', url: 'https://www.heidelberg.de/HD/Rathaus/reform+gaststaettenrecht+faq.html', checkedAt: '2026-12-31' },
+        { label: 'Landeshauptstadt Stuttgart: Sperrzeitverkürzung beantragen', url: 'https://www.stuttgart.de/organigramm/leistungen/sperrzeit-verkuerzung-beantragen', checkedAt: '2026-12-31' },
+        { label: 'Polizeiverordnung Ludwigsburg', url: 'https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/get/params_E114581228/18106397/Polizeiverordnung_09_11_2014.pdf', checkedAt: '2026-12-31' },
+        { label: 'Polizeiverordnung Esslingen', url: 'https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E2120429448/es/Datenquelle-Esslingen-2022/Ortsrecht/1_Sicherheit_Ordnung/1-2%20Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Polizeiverordnung Böblingen', url: 'https://www.boeblingen.de/site/Boeblingen-Internet/get/params_E323903265/24815002/105_31%20Polizeiverordnung%20Polizeiliche%20Umweltschutzverordnung_neu%20ab%2022.7.2020.pdf', checkedAt: '2026-12-31' },
+        { label: 'Polizeiverordnung Heilbronn', url: 'https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/stadtrecht/1_Oeffentliche_Sicherheit_und_Ordnung/1_2_Allgemeine_Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Polizeiverordnung Pforzheim', url: 'https://www.pforzheim.de/fileadmin/user_upload/hauptamt/stadtrecht/1_SICHORD/1-7_.pdf', checkedAt: '2026-12-31' },
+        { label: 'Polizeiverordnung Karlsruhe', url: 'https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1_Strassenpolizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Polizeiverordnung Mannheim', url: 'https://www.mannheim.de/sites/default/files/2022-07/s03-01_0.pdf', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'gurultu-yonetmeligi-baden-wuerttemberg',
-      title: 'Baden-Württemberg\'de gürültü koruması ve kapanış saatleri',
+      title: 'Baden-Württemberg’de düğün saat kaça kadar sürebilir?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Baden-Württemberg, gerçek yasal kapanış saati (normalde 03:00-06:00, cuma/cumartesi geceleri 05:00-06:00) uygulayan iki eyaletten biridir — düğünler için bu, Ordnungsamt\'a yapılan bir başvuruyla uyarlanabilir. Bu yazı kamuya açık kaynaklardan genel bir yönlendirmedir, hukuki danışmanlık değildir.',
+        'Hafta içi kapanış saati 03.00’te, cuma ve cumartesi geceleri 05.00’te başlar. Dışarıda ise çoğu şehirde 22.00’den sonra sessizlik gerekir. Yine de birçok düğün daha erken biter, çünkü salon sözleşmesinde öyle yazar.',
       body: laermschutzTr,
       seo: {
-        metaTitle: 'Baden-Württemberg Düğün Kapanış Saati Rehberi | DJ Veys',
+        metaTitle: 'Baden-Württemberg’de Düğün Saat Kaça Kadar? | DJ Veys',
         metaDescription:
-          'Baden-Württemberg\'de bir düğünde ne kadar geç saate kadar kutlama yapılabilir? Kapanış saati, uzatma başvurusu ve gürültü koruması, hukuki tavsiye değil.',
+          'Düğün kaça kadar sürer? Kapanış saati 03.00 ya da 05.00, gece sessizliği çoğu yerde 22.00. Yedi şehir için tablo ve salona sorulacak beş soru.',
       },
+      sources: [
+        { label: 'Heidelberg Belediyesi: yeni Landesgaststättengesetz hakkında sorular (Almanca)', url: 'https://www.heidelberg.de/HD/Rathaus/reform+gaststaettenrecht+faq.html', checkedAt: '2026-12-31' },
+        { label: 'Stuttgart Belediyesi: Sperrzeitverkürzung başvurusu (Almanca)', url: 'https://www.stuttgart.de/organigramm/leistungen/sperrzeit-verkuerzung-beantragen', checkedAt: '2026-12-31' },
+        { label: 'Ludwigsburg belediye yönetmeliği (Almanca)', url: 'https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/get/params_E114581228/18106397/Polizeiverordnung_09_11_2014.pdf', checkedAt: '2026-12-31' },
+        { label: 'Esslingen belediye yönetmeliği (Almanca)', url: 'https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E2120429448/es/Datenquelle-Esslingen-2022/Ortsrecht/1_Sicherheit_Ordnung/1-2%20Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Böblingen belediye yönetmeliği (Almanca)', url: 'https://www.boeblingen.de/site/Boeblingen-Internet/get/params_E323903265/24815002/105_31%20Polizeiverordnung%20Polizeiliche%20Umweltschutzverordnung_neu%20ab%2022.7.2020.pdf', checkedAt: '2026-12-31' },
+        { label: 'Heilbronn belediye yönetmeliği (Almanca)', url: 'https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/stadtrecht/1_Oeffentliche_Sicherheit_und_Ordnung/1_2_Allgemeine_Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Pforzheim belediye yönetmeliği (Almanca)', url: 'https://www.pforzheim.de/fileadmin/user_upload/hauptamt/stadtrecht/1_SICHORD/1-7_.pdf', checkedAt: '2026-12-31' },
+        { label: 'Karlsruhe belediye yönetmeliği (Almanca)', url: 'https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1_Strassenpolizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Mannheim belediye yönetmeliği (Almanca)', url: 'https://www.mannheim.de/sites/default/files/2022-07/s03-01_0.pdf', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'noise-rules-baden-wuerttemberg',
-      title: 'Noise protection and closing times in Baden-Württemberg',
+      title: 'How late can a wedding go on in Baden-Württemberg?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Baden-Württemberg is one of two German states with a real statutory closing time (normally 3–6am, 5–6am on nights before Sat/Sun) — for weddings, it can be adjusted via an application to the local regulatory office. This article is orientation from public sources, not legal advice.',
+        'Closing time in Baden-Württemberg starts at 3 am on weekdays and at 5 am on Friday and Saturday nights. Outdoors it has to be quiet from 10 pm in most cities. Many weddings still end earlier because the hall contract says so.',
       body: laermschutzEn,
       seo: {
-        metaTitle: 'Wedding Closing Times in Baden-Württemberg | DJ Veys',
+        metaTitle: 'How Late Can a Wedding Go in Baden-Württemberg? | DJ Veys',
         metaDescription:
-          'How late can a wedding celebration run in Baden-Württemberg? Closing times, extension applications and noise protection explained — not legal advice.',
+          'Closing time starts at 3 am on weekdays and 5 am at weekends, outdoor quiet hours mostly at 10 pm. Table for seven cities and five questions for the hall.',
       },
+      sources: [
+        { label: 'City of Heidelberg: questions about the new Landesgaststättengesetz (German)', url: 'https://www.heidelberg.de/HD/Rathaus/reform+gaststaettenrecht+faq.html', checkedAt: '2026-12-31' },
+        { label: 'City of Stuttgart: applying for a later closing time (German)', url: 'https://www.stuttgart.de/organigramm/leistungen/sperrzeit-verkuerzung-beantragen', checkedAt: '2026-12-31' },
+        { label: 'Ludwigsburg city bylaw (German)', url: 'https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/get/params_E114581228/18106397/Polizeiverordnung_09_11_2014.pdf', checkedAt: '2026-12-31' },
+        { label: 'Esslingen city bylaw (German)', url: 'https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E2120429448/es/Datenquelle-Esslingen-2022/Ortsrecht/1_Sicherheit_Ordnung/1-2%20Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Böblingen city bylaw (German)', url: 'https://www.boeblingen.de/site/Boeblingen-Internet/get/params_E323903265/24815002/105_31%20Polizeiverordnung%20Polizeiliche%20Umweltschutzverordnung_neu%20ab%2022.7.2020.pdf', checkedAt: '2026-12-31' },
+        { label: 'Heilbronn city bylaw (German)', url: 'https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/stadtrecht/1_Oeffentliche_Sicherheit_und_Ordnung/1_2_Allgemeine_Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Pforzheim city bylaw (German)', url: 'https://www.pforzheim.de/fileadmin/user_upload/hauptamt/stadtrecht/1_SICHORD/1-7_.pdf', checkedAt: '2026-12-31' },
+        { label: 'Karlsruhe city bylaw (German)', url: 'https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1_Strassenpolizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Mannheim city bylaw (German)', url: 'https://www.mannheim.de/sites/default/files/2022-07/s03-01_0.pdf', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'ruido-y-horarios-de-cierre-baden-wuerttemberg',
-      title: 'Protección contra el ruido y horarios de cierre en Baden-Württemberg',
+      title: '¿Hasta qué hora puede durar una boda en Baden-Württemberg?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Baden-Württemberg es uno de los dos estados federados alemanes con un horario de cierre legal real (normalmente de 3 a 6 h, de 5 a 6 h en las noches previas a sábado y domingo); para las bodas puede ajustarse mediante una solicitud a la oficina de orden público local. Este artículo es una orientación basada en fuentes públicas, no asesoramiento jurídico.',
+        'En Baden-Württemberg el cierre empieza a las 3 h entre semana y a las 5 h en las noches de viernes y sábado. Fuera suele exigirse silencio desde las 22 h. Aun así, muchas bodas terminan antes, porque así lo dice el contrato del salón.',
       body: laermschutzEs,
       seo: {
-        metaTitle: 'Ruido y horario de cierre en Baden-Württemberg | DJ Veys',
+        metaTitle: 'Boda en Baden-Württemberg: ¿hasta qué hora? | DJ Veys',
         metaDescription:
-          'Horario de cierre en Baden-Württemberg, Sperrzeitverkürzung para bodas y protección contra el ruido. Orientación, no asesoramiento jurídico.',
+          'El cierre empieza a las 3 h entre semana y a las 5 h el fin de semana; fuera suele haber silencio desde las 22 h. Tabla de siete ciudades y cinco preguntas.',
       },
+      sources: [
+        { label: 'Ciudad de Heidelberg: preguntas sobre la nueva ley Landesgaststättengesetz (en alemán)', url: 'https://www.heidelberg.de/HD/Rathaus/reform+gaststaettenrecht+faq.html', checkedAt: '2026-12-31' },
+        { label: 'Ciudad de Stuttgart: solicitar un cierre más tardío (en alemán)', url: 'https://www.stuttgart.de/organigramm/leistungen/sperrzeit-verkuerzung-beantragen', checkedAt: '2026-12-31' },
+        { label: 'Ordenanza municipal de Ludwigsburg (en alemán)', url: 'https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/get/params_E114581228/18106397/Polizeiverordnung_09_11_2014.pdf', checkedAt: '2026-12-31' },
+        { label: 'Ordenanza municipal de Esslingen (en alemán)', url: 'https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E2120429448/es/Datenquelle-Esslingen-2022/Ortsrecht/1_Sicherheit_Ordnung/1-2%20Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Ordenanza municipal de Böblingen (en alemán)', url: 'https://www.boeblingen.de/site/Boeblingen-Internet/get/params_E323903265/24815002/105_31%20Polizeiverordnung%20Polizeiliche%20Umweltschutzverordnung_neu%20ab%2022.7.2020.pdf', checkedAt: '2026-12-31' },
+        { label: 'Ordenanza municipal de Heilbronn (en alemán)', url: 'https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/stadtrecht/1_Oeffentliche_Sicherheit_und_Ordnung/1_2_Allgemeine_Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Ordenanza municipal de Pforzheim (en alemán)', url: 'https://www.pforzheim.de/fileadmin/user_upload/hauptamt/stadtrecht/1_SICHORD/1-7_.pdf', checkedAt: '2026-12-31' },
+        { label: 'Ordenanza municipal de Karlsruhe (en alemán)', url: 'https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1_Strassenpolizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Ordenanza municipal de Mannheim (en alemán)', url: 'https://www.mannheim.de/sites/default/files/2022-07/s03-01_0.pdf', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'bruit-et-heures-de-fermeture-bade-wurtemberg',
-      title: 'Protection contre le bruit et heures de fermeture dans le Bade-Wurtemberg',
+      title: 'Jusqu’à quelle heure peut durer un mariage dans le Bade-Wurtemberg ?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Le Bade-Wurtemberg est l\'un des deux Länder allemands avec une véritable heure de fermeture légale (normalement de 3 h à 6 h, de 5 h à 6 h les nuits précédant samedi et dimanche) ; pour les mariages, elle peut être adaptée par une demande auprès du service d\'ordre public local. Cet article est une orientation fondée sur des sources publiques, pas un conseil juridique.',
+        'Dans le Bade-Wurtemberg, la fermeture commence à 3 h en semaine et à 5 h les nuits de vendredi et de samedi. Dehors, le calme s’impose le plus souvent dès 22 h. Beaucoup de mariages finissent pourtant plus tôt, parce que le contrat de la salle le prévoit.',
       body: laermschutzFr,
       seo: {
-        metaTitle: 'Bruit et heure de fermeture en Bade-Wurtemberg | DJ Veys',
+        metaTitle: 'Mariage Bade-Wurtemberg : jusqu’à quelle heure ? | DJ Veys',
         metaDescription:
-          'Heure de fermeture légale en Bade-Wurtemberg, Sperrzeitverkürzung pour les mariages et protection contre le bruit. Orientation, pas un conseil juridique.',
+          'Fermeture à 3 h en semaine et à 5 h le week-end, calme dehors le plus souvent dès 22 h. Tableau de sept villes et cinq questions à poser à la salle.',
       },
+      sources: [
+        { label: 'Ville de Heidelberg : questions sur la nouvelle loi Landesgaststättengesetz (en allemand)', url: 'https://www.heidelberg.de/HD/Rathaus/reform+gaststaettenrecht+faq.html', checkedAt: '2026-12-31' },
+        { label: 'Ville de Stuttgart : demander une fermeture plus tardive (en allemand)', url: 'https://www.stuttgart.de/organigramm/leistungen/sperrzeit-verkuerzung-beantragen', checkedAt: '2026-12-31' },
+        { label: 'Règlement municipal de Ludwigsburg (en allemand)', url: 'https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/get/params_E114581228/18106397/Polizeiverordnung_09_11_2014.pdf', checkedAt: '2026-12-31' },
+        { label: 'Règlement municipal de Esslingen (en allemand)', url: 'https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E2120429448/es/Datenquelle-Esslingen-2022/Ortsrecht/1_Sicherheit_Ordnung/1-2%20Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Règlement municipal de Böblingen (en allemand)', url: 'https://www.boeblingen.de/site/Boeblingen-Internet/get/params_E323903265/24815002/105_31%20Polizeiverordnung%20Polizeiliche%20Umweltschutzverordnung_neu%20ab%2022.7.2020.pdf', checkedAt: '2026-12-31' },
+        { label: 'Règlement municipal de Heilbronn (en allemand)', url: 'https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/stadtrecht/1_Oeffentliche_Sicherheit_und_Ordnung/1_2_Allgemeine_Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Règlement municipal de Pforzheim (en allemand)', url: 'https://www.pforzheim.de/fileadmin/user_upload/hauptamt/stadtrecht/1_SICHORD/1-7_.pdf', checkedAt: '2026-12-31' },
+        { label: 'Règlement municipal de Karlsruhe (en allemand)', url: 'https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1_Strassenpolizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Règlement municipal de Mannheim (en allemand)', url: 'https://www.mannheim.de/sites/default/files/2022-07/s03-01_0.pdf', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'geluid-en-sluitingstijden-baden-wuerttemberg',
-      title: 'Geluidsbescherming en sluitingstijden in Baden-Württemberg',
+      title: 'Tot hoe laat mag een bruiloft duren in Baden-Württemberg?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Baden-Württemberg is een van de twee Duitse deelstaten met een echte wettelijke sluitingstijd (normaal 3 tot 6 uur, 5 tot 6 uur in de nachten vóór zaterdag en zondag); voor bruiloften kan die via een aanvraag bij de lokale afdeling openbare orde worden aangepast. Dit artikel is oriëntatie op basis van openbare bronnen, geen juridisch advies.',
+        'In Baden-Württemberg begint de sluitingstijd door de week om 3 uur en in de nachten van vrijdag en zaterdag om 5 uur. Buiten moet het meestal vanaf 22 uur stil zijn. Toch eindigen veel bruiloften eerder, omdat het zo in het zaalcontract staat.',
       body: laermschutzNl,
       seo: {
-        metaTitle: 'Geluid en sluitingstijd in Baden-Württemberg | DJ Veys',
+        metaTitle: 'Bruiloft in Baden-Württemberg: tot hoe laat? | DJ Veys',
         metaDescription:
-          'Wettelijke sluitingstijd in Baden-Württemberg, Sperrzeitverkürzung voor bruiloften en geluidsbescherming. Oriëntatie, geen juridisch advies.',
+          'De sluitingstijd begint door de week om 3 uur en in het weekend om 5 uur, buiten is het meestal stil vanaf 22 uur. Met een tabel voor zeven steden.',
       },
+      sources: [
+        { label: 'Stad Heidelberg: vragen over de nieuwe wet Landesgaststättengesetz (Duits)', url: 'https://www.heidelberg.de/HD/Rathaus/reform+gaststaettenrecht+faq.html', checkedAt: '2026-12-31' },
+        { label: 'Stad Stuttgart: latere sluitingstijd aanvragen (Duits)', url: 'https://www.stuttgart.de/organigramm/leistungen/sperrzeit-verkuerzung-beantragen', checkedAt: '2026-12-31' },
+        { label: 'Politieverordening Ludwigsburg (Duits)', url: 'https://www.ludwigsburg.de/site/Ludwigsburg-Internet-2020/get/params_E114581228/18106397/Polizeiverordnung_09_11_2014.pdf', checkedAt: '2026-12-31' },
+        { label: 'Politieverordening Esslingen (Duits)', url: 'https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E2120429448/es/Datenquelle-Esslingen-2022/Ortsrecht/1_Sicherheit_Ordnung/1-2%20Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Politieverordening Böblingen (Duits)', url: 'https://www.boeblingen.de/site/Boeblingen-Internet/get/params_E323903265/24815002/105_31%20Polizeiverordnung%20Polizeiliche%20Umweltschutzverordnung_neu%20ab%2022.7.2020.pdf', checkedAt: '2026-12-31' },
+        { label: 'Politieverordening Heilbronn (Duits)', url: 'https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/stadtrecht/1_Oeffentliche_Sicherheit_und_Ordnung/1_2_Allgemeine_Polizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Politieverordening Pforzheim (Duits)', url: 'https://www.pforzheim.de/fileadmin/user_upload/hauptamt/stadtrecht/1_SICHORD/1-7_.pdf', checkedAt: '2026-12-31' },
+        { label: 'Politieverordening Karlsruhe (Duits)', url: 'https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/013_Verwaltung_und_Stadtpolitik/Stadtrecht/1_OEffentliche_Sicherheit_und_Ordnung/1-1_Strassenpolizeiverordnung.pdf', checkedAt: '2026-12-31' },
+        { label: 'Politieverordening Mannheim (Duits)', url: 'https://www.mannheim.de/sites/default/files/2022-07/s03-01_0.pdf', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

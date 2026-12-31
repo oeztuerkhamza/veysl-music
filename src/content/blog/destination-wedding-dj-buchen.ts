@@ -2,574 +2,601 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "destination wedding dj buchen ausland". */
 export const destinationDe = `
-## Warum ein DJ aus der Heimat oft die bessere Wahl ist als einer vor Ort
+Kommen die meisten Gäste aus Deutschland, spricht viel für einen DJ, der mitreist: Er kennt Ihre
+Musik, spricht Ihre Sprache, und Sie treffen ihn vorher zu Hause. Leben die Gäste in dem Land, in
+dem Sie heiraten, genügt oft jemand vor Ort.
 
-Bei einer Destination Wedding liegt der naheliegende Gedanke nahe, einfach einen DJ vor
-Ort zu buchen — er kennt schließlich die Location, die Location kennt ihn, und die
-Logistik wirkt zunächst einfacher. Trotzdem entscheiden sich viele Paare in der Praxis bewusst dagegen — weil ein DJ,
-der die eigene Musikwunschliste, die Familienkultur und im Fall bikultureller Paare
-beide Sprachwelten bereits kennt, ein Risiko weniger bedeutet, gerade an einem Tag, an
-dem ohnehin schon vieles neu und ungewohnt ist. Diese Vertrautheit lässt sich vor Ort
-kaum in wenigen Tagen nachholen, egal wie professionell ein lokaler Anbieter sonst
-arbeitet.
+## Was spricht für welche Lösung?
 
-## Die logistischen Grundfragen
+| Frage | DJ aus Deutschland | DJ vor Ort |
+|---|---|---|
+| Woher kommen die Gäste? | überwiegend aus Deutschland | überwiegend aus dem Reiseland |
+| Welche Musik? | gemischt, zum Beispiel Halay und deutsche Hits | was dort üblich ist |
+| Sprache am Mikrofon | bei DJ Veys Deutsch, Türkisch und Englisch | Landessprache, manchmal Englisch |
+| Kennenlernen | persönlich oder per Video | meist nur per Video |
+| Zusätzliche Kosten | Reise, Zimmer, eventuell gemietete Technik | gering |
 
-| Frage | Warum sie früh geklärt werden sollte |
+## Welche Kosten kommen bei einem DJ aus Deutschland dazu?
+
+Bitten Sie um ein Angebot, in dem jeder Posten einzeln steht:
+
+- Auftritt mit Spielzeit
+- Fahrt, Fähre oder Flug
+- Zimmer, meist eine Nacht, bei weiter Anreise zwei
+- Miete für Lautsprecher und Licht am Ort
+- Zollpapiere, falls nötig
+- ein zweiter Abend, etwa die Kına oder ein Begrüßungsessen
+
+Bei DJ Veys sind 50 Kilometer ab Stuttgart enthalten. Was darüber hinausgeht, steht als eigener
+Posten im Angebot.
+
+## Mit dem Auto: Österreich, Schweiz, Frankreich, Belgien, Niederlande
+
+In diese Länder fährt die eigene Anlage mit. Sie hören also denselben Klang wie bei einer Hochzeit
+in Stuttgart. Lassen Sie den DJ am Vortag anreisen. Dann bringt ein Stau den Tag nicht
+durcheinander.
+
+Die Schweiz gehört nicht zur EU. Für Berufsausrüstung, die nur kurz dort bleibt, gibt es ein eigenes
+Zollverfahren. Nötig ist ein Carnet ATA oder eine Schweizer Zollanmeldung für die vorübergehende
+Verwendung. Klären Sie einige Wochen vorher, wer sich darum kümmert.
+
+## Mit dem Flugzeug: Türkei, Spanien, Italien
+
+Lautsprecher fliegen selten mit. Der DJ bringt Laptop, Kopfhörer und vielleicht seine Saz mit, alles
+andere wird am Ort gemietet. Stellen Sie der Verleihfirma drei Fragen:
+
+1. Welche Marke und welches Modell haben Lautsprecher und Mischpult?
+2. Für wie viele Gäste ist die Anlage gedacht, drinnen oder draußen?
+3. Ist während der Feier jemand da, der sich mit der Technik auskennt?
+
+Leiten Sie die Antworten an den DJ weiter. Er sagt Ihnen, ob es passt.
+
+Wer eigene Technik mit in die Türkei nimmt, braucht dafür ein Carnet ATA. Die IHK Nordschwarzwald
+weist auf Sonderregeln hin: Der Inhaber muss sich vorher beim türkischen Zoll registrieren und einen
+Vertreter in der Türkei benennen. Für eine einzelne Hochzeit ist mieten meist einfacher.
+
+## Was fragen Sie die Location im Ausland?
+
+- Bis wann darf draußen Musik laufen, bis wann drinnen?
+- Darf ein DJ von außerhalb spielen, und kostet das extra?
+- Sind Davul und Zurna erlaubt?
+- Wo gibt es Strom, und wie stark ist er abgesichert?
+- Welcher Raum bleibt bei Regen frei?
+- Ab wann darf aufgebaut werden?
+
+Ein Grundriss, ein paar Fotos und ein kurzes Video ersetzen in den meisten Fällen den Besuch.
+
+## Wann sollten Sie buchen?
+
+| Zeit bis zur Hochzeit | Schritt |
 |---|---|
-| Anfahrt oder Flug | Beeinflusst Reisekosten und die realistische Ankunftszeit vor der Feier |
-| Übernachtung | Muss vom Brautpaar oder vom DJ organisiert werden? |
-| Technik vor Ort | Eigene Anlage mitbringen (aufwendig) oder lokal mieten (Qualität vorab prüfen) |
-| Stromversorgung im Zielland | Netzspannung und Steckertypen unterscheiden sich international |
-| Zoll und Transport | Bei Mitnahme eigener Technik relevant, je nach Zielland |
+| 12 Monate oder mehr | Land und Datum stehen fest, DJ anfragen |
+| 6 Monate | Reise und Zimmer buchen, Technik festlegen |
+| 3 Monate | Zollpapiere, Liederliste und Ablauf |
+| 2 Wochen | Uhrzeiten mit der Location bestätigen |
+| Vortag | DJ ist da, Tonprobe |
 
-## Eigene Technik mitbringen oder vor Ort mieten?
+## Reist DJ Veys ins Ausland?
 
-Beide Wege sind möglich, mit unterschiedlichen Kompromissen. Die eigene Anlage mitzubringen
-bedeutet bekannte, eingespielte Technik, aber höheren Transportaufwand und potenzielle
-Zollfragen. Eine Miete vor Ort spart Transport, verlangt aber eine sorgfältige Prüfung
-der Qualität und Verfügbarkeit im Vorfeld — im Idealfall mit einer schriftlichen
-Bestätigung der technischen Spezifikationen, nicht nur einer mündlichen Zusage.
+Ja. Eine der veröffentlichten Hochzeiten fand mit 40 Gästen in Hostivice bei Prag statt. Für
+Österreich, die Schweiz, die Niederlande, Belgien und Frankreich gibt es eigene Seiten. Nennen Sie
+Datum und Ort, dann erfahren Sie innerhalb von 24 Stunden, ob der Termin frei ist.
 
-## Zeitzone und Anreise: ein oft unterschätzter Faktor
+## Häufige Fragen
 
-Ein Punkt, der bei der Planung leicht übersehen wird: Reist der DJ über mehrere
-Zeitzonen, braucht er realistisch mindestens einen vollen Tag Pufferzeit vor der
-Feier, um Zeitverschiebung, Anreisestress und einen ungestörten Technik-Check
-auszugleichen. Eine zu knapp kalkulierte Anreise direkt am Feiertag selbst erhöht das
-Risiko unnötig, falls sich Flüge verspäten oder Transportwege länger dauern als geplant.
+### Wer bucht das Zimmer für den DJ?
 
-## Was in die Kalkulation gehört
+Beides ist möglich. Haben Sie im Hotel einen Gruppenpreis, nehmen Sie das Zimmer am besten gleich
+mit auf.
 
-Ein Angebot für eine Destination Wedding unterscheidet sich strukturell von einem
-regionalen Angebot: Neben der eigentlichen DJ-Leistung kommen Anfahrt oder Flug,
-Übernachtung und gegebenenfalls eine lokale Technikmiete dazu. Ein seriöses Angebot
-weist diese Posten einzeln aus, statt sie in eine unklare Pauschale zu packen — so
-lässt sich nachvollziehen, wofür tatsächlich bezahlt wird.
+### Wann reist der DJ an?
 
-## Wie sich das Vorgespräch bei einer Destination Wedding unterscheidet
+Mindestens einen Tag vorher. Gibt es am Vorabend eine Kına, entsprechend früher.
 
-Auch wenn das Grundprinzip des Vorgesprächs gleich bleibt — Ablauf, Musikgeschmack,
-No-Gos, Timing —, kommen bei einer Destination Wedding zusätzliche Themen hinzu: die
-klimatischen Bedingungen am Zielort und ihre Auswirkung auf Outdoor-Technik, die
-verfügbare Stromversorgung an der konkreten Location, und ob die Location bereits
-Erfahrung mit externen DJs hat oder eigene Vorgaben zur Beschallung macht. Diese Fragen
-lassen sich in der Regel per Video und mit Fotos oder einem Grundriss der Location
-klären, ganz ohne eine physische Besichtigung vor der eigentlichen Reise.
+### Was, wenn Kına und Hochzeit in zwei Ländern stattfinden?
 
-## Sprache und musikalische Kontinuität als Vorteil
-
-Gerade bei deutsch-türkischen oder anderen bikulturellen Destination Weddings ist ein
-mitreisender DJ oft der einzige Weg, musikalische und sprachliche Kontinuität über die
-gesamte Feier hinweg sicherzustellen — von der freien Trauung über die Zeremonie bis zur
-Peaktime. Ein vor Ort gebuchter Anbieter kennt dagegen weder die persönliche
-Wunschliste noch die spezifischen Erwartungen beider Familienseiten.
-
-## Praktischer Zeitrahmen für die Planung
-
-1. **6 bis 12 Monate vorher:** Grundsatzentscheidung, ob ein mitreisender DJ infrage
-   kommt, und erste Anfrage zur Verfügbarkeit.
-2. **4 bis 6 Monate vorher:** Logistik klären — Anreise, Übernachtung, Technik vor Ort
-   oder mitgebracht.
-3. **2 bis 3 Monate vorher:** Musikwunschliste und Ablauf wie bei einer regionalen
-   Hochzeit final abstimmen, angepasst an die besonderen Bedingungen vor Ort.
-4. **Letzte Wochen:** Technische Details wie Stromversorgung und Location-Zugang final
-   bestätigen.
-
-## Ein Blick auf typische Zielländer und ihre Besonderheiten
-
-Nicht jedes Zielland stellt dieselben Anforderungen. Innerhalb Europas unterscheiden
-sich vor allem Stromnetz und Steckertypen, seltener die grundsätzliche Verfügbarkeit
-von Miettechnik in größeren Städten. Bei Zielen außerhalb der EU kommen zusätzlich
-Fragen zu Arbeitserlaubnis oder Einreisebestimmungen für gewerbliche Tätigkeit hinzu,
-die je nach Land unterschiedlich gehandhabt werden — ein Punkt, der frühzeitig mit dem
-DJ und gegebenenfalls einer Hochzeitsplanerin vor Ort geklärt werden sollte, statt ihn
-erst kurz vor der Reise zu entdecken.
-
-## Kommunikation über Distanz: warum sie anders funktioniert
-
-Bei einer Destination Wedding läuft die gesamte Vorbereitung fast zwangsläufig über
-Video-Calls und schriftliche Kommunikation statt über persönliche Treffen vor Ort. Das
-funktioniert in der Praxis gut, verlangt aber etwas mehr Disziplin bei der Dokumentation:
-Absprachen zu Musikwunschliste, Ablauf und Technik sollten konsequent schriftlich
-festgehalten werden, damit am Tag selbst — mit Zeitverschiebung und ohne die
-Möglichkeit eines schnellen persönlichen Nachfragens vor Ort — keine Unklarheiten
-offenbleiben.
-
-## Ein Testlauf vor der eigentlichen Reise
-
-Bei besonders wichtigen technischen Details, etwa einer selten genutzten
-Steckerkombination oder einer ungewöhnlichen Spannungsanforderung, lohnt sich ein
-technischer Testlauf mit der mitgebrachten oder georderten Ausrüstung, bevor die
-eigentliche Reise beginnt. Das kostet Zeit im Vorfeld, verhindert aber, dass ein
-technisches Problem erst am Zielort entdeckt wird, wo eine schnelle Lösung deutlich
-schwerer zu organisieren ist als zu Hause.
-
-## Fazit
-
-Ein DJ für eine Destination Wedding zu buchen ist kein Sonderfall, der sich nicht
-planen lässt — er braucht nur mehr Vorlauf und eine klare Aufschlüsselung von Anfahrt,
-Übernachtung und Technik. Der Vorteil eines mitreisenden Anbieters, der die eigene
-Wunschliste und beide Sprachwelten bereits kennt, wiegt für viele Paare den zusätzlichen
-Organisationsaufwand auf. DJ Veys ist neben Baden-Württemberg auch international buchbar —
-dokumentiert unter anderem durch Auftritte in Wien — und klärt Logistik und Kosten
-transparent im individuellen Angebot. Der erste Schritt dafür ist eine unverbindliche
-Anfrage.
+Behandeln Sie es wie zwei Aufträge. Soll derselbe DJ beide Abende übernehmen, lassen Sie dazwischen
+mindestens einen freien Tag für die Reise.
 `.trim();
 
 export const destinationTr = `
-## Neden yerel bir DJ, orada bir DJ'e göre çoğu zaman daha iyi bir tercih
+Düğün Avusturya’da, İsviçre’de, Hollanda’da ya da Türkiye’de olacak, misafirlerin çoğu ise
+Almanya’dan geliyor. Bu durumda DJ’i yanınızda götürmek çoğu zaman işi kolaylaştırır: halayınızı,
+dilinizi ve ailenizi önceden tanır. Misafirler gidilen ülkedense orada tutulan bir DJ yeterli
+olabilir.
 
-Bir destination wedding'de akla gelen ilk fikir, mekândaki bir DJ'i rezerve etmektir.
-Pratikte birçok çift bilinçli olarak bunun tersini seçiyor — çünkü kendi müzik istek
-listesini, aile kültürünü ve iki kültürlü çiftlerde her iki dil dünyasını da zaten bilen
-bir DJ, zaten çoğu şeyin yeni ve alışılmadık olduğu bir günde bir risk daha az demektir.
+## Götürmek mi, orada tutmak mı?
 
-## Temel lojistik sorular
+| Soru | Almanya’dan götürmek | Orada tutmak |
+|---|---|---|
+| Misafirler nereden? | çoğu Almanya’dan | çoğu o ülkeden |
+| Müzik ne? | halay, oyun havası, Almanca parçalar karışık | tek bir tarz |
+| Anons hangi dilde? | Türkçe ve Almanca | o ülkenin dili |
+| Tanışma | Almanya’da yüz yüze ya da görüntülü | yalnız görüntülü |
+| Ek masraf | yol, konaklama, belki sistem kirası | az |
 
-| Soru | Neden erken netleştirilmeli |
+## Hangi masraflar çıkar?
+
+Teklifte şu kalemleri ayrı ayrı görün:
+
+- DJ hizmeti ve çalma süresi
+- Yol: araba, feribot ya da uçak
+- Konaklama: çoğu zaman bir, uzak yerde iki gece
+- Orada kiralanan ses ve ışık sistemi
+- Gümrük işlemi gerekiyorsa onun ücreti
+- Kına ya da ikinci akşam da varsa o gece
+
+Tek bir toplam rakam yazan teklifi karşılaştıramazsınız. DJ Veys’te Stuttgart’tan 50 kilometreye
+kadar yol fiyata dahildir, daha uzağı ayrı kalem olarak yazılır.
+
+## Arabayla gidilen yerler
+
+Avusturya, İsviçre, Fransa, Belçika ve Hollanda’ya ekipman aracıyla gidilir. DJ kendi sistemini
+getirir, siz de Almanya’daki düğünle aynı sesi alırsınız. Uzun yolda DJ’in bir gün önceden orada
+olması iyi olur. Trafik ya da kar bir düğünü geciktirmesin.
+
+İsviçre AB üyesi değildir. Kısa süre için götürülen iş ekipmanı orada ayrı bir gümrük işlemine
+girer. Bunun için ATA karnesi ya da İsviçre gümrüğüne geçici kullanım beyanı gerekir. Kimin
+ilgileneceğini birkaç hafta önceden konuşun.
+
+## Uçakla gidilen yerler
+
+Türkiye, İspanya ya da İtalya’da hoparlörler neredeyse her zaman orada kiralanır. DJ kendi
+bilgisayarını, kulaklığını ve varsa sazını getirir.
+
+Sistemi kiralayan firmaya şu üç soruyu sorun:
+
+1. Hoparlörün ve mikserin markası, modeli ne?
+2. Kaç kişilik alan için kuruluyor, açık hava mı, kapalı mı?
+3. Kurulumda ve gece boyunca teknik biri olacak mı?
+
+Cevapları DJ’e gönderin. Sistemin yetip yetmeyeceğini o söyler.
+
+Türkiye’ye kendi ses sistemini götürmek isteyen, gümrükte ATA karnesiyle uğraşır. IHK’nın sayfasına
+göre sahibi gelmeden önce Türk gümrüğüne kayıt yaptırmalı ve Türkiye’de bir temsilci göstermelidir
+(31 Aralık 2026’da okundu). Bir düğün için kiralamak çoğu zaman daha kolaydır.
+
+## Mekâna ne sormalı?
+
+- Müzik kaçta susmalı? Otellerde açık alan ile salonun saati farklı olabilir.
+- Dışarıdan DJ kabul ediliyor mu, ek ücret var mı?
+- Davul zurna çalabilir mi?
+- Priz nerede, kaç amper?
+- Yağmurda hangi salona geçilir, sistem taşınabilir mi?
+- Kurulum için kaçta girilebilir?
+
+Birkaç fotoğraf ve kat planı, video görüşmesinde keşfin yerini tutar.
+
+## Ne zaman başlamalı?
+
+| Düğüne kalan süre | Yapılacak |
 |---|---|
-| Kara yolu mu, uçak mı | Seyahat maliyetlerini ve gerçekçi varış saatini etkiler |
-| Konaklama | Çift mi organize edecek, DJ mi? |
-| Yerinde ekipman | Kendi sistemini getirmek (külfetli) ya da yerel kiralamak (önceden kalite kontrolü) |
-| Hedef ülkede elektrik | Şebeke gerilimi ve fiş tipleri ülkeden ülkeye değişir |
-| Gümrük ve nakliye | Kendi ekipmanını götürürken hedef ülkeye göre önemli |
+| 12 ay ve daha fazla | Tarih ve ülke belli olunca DJ’e sorun |
+| 6 ay | Yol ve konaklamayı ayırtın, sistemi seçin |
+| 3 ay | Gümrük ve belge işleri, müzik listesi |
+| 2 hafta | Mekânla saatleri yeniden teyit edin |
+| 1 gün | DJ orada, ses denemesi yapılır |
 
-## Kendi ekipmanını mı götürmeli, yerinde mi kiralamalı
+## DJ Veys yurt dışına gidiyor mu?
 
-İki yol da mümkün, farklı ödünlerle. Kendi sistemini götürmek, bilinen, alışılmış bir
-ekipman demektir, ama daha yüksek nakliye külfeti ve olası gümrük soruları getirir.
-Yerinde kiralamak nakliyeden tasarruf sağlar ama kalite ve müsaitliğin önceden dikkatle
-kontrol edilmesini gerektirir.
+Evet. Yayımlanan düğünlerinden biri Prag yakınındaki Hostivice’de, 40 misafirle yapıldı. Avusturya,
+İsviçre, Hollanda, Belçika ve Fransa için ayrı sayfalarımız var. Tarihi ve şehri yazarsanız
+müsaitliği 24 saat içinde öğrenirsiniz.
 
-## Hesaplamaya neler dahil edilmeli
+## Sık sorulanlar
 
-Bir destination wedding teklifi, bölgesel bir teklifden yapısal olarak farklıdır: asıl
-DJ hizmetinin yanı sıra ulaşım ya da uçak, konaklama ve gerekirse yerel ekipman
-kiralaması eklenir. Ciddi bir teklif bu kalemleri belirsiz bir toplu tutar yerine ayrı
-ayrı gösterir.
+### DJ’in otelini kim ayırtır?
 
-## Dil ve müzikal süreklilik bir avantaj olarak
+İkisi de olur. Düğünün yapıldığı otelde grup fiyatınız varsa odayı sizin ayırtmanız genellikle daha
+ucuzdur.
 
-Özellikle Alman-Türk ya da başka iki kültürlü destination wedding'lerde, birlikte
-seyahat eden bir DJ, açık hava töreninden zirveye kadar kutlama boyunca müzikal ve
-dilsel sürekliliği sağlamanın genellikle tek yoludur.
+### DJ kaç gün önce gelmeli?
 
-## Planlama için pratik zaman çerçevesi
+Arabayla gidilen yerde bir gün önce, uçakla gidilen yerde en az bir gün önce. Kına da oradaysa o
+akşamdan önce.
 
-1. **6-12 ay önce:** birlikte seyahat eden bir DJ'in mümkün olup olmadığına dair temel
-   karar ve ilk uygunluk talebi.
-2. **4-6 ay önce:** lojistiği netleştirin — seyahat, konaklama, yerinde ya da
-   getirilen ekipman.
-3. **2-3 ay önce:** müzik istek listesini ve akışı, yerel koşullara uyarlanmış şekilde
-   kesinleştirin.
-4. **Son haftalar:** elektrik ve mekân erişimi gibi teknik detayları son kez teyit
-   edin.
+### Kına ve düğün farklı ülkelerdeyse ne yapmalı?
 
-## Destination wedding'de ön görüşme nasıl farklılaşır
-
-Ön görüşmenin temel ilkesi aynı kalsa da — akış, müzik zevki, istenmeyenler, zamanlama —
-bir destination wedding'de ek konular devreye girer: hedef yerin iklim koşulları ve
-bunun açık hava ekipmanına etkisi, somut mekândaki mevcut elektrik altyapısı ve mekânın
-daha önce dışarıdan DJ'lerle çalışıp çalışmadığı ya da ses düzenine dair kendi kuralları
-olup olmadığı. Bu sorular genellikle video görüşmesi ve mekânın fotoğrafları ya da
-kat planıyla, gerçek seyahatten önce fiziksel bir keşif yapılmadan netleştirilebilir.
-
-## Saat dilimi ve seyahat: sık hafife alınan bir etken
-
-Planlamada kolayca gözden kaçan bir nokta: DJ birden fazla saat dilimini aşarak seyahat
-ediyorsa, saat farkını, seyahat stresini ve rahat bir teknik kontrolü dengelemek için
-gerçekçi olarak kutlamadan en az bir tam gün önce mekânda olmalı. Kutlama gününün tam
-kendisine sıkışan bir seyahat planı, uçuşlar gecikirse ya da ulaşım öngörülenden uzun
-sürerse riski gereksiz yere artırır.
-
-## Mesafeli iletişim: neden farklı işler
-
-Bir destination wedding'de tüm hazırlık neredeyse zorunlu olarak yüz yüze görüşmeler
-yerine video görüşmeleri ve yazılı iletişim üzerinden yürür. Bu pratikte iyi işler, ama
-belgelendirmede biraz daha disiplin gerektirir: müzik istek listesi, akış ve teknik
-konusundaki anlaşmalar tutarlı şekilde yazıya dökülmeli, böylece etkinlik gününde — saat
-farkıyla ve yerinde hızlı bir yüz yüze soru sorma imkânı olmadan — hiçbir belirsizlik
-kalmaz.
-
-## Asıl seyahatten önce bir test denemesi
-
-Nadiren kullanılan bir fiş kombinasyonu ya da alışılmadık bir gerilim gereksinimi gibi
-özellikle önemli teknik detaylarda, getirilen ya da sipariş edilen ekipmanla asıl seyahat
-başlamadan önce teknik bir test denemesi yapmakta fayda var. Bu önceden zaman alır, ama
-teknik bir sorunun ancak hedef noktada, evdekinden çok daha zor bir hızlı çözüm bulunacak
-bir yerde keşfedilmesini önler.
-
-## Sonuç
-
-Bir destination wedding için DJ rezervasyonu, planlanamaz özel bir durum değildir —
-sadece daha fazla zaman payı ve ulaşım, konaklama ve ekipmanın net bir dökümünü
-gerektirir. DJ Veys, Baden-Württemberg dışında uluslararası olarak da rezerve
-edilebiliyor — Viyana'daki performanslarla belgelenmiş — ve lojistik ile maliyetleri
-bireysel teklifte şeffaf şekilde açıklıyor.
+İki akşamı ayrı iş gibi planlayın. Aynı DJ’i istiyorsanız arada yol için en az bir boş gün bırakın.
 `.trim();
 
 export const destinationEn = `
-## Why a DJ from home is often a better choice than one on location
+If most of your guests come from Germany, a DJ who travels out with you makes a lot of sense. They
+know your music and speak your language, and you can meet at home first. If your guests live where
+you are marrying, someone local is often enough.
 
-For a destination wedding, the obvious thought is to simply book a local DJ. In
-practice, many couples deliberately decide against it — because a DJ who already knows
-their wishlist, family culture and, for bicultural couples, both language worlds means
-one less risk on a day where plenty is already new and unfamiliar.
+## DJ from Germany or local DJ: which fits?
 
-## The basic logistical questions
+| Question | DJ from Germany | Local DJ |
+|---|---|---|
+| Where do the guests come from? | mostly Germany | mostly the country you marry in |
+| What music? | mixed, such as halay line dances and German hits | what is usual there |
+| Language on the microphone | with DJ Veys, German, Turkish and English | the local language, sometimes English |
+| Getting to know each other | in person or by video | usually video only |
+| Extra costs | travel, room, possibly hired equipment | low |
 
-| Question | Why it should be settled early |
+## What extra costs come with a DJ from Germany?
+
+Ask for a quote that lists every item separately:
+
+- The performance with playing time
+- Travel by car, ferry or plane
+- A room, usually one night, two for long journeys
+- Hire of speakers and lights on site
+- Customs papers, if needed
+- A second evening, such as a henna night (kına) or welcome dinner
+
+With DJ Veys, 50 kilometres from Stuttgart are included. Anything beyond appears as a separate item
+in the quote.
+
+## Which countries can the equipment be driven to?
+
+To Austria, Switzerland, France, Belgium and the Netherlands, the DJ’s own system comes along by
+road. You hear the same sound as at a wedding in Stuttgart. Have the DJ travel the day before, so a
+traffic jam does not upset the day.
+
+Switzerland is not in the EU. There is a separate customs procedure for professional equipment that
+stays only briefly. You need either an ATA carnet or a Swiss customs declaration for temporary
+admission. Settle a few weeks ahead who takes care of it.
+
+## What happens when the DJ flies to Turkey, Spain or Italy?
+
+Speakers are rarely taken on the plane. The DJ brings laptop, headphones and perhaps a saz, a
+long-necked lute, and the rest is hired locally. Put three questions to the hire company:
+
+1. Which make and model are the speakers and mixer?
+2. How many guests is the system meant for, indoors or outdoors?
+3. Is someone who knows the equipment there during the party?
+
+Pass the answers to the DJ, who will tell you whether it works.
+
+Taking your own equipment into Turkey requires an ATA carnet, a customs document for temporary
+imports. The Nordschwarzwald (Northern Black Forest) Chamber of Industry and Commerce points to
+special rules: the holder must register with Turkish customs beforehand and name a representative in
+Turkey. For a single wedding, hiring is usually easier.
+
+## What should you ask a venue abroad?
+
+- How late may music play outdoors, and how late indoors?
+- May a DJ from outside play, and is there an extra charge?
+- Are davul and zurna, the drum and reed pipe, allowed?
+- Where is the power, and what is the fuse rating?
+- Which room stays free if it rains?
+- From when can we set up?
+
+A floor plan, some photos and a short video replace a visit in most cases.
+
+## When should you book?
+
+| Time before the wedding | Step |
 |---|---|
-| Travel by road or flight | Affects travel costs and a realistic arrival time before the celebration |
-| Accommodation | Organised by the couple or by the DJ? |
-| Equipment on site | Bring your own gear (more effort) or rent locally (check quality in advance) |
-| Power supply at the destination | Mains voltage and plug types differ internationally |
-| Customs and transport | Relevant when bringing your own equipment, depending on the destination |
+| 12 months or more | country and date are fixed, contact the DJ |
+| 6 months | book travel and rooms, settle equipment |
+| 3 months | customs papers, song list and running order |
+| 2 weeks | confirm times with the venue |
+| Day before | DJ is there, soundcheck |
 
-## Bring your own gear, or rent locally?
+## Does DJ Veys travel abroad?
 
-Both routes work, with different trade-offs. Bringing your own equipment means
-familiar, road-tested gear but more transport effort and potential customs questions.
-Renting locally saves on transport but requires careful checking of quality and
-availability in advance.
+Yes. One of the published weddings took place with 40 guests in Hostivice near Prague. There are
+separate pages for Austria, Switzerland, the Netherlands, Belgium and France. Send date and place,
+and you will hear within 24 hours whether the date is free.
 
-## What belongs in the quote
+## Frequently asked questions
 
-A destination wedding quote is structurally different from a regional one: alongside
-the DJ service itself, travel or flights, accommodation and possibly local equipment
-rental are added. A serious quote itemises these separately rather than folding them
-into a vague flat fee.
+### Who books the DJ’s room?
 
-## Language and musical continuity as an advantage
+Either side can. If you have a group rate at the hotel, it is easiest to include the room in it.
 
-Especially for German-Turkish or other bicultural destination weddings, a travelling DJ
-is often the only way to ensure musical and linguistic continuity across the whole
-celebration, from the outdoor ceremony to peak time.
+### When does the DJ arrive?
 
-## A practical planning timeframe
+At least a day ahead. If there is a henna night the evening before, correspondingly earlier.
 
-1. **6 to 12 months out:** decide in principle whether a travelling DJ is an option,
-   and send an initial availability enquiry.
-2. **4 to 6 months out:** clarify logistics — travel, accommodation, equipment on site
-   or brought along.
-3. **2 to 3 months out:** finalise the wishlist and running order, adapted to local
-   conditions.
-4. **Final weeks:** confirm technical details like power supply and venue access.
+### What if henna night and wedding are in two countries?
 
-## How the planning call differs for a destination wedding
-
-Even though the basic principle of the planning call stays the same — running order,
-musical taste, no-gos, timing — a destination wedding adds extra topics: climate
-conditions at the destination and their effect on outdoor equipment, the available
-power supply at the actual venue, and whether the venue has experience with outside DJs
-or has its own rules around sound. These questions can usually be clarified by video
-call and with photos or a floor plan of the venue, with no physical site visit needed
-before the actual trip.
-
-## Time zones and travel: an often-underrated factor
-
-A point easy to overlook when planning: if the DJ is crossing several time zones, they
-realistically need at least a full day of buffer before the celebration to absorb the
-time shift, travel stress and an unhurried technical check. A travel plan squeezed into
-the day of the celebration itself unnecessarily raises the risk if flights run late or
-transport takes longer than planned.
-
-## Communication over distance: why it works differently
-
-For a destination wedding, almost all preparation necessarily runs through video calls
-and written communication rather than in-person meetings. That works well in practice,
-but demands a bit more discipline around documentation: agreements on the wishlist,
-running order and technical setup should be consistently put in writing, so that on the
-day itself — with a time difference and no chance for a quick in-person question —
-nothing stays unclear.
-
-## A test run before the actual trip
-
-For especially important technical details, such as a rarely used plug combination or
-an unusual voltage requirement, it's worth doing a technical test run with the
-equipment being brought or ordered before the actual trip begins. That costs time in
-advance, but prevents a technical problem from being discovered only at the
-destination, where a quick fix is much harder to arrange than at home.
-
-## Conclusion
-
-Booking a DJ for a destination wedding isn't an unplannable special case — it just
-needs more lead time and a clear breakdown of travel, accommodation and equipment.
-DJ Veys is also bookable internationally alongside Baden-Württemberg — documented among
-other things by appearances in Vienna — and lays out logistics and cost transparently
-in the individual quote.
+Treat them as two bookings. If one DJ is to cover both evenings, leave at least one free day between
+them for travel.
 `.trim();
 
 export const destinationEs = `
-## Por qué un DJ de casa suele ser mejor opción que uno del lugar
+Si la mayoría de los invitados viene de Alemania, tiene mucho sentido un DJ que viaje: conoce su
+música, habla su idioma y pueden verlo antes en casa. Si los invitados viven en el país de la boda,
+a
+menudo basta con alguien de allí.
 
-Para una boda en destino, lo evidente parece ser contratar a un DJ local. En la práctica,
-muchas parejas deciden conscientemente no hacerlo, porque un DJ que ya conoce su lista de
-deseos, la cultura de su familia y, en el caso de parejas biculturales, los dos mundos
-lingüísticos supone un riesgo menos en un día en el que ya hay mucho nuevo y desconocido.
+## ¿Qué opción conviene en cada caso?
 
-## Las preguntas logísticas básicas
+| Pregunta | DJ desde Alemania | DJ del lugar |
+|---|---|---|
+| ¿De dónde vienen los invitados? | sobre todo de Alemania | sobre todo del país de destino |
+| ¿Qué música? | mezclada, como halay y éxitos alemanes | la habitual allí |
+| Idioma al micrófono | con DJ Veys, alemán, turco e inglés | el del país, a veces inglés |
+| Conocerse | en persona o por vídeo | casi siempre solo por vídeo |
+| Gastos añadidos | viaje, habitación y quizá equipo alquilado | pocos |
 
-| Pregunta | Por qué conviene resolverla pronto |
+## ¿Qué gastos se suman con un DJ desde Alemania?
+
+Pidan un presupuesto con cada partida por separado:
+
+- Actuación con las horas de música
+- Trayecto, ferry o vuelo
+- Habitación, normalmente una noche; dos si el viaje es largo
+- Alquiler de altavoces y luces allí
+- Documentos de aduana, si hacen falta
+- Una segunda noche, como la kına (noche de la henna) o una cena de bienvenida
+
+Con DJ Veys están incluidos 50 kilómetros desde Stuttgart. Lo que exceda figura como partida propia
+en
+el presupuesto.
+
+## En coche: Austria, Suiza, Francia, Bélgica y Países Bajos
+
+A estos países viaja el equipo propio, así que sonará como en una boda en Stuttgart. Pidan al DJ que
+llegue la víspera para que un atasco no altere el día.
+
+Suiza no pertenece a la Unión Europea. El equipo profesional que se queda poco tiempo tiene un
+trámite de aduana específico. Hace falta un cuaderno ATA o una declaración suiza de importación
+temporal. Acuerden unas semanas antes quién se ocupa.
+
+## En avión: Turquía, España e Italia
+
+Los altavoces rara vez viajan en avión. El DJ lleva portátil, auriculares y quizá su saz (laúd
+turco),
+y el resto se alquila allí. Hagan tres preguntas a la empresa de alquiler:
+
+1. ¿Qué marca y modelo son los altavoces y la mesa de mezclas?
+2. ¿Para cuántos invitados está pensado el equipo, dentro o fuera?
+3. ¿Habrá durante la fiesta alguien que entienda la técnica?
+
+Pasen las respuestas al DJ, que les dirá si sirve.
+
+Para llevar equipo propio desde Alemania a Turquía hace falta un cuaderno ATA, un documento aduanero
+de importación temporal. La IHK Nordschwarzwald, cámara de comercio alemana, señala normas
+especiales:
+el titular debe registrarse antes en la aduana turca y nombrar un representante en Turquía. Para una
+sola boda suele ser más sencillo alquilar.
+
+## ¿Qué preguntar al local en el extranjero?
+
+- ¿Hasta qué hora puede sonar la música fuera y hasta cuál dentro?
+- ¿Puede actuar un DJ externo y se cobra por ello?
+- ¿Se permiten davul y zurna (tambor y oboe tradicionales)?
+- ¿Dónde hay corriente y con qué fusibles?
+- ¿Qué sala queda libre si llueve?
+- ¿Desde cuándo se puede montar?
+
+Un plano, unas fotos y un vídeo corto sustituyen casi siempre a la visita.
+
+## ¿Cuándo reservar?
+
+| Tiempo hasta la boda | Paso |
 |---|---|
-| Viaje por carretera o en avión | Afecta a los costes de desplazamiento y a una hora de llegada realista antes de la celebración |
-| Alojamiento | ¿Lo organiza la pareja o el DJ? |
-| Equipo en el lugar | Traer el propio (más esfuerzo) o alquilarlo allí (comprobar la calidad con antelación) |
-| Suministro eléctrico en el destino | La tensión y los tipos de enchufe varían de un país a otro |
-| Aduanas y transporte | Relevante si se lleva equipo propio, según el destino |
+| 12 meses o más | país y fecha decididos, consultar al DJ |
+| 6 meses | reservar viaje y habitación, definir el equipo |
+| 3 meses | aduana, lista de canciones y programa |
+| 2 semanas | confirmar horarios con el local |
+| Víspera | el DJ ya está, prueba de sonido |
 
-## ¿Traer el equipo propio o alquilarlo en el lugar?
+## ¿Viaja DJ Veys al extranjero?
 
-Ambos caminos funcionan, con ventajas e inconvenientes distintos. Llevar el equipo propio
-significa material conocido y probado, pero más esfuerzo de transporte y posibles cuestiones
-de aduana. Alquilar en el lugar ahorra transporte, pero exige comprobar con cuidado la
-calidad y la disponibilidad con antelación.
+Sí. Una de las bodas publicadas se celebró en Hostivice, cerca de Praga, con 40 invitados. Hay
+páginas
+propias para Austria, Suiza, Países Bajos, Bélgica y Francia. Indiquen fecha y lugar y sabrán en 24
+horas si está libre.
 
-## Qué debe incluir el presupuesto
+## Preguntas frecuentes
 
-Un presupuesto para una boda en destino se distingue estructuralmente de uno regional: además
-del servicio de DJ en sí, se añaden el viaje o los vuelos, el alojamiento y, en su caso, el
-alquiler de equipo local. Un presupuesto serio lo desglosa por separado en lugar de ocultarlo
-en una vaga tarifa plana.
+### ¿Quién reserva la habitación del DJ?
 
-## El idioma y la continuidad musical como ventaja
+Valen las dos opciones. Si tienen tarifa de grupo en el hotel, lo mejor es incluir ahí también su
+habitación.
 
-Sobre todo en bodas germano-turcas u otras bodas biculturales en destino, un DJ que viaja es
-a menudo la única manera de garantizar la continuidad musical y lingüística durante toda la
-celebración, desde la ceremonia al aire libre hasta el peak time.
+### ¿Cuándo llega el DJ?
 
-## Un calendario de planificación práctico
+Como mínimo un día antes. Si hay kına la víspera, con la antelación correspondiente.
 
-1. **De 6 a 12 meses antes:** decidir en principio si un DJ que viaja es una opción y enviar
-   una primera consulta de disponibilidad.
-2. **De 4 a 6 meses antes:** aclarar la logística: viaje, alojamiento, equipo en el lugar o
-   traído de casa.
-3. **De 2 a 3 meses antes:** cerrar la lista de deseos y el programa, adaptados a las
-   condiciones locales.
-4. **Últimas semanas:** confirmar detalles técnicos como el suministro eléctrico y el acceso
-   al lugar.
+### ¿Y si la kına y la boda son en dos países?
 
-## En qué se diferencia la reunión de planificación en una boda en destino
-
-Aunque el principio básico de la reunión de planificación sigue siendo el mismo (programa,
-gusto musical, vetos, horarios), una boda en destino añade temas adicionales: las condiciones
-climáticas del destino y su efecto en el equipo al aire libre, el suministro eléctrico
-disponible en el lugar concreto y si el recinto tiene experiencia con DJ externos o normas
-propias sobre el sonido. Estas cuestiones suelen poder aclararse por videollamada y con
-fotos o un plano del lugar, sin necesidad de una visita física antes del viaje.
-
-## Husos horarios y viaje: un factor a menudo subestimado
-
-Un punto fácil de pasar por alto al planificar: si el DJ cruza varios husos horarios,
-necesita de forma realista al menos un día completo de margen antes de la celebración para
-absorber el cambio horario, el estrés del viaje y una comprobación técnica sin prisas. Un
-plan de viaje comprimido en el propio día de la celebración eleva innecesariamente el riesgo
-si los vuelos se retrasan o el transporte tarda más de lo previsto.
-
-## La comunicación a distancia: por qué funciona de otra manera
-
-En una boda en destino, casi toda la preparación transcurre por fuerza a través de
-videollamadas y comunicación escrita en lugar de encuentros en persona. En la práctica
-funciona bien, pero exige algo más de disciplina en la documentación: los acuerdos sobre la
-lista de deseos, el programa y el montaje técnico deben ponerse por escrito de forma
-sistemática, para que el propio día, con diferencia horaria y sin posibilidad de hacer una
-pregunta rápida en persona, nada quede sin aclarar.
-
-## Una prueba antes del viaje
-
-Para detalles técnicos especialmente importantes, como una combinación de enchufes poco
-habitual o un requisito de tensión inusual, merece la pena hacer una prueba técnica con el
-equipo que se llevará o se encargará antes de que empiece el viaje. Cuesta tiempo por
-adelantado, pero evita descubrir un problema técnico solo en el destino, donde resolverlo
-con rapidez es mucho más difícil que en casa.
-
-## Conclusión
-
-Contratar a un DJ para una boda en destino no es un caso especial imposible de planificar:
-simplemente requiere más antelación y un desglose claro de viaje, alojamiento y equipo. DJ
-Veys también puede contratarse a nivel internacional además de en Baden-Württemberg, algo que
-documentan, entre otras cosas, actuaciones en Viena, y presenta la logística y los costes de
-forma transparente en el presupuesto individual.
+Trátenlas como dos encargos. Si quieren al mismo DJ las dos noches, dejen al menos un día libre en
+medio para viajar.
 `.trim();
 
 export const destinationFr = `
-## Pourquoi un DJ de chez soi est souvent un meilleur choix qu'un DJ sur place
+Si la plupart des invités viennent d’Allemagne, beaucoup d’arguments plaident pour un DJ qui voyage
+avec vous. Il connaît votre musique, parle votre langue et vous pouvez le rencontrer chez vous
+avant. Si les invités vivent dans le pays du mariage, quelqu’un sur place suffit souvent.
 
-Pour un mariage à l'étranger, l'idée évidente est de réserver simplement un DJ local. En pratique,
-de nombreux couples y renoncent délibérément, car un DJ qui connaît déjà leur liste de souhaits, la
-culture de leur famille et, pour les couples biculturels, les deux univers linguistiques représente
-un risque de moins lors d'une journée où beaucoup de choses sont déjà nouvelles et inconnues.
+## DJ venu d’Allemagne ou DJ sur place : que choisir ?
 
-## Les questions logistiques de base
+| Question | DJ venu d’Allemagne | DJ sur place |
+|---|---|---|
+| D’où viennent les invités ? | surtout d’Allemagne | surtout du pays d’accueil |
+| Quelle musique ? | mélangée, par exemple halay (danse en ligne turque) et tubes allemands | ce qui se fait là-bas |
+| Langue au micro | chez DJ Veys : allemand, turc et anglais | langue du pays, parfois l’anglais |
+| Première rencontre | en personne ou en vidéo | le plus souvent en vidéo |
+| Frais en plus | voyage, chambre, éventuellement location de matériel | faibles |
 
-| Question | Pourquoi la régler tôt |
+## Quels frais s’ajoutent avec un DJ venu d’Allemagne ?
+
+Demandez un devis où chaque poste apparaît à part :
+
+- la prestation avec le temps de jeu
+- le trajet, le ferry ou le vol
+- la chambre, en général une nuit, deux si la distance est grande
+- la location d’enceintes et de lumières sur place
+- les documents de douane, si nécessaire
+- une seconde soirée, comme la kına (soirée du henné) ou un dîner d’accueil
+
+Chez DJ Veys, 50 kilomètres à partir de Stuttgart sont compris. Au-delà, le trajet figure sur une
+ligne à part dans le devis.
+
+## En voiture : Autriche, Suisse, France, Belgique, Pays-Bas
+
+Dans ces pays, le DJ emporte sa propre sono. Vous entendez donc le même son qu’à un mariage à
+Stuttgart. Faites venir le DJ la veille. Un embouteillage ne bousculera alors pas la journée.
+
+La Suisse n’est pas dans l’Union européenne. Le matériel professionnel qui n’y reste que peu de
+temps suit une procédure douanière particulière. Il faut un carnet ATA ou une déclaration suisse
+pour l’admission temporaire. Décidez quelques semaines à l’avance qui s’en occupe.
+
+## En avion : Turquie, Espagne, Italie
+
+Les enceintes prennent rarement l’avion. Le DJ apporte son ordinateur, son casque et peut-être son
+saz (luth turc), le reste se loue sur place. Posez trois questions au loueur :
+
+1. Quelle marque et quel modèle pour les enceintes et la table de mixage ?
+2. Pour combien d’invités la sono est-elle prévue, à l’intérieur ou dehors ?
+3. Une personne qui connaît le matériel est-elle là pendant la fête ?
+
+Transmettez les réponses au DJ, qui vous dira si cela convient.
+
+Pour emporter son propre matériel en Turquie, il faut un carnet ATA, un document douanier. La
+chambre de commerce (IHK) Nordschwarzwald signale des règles particulières : le titulaire doit
+s’enregistrer au préalable auprès de la douane turque et désigner un représentant en Turquie. Pour
+un seul mariage, louer est généralement plus simple.
+
+## Que demander au lieu à l’étranger ?
+
+- Jusqu’à quelle heure la musique peut-elle durer dehors, et à l’intérieur ?
+- Un DJ extérieur est-il autorisé, et est-ce payant ?
+- Davul et zurna (tambour et hautbois) sont-ils admis ?
+- Où y a-t-il du courant, et avec quel fusible ?
+- Quelle salle reste libre en cas de pluie ?
+- À partir de quand peut-on installer ?
+
+Un plan, quelques photos et une courte vidéo remplacent la visite dans la plupart des cas.
+
+## Quand réserver ?
+
+| Délai avant le mariage | Étape |
 |---|---|
-| Voyage par la route ou en avion | Influence les frais de déplacement et une heure d'arrivée réaliste avant la fête |
-| Hébergement | Organisé par le couple ou par le DJ ? |
-| Matériel sur place | Apporter le sien (plus d'effort) ou louer sur place (vérifier la qualité à l'avance) |
-| Alimentation électrique sur place | La tension et les types de prises varient d'un pays à l'autre |
-| Douane et transport | Pertinent si l'on apporte son propre matériel, selon la destination |
+| 12 mois ou plus | pays et date fixés, demande au DJ |
+| 6 mois | voyage et chambre réservés, matériel décidé |
+| 3 mois | documents de douane, liste de titres et déroulé |
+| 2 semaines | horaires confirmés avec le lieu |
+| La veille | le DJ est là, essai du son |
 
-## Apporter son matériel ou louer sur place ?
+## DJ Veys se déplace-t-il à l’étranger ?
 
-Les deux options fonctionnent, avec des avantages et des inconvénients différents. Apporter son
-propre matériel signifie un équipement connu et éprouvé, mais davantage d'efforts de transport et
-d'éventuelles questions douanières. Louer sur place économise le transport, mais exige de vérifier
-soigneusement la qualité et la disponibilité à l'avance.
+Oui. L’un des mariages publiés a réuni 40 invités à Hostivice, près de Prague. L’Autriche, la
+Suisse, les Pays-Bas, la Belgique et la France ont leur propre page sur ce site. Indiquez la date et
+le lieu, et vous saurez sous 24 heures si la date est libre.
 
-## Ce que doit contenir le devis
+## Questions fréquentes
 
-Un devis pour un mariage à l'étranger se distingue structurellement d'un devis régional : en plus de
-la prestation de DJ elle-même s'ajoutent le voyage ou les vols, l'hébergement et éventuellement la
-location de matériel sur place. Un devis sérieux les détaille séparément au lieu de les fondre dans
-un vague forfait.
+### Qui réserve la chambre du DJ ?
 
-## La langue et la continuité musicale comme atout
+Les deux sont possibles. Si vous avez un tarif de groupe à l’hôtel, ajoutez-y directement sa
+chambre.
 
-En particulier pour les mariages germano-turcs ou autres mariages biculturels à l'étranger, un DJ
-qui se déplace est souvent le seul moyen de garantir la continuité musicale et linguistique pendant
-toute la fête, de la cérémonie laïque en plein air jusqu'au peak time.
+### Quand le DJ arrive-t-il ?
 
-## Un calendrier de préparation pratique
+Au moins un jour avant. S’il y a une kına la veille du mariage, plus tôt en conséquence.
 
-1. **De 6 à 12 mois avant :** décider en principe si un DJ qui se déplace est une option et envoyer
-   une première demande de disponibilité.
-2. **De 4 à 6 mois avant :** clarifier la logistique : voyage, hébergement, matériel sur place ou
-   apporté.
-3. **De 2 à 3 mois avant :** finaliser la liste de souhaits et le programme, adaptés aux conditions
-   locales.
-4. **Dernières semaines :** confirmer les détails techniques comme l'alimentation électrique et
-   l'accès au lieu.
+### Que faire si la kına et le mariage ont lieu dans deux pays ?
 
-## En quoi l'entretien de préparation diffère pour un mariage à l'étranger
-
-Même si le principe de base de l'entretien de préparation reste le même (programme, goûts musicaux,
-interdits, horaires), un mariage à l'étranger ajoute des sujets supplémentaires : les conditions
-climatiques sur place et leur effet sur le matériel en extérieur, l'alimentation électrique
-disponible sur le lieu même, et le fait de savoir si le lieu a l'habitude des DJ extérieurs ou
-applique ses propres règles en matière de son. Ces questions peuvent généralement être réglées par
-visioconférence, avec des photos ou un plan du lieu, sans visite physique avant le voyage.
-
-## Fuseaux horaires et voyage : un facteur souvent sous-estimé
-
-Un point facile à oublier lors de la planification : si le DJ traverse plusieurs fuseaux horaires,
-il lui faut de façon réaliste au moins une journée complète de marge avant la fête pour absorber le
-décalage horaire, la fatigue du voyage et une vérification technique sans précipitation. Un plan de
-voyage comprimé sur le jour même de la fête augmente inutilement le risque si les vols ont du
-retard ou si le transport prend plus de temps que prévu.
-
-## La communication à distance : pourquoi elle fonctionne différemment
-
-Pour un mariage à l'étranger, presque toute la préparation passe nécessairement par des
-visioconférences et des échanges écrits plutôt que par des rencontres en personne. Cela fonctionne
-bien en pratique, mais demande un peu plus de rigueur dans la documentation : les accords sur la
-liste de souhaits, le programme et l'installation technique doivent être systématiquement mis par
-écrit, afin que le jour même, avec un décalage horaire et sans possibilité de poser rapidement une
-question en personne, rien ne reste flou.
-
-## Un test avant le départ
-
-Pour les détails techniques particulièrement importants, comme une combinaison de prises rarement
-utilisée ou une exigence de tension inhabituelle, il vaut la peine de faire un test technique avec
-le matériel emporté ou commandé avant le départ. Cela prend du temps en amont, mais évite de
-découvrir un problème technique seulement sur place, où une solution rapide est bien plus difficile
-à organiser qu'à la maison.
-
-## Conclusion
-
-Réserver un DJ pour un mariage à l'étranger n'est pas un cas particulier impossible à planifier :
-cela demande simplement plus d'anticipation et une ventilation claire du voyage, de l'hébergement et
-du matériel. DJ Veys peut également être réservé à l'international en plus du Bade-Wurtemberg, comme
-en témoignent entre autres des prestations à Vienne, et présente la logistique et les coûts de façon
-transparente dans le devis individuel.
+Traitez-les comme deux missions. Pour confier les deux soirées au même DJ, laissez au moins un jour
+libre entre elles pour le voyage.
 `.trim();
 
 export const destinationNl = `
-## Waarom een dj van thuis vaak een betere keuze is dan een dj ter plaatse
+Komen de meeste gasten uit Duitsland, dan spreekt veel voor een dj die meereist: hij kent uw muziek,
+spreekt uw taal en u ontmoet hem vooraf thuis. Wonen de gasten in het land waar u trouwt, dan is
+iemand ter plaatse vaak genoeg. Deze gids gaat uit van een vertrek vanuit Duitsland.
 
-Bij een bruiloft in het buitenland ligt het voor de hand om gewoon een lokale dj te boeken. In de
-praktijk kiezen veel bruidsparen daar bewust niet voor, omdat een dj die hun wensenlijst, de cultuur
-van hun familie en, bij biculturele paren, beide taalwerelden al kent, één risico minder betekent op
-een dag waarop al genoeg nieuw en onbekend is.
+## Wat spreekt voor welke oplossing?
 
-## De logistieke basisvragen
+| Vraag | Dj uit Duitsland | Dj ter plaatse |
+|---|---|---|
+| Waar komen de gasten vandaan? | vooral uit Duitsland | vooral uit het land zelf |
+| Welke muziek? | gemengd, zoals halay en Duitse hits | wat daar gebruikelijk is |
+| Taal aan de microfoon | bij DJ Veys Duits, Turks en Engels | de landstaal, soms Engels |
+| Kennismaken | persoonlijk of via video | meestal alleen via video |
+| Extra kosten | reis, kamer, eventueel huur van techniek | weinig |
 
-| Vraag | Waarom u die vroeg moet regelen |
+Halay is de Turkse dans in een lange rij.
+
+## Welke kosten komen erbij met een dj uit Duitsland?
+
+Vraag een offerte waarin elke post apart staat:
+
+- het optreden met speeltijd
+- autorit, veerboot of vlucht
+- kamer, meestal één nacht, bij een verre reis twee
+- huur van speakers en licht ter plaatse
+- douanepapieren, als die nodig zijn
+- een tweede avond, zoals de kına (hennaavond) of een welkomstdiner
+
+Bij DJ Veys is 50 kilometer vanaf Stuttgart inbegrepen. Wat daarboven komt, staat als aparte post in
+de offerte.
+
+## Met de auto: Oostenrijk, Zwitserland, Frankrijk, België, Nederland
+
+Naar deze landen gaat de eigen installatie van de dj mee. U hoort dus dezelfde klank als op een
+bruiloft in Stuttgart. Laat de dj een dag eerder reizen, dan gooit een file de trouwdag niet in de
+war.
+
+Zwitserland is geen lid van de EU. Voor beroepsapparatuur die er maar kort blijft, bestaat een
+aparte douaneprocedure. Daarvoor is een ATA-carnet nodig of een Zwitserse douaneaangifte voor
+tijdelijke invoer. Spreek enkele weken vooraf af wie dat regelt.
+
+## Met het vliegtuig: Turkije, Spanje, Italië
+
+Speakers vliegen zelden mee. De dj neemt laptop, koptelefoon en misschien zijn saz, een
+snaarinstrument, mee. De rest wordt ter plaatse gehuurd. Stel het verhuurbedrijf drie vragen:
+
+1. Welk merk en type hebben speakers en mengpaneel?
+2. Voor hoeveel gasten is de installatie bedoeld, binnen of buiten?
+3. Is er tijdens het feest iemand aanwezig die de techniek kent?
+
+Stuur de antwoorden door naar de dj. Hij zegt of het past.
+
+Wie eigen apparatuur meeneemt naar Turkije, heeft daarvoor een ATA-carnet nodig, een internationaal
+douanedocument. De Duitse Kamer van Koophandel Nordschwarzwald wijst op extra regels: de houder moet
+zich vooraf bij de Turkse douane registreren en een vertegenwoordiger in Turkije aanwijzen. Voor één
+bruiloft is huren meestal eenvoudiger.
+
+## Wat vraagt u de locatie in het buitenland?
+
+- Tot hoe laat mag er buiten muziek zijn, en tot hoe laat binnen?
+- Mag een dj van buiten draaien, en kost dat extra?
+- Mogen de Turkse trom davul en de schelle fluit zurna klinken?
+- Waar is stroom, en hoe zwaar is de zekering?
+- Welke ruimte blijft bij regen vrij?
+- Vanaf wanneer mag er worden opgebouwd?
+
+Een plattegrond, een paar foto’s en een korte video vervangen in de meeste gevallen een bezoek.
+
+## Wanneer moet u boeken?
+
+| Tijd tot de bruiloft | Stap |
 |---|---|
-| Reis over de weg of per vliegtuig | Bepaalt reiskosten en een realistisch aankomsttijdstip vóór het feest |
-| Accommodatie | Geregeld door het bruidspaar of door de dj? |
-| Apparatuur ter plaatse | Eigen apparatuur meenemen (meer moeite) of ter plaatse huren (kwaliteit vooraf controleren) |
-| Stroomvoorziening op de bestemming | Netspanning en stekkertypes verschillen per land |
-| Douane en transport | Relevant bij het meenemen van eigen apparatuur, afhankelijk van de bestemming |
+| 12 maanden of meer | land en datum staan vast, dj benaderen |
+| 6 maanden | reis en kamer boeken, techniek vastleggen |
+| 3 maanden | douanepapieren, nummerlijst en programma |
+| 2 weken | tijden met de locatie bevestigen |
+| De dag ervoor | dj is aanwezig, geluidstest |
 
-## Eigen apparatuur meenemen of ter plaatse huren?
+## Reist DJ Veys naar het buitenland?
 
-Beide routes werken, met verschillende afwegingen. Eigen apparatuur meenemen betekent vertrouwd,
-beproefd materiaal, maar meer transportmoeite en mogelijke douanevragen. Ter plaatse huren bespaart
-transport, maar vraagt om een zorgvuldige controle van kwaliteit en beschikbaarheid vooraf.
+Ja. Een van de gepubliceerde bruiloften vond met 40 gasten plaats in Hostivice bij Praag. Voor
+Oostenrijk, Zwitserland, Nederland, België en Frankrijk zijn er eigen pagina’s. Noem datum en
+plaats, dan hoort u binnen 24 uur of de datum vrij is.
 
-## Wat er in de offerte hoort
+## Veelgestelde vragen
 
-Een offerte voor een bruiloft in het buitenland verschilt structureel van een regionale: naast de
-dj-dienst zelf komen reis of vluchten, accommodatie en eventueel het huren van apparatuur ter plaatse
-erbij. Een serieuze offerte vermeldt deze afzonderlijk in plaats van ze in een vaag vast bedrag te
-verstoppen.
+### Wie boekt de kamer voor de dj?
 
-## Taal en muzikale continuïteit als voordeel
+Dat kan allebei. Hebt u een groepstarief in het hotel, neem de kamer daar dan het best meteen in op.
 
-Vooral bij Duits-Turkse of andere biculturele bruiloften in het buitenland is een meereizende dj vaak
-de enige manier om muzikale en taalkundige continuïteit over het hele feest te garanderen, van de
-ceremonie in de buitenlucht tot de peaktime.
+### Wanneer reist de dj aan?
 
-## Een praktische planningstijdlijn
+Minstens een dag eerder. Is er de avond daarvoor een kına, dan nog eerder.
 
-1. **6 tot 12 maanden vooraf:** in principe beslissen of een meereizende dj een optie is en een eerste
-   beschikbaarheidsaanvraag sturen.
-2. **4 tot 6 maanden vooraf:** de logistiek regelen: reis, accommodatie, apparatuur ter plaatse of
-   meegebracht.
-3. **2 tot 3 maanden vooraf:** de wensenlijst en het draaiboek afronden, aangepast aan de lokale
-   omstandigheden.
-4. **Laatste weken:** technische details bevestigen, zoals stroomvoorziening en toegang tot de locatie.
+### Wat als de kına en de bruiloft in twee landen zijn?
 
-## Hoe het voorgesprek verschilt bij een bruiloft in het buitenland
-
-Ook al blijft het basisprincipe van het voorgesprek hetzelfde (draaiboek, muzieksmaak, no-go's,
-timing), een bruiloft in het buitenland voegt extra onderwerpen toe: de klimaatomstandigheden op de
-bestemming en hun effect op apparatuur buiten, de beschikbare stroomvoorziening op de locatie zelf, en
-of de locatie ervaring heeft met externe dj's of eigen regels rond geluid hanteert. Deze vragen kunnen
-meestal per videogesprek en met foto's of een plattegrond van de locatie worden opgehelderd, zonder
-fysiek bezoek vóór de eigenlijke reis.
-
-## Tijdzones en reizen: een vaak onderschatte factor
-
-Een punt dat bij de planning makkelijk over het hoofd wordt gezien: als de dj meerdere tijdzones
-doorkruist, heeft hij realistisch gezien minstens een volle dag buffer nodig vóór het feest om het
-tijdsverschil, de reisstress en een rustige technische controle op te vangen. Een reisplan dat op de
-dag van het feest zelf wordt geperst, verhoogt onnodig het risico als vluchten vertraging hebben of het
-transport langer duurt dan gepland.
-
-## Communicatie op afstand: waarom die anders werkt
-
-Bij een bruiloft in het buitenland verloopt bijna alle voorbereiding noodgedwongen via videogesprekken
-en schriftelijke communicatie in plaats van persoonlijke ontmoetingen. Dat werkt in de praktijk goed,
-maar vraagt iets meer discipline in de vastlegging: afspraken over de wensenlijst, het draaiboek en de
-technische opstelling moeten consequent op schrift worden gezet, zodat op de dag zelf, met
-tijdsverschil en zonder mogelijkheid om snel persoonlijk iets te vragen, niets onduidelijk blijft.
-
-## Een test vóór de eigenlijke reis
-
-Voor bijzonder belangrijke technische details, zoals een zelden gebruikte stekkercombinatie of een
-ongebruikelijke spanningseis, loont het om vóór vertrek een technische test te doen met de apparatuur
-die wordt meegenomen of besteld. Dat kost vooraf tijd, maar voorkomt dat een technisch probleem pas op
-de bestemming wordt ontdekt, waar een snelle oplossing veel moeilijker te regelen is dan thuis.
-
-## Conclusie
-
-Een dj boeken voor een bruiloft in het buitenland is geen onplanbaar uitzonderingsgeval: het vraagt
-alleen meer voorbereidingstijd en een duidelijke uitsplitsing van reis, accommodatie en apparatuur. DJ
-Veys is naast Baden-Württemberg ook internationaal te boeken, onder meer aangetoond door optredens in
-Wenen, en zet logistiek en kosten transparant uiteen in de individuele offerte.
+Behandel het als twee opdrachten. Moet dezelfde dj beide avonden doen, houd dan minstens één vrije
+dag ertussen voor de reis.
 `.trim();
 
 export const destinationPost: BlogPost = {
@@ -581,81 +608,111 @@ export const destinationPost: BlogPost = {
   publishedAt: '2026-09-22',
   updatedAt: '2026-07-25',
   tags: ['international', 'destination-wedding', 'logistik', 'planung'],
-  readingTimeMinutes: 6,
-  links: ['/anfrage', '/epk'],
+  readingTimeMinutes: 3,
+  links: ['/hochzeits-dj-europa', '/anfrage', '/epk'],
   relatedAnswers: ['vienna-international', 'destination-logistics', 'travel-included'],
   relatedPosts: ['was-kostet-ein-hochzeits-dj', 'hochzeits-dj-checkliste'],
   translations: {
     de: {
-      title: 'Destination Wedding: einen DJ ins Ausland buchen',
+      title: 'Hochzeit im Ausland: DJ mitnehmen oder vor Ort buchen?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Bei einer Destination Wedding entscheiden sich viele Paare bewusst gegen einen DJ vor Ort — für einen, der die eigene Wunschliste und beide Sprachwelten schon kennt. Dieser Guide zeigt die logistischen Grundfragen und einen realistischen Zeitrahmen.',
+        'Kommen die meisten Gäste aus Deutschland, spricht viel für einen DJ, der mitreist. Er kennt Ihre Sprache und Ihre Musik. Mit Vergleich, Kostenpunkten, Hinweisen zum Zoll und Zeitplan.',
       body: destinationDe,
       seo: {
-        metaTitle: 'Destination Wedding: DJ ins Ausland buchen | DJ Veys',
+        metaTitle: 'Destination Wedding DJ: mitnehmen oder vor Ort? | DJ Veys',
         metaDescription:
-          'Wie bucht man einen DJ für eine Destination Wedding im Ausland? Logistik, Technik vor Ort oder mitgebracht, Kosten und ein realistischer Zeitplan.',
+          'Hochzeit im Ausland: Wann sich ein mitreisender DJ lohnt, welche Kosten dazukommen, was bei Zoll und Technik gilt und wann Sie buchen sollten.',
       },
+      sources: [
+        { label: 'IHK Nordschwarzwald: Carnet ATA, Sonderregelungen für die Türkei', url: 'https://www.ihk.de/nordschwarzwald/international/ursprungszeugnisse-und-carnets/carnet/carnet-ata-sonderregelungen-fuer-tuerkei-3043622', checkedAt: '2026-12-31' },
+        { label: 'Bundesamt für Zoll und Grenzsicherheit (Schweiz): Vorübergehende Einfuhr', url: 'https://www.bazg.admin.ch/de/voruebergehende-einfuhr', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'yurt-disinda-dugun-dj',
-      title: 'Destination wedding: yurt dışına bir DJ rezerve etmek',
+      title: 'Yurt dışında düğün: DJ’i Almanya’dan götürmek mi, orada tutmak mı?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Bir destination wedding\'de birçok çift, kendi istek listesini ve her iki dil dünyasını zaten bilen bir DJ için bilinçli olarak yerinde bir DJ\'i tercih etmiyor. Bu rehber temel lojistik soruları ve gerçekçi bir zaman çerçevesi gösteriyor.',
+        'Misafirlerin çoğu Almanya’dan geliyorsa ailenizin müziğini bilen bir DJ’i yanınızda götürmek mantıklıdır. Arabayla gidilen yerde ekipman da gelir, uçakla gidilen yerde ses sistemi orada kiralanır.',
       body: destinationTr,
       seo: {
-        metaTitle: 'Destination Wedding: Yurt Dışına DJ Rezervasyonu | DJ Veys',
+        metaTitle: 'Yurt Dışında Düğün: DJ Nasıl Tutulur? | DJ Veys',
         metaDescription:
-          'Yurt dışındaki bir destination wedding için DJ nasıl rezerve edilir? Lojistik, yerinde ya da götürülen ekipman, maliyetler ve gerçekçi bir zaman planı.',
+          'Yurt dışında düğün için DJ: hangi masraflar çıkar, arabayla mı uçakla mı gelir, ses sistemi nerede kiralanır ve gümrükte ne gerekir.',
       },
+      sources: [
+        { label: 'IHK Nordschwarzwald: Türkiye için ATA karnesi kuralları (Almanca)', url: 'https://www.ihk.de/nordschwarzwald/international/ursprungszeugnisse-und-carnets/carnet/carnet-ata-sonderregelungen-fuer-tuerkei-3043622', checkedAt: '2026-12-31' },
+        { label: 'İsviçre gümrük idaresi (BAZG): geçici ithalat (Almanca)', url: 'https://www.bazg.admin.ch/de/voruebergehende-einfuhr', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'destination-wedding-dj-booking',
-      title: 'Destination wedding: booking a DJ abroad',
+      title: 'Destination wedding: bring your DJ from Germany or book locally?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'For a destination wedding, many couples deliberately choose against a local DJ, opting instead for one who already knows their wishlist and both language worlds. This guide covers the basic logistics and a realistic timeframe.',
+        'If most guests come from Germany, a DJ who travels with you makes sense, as they know your languages and music. With comparison, costs, customs notes and timeline.',
       body: destinationEn,
       seo: {
-        metaTitle: 'Destination Wedding: Booking a DJ Abroad | DJ Veys',
+        metaTitle: 'Destination Wedding DJ: Bring or Book Local? | DJ Veys',
         metaDescription:
-          'How do you book a DJ for a destination wedding abroad? Logistics, equipment on site or brought along, cost, and a realistic timeframe.',
+          'Marrying abroad from Germany: when a travelling DJ makes sense, which extra costs arise, what to know on customs and equipment, and when to book.',
       },
+      sources: [
+        { label: 'Nordschwarzwald Chamber of Industry and Commerce: ATA carnet, special rules for Turkey (German)', url: 'https://www.ihk.de/nordschwarzwald/international/ursprungszeugnisse-und-carnets/carnet/carnet-ata-sonderregelungen-fuer-tuerkei-3043622', checkedAt: '2026-12-31' },
+        { label: 'Swiss Federal Office for Customs and Border Security: temporary import (in German)', url: 'https://www.bazg.admin.ch/de/voruebergehende-einfuhr', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'contratar-dj-boda-en-destino',
-      title: 'Boda en destino: cómo contratar a un DJ en el extranjero',
+      title: 'Boda en el extranjero: ¿llevar DJ o contratar uno allí?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'En una boda en destino, muchas parejas deciden conscientemente no contratar a un DJ local, sino a uno que ya conozca su lista de deseos y los dos mundos lingüísticos. Esta guía repasa la logística básica y un calendario realista.',
+        'Si la mayoría de los invitados viene de Alemania, tiene sentido un DJ que viaje con ustedes. Con comparación, gastos, notas sobre la aduana y calendario.',
       body: destinationEs,
       seo: {
-        metaTitle: 'DJ para boda en destino: logística y calendario | DJ Veys',
+        metaTitle: 'Boda en destino: ¿DJ propio o local? | DJ Veys',
         metaDescription:
-          'Contratar a un DJ para una boda en el extranjero: viaje, equipo, alojamiento, qué debe incluir el presupuesto y un calendario de planificación realista.',
+          'Bodas en el extranjero saliendo de Alemania: cuándo compensa llevar DJ, qué gastos se suman, aduana, equipo y cuándo reservar.',
       },
+      sources: [
+        { label: 'Cámara de Comercio (IHK) Nordschwarzwald: cuaderno ATA, normas especiales para Turquía (en alemán)', url: 'https://www.ihk.de/nordschwarzwald/international/ursprungszeugnisse-und-carnets/carnet/carnet-ata-sonderregelungen-fuer-tuerkei-3043622', checkedAt: '2026-12-31' },
+        { label: 'Aduana suiza (BAZG): importación temporal (en alemán)', url: 'https://www.bazg.admin.ch/de/voruebergehende-einfuhr', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'reserver-dj-mariage-a-l-etranger',
-      title: 'Mariage à l\'étranger : réserver un DJ hors de chez soi',
+      title: 'Mariage à l’étranger : emmener son DJ ou réserver sur place ?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Pour un mariage à l\'étranger, de nombreux couples renoncent délibérément à un DJ local au profit d\'un DJ qui connaît déjà leur liste de souhaits et les deux univers linguistiques. Ce guide présente la logistique de base et un calendrier réaliste.',
+        'Si la plupart des invités viennent d’Allemagne, un DJ qui voyage avec vous a de nombreux atouts : il connaît votre langue et votre musique. Avec comparaison, frais, douane et calendrier.',
       body: destinationFr,
       seo: {
-        metaTitle: 'DJ pour un mariage à l\'étranger | DJ Veys',
+        metaTitle: 'DJ pour un mariage à l’étranger | DJ Veys',
         metaDescription:
-          'Réserver un DJ pour un mariage à l\'étranger : voyage, matériel, hébergement, contenu du devis et calendrier de préparation réaliste.',
+          'Mariage à l’étranger : quand emmener un DJ d’Allemagne, quels frais s’ajoutent, ce qui vaut pour la douane et le matériel, quand réserver.',
       },
+      sources: [
+        { label: 'Chambre de commerce (IHK) Nordschwarzwald : carnet ATA, règles particulières pour la Turquie (en allemand)', url: 'https://www.ihk.de/nordschwarzwald/international/ursprungszeugnisse-und-carnets/carnet/carnet-ata-sonderregelungen-fuer-tuerkei-3043622', checkedAt: '2026-12-31' },
+        { label: 'Douane suisse (OFDF) : importation temporaire (en allemand)', url: 'https://www.bazg.admin.ch/de/voruebergehende-einfuhr', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'dj-boeken-bruiloft-buitenland',
-      title: 'Bruiloft in het buitenland: een dj boeken voor uw bestemming',
+      title: 'Bruiloft in het buitenland: dj meenemen of ter plaatse boeken?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Bij een bruiloft in het buitenland kiezen veel bruidsparen bewust niet voor een lokale dj, maar voor een dj die hun wensenlijst en beide taalwerelden al kent. Deze gids behandelt de logistieke basis en een realistische tijdlijn.',
+        'Komen de meeste gasten uit Duitsland, dan spreekt veel voor een dj die meereist. Hij kent uw taal en muziek. Met vergelijking, kostenposten, douane en tijdschema.',
       body: destinationNl,
       seo: {
-        metaTitle: 'Dj voor een bruiloft in het buitenland | DJ Veys',
+        metaTitle: 'Bruiloft in het buitenland: welke dj? | DJ Veys',
         metaDescription:
-          'Een dj boeken voor een bruiloft in het buitenland: reis, apparatuur, accommodatie, wat er in de offerte hoort en een realistische tijdlijn.',
+          'Trouwen in het buitenland: wanneer een meereizende dj loont, welke kosten erbij komen, wat voor douane en techniek geldt en wanneer u boekt.',
       },
+      sources: [
+        { label: 'Duitse Kamer van Koophandel Nordschwarzwald: ATA-carnet, regels voor Turkije (Duits)', url: 'https://www.ihk.de/nordschwarzwald/international/ursprungszeugnisse-und-carnets/carnet/carnet-ata-sonderregelungen-fuer-tuerkei-3043622', checkedAt: '2026-12-31' },
+        { label: 'Zwitserse douane (BAZG): tijdelijke invoer (Duits)', url: 'https://www.bazg.admin.ch/de/voruebergehende-einfuhr', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

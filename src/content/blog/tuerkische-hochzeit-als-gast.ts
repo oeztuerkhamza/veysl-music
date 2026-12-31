@@ -22,786 +22,600 @@ import type { BlogPost } from './types';
  *    to tr/ku/ar by the client's decision of 2026-08-05.
  */
 export const tuerkischeHochzeitAlsGastDe = `
-## Warum sich eine türkische Hochzeit anders anfühlt
+Sie müssen nichts Besonderes können. Ziehen Sie sich festlich an und bringen Sie Geld oder Gold im
+beschrifteten Umschlag mit. Zur Takı gehen Sie nach vorn, beim Halay stellen Sie sich ans Ende der
+Reihe. Familien feiern unterschiedlich. Im Zweifel fragen Sie die Person, die Sie eingeladen hat.
 
-Wer zum ersten Mal zu einer türkischen oder deutsch-türkischen Hochzeit eingeladen ist,
-merkt schon beim Betreten des Saals, dass der Abend einer anderen Dramaturgie folgt als
-eine rein deutsche Feier: mehr Gäste, mehr Zeremonie, deutlich mehr Tanz und ein Ablauf,
-der sich an Momenten orientiert statt an festen Uhrzeiten. Vorwissen erwartet niemand. Es
-hilft aber, die wiederkehrenden Bausteine zu kennen — dann muss man nicht raten, wann
-etwas Wichtiges passiert.
+## Was zieht man auf einer türkischen Hochzeit an?
 
-Eine Einschränkung vorweg: "die türkische Hochzeit" gibt es nicht. Familien aus
-unterschiedlichen Regionen und mit unterschiedlich ausgeprägter Tradition feiern spürbar
-verschieden. Der folgende Rahmen beschreibt, was verbreitet ist, nicht was verbindlich
-wäre.
+Festlich. Ein Anzug oder Sakko passt, ebenso ein Kleid, ein Jumpsuit oder ein eleganter Zweiteiler.
+Im Saal geht es oft schicker zu als auf einer deutschen Hochzeit.
+
+- Weiß gehört der Braut.
+- Bei einer religiösen Familie sind bedeckte Schultern und Knie eine gute Wahl. Ein Kopftuch wird
+  von Gästen im Saal üblicherweise nicht erwartet.
+- Findet ein Teil in der Moschee statt, ziehen alle die Schuhe aus, und Frauen bedecken das Haar.
+- Nehmen Sie Schuhe, in denen Sie tanzen können.
+- Zum Kına-Abend tragen viele Rot oder kräftige Farben. Fragen Sie nach, ob es einen Wunsch gibt.
+
+## Wie viel Geld schenkt man?
+
+Eine feste Summe gibt es nicht. Ein guter Maßstab: Geben Sie so viel, wie Sie bei einer deutschen
+Hochzeit mit derselben Nähe geben würden. Üblich ist Bargeld im Umschlag. Wer Gold schenken möchte,
+kauft beim türkischen Juwelier eine kleine Goldmünze, zum Beispiel einen Çeyrek.
+
+Schreiben Sie Ihren Namen auf den Umschlag, damit sich das Paar später bedanken kann. Geschenke für
+die Wohnung sind selten. Fragen Sie vorher.
+
+## Was passiert bei der Takı?
+
+Takı heißt wörtlich Schmuck. Gemeint ist der Teil des Abends, in dem die Gäste dem Paar ihr Geschenk
+überreichen. Das Paar steht vorn, die Gäste stellen sich an, gratulieren, geben den Umschlag ab oder
+stecken Gold und Geldscheine an ein Band. Danach wird ein Foto gemacht.
+
+In manchen Familien liest jemand Namen und Geschenk am Mikrofon vor. Das ist als Dank gemeint.
+Warten Sie mit dem Umschlag bis zu diesem Moment und geben Sie ihn nicht schon am Eingang ab.
+
+## Wann sollten Sie da sein?
+
+Fragen Sie nach zwei Zeiten: Wann öffnet der Saal, und wann zieht das Paar ein? Dazwischen liegt oft
+eine Stunde, in der sich die Tische langsam füllen. Seien Sie eine halbe Stunde vor dem Einzug da.
+Das Essen kommt meist erst danach, deshalb schadet eine Kleinigkeit am Nachmittag nicht.
 
 ## Der Abend aus Gästesicht
 
-| Moment | Was auf Gäste zukommt |
+| Moment | Was Sie tun |
 |---|---|
-| Ankunft | Begrüßung durch die Familie, der Saal füllt sich langsam |
-| Einzug des Brautpaars | Eigene Musik, oft ein Live-Moment, alle stehen und applaudieren |
-| Zeremonieller Teil | Reden, Ringzeremonie, rote Schleife — der ruhigste Teil des Abends |
-| Taki | Die Gäste kommen nach vorn und überreichen ihr Geschenk sichtbar |
-| Essen | Kommt häufig später als im deutschen Ablauf gewohnt |
-| Tanzprogramm | Halay, Roman Havası, türkische und internationale Titel im Wechsel |
-| Ausklang | Meist deutlich später als bei einer deutschen Feier |
+| Ankunft | Eltern am Eingang begrüßen, Platz suchen |
+| Einzug des Paares | aufstehen, klatschen, den Weg frei lassen |
+| Erster Tanz | zuschauen, bis alle auf die Tanzfläche gebeten werden |
+| Essen und Reden | am Tisch bleiben |
+| Halay | mitmachen, am Ende der Reihe |
+| Takı | anstellen, gratulieren, Umschlag geben |
+| Torte | nach vorn kommen, Fotos aus der zweiten Reihe |
+| Abschied | kurz zu Paar und Eltern gehen |
 
-Die Reihenfolge variiert von Familie zu Familie. Wer zum ersten Mal dabei ist, orientiert
-sich am einfachsten an der Moderation: Bei gemischter Gästeliste laufen die Ansagen
-üblicherweise auf Deutsch und Türkisch.
+Den ganzen Tag mit Uhrzeiten finden Sie im Ratgeber zum Ablauf einer türkischen Hochzeit.
 
-## Der Einzug: der Moment, den niemand verpassen sollte
+## Wie tanzt man Halay, wenn man ihn nicht kann?
 
-Der Einzug des Brautpaars ist der erste große Höhepunkt und wird bewusst inszeniert:
-eigene Musik, häufig ein Live-Element, Licht auf dem Weg zur Bühne. In vielen Familien
-geht ein eigener Programmpunkt voraus, das Gelin Çıkarma — der Moment, in dem die Braut
-aus dem Elternhaus abgeholt beziehungsweise in den Saal geführt wird.
+1. Stellen Sie sich ans Ende der Reihe. Vorn führt jemand mit einem Tuch und gibt die Schritte vor.
+2. Nehmen Sie den kleinen Finger oder die Hand der Person neben Ihnen.
+3. Schauen Sie auf die Füße neben Ihnen und machen Sie kleine Schritte.
+4. Bleiben Sie zwei, drei Runden dabei. Das Muster wiederholt sich.
 
-Für Gäste heißt das: rechtzeitig im Saal sein, aufstehen, den Mittelgang frei lassen und
-dem Fotografen nicht in die Linie laufen. Handyfotos sind fast überall willkommen — aber
-aus der zweiten Reihe.
+Es gibt viele regionale Varianten, und auch türkische Gäste kennen nicht jede. Wenn jemand nach
+Ihrer Hand greift, ist das eine Einladung. Ein freundliches Kopfschütteln ist ebenso in Ordnung.
 
-## Das Geschenk: wie Taki funktioniert
+## Was sagt man zum Brautpaar?
 
-Auf einer deutschen Hochzeit verschwindet der Umschlag unauffällig in einer Box. Auf
-einer türkischen Hochzeit ist das Überreichen selbst ein Programmpunkt: Taki. Das
-Brautpaar steht vorn, die Gäste kommen einzeln, als Paar oder als Familie nach vorn, und
-das Geschenk wird sichtbar übergeben — traditionell Geld oder Goldschmuck, der an ein
-Band an Kleid und Anzug gesteckt wird. Häufig begleitet die Moderation diesen Teil.
+| Türkisch | Bedeutung | Passt für |
+|---|---|---|
+| Tebrikler | Glückwunsch | alle |
+| Allah mesut etsin | Gott mache euch glücklich | das Paar |
+| Bir yastıkta kocayın | Werdet zusammen alt, wörtlich: auf einem Kissen | das Paar |
+| Hayırlı olsun | Möge es Gutes bringen | die Eltern |
 
-Praktisch heißt das:
+Ein „Herzlichen Glückwunsch“ ist genauso willkommen.
 
-- **Geld im Umschlag oder Gold sind beide üblich.** Ein Sachgeschenk ist die Ausnahme.
-- **Für die Höhe gibt es keine Tabelle**, und niemand von außen kann seriös eine
-  aufstellen. Orientieren Sie sich an Ihrer Nähe zur Familie.
-- **Den Umschlag vorher beschriften.** Bei einer großen Gästeliste ist der Name die
-  einzige Chance, dass sich das Brautpaar später gezielt bedanken kann.
-- **Auf den Moment warten.** Das Geschenk zwischendurch am Tisch zu überreichen, ist gut
-  gemeint, nimmt dem Programmpunkt aber seinen Sinn.
+## Was ist mit Alkohol und Essen?
 
-Der Taki-Moment ist öffentlich, aber freundlich: Die Aufmerksamkeit gilt dem Brautpaar,
-nicht dem einzelnen Umschlag.
+Das entscheidet jede Familie. Steht kein Wein auf dem Tisch, fragen Sie nicht danach.
+Schweinefleisch gibt es bei muslimischen Familien in der Regel nicht. Allergien oder den Wunsch nach
+vegetarischem Essen geben Sie am besten schon mit der Zusage an.
 
-## Dresscode: was tatsächlich getragen wird
+## Häufige Fragen
 
-Türkische Hochzeiten sind meist festlicher als eine durchschnittliche deutsche Feier.
-Anzug oder dunkler Zweiteiler, Kleid oder festlicher Zweiteiler sind die sichere Wahl.
-Zwei Fragen tauchen immer wieder auf:
+### Darf ich früher gehen?
 
-- **Weiß bleibt der Braut vorbehalten** — dieselbe Regel wie auf einer deutschen Hochzeit.
-- **Wie zurückhaltend die Kleidung ausfällt, unterscheidet sich von Familie zu Familie.**
-  Wer die Familie nicht gut kennt, fährt mit einer klassisch-festlichen Variante gut.
+Ja. Viele ältere Gäste und Familien mit Kindern gehen nach der Takı oder nach der Torte.
+Verabschieden Sie sich kurz beim Paar oder bei den Eltern.
 
-Wichtiger als der Schnitt des Kleides: bequeme Schuhe. Der Tanzteil ist lang und beginnt
-früher, als deutsche Gäste es erwarten.
+### Sind Kinder willkommen?
 
-## Halay für Anfänger: Sie werden mitgezogen
+Meist ja. Wenn auf der Einladung nur Ihr Name steht, fragen Sie kurz nach, weil Plätze und Essen
+gezählt werden.
 
-Halay ist ein Kettentanz: Die Tanzenden fassen sich an den kleinen Fingern oder halten ein
-Tuch und bewegen sich in einer Linie oder einem offenen Kreis, angeführt von einer Person,
-die Tempo und Figuren vorgibt. Es ist ein gemeinschaftlicher Tanz — und genau deshalb wird
-irgendwann jemand nach Ihrer Hand greifen. Das ist als Einladung gemeint, nicht als
-Mutprobe.
+### Brauche ich für den Kına-Abend ein eigenes Geschenk?
 
-Der ehrliche Überlebensplan für den Grundschritt:
+Das ist verschieden. In manchen Familien bringt man eine Kleinigkeit mit, in anderen schenkt man
+erst zur Hochzeit. Fragen Sie eine Freundin oder Schwester der Braut.
 
-1. **Am Ende der Kette einreihen**, nicht in der Mitte. Dort ist die Schrittfolge am
-   einfachsten.
-2. **Auf die Füße der Person zwei Plätze weiter vorn schauen**, nicht auf die eigenen.
-3. **Kleine Schritte machen.** Das Grundmuster verläuft meist seitwärts, mit einer
-   Betonung im Takt, und wiederholt sich.
-4. **Nicht führen wollen.** Figuren, Tempowechsel und Ende gibt der Kopf der Kette vor.
-5. **Zwei bis drei Durchläufe abwarten.** Danach sitzt das Muster meist gut genug.
+### Verstehe ich die Ansagen ohne Türkisch?
 
-Den einen Halay-Schritt gibt es nicht: Regionale Varianten unterscheiden sich in
-Schrittfolge und Tempo. Für Gäste ohne Vorkenntnisse ist das eine Entlastung — auch
-türkische Gäste tanzen nicht jede Variante blind mit.
-
-## Etikette: was gut ankommt und was nicht
-
-| Kommt gut an | Besser vermeiden |
-|---|---|
-| Zum angekündigten Beginn erscheinen | Erst kurz vor dem Essen auftauchen |
-| Die Eltern beider Seiten kurz begrüßen | Nur das Brautpaar begrüßen und weiterziehen |
-| Beim Taki warten, bis Sie an der Reihe sind | Den Umschlag zwischendurch am Tisch übergeben |
-| Beim Tanzen mitmachen, auch ohne Schrittkenntnis | Demonstrativ am Tisch sitzen bleiben |
-| Aus der zweiten Reihe fotografieren | Während des Einzugs in den Mittelgang treten |
-| Musikwunsch einmal freundlich am Pult platzieren | Mehrfach nachfragen oder während der Zeremonie ans Pult gehen |
-
-Zwei Fragen tauchen besonders oft auf. Ob Alkohol ausgeschenkt wird, entscheidet die
-Familie und ist von Feier zu Feier verschieden — was auf dem Tisch steht, ist die Antwort.
-Und dass man längst nicht jeden kennt, ist normal: Großfamilie und weiterer
-Bekanntenkreis gehören selbstverständlich dazu.
-
-## Wenn zusätzlich eine Kına Gecesi stattfindet
-
-Manche Einladungen umfassen einen zweiten Abend: die Kına Gecesi, meist am Vorabend,
-traditionell ein Fest der Frauen und heute in vielen Familien für alle Gäste geöffnet. Der
-Beginn ist emotionaler und langsamer als die Hochzeit selbst — Einzug der Braut und
-Henna-Ritual stehen im Mittelpunkt, danach geht der Abend in eine Party über. Es ist ein
-eigenständiges Fest, keine kleinere Vorversion der Hochzeit. Ob dort ein separates
-Geschenk üblich ist, klärt am einfachsten die Person, über die Sie eingeladen wurden.
-
-## Fazit
-
-Als deutscher Gast brauchen Sie kein Spezialwissen, sondern drei Dinge: rechtzeitig da
-sein, das Geschenk für den Taki-Moment vorbereiten und die Tanzfläche nicht vermeiden.
-Alles Weitere erklärt sich im Lauf des Abends — nicht zuletzt durch eine Moderation, die
-jeden Programmpunkt in beiden Sprachen ansagt. Wer selbst eine solche Feier plant, findet
-in der Übersicht zu Hochzeit und Events sowie auf der Seite für türkische Hochzeiten in
-Stuttgart den passenden Einstieg.
+Bei gemischten Gästen wird oft in zwei Sprachen moderiert. DJ Veys moderiert auf Deutsch und
+Türkisch. Das Paar kann sich vor Takı und Halay eine kurze Erklärung für die deutschen Gäste
+wünschen.
 `.trim();
 
 export const tuerkischeHochzeitAlsGastTr = `
-## Türk düğünü neden farklı hissettirir
+Alman misafirler genellikle beş şeyi sorar: saat kaçta gelinir, ne giyilir, ne kadar takılır, takı
+nasıl yapılır, halaya girmek gerekir mi. Cevapları düğünden bir iki hafta önce kısa bir mesajla
+gönderin.
 
-Karma bir davetli listesinde Alman misafirler genellikle iyi niyetle gelir ama akışı
-bilmez: ne zaman ayağa kalkılır, hediye ne zaman ve nasıl verilir, halaya girmek şart mı.
-Bu belirsizlik çoğu zaman akşamı salonun kenarında geçiren bir masayla sonuçlanır — kimse
-istemediği hâlde. Düğünden önce birkaç cümlelik bir bilgilendirme, davetiyeye eklenen kısa
-bir not ya da bir mesaj, bunu büyük ölçüde çözer.
+## Saat kaçta gelmeliler?
 
-Aşağıdaki başlıklar, bir Alman misafirin akşam boyunca karşılaşacağı her şeyi sırayla ele
-alıyor — misafir olarak okumak için de, davetlilere önceden iletmek için de. Hepsi
-gerekmez; ilk üç başlık çoğu durumda yeterli.
+Alman misafir davetiyedeki saati dakikasıyla ciddiye alır. Salon o saatte henüz boşsa şaşırabilir.
+Davetiyede 17.00 yazıyor ve giriş 18.30’da olacaksa bunu açıkça söyleyin. “Kapılar şu saatte açılır,
+girişimiz şu saatte” cümlesi yeter.
 
-## Akşamın akışı: misafirin gözünden
+Ne zaman ayrılabileceklerini de yazın. Geç saate kadar kalmak zorunda olmadıklarını bilmek onları
+rahatlatır. Görmelerini istediğiniz anları belirtin.
 
-| An | Misafiri ne bekliyor |
+## Ne giymeliler?
+
+- Takım elbise ya da şık bir ceket, elbise ya da şık bir takım uygundur.
+- Beyaz, Alman düğünlerinde olduğu gibi geline bırakılır.
+- Omuz ve dekolte konusunda beklenti aileden aileye değişir. Muhafazakâr bir düğünse bunu baştan
+  yazın.
+- Dans için rahat ayakkabı işe yarar.
+- Kına gecesine de davetlilerse renk isteğinizi ayrıca bildirin.
+
+## Ne kadar takmalı?
+
+En zor soru budur ve sabit bir cevabı yoktur. Miktar yakınlığa, misafirin imkânına ve ailelerin
+alışkanlığına göre değişir. Alman arkadaşınıza “Alman bir düğünde bize yakın biri olarak ne verirsen
+o uygundur” diyebilirsiniz. Para zarfta verilebilir, altın da olur. Zarfın üzerine isim yazmalarını
+rica edin.
+
+Ev eşyası getirmek isterlerse önceden sormalarını söyleyin.
+
+## Takı merasimini nasıl anlatmalı?
+
+Takı, hediyelerin çifte elden verildiği bölümdür. Çift önde durur, misafirler sırayla gelir, tebrik
+eder, hediyesini takar ya da verir ve fotoğraf çekilir. Bazı düğünlerde takılanlar mikrofondan
+okunur. Sizde okunacaksa Alman misafirlere önceden söyleyin, şaşırmasınlar.
+
+Yüzük töreni de olacaksa iki yüzüğün kırmızı bir kurdeleyle birbirine bağlandığını ve kurdelenin
+kesildiğini anlatın. Gelinin beline bağlanan kırmızı kuşak ise ayrı bir âdettir.
+
+## Halaya katılmak zorunda mılar?
+
+Zorunlu değil, ama davet edilirler. Halayda insanlar serçe parmaklarından ya da ellerinden tutuşur
+ve sıra hâlinde oynar. Yeni başlayan biri sıranın sonuna geçsin, yanındakinin ayaklarına baksın ve
+küçük adım atsın. Yanlarında duracak bir iki akrabayı ya da arkadaşı siz görevlendirin.
+
+## Yemek ve sofrada neyi bilmeliler?
+
+Yemeğin ne zaman ve nasıl geleceğini yazın: masaya servis mi, büfe mi. Alman misafir yemeği erken
+bekleyebilir. Programı bilirse ona göre bir şeyler yiyip gelir. Konuşmalar sırasında yerlerinde
+olmaları yeterlidir. Ailenin büyükleriyle tanıştırılırlarsa kısa bir selam ve tebrik güzel
+karşılanır. Türkçe bir “Tebrikler” ya da “Allah mesut etsin” öğretmek isterseniz metnin altına
+ekleyebilirsiniz.
+
+## WhatsApp’tan iletilecek Almanca metin
+
+Aşağıdaki metni kopyalayın, köşeli parantezleri doldurun ve gönderin.
+
+Liebe Gäste, wir freuen uns sehr, dass Sie mit uns feiern. Einlass ist um [Uhrzeit], unser Einzug um
+[Uhrzeit] in [Saal]. Ziehen Sie sich gern festlich an, Weiß bleibt der Braut. Bequeme Schuhe lohnen
+sich.
+
+Am Abend gibt es die Takı: Sie kommen nach vorn, gratulieren uns und überreichen Ihr Geschenk, meist
+Geld im Umschlag oder Gold. Bitte schreiben Sie Ihren Namen darauf. Die Höhe entscheiden Sie selbst.
+
+Beim Halay, unserem Reihentanz, darf jeder mitmachen. Stellen Sie sich ans Ende und machen Sie
+kleine Schritte. Niemand erwartet, dass Sie die Schritte kennen.
+
+Bei Fragen melden Sie sich gern. Bis bald, [Namen]
+
+## Metni göndermeden önce neyi kontrol etmeli?
+
+| Konu | Kontrol |
 |---|---|
-| Geliş | Ailenin karşılaması, salonun uzun bir süreye yayılarak dolması |
-| Çiftin girişi | Kendine ait müzik, çoğunlukla canlı bir an, herkes ayakta ve alkışta |
-| Törensel bölüm | Konuşmalar, yüzük töreni, kırmızı kuşak — akşamın en sakin bölümü |
-| Takı | Misafirler öne çıkar ve hediyelerini görünür şekilde takdim eder |
-| Yemek | Alman akışına alışkın biri için genellikle beklenenden geç |
-| Dans programı | Halay, Roman havası, Türkçe ve uluslararası parçalar dönüşümlü |
-| Kapanış | Ortalama bir Alman kutlamasından belirgin şekilde geç |
+| Saat | Kapı açılışı ve giriş saati ayrı yazıldı mı |
+| Adres | Salonun adı, adresi ve park bilgisi eklendi mi |
+| Kıyafet | Ailenin özel isteği varsa belirtildi mi |
+| Takı | Okunacaksa bu yazıldı mı |
+| Yemek | Vejetaryen ya da alerji sorusu soruldu mu |
+| İçki | Alkol servisi olup olmayacağı söylendi mi |
 
-Bu sıralama aileden aileye değişir. Bunu önceden bilmek bile başlı başına
-rahatlatıcı: "saat kaçta ne olacak" listesi yerine "şu anlar olacak" çerçevesi vermek daha
-gerçekçi. Karma davetli listelerinde sunumun Almanca ve Türkçe yapılması da bu boşluğu
-akşam boyunca kapatır.
+Düğün günü anonsların Almanca da yapılması bu mesajı tamamlar. DJ Veys ile çalışırsanız takı ve
+halay öncesinde kısa bir Almanca açıklama isteyebilirsiniz; sunuculuğu Almanca ve Türkçe yapıyor.
 
-## Giriş: kaçırılmaması gereken an
+## Sık sorulanlar
 
-Çiftin girişi akşamın ilk büyük anıdır ve bilinçli olarak sahnelenir: kendine ait müzik,
-sık sık canlı bir unsur, sahneye ya da baş masaya giden yolda ışık. Birçok ailede bunun
-öncesinde ayrı bir program noktası vardır — gelin çıkarma, yani gelinin baba evinden
-alındığı ya da salona getirildiği an.
+### Alman misafir zarf yerine hediye kartı verebilir mi?
 
-Pratikte şu kadarı yeterli: zamanında salonda olun, ayağa kalkın, orta koridoru boş
-bırakın ve fotoğrafçının önüne geçmeyin. Telefonla fotoğraf çekmek hemen her yerde hoş
-karşılanır, ama ikinci sıradan.
+Verebilir. Yine de ismini yazsın ve takı sırasında size elden versin.
 
-## Takı: en çok sorulan konu
+### Çocuklar davetli mi, nasıl belirtmeli?
 
-Alman düğünlerinde zarf genellikle bir kutuya sessizce bırakılır. Türk düğününde ise
-hediyenin verilmesi başlı başına bir program noktasıdır: takı. Çift önde durur, misafirler
-tek tek, çift olarak ya da aile olarak öne çıkar ve hediye görünür biçimde takdim edilir —
-geleneksel olarak para ya da gelinliğe ve damatlığa takılan bir kurdeleye iliştirilen altın.
-Sunum çoğu zaman bu bölüme eşlik eder ve öne çıkan misafiri anons eder.
+Türk düğünlerinde çocuklar çoğu zaman gelir. Alman misafir bunu bilmeyebilir, davetiyeye açıkça
+yazın.
 
-Pratik noktalar:
+### Kına gecesine de Alman arkadaşlar çağrılır mı?
 
-- **Zarf içinde para da altın da olağandır.** Klasik bir eşya hediyesi birçok düğünde
-  istisnadır.
-- **Miktar için bir tablo yoktur** ve dışarıdan kimse ciddi biçimde böyle bir tablo
-  kuramaz. Ölçü, aileye olan yakınlıktır — kendi çevrelerindeki bir davette nasıl
-  davranıyorlarsa öyle.
-- **Zarfın üzerine isim yazılmalı.** Kalabalık bir davetli listesinde çiftin sonradan
-  teşekkür edebilmesinin tek yolu budur.
-- **Sırası beklenmeli.** Hediyeyi program dışında masada vermek iyi niyetlidir ama program
-  noktasının anlamını ortadan kaldırır.
-
-Takı anı herkesin gözü önünde yaşanır ama sıcaktır. Bir sınav değildir; dikkat zarfa değil çifte
-yöneliktir. Bunu önceden bilmek, öne çıkarken duyulan tereddüdü büyük ölçüde
-ortadan kaldırır.
-
-## Kıyafet
-
-Türk düğünleri genellikle ortalama bir Alman kutlamasından daha şık geçer. Takım elbise ya
-da koyu renk bir ikili takım, elbise ya da şık bir ceket-etek takımı güvenli tercihtir.
-En çok sorulan iki konu:
-
-- **Beyaz geline aittir** — Alman düğünlerindeki kuralın aynısı.
-- **Kıyafetin ne kadar kapalı olacağı aileden aileye belirgin şekilde değişir.** Aileyi iyi
-  tanımayan biri için klasik-şık bir tercih her zaman doğru sonucu verir.
-
-Elbisenin kesiminden daha çok işe yarayan bir uyarı: rahat ayakkabı. Dans bölümü uzundur ve
-Alman misafirlerin beklediğinden erken başlar.
-
-## Halayın temeli: yeni başlayanlar için
-
-Halay, katılanların serçe parmaklarından tutuştuğu ya da bir mendil tuttuğu, bir sıra veya
-açık daire hâlinde ilerleyen bir zincir dansıdır. Zincirin başındaki kişi tempoyu ve
-figürleri belirler. Ortak bir danstır — bu yüzden er ya da geç birisi elinizi tutacaktır.
-Bu bir davettir, bir cesaret sınavı değil — ve önceden bilmek işe yarar.
-
-Temel adım için dürüst bir hayatta kalma planı:
-
-1. **Zincirin sonuna girin**, ortasına değil. Orada adım en basittir ve kimse
-   kolunuzu çekiştirmez.
-2. **İki sıra öndeki kişinin ayaklarına bakın**, kendi ayaklarınıza değil.
-3. **Küçük adımlar atın.** Temel örüntü çoğunlukla yana doğru ilerler, ritimde bir vurgu
-   taşır ve sürekli tekrar eder.
-4. **Öne geçmeye çalışmayın.** Figürleri, tempo değişimini ve bitişi zincirin başı verir.
-5. **İki üç tur bekleyin.** Genellikle bundan sonra örüntü, takip etmeye yetecek kadar
-   oturur.
-
-Tek bir halay adımı yoktur: bölgesel varyantlar adım dizilimi ve tempo bakımından farklıdır
-ve her aile kendi alışık olduğu versiyonu getirir. Bu, ilk kez katılan biri için bir rahatlamadır —
-Türk misafirler de her varyantı gözü kapalı oynamaz.
-
-## Görgü kuralları: neyin iyi karşılandığı
-
-| İyi karşılanır | Kaçınmakta fayda var |
-|---|---|
-| Duyurulan saatte gelmek | Yemeğe yakın ortaya çıkmak |
-| Her iki tarafın ebeveynlerini kısaca selamlamak | Yalnızca çifti selamlayıp geçmek |
-| Takıda sıranın gelmesini beklemek | Zarfı sırası gelmeden masada vermek |
-| Adımları bilmeden de dansa katılmak | Gösterişli biçimde masada oturmaya devam etmek |
-| İkinci sıradan fotoğraf çekmek | Giriş sırasında orta koridora çıkmak |
-| Müzik isteğini bir kez nazikçe iletmek | Defalarca sormak ya da tören sırasında kabine gitmek |
-
-Misafir forumlarında sık dönen iki soru daha var. Birincisi, alkol servis edilip
-edilmeyeceğine aile karar verir ve düğünden düğüne değişir; masada ne varsa cevap odur,
-dışarıdan bir şey getirmek alışıldık değildir. İkincisi, davetli sayısı alışıldığından çok
-daha yüksek olabilir, çünkü geniş aile ve daha uzak çevre doğal olarak listeye dahildir.
-Herkesi tanımamak normaldir ve yanlış yerde olmanın işareti değildir.
-
-## Kına gecesi ayrı bir gecedir
-
-Bazı davetler ikinci bir akşamı da kapsar: kına gecesi, genellikle düğünden önceki akşam,
-geleneksel olarak kadınların gecesi ve bugün birçok ailede tüm davetlilere açık. Başlangıcı
-düğünün kendisinden daha duygusal ve daha yavaştır — gelinin girişi ve kına ritüeli
-merkezdedir, ardından akşam bir partiye dönüşür. Kendi karakteri olan bağımsız bir kutlama
-olduğunu, düğünün küçük bir provası olmadığını bilmek yerinde olur.
-Orada ayrı bir hediye âdeti olup olmadığını en kolay, daveti ileten kişi açıklığa
-kavuşturur.
-
-## Sonuç
-
-Bir Alman misafirin bilmesi gerekenler üç cümleye sığar: zamanında gelin, takı anı için
-hediyeyi hazır bulundurun, dans pistinden kaçmayın. Gerisi akşam boyunca kendiliğinden
-anlaşılır — özellikle program noktalarını her iki dilde de anons eden bir sunum varsa.
-Kendi düğününü planlayan ve davetli listesinin her iki tarafını da yanına almak isteyenler
-için düğün ve etkinlik hizmetleri sayfası ile Stuttgart'taki Türk düğünleri sayfası doğru
-başlangıç noktası.
+Aileye bağlıdır. Çağırıyorsanız gecenin kimlere açık olduğunu ve ne giyileceğini ayrıca yazın.
 `.trim();
 
 export const tuerkischeHochzeitAlsGastEn = `
-## Why a Turkish wedding feels different
+You need no special skills. Dress up, bring money or gold in an envelope with your name on it, and
+join the end of the line when halay starts. Families celebrate in different ways, so if you are
+unsure, ask the person who invited you.
 
-Anyone invited to a Turkish or German-Turkish wedding for the first time usually notices
-it the moment they walk into the hall: the evening follows a different arc than a plain
-German celebration. More guests, more ceremony, far more dancing, and a running order
-built around moments rather than fixed clock times. Nobody expects prior knowledge. It
-does help to know the recurring building blocks, though — then you are not guessing when
-something important is happening.
+## What should you wear to a Turkish wedding?
 
-One caveat first: there is no such thing as "the" Turkish wedding. Families from different
-regions, and with different degrees of tradition, celebrate noticeably differently. What
-follows describes what is common, not what is binding.
+Something festive. A suit or jacket works, and so does a dress, a jumpsuit or an elegant two-piece.
+The hall is often dressier than you may expect.
 
-## The evening from a guest's point of view
+- White belongs to the bride.
+- With a religious family, covered shoulders and knees are a good choice. A headscarf is not usually
+  expected of guests in the hall.
+- If part of the day is in a mosque, everyone takes off their shoes and women cover their hair.
+- Choose shoes you can dance in.
+- For the kına, the henna night, many people pick red or other strong colours.
 
-| Moment | What guests can expect |
+## How much money should you give?
+
+There is no set amount. Give what you would give at any other wedding of somebody equally close to
+you. Cash in an envelope is normal. If you would like to give gold, a Turkish jeweller sells small
+gold coins such as the çeyrek.
+
+Write your name on the envelope so the couple can thank you later. Gifts for the home are rare, so
+ask first.
+
+## What is the takı?
+
+Takı means jewellery. It is also the name for the part of the evening when guests hand over their
+gifts. The couple stand at the front, guests queue, congratulate them and give the envelope or pin
+gold and banknotes to a ribbon. Then there is a photo.
+
+In some families, someone reads out names and gifts over the microphone. It is meant as a thank-you.
+Hold on to your envelope until this moment instead of leaving it at the door.
+
+## When should you arrive?
+
+Ask for two times: when the doors open and when the couple walk in. There is often an hour in
+between while the tables fill up. Aim for half an hour before the entrance. Food usually comes after
+that, so a snack in the afternoon is a good idea.
+
+## The evening at a glance
+
+| Moment | What you do |
 |---|---|
-| Arrival | Greeting from the family, the hall filling up slowly |
-| The couple's entrance | Its own music, often a live element, everyone standing and applauding |
-| Ceremonial part | Speeches, ring ceremony, red sash — the quietest stretch of the night |
-| Taki | Guests come forward and present their gift visibly |
-| Food | Later than a German running order would lead you to expect |
-| Dance programme | Halay, Roman Havası, Turkish and international tracks alternating |
-| Wind-down | Usually much later than at a German celebration |
+| Arrival | greet the parents at the door, find your seat |
+| The couple walk in | stand up, clap, keep the aisle clear |
+| First dance | watch until everybody is invited up |
+| Dinner and speeches | stay at your table |
+| Halay | join in at the end of the line |
+| Takı | queue, congratulate, hand over the envelope |
+| Cake | come closer, take photos from the second row |
+| Goodbye | a quick word with the couple and the parents |
 
-The order varies from family to family. If it is your first time, the simplest anchor is
-the hosting: with a mixed guest list, announcements normally run in German and Turkish.
+## How do you dance halay if you have never tried?
 
-## The entrance: the moment nobody should miss
+1. Stand at the very end. Someone at the front leads with a cloth.
+2. Take your neighbour’s little finger or hand.
+3. Watch the feet next to you and keep your steps small.
+4. Stay for two or three rounds. The pattern repeats.
 
-The couple's entrance is the first big peak of the evening and is deliberately staged —
-its own music, often a live element, and light along the way to the stage. In many
-families a separate programme point comes first: the gelin çıkarma, the moment the bride
-is collected from her family home or led into the hall.
+There are many regional versions, and Turkish guests do not know them all either. If somebody
+reaches for your hand, it is an invitation. A friendly shake of the head is fine too.
 
-For guests this means: be in the hall in good time, stand up, keep the centre aisle
-clear and stay out of the photographer's line. Phone photos are welcome almost
-everywhere — from the second row.
+## What do you say to the couple?
 
-## The gift: how taki works
+| Turkish | Meaning | Say it to |
+|---|---|---|
+| Tebrikler | congratulations | anyone |
+| Allah mesut etsin | may God make you happy | the couple |
+| Bir yastıkta kocayın | grow old together, literally on one pillow | the couple |
+| Hayırlı olsun | may it bring good things | the parents |
 
-At a German wedding the envelope disappears discreetly into a box. At a Turkish wedding,
-handing the gift over is a programme point in its own right: taki. The couple stands at
-the front, guests come forward individually, as a couple or as a family, and the gift is
-presented visibly — traditionally money, or gold pinned to a ribbon on the dress and the
-suit. The hosting often accompanies this section.
+Plain congratulations are just as welcome.
 
-What that means in practice:
+## What about food and alcohol?
 
-- **Money in an envelope and gold are both normal.** A conventional present is the
-  exception.
-- **There is no table of amounts**, and nobody on the outside can credibly draw one up.
-  Take your cue from how close you are to the family.
-- **Write your name on the envelope beforehand.** With a large guest list, that name is
-  the couple's only chance to thank you specifically afterwards.
-- **Wait for the moment.** Handing the gift over at the table in between is well meant,
-  but it removes the point of the ritual.
+Every family decides for itself. If there is no wine on the table, do not ask for it. Muslim
+families do not usually serve pork. Mention allergies or a vegetarian diet when you reply to the
+invitation.
 
-The taki moment is public, but warm: the attention is on the couple, not on any
-individual envelope.
+## Frequently asked questions
 
-## Dress code: what people actually wear
+### Can you leave early?
 
-Turkish weddings are usually more formal than an average German celebration. A suit or a
-dark jacket-and-trousers, a dress or a smart trouser suit are the safe choice. Two points come up
-again and again:
+Yes. Many older guests and families with children go after the takı or the cake. Say a quick goodbye
+first.
 
-- **White stays reserved for the bride** — the same rule as at a German wedding.
-- **Just how conservative the dress code is will vary considerably from family to family.**
-  If you do not know the family well, a classically formal choice is always a safe bet.
+### Are children welcome?
 
-More important than the cut of a dress: comfortable shoes. The dancing runs long and
-starts earlier than German guests tend to expect.
+Usually. If only your name is on the invitation, check, because seats and meals are counted.
 
-## Halay for beginners: you will be pulled in
+### Do you need a separate present for the henna night?
 
-Halay is a chain dance: dancers link little fingers or hold a cloth and move in a line or
-an open circle, led by one person at the head who sets the tempo and the figures. It is a
-communal dance — which is exactly why, at some point, somebody will reach for your hand.
-That is meant as an invitation, not a dare.
-
-An honest survival plan for the basic step:
-
-1. **Join at the end of the chain**, not in the middle. The step is simplest there.
-2. **Watch the feet of the person two places ahead**, not your own.
-3. **Take small steps.** The basic pattern mostly travels sideways, carries one accent in
-   the rhythm, and repeats.
-4. **Do not try to lead.** Figures, tempo changes and the ending all come from the head of
-   the chain.
-5. **Give it two or three rounds.** After that the pattern usually sits well enough.
-
-There is no single halay step: regional variants differ in step sequence and tempo. For a
-guest with no prior knowledge that is a relief — Turkish guests do not dance every variant
-blind either.
-
-## Etiquette: what lands well and what does not
-
-| Lands well | Better avoided |
-|---|---|
-| Arriving at the announced start time | Turning up shortly before the food |
-| Briefly greeting the parents on both sides | Greeting only the couple and moving on |
-| Waiting your turn at the taki | Handing the envelope over at the table in between |
-| Joining the dancing even without knowing the steps | Conspicuously staying seated all night |
-| Photographing from the second row | Stepping into the centre aisle during the entrance |
-| Making one music request politely at the booth | Asking repeatedly, or going to the booth mid-ceremony |
-
-Two questions come up especially often. Whether alcohol is served is the family's decision
-and differs from celebration to celebration — what is on the table is the answer. And not
-knowing everyone is normal: the extended family and the wider circle of acquaintances
-belong on the list as a matter of course.
-
-## If there is also a kına gecesi
-
-Some invitations cover a second evening: the kına gecesi, usually the night before,
-traditionally a women's celebration and today open to all guests in many families. It
-starts more emotionally and more slowly than the wedding itself — the bride's entrance and
-the henna ritual are at the centre, after which the evening shifts into a party. It is a
-standalone celebration, not a smaller preview of the wedding. Whether a separate gift is
-customary there is best clarified by whoever passed on the invitation.
-
-## Conclusion
-
-Being a guest at a Turkish wedding takes no specialist knowledge, just three things:
-arrive on time, have the gift ready for the taki moment, and do not avoid the dance floor.
-Everything else explains itself over the course of the evening — not least through hosting
-that announces each programme point in both languages. Anyone planning a celebration like
-this will find the weddings and events overview and the page for Turkish weddings in
-Stuttgart the natural place to start.
+It varies. Ask one of the bride’s friends or her sister.
 `.trim();
 
 export const tuerkischeHochzeitAlsGastEs = `
-## Por qué una boda turca se vive de otra manera
+No hace falta saber nada especial. Vístanse de fiesta, lleven dinero u oro en un sobre con su nombre
+y únanse al final de la fila cuando empiece el halay. Cada familia celebra a su manera. Si dudan,
+pregunten a quien les ha invitado.
 
-Quien está invitado por primera vez a una boda turca o germano-turca suele notarlo en cuanto entra
-en el salón: la noche sigue un arco distinto al de una celebración alemana sin más. Más invitados,
-más ceremonia, mucho más baile y un programa construido en torno a momentos más que a horas
-fijas. Nadie espera conocimientos previos. Pero ayuda conocer los elementos que se repiten: así no
-hay que adivinar cuándo está ocurriendo algo importante.
+## ¿Qué ponerse en una boda turca?
 
-Una advertencia previa: no existe «la» boda turca. Las familias de distintas regiones, y con
-distintos grados de tradición, celebran de forma notablemente diferente. Lo que sigue describe lo
-habitual, no lo obligatorio.
+Ropa de fiesta. Sirve un traje o una americana, y también un vestido, un mono o un conjunto
+elegante. En el salón la gente suele ir más arreglada de lo que imaginan.
 
-## La noche desde el punto de vista del invitado
+- El blanco es para la novia.
+- Con una familia religiosa, conviene cubrir hombros y rodillas. En el salón no se suele esperar que
+  las invitadas lleven pañuelo.
+- Si una parte es en la mezquita, todos se quitan los zapatos y las mujeres se cubren el pelo.
+- Elijan zapatos con los que puedan bailar.
+- Para la kına, la noche de la henna, muchos eligen rojo u otros colores vivos.
 
-| Momento | Qué pueden esperar los invitados |
+## ¿Cuánto dinero se regala?
+
+No hay una cantidad fija. Den lo mismo que darían en otra boda de alguien igual de cercano. Lo
+normal es dinero en efectivo dentro de un sobre. Quien prefiera oro puede comprar una moneda
+pequeña, por ejemplo un çeyrek, en una joyería turca.
+
+Escriban su nombre en el sobre para que la pareja pueda darles las gracias. Los regalos para la casa
+son poco frecuentes. Pregunten antes.
+
+## ¿Qué es el takı?
+
+Takı significa joya. También se llama así la parte de la noche en que los invitados entregan su
+regalo. La pareja se coloca delante, los invitados hacen cola, felicitan y dan el sobre, o prenden
+oro y billetes en una cinta. Después se hace una foto.
+
+En algunas familias alguien lee los nombres y los regalos por el micrófono. Es una forma de dar las
+gracias. Guarden el sobre hasta ese momento y no lo entreguen en la puerta.
+
+## ¿A qué hora hay que llegar?
+
+Pregunten dos horas: cuándo abre el salón y cuándo entra la pareja. Entre una y otra suele pasar una
+hora. Lleguen media hora antes de la entrada. La comida viene normalmente después, así que conviene
+picar algo por la tarde.
+
+## La noche en resumen
+
+| Momento | Qué hacer |
 |---|---|
-| Llegada | Saludo de la familia, el salón se va llenando poco a poco |
-| Entrada de la pareja | Música propia, a menudo un elemento en directo, todos de pie aplaudiendo |
-| Parte ceremonial | Discursos, ceremonia de los anillos, banda roja: el tramo más tranquilo de la noche |
-| Takı | Los invitados se acercan y entregan su regalo de forma visible |
-| Comida | Más tarde de lo que haría esperar un programa alemán |
-| Programa de baile | Halay, Roman Havası, temas turcos e internacionales alternándose |
-| Final de la noche | Normalmente mucho más tarde que en una celebración alemana |
+| Llegada | saludar a los padres en la entrada, buscar sitio |
+| Entrada de la pareja | levantarse, aplaudir, dejar libre el paso |
+| Primer baile | mirar hasta que inviten a todos |
+| Comida y discursos | quedarse en la mesa |
+| Halay | unirse al final de la fila |
+| Takı | hacer cola, felicitar, entregar el sobre |
+| Tarta | acercarse, fotos desde la segunda fila |
+| Despedida | unas palabras a la pareja y a los padres |
 
-El orden varía de una familia a otra. Si es su primera vez, el punto de referencia más sencillo es
-la presentación: con una lista de invitados mixta, los avisos suelen hacerse en alemán y en turco.
+## ¿Cómo se baila el halay si es la primera vez?
 
-## La entrada: el momento que nadie debería perderse
+1. Pónganse al final. Delante, alguien marca los pasos con un pañuelo.
+2. Den el meñique o la mano a quien tengan al lado.
+3. Miren los pies de los vecinos y den pasos cortos.
+4. Quédense dos o tres vueltas. El dibujo se repite.
 
-La entrada de la pareja es el primer gran punto álgido de la noche y se escenifica a propósito:
-música propia, a menudo un elemento en directo y luz a lo largo del recorrido hasta el escenario.
-En muchas familias, antes hay un punto propio del programa: el gelin çıkarma, el momento en que se
-recoge a la novia en la casa familiar o se la conduce al salón.
+Hay muchas variantes regionales y tampoco los invitados turcos las conocen todas. Si alguien les
+tiende la mano, es una invitación. Decir que no con una sonrisa también está bien.
 
-Para los invitados significa: estar a tiempo en el salón, ponerse de pie, dejar libre el pasillo
-central y no cruzarse en la línea del fotógrafo. Las fotos con el móvil son bienvenidas casi en
-todas partes, desde la segunda fila.
+## ¿Qué se le dice a la pareja?
 
-## El regalo: cómo funciona el takı
+| Turco | Significado | Para quién |
+|---|---|---|
+| Tebrikler | felicidades | cualquiera |
+| Allah mesut etsin | que Dios los haga felices | la pareja |
+| Bir yastıkta kocayın | envejezcan juntos, literalmente en una misma almohada | la pareja |
+| Hayırlı olsun | que traiga cosas buenas | los padres |
 
-En una boda alemana, el sobre desaparece discretamente en una caja. En una boda turca, entregar el
-regalo es un punto propio del programa: el takı. La pareja se coloca delante, los invitados se
-acercan de uno en uno, en pareja o en familia, y el regalo se entrega de forma visible:
-tradicionalmente dinero, u oro prendido en una cinta sobre el vestido y el traje. La presentación
-suele acompañar este tramo.
+Un simple felicidades es igual de bienvenido.
 
-Lo que significa en la práctica:
+## Comida y alcohol
 
-- **El dinero en sobre y el oro son ambos normales.** Un regalo convencional es la excepción.
-- **No existe una tabla de importes**, y nadie desde fuera puede elaborar una de forma creíble.
-  Oriéntese por lo cercana que sea su relación con la familia.
-- **Escriba su nombre en el sobre de antemano.** Con una lista de invitados larga, ese nombre es
-  la única oportunidad de la pareja de darle las gracias personalmente después.
-- **Espere al momento.** Entregar el regalo en la mesa entre medias es bienintencionado, pero quita
-  sentido al ritual.
+Lo decide cada familia. Si no hay vino en la mesa, no lo pidan. Las familias musulmanas no suelen
+servir cerdo. Avisen de alergias o de una dieta vegetariana al confirmar la asistencia.
 
-El momento del takı es público, pero cálido: la atención está en la pareja, no en ningún sobre
-concreto.
+## Preguntas frecuentes
 
-## Vestimenta: lo que se lleva realmente
+### ¿Se puede ir uno antes?
 
-Las bodas turcas suelen ser más formales que una celebración alemana media. Un traje o una
-chaqueta oscura con pantalón, un vestido o un traje pantalón elegante son la opción segura. Hay
-dos puntos que se repiten una y otra vez:
+Sí. Muchos mayores y familias con niños se marchan después del takı o de la tarta. Despídanse antes.
 
-- **El blanco queda reservado para la novia**: la misma regla que en una boda alemana.
-- **Lo conservadora que sea la vestimenta varía considerablemente de una familia a otra.** Si no
-  conoce bien a la familia, una elección clásicamente formal siempre es una apuesta segura.
+### ¿Se puede ir con niños?
 
-Más importante que el corte de un vestido: unos zapatos cómodos. El baile dura mucho y empieza
-antes de lo que suelen esperar los invitados alemanes.
+Casi siempre. Si en la invitación solo aparece su nombre, pregunten, porque se cuentan los
+cubiertos.
 
-## Halay para principiantes: le van a sacar a bailar
+### ¿Hay que llevar un regalo a la noche de la henna?
 
-El halay es un baile en cadena: los bailarines se enlazan por el meñique o sostienen un pañuelo y
-se mueven en línea o en un círculo abierto, guiados por una persona a la cabeza que marca el tempo
-y las figuras. Es un baile comunitario, y precisamente por eso, en algún momento, alguien le
-tenderá la mano. Es una invitación, no un desafío.
-
-Un plan de supervivencia sincero para el paso básico:
-
-1. **Únase al final de la cadena**, no en medio. Ahí el paso es más sencillo.
-2. **Fíjese en los pies de la persona que está dos puestos por delante**, no en los suyos.
-3. **Dé pasos pequeños.** El patrón básico se desplaza sobre todo hacia un lado, lleva un acento
-   en el ritmo y se repite.
-4. **No intente dirigir.** Las figuras, los cambios de tempo y el final vienen todos de la cabeza
-   de la cadena.
-5. **Dese dos o tres vueltas.** Después, el patrón suele estar lo bastante asentado.
-
-No existe un único paso de halay: las variantes regionales difieren en la secuencia de pasos y en
-el tempo. Para un invitado sin conocimientos previos es un alivio: los invitados turcos tampoco
-bailan todas las variantes a ciegas.
-
-## Etiqueta: lo que se recibe bien y lo que no
-
-| Se recibe bien | Mejor evitarlo |
-|---|---|
-| Llegar a la hora de inicio anunciada | Presentarse poco antes de la comida |
-| Saludar brevemente a los padres de ambos lados | Saludar solo a la pareja y seguir de largo |
-| Esperar su turno en el takı | Entregar el sobre en la mesa entre medias |
-| Sumarse al baile aunque no conozca los pasos | Quedarse sentado ostensiblemente toda la noche |
-| Fotografiar desde la segunda fila | Meterse en el pasillo central durante la entrada |
-| Hacer con educación una petición musical en la mesa del DJ | Insistir varias veces o acudir a la mesa en mitad de la ceremonia |
-
-Dos preguntas surgen con especial frecuencia. Si se sirve alcohol es decisión de la familia y
-cambia de una celebración a otra: lo que hay en la mesa es la respuesta. Y no conocer a todo el
-mundo es normal: la familia extensa y el círculo amplio de conocidos forman parte de la lista con
-toda naturalidad.
-
-## Si además hay una kına gecesi
-
-Algunas invitaciones incluyen una segunda velada: la kına gecesi, normalmente la noche anterior,
-tradicionalmente una celebración de mujeres y hoy abierta a todos los invitados en muchas
-familias. Empieza de forma más emotiva y más lenta que la propia boda: la entrada de la novia y el
-ritual de la henna están en el centro, y después la velada pasa a ser una fiesta. Es una
-celebración independiente, no un anticipo más pequeño de la boda. Si allí se acostumbra un regalo
-aparte, lo mejor es aclararlo con quien le transmitió la invitación.
-
-## Conclusión
-
-Ser invitado a una boda turca no requiere conocimientos especiales, solo tres cosas: llegar a
-tiempo, tener el regalo preparado para el momento del takı y no evitar la pista de baile. Todo lo
-demás se explica solo a lo largo de la noche, no en último lugar gracias a una presentación que
-anuncia cada punto del programa en los dos idiomas. Quien planifique una celebración así
-encontrará en la visión general de bodas y eventos y en la página sobre bodas turcas en Stuttgart
-el punto de partida natural.
+Depende de la familia. Pregunten a una amiga o a una hermana de la novia.
 `.trim();
 
 export const tuerkischeHochzeitAlsGastFr = `
-## Pourquoi un mariage turc se vit différemment
+Vous n’avez rien de spécial à savoir. Habillez-vous pour la fête, apportez de l’argent ou de l’or
+dans une enveloppe à votre nom et rejoignez le bout de la ligne quand le halay commence. Chaque
+famille a ses usages. En cas de doute, demandez à la personne qui vous a invité.
 
-Quand on est invité pour la première fois à un mariage turc ou germano-turc, on le remarque
-généralement dès l'entrée dans la salle : la soirée suit un autre arc qu'une fête allemande classique.
-Plus d'invités, plus de cérémonie, beaucoup plus de danse, et un programme construit autour de
-moments plutôt que d'horaires fixes. Personne n'attend de connaissances préalables. Il est toutefois
-utile de connaître les éléments qui reviennent : on ne devine plus alors quand se passe quelque chose
-d'important.
+## Que porter à un mariage turc ?
 
-Une précision d'abord : « le » mariage turc n'existe pas. Les familles de régions différentes, et
-plus ou moins attachées à la tradition, font la fête de manière sensiblement différente. Ce qui suit
-décrit ce qui est courant, pas ce qui est obligatoire.
+Une tenue de fête. Un costume ou une veste convient, tout comme une robe, une combinaison ou un
+ensemble élégant. Dans la salle, on est souvent plus habillé que vous ne l’imaginez.
 
-## La soirée du point de vue de l'invité
+- Le blanc est réservé à la mariée.
+- Dans une famille pratiquante, mieux vaut couvrir les épaules et les genoux. Un foulard n’est en
+  général pas attendu des invitées dans la salle.
+- Si une partie a lieu à la mosquée, tout le monde se déchausse et les femmes couvrent leurs
+  cheveux.
+- Prenez des chaussures pour danser.
+- Pour la kına, la soirée du henné, beaucoup choisissent le rouge ou des couleurs vives.
 
-| Moment | Ce à quoi les invités peuvent s'attendre |
+## Combien d’argent offrir ?
+
+Il n’existe pas de montant fixe. Donnez ce que vous donneriez au mariage d’une autre personne aussi
+proche. L’usage est de glisser des billets dans une enveloppe. Pour offrir de l’or, un bijoutier
+turc vend de petites pièces, par exemple un çeyrek.
+
+Écrivez votre nom sur l’enveloppe, le couple pourra ainsi vous remercier. Les cadeaux pour la maison
+sont rares. Renseignez-vous d’abord.
+
+## Qu’est-ce que le takı ?
+
+Takı veut dire bijou. C’est aussi le nom du moment où les invités remettent leur cadeau. Le couple
+se tient devant, les invités font la queue, félicitent et donnent l’enveloppe, ou épinglent de l’or
+et des billets sur un ruban. Une photo suit.
+
+Dans certaines familles, quelqu’un lit les noms et les cadeaux au micro. C’est une façon de
+remercier. Gardez donc votre enveloppe jusque-là au lieu de la déposer à l’entrée.
+
+## À quelle heure arriver ?
+
+Demandez deux horaires : l’ouverture de la salle et l’entrée du couple. Une heure les sépare
+souvent. Arrivez une demi-heure avant l’entrée. Le repas vient en général après, un encas dans
+l’après-midi est donc une bonne idée.
+
+## La soirée en un coup d’œil
+
+| Moment | Ce que vous faites |
 |---|---|
-| Arrivée | Accueil par la famille, la salle se remplit peu à peu |
-| Entrée du couple | Sa propre musique, souvent un élément live, tout le monde debout applaudit |
-| Partie cérémonielle | Discours, cérémonie des bagues, ruban rouge : la séquence la plus calme de la nuit |
-| Takı | Les invités s'avancent et remettent leur cadeau de façon visible |
-| Repas | Plus tard que ne le laisserait penser un déroulé allemand |
-| Programme de danse | Halay, Roman Havası, titres turcs et internationaux en alternance |
-| Fin de soirée | Généralement bien plus tard que lors d'une fête allemande |
+| Arrivée | saluer les parents à l’entrée, trouver sa place |
+| Entrée du couple | se lever, applaudir, laisser le passage libre |
+| Première danse | regarder jusqu’à ce que tous soient invités |
+| Repas et discours | rester à table |
+| Halay | rejoindre le bout de la ligne |
+| Takı | faire la queue, féliciter, remettre l’enveloppe |
+| Gâteau | s’approcher, photos depuis le deuxième rang |
+| Départ | un mot au couple et aux parents |
 
-L'ordre varie d'une famille à l'autre. Si c'est votre première fois, le repère le plus simple est
-l'animation : avec une liste d'invités mixte, les annonces se font normalement en allemand et en turc.
+## Comment danser le halay sans l’avoir appris ?
 
-## L'entrée : le moment à ne pas manquer
+1. Placez-vous tout au bout. Devant, une personne donne les pas avec un mouchoir.
+2. Prenez le petit doigt ou la main de votre voisin.
+3. Observez les pieds à côté de vous et faites de petits pas.
+4. Restez deux ou trois tours. Le motif se répète.
 
-L'entrée du couple est le premier grand temps fort de la soirée et elle est délibérément mise en scène
-: sa propre musique, souvent un élément live et de la lumière le long du chemin vers la scène. Dans de
-nombreuses familles, un moment distinct du programme la précède : le gelin çıkarma, le moment où l'on
-va chercher la mariée dans la maison familiale ou où on la conduit dans la salle.
+Il existe de nombreuses variantes régionales, et les invités turcs ne les connaissent pas toutes non
+plus. Si quelqu’un vous tend la main, c’est une invitation. Refuser d’un signe de tête amical ne
+vexe personne.
 
-Pour les invités, cela signifie : être dans la salle à temps, se lever, laisser l'allée centrale
-libre et ne pas se mettre dans le champ du photographe. Les photos au téléphone sont bienvenues
-presque partout, depuis le deuxième rang.
+## Que dire aux mariés ?
 
-## Le cadeau : comment fonctionne le takı
+| Turc | Sens | À qui |
+|---|---|---|
+| Tebrikler | félicitations | à tous |
+| Allah mesut etsin | que Dieu vous rende heureux | au couple |
+| Bir yastıkta kocayın | vieillissez ensemble, mot à mot sur un même oreiller | au couple |
+| Hayırlı olsun | que cela apporte du bien | aux parents |
 
-Lors d'un mariage allemand, l'enveloppe disparaît discrètement dans une boîte. Lors d'un mariage turc,
-la remise du cadeau est un moment du programme à part entière : le takı. Le couple se tient devant,
-les invités s'avancent seuls, en couple ou en famille, et le cadeau est remis de façon visible :
-traditionnellement de l'argent, ou de l'or épinglé à un ruban sur la robe et le costume. L'animation
-accompagne souvent cette séquence.
+De simples félicitations en français font tout autant plaisir.
 
-Concrètement :
+## Repas et alcool
 
-- **L'argent en enveloppe et l'or sont tous deux normaux.** Un cadeau classique est l'exception.
-- **Il n'existe pas de barème de montants**, et personne d'extérieur ne peut en établir un de façon
-  crédible. Fiez-vous à votre degré de proximité avec la famille.
-- **Écrivez votre nom sur l'enveloppe à l'avance.** Avec une longue liste d'invités, ce nom est la
-  seule possibilité pour le couple de vous remercier personnellement ensuite.
-- **Attendez le moment prévu.** Remettre le cadeau à table entre-temps part d'une bonne intention,
-  mais retire son sens au rituel.
+Chaque famille décide. S’il n’y a pas de vin sur la table, n’en demandez pas. Les familles
+musulmanes ne servent en général pas de porc. Signalez une allergie ou un régime végétarien en
+répondant à l’invitation.
 
-Le moment du takı est public, mais chaleureux : l'attention porte sur le couple, pas sur une enveloppe
-en particulier.
+## Questions fréquentes
 
-## La tenue : ce que l'on porte vraiment
+### Peut-on partir plus tôt ?
 
-Les mariages turcs sont généralement plus habillés qu'une fête allemande moyenne. Un costume ou une
-veste sombre avec pantalon, une robe ou un tailleur-pantalon élégant sont le choix sûr. Deux points
-reviennent sans cesse :
+Oui. Beaucoup d’aînés et de familles avec enfants partent après le takı ou le gâteau. Dites
+simplement au revoir.
 
-- **Le blanc reste réservé à la mariée** : la même règle que lors d'un mariage allemand.
-- **Le degré de conservatisme de la tenue varie considérablement d'une famille à l'autre.** Si vous
-  connaissez mal la famille, un choix classique et habillé est toujours une valeur sûre.
+### Les enfants sont-ils les bienvenus ?
 
-Plus important que la coupe d'une robe : des chaussures confortables. La danse dure longtemps et
-commence plus tôt que ne s'y attendent généralement les invités allemands.
+Le plus souvent, oui. Si seul votre nom figure sur l’invitation, posez la question, car les couverts
+sont comptés.
 
-## Le halay pour débutants : on vous y entraînera
+### Faut-il un cadeau pour la soirée du henné ?
 
-Le halay est une danse en chaîne : les danseurs se tiennent par le petit doigt ou tiennent un foulard
-et avancent en ligne ou en cercle ouvert, menés par une personne en tête qui donne le tempo et les
-figures. C'est une danse collective, et c'est précisément pour cela qu'à un moment donné, quelqu'un
-vous tendra la main. C'est une invitation, pas un défi.
-
-Un plan de survie honnête pour le pas de base :
-
-1. **Rejoignez la fin de la chaîne**, pas le milieu. C'est là que le pas est le plus simple.
-2. **Regardez les pieds de la personne située deux places devant vous**, pas les vôtres.
-3. **Faites de petits pas.** Le motif de base se déplace surtout latéralement, porte un accent dans le
-   rythme et se répète.
-4. **N'essayez pas de mener.** Les figures, les changements de tempo et la fin viennent tous de la
-   tête de la chaîne.
-5. **Laissez-vous deux ou trois tours.** Ensuite, le motif est généralement assez bien acquis.
-
-Il n'existe pas un seul pas de halay : les variantes régionales diffèrent par l'enchaînement des pas
-et le tempo. Pour un invité sans connaissances préalables, c'est un soulagement : les invités turcs ne
-dansent pas non plus toutes les variantes les yeux fermés.
-
-## Les usages : ce qui est bien perçu et ce qui ne l'est pas
-
-| Bien perçu | Plutôt à éviter |
-|---|---|
-| Arriver à l'heure de début annoncée | Arriver juste avant le repas |
-| Saluer brièvement les parents des deux côtés | Saluer seulement le couple puis passer son chemin |
-| Attendre son tour au takı | Remettre l'enveloppe à table entre-temps |
-| Se joindre à la danse même sans connaître les pas | Rester ostensiblement assis toute la soirée |
-| Photographier depuis le deuxième rang | S'avancer dans l'allée centrale pendant l'entrée |
-| Faire poliment une demande musicale à la régie | Insister plusieurs fois, ou aller à la régie en pleine cérémonie |
-
-Deux questions reviennent particulièrement souvent. Le service d'alcool est une décision de la famille
-et varie d'une fête à l'autre : ce qui est sur la table vous donne la réponse. Et ne pas connaître
-tout le monde est normal : la famille élargie et le cercle plus large des connaissances font
-naturellement partie de la liste.
-
-## S'il y a aussi une kına gecesi
-
-Certaines invitations portent sur une deuxième soirée : la kına gecesi, généralement la veille,
-traditionnellement une fête de femmes et aujourd'hui ouverte à tous les invités dans de nombreuses
-familles. Elle commence de façon plus émouvante et plus lente que le mariage lui-même : l'entrée de la
-mariée et le rituel du henné sont au centre, puis la soirée bascule dans la fête. C'est une fête à
-part entière, pas un avant-goût réduit du mariage. Pour savoir si un cadeau distinct y est d'usage, le
-mieux est de demander à la personne qui vous a transmis l'invitation.
-
-## Conclusion
-
-Être invité à un mariage turc ne demande aucune connaissance particulière, seulement trois choses :
-arriver à l'heure, avoir le cadeau prêt pour le moment du takı et ne pas éviter la piste de danse. Tout
-le reste s'explique de lui-même au fil de la soirée, notamment grâce à une animation qui annonce
-chaque moment du programme dans les deux langues. Pour planifier une telle fête, la vue d'ensemble
-mariages et événements et la page consacrée aux mariages turcs à Stuttgart sont le point de départ
-naturel.
+Cela dépend de la famille. Demandez à une amie ou à une sœur de la mariée.
 `.trim();
 
 export const tuerkischeHochzeitAlsGastNl = `
-## Waarom een Turkse bruiloft anders aanvoelt
+U hoeft niets bijzonders te kunnen. Kleed u feestelijk, neem geld of goud mee in een envelop met uw
+naam en doe achteraan mee als de halay begint. Families vieren verschillend. Twijfelt u, vraag het
+dan aan degene die u heeft uitgenodigd.
 
-Wie voor het eerst op een Turkse of Duits-Turkse bruiloft is uitgenodigd, merkt het meestal zodra hij of
-zij de zaal binnenstapt: de avond volgt een andere boog dan een gewoon Duits feest. Meer gasten, meer
-ceremonie, veel meer dansen en een draaiboek dat rond momenten in plaats van vaste kloktijden is
-opgebouwd. Niemand verwacht voorkennis. Het helpt wel om de terugkerende bouwstenen te kennen: dan hoeft
-u niet te raden wanneer er iets belangrijks gebeurt.
+## Wat trekt u aan op een Turkse bruiloft?
 
-Eerst een kanttekening: «de» Turkse bruiloft bestaat niet. Families uit verschillende regio's, en met
-een verschillende mate van traditie, vieren merkbaar anders. Wat volgt beschrijft wat gebruikelijk is,
-niet wat verplicht is.
+Netjes en feestelijk. Een pak of colbert is goed, net als een jurk, een jumpsuit of een elegante
+broek met blouse. De zaal is vaak chiquer gekleed dan u gewend bent.
 
-## De avond vanuit het oogpunt van de gast
+- Wit is voor de bruid.
+- Is de familie gelovig, dan zijn bedekte schouders en knieën een goede keuze. Een hoofddoek wordt
+  in de zaal meestal niet verwacht.
+- Is er een deel in de moskee, dan gaan de schoenen uit en bedekken vrouwen hun haar.
+- Neem schoenen waarin u kunt dansen.
+- Voor de kına, de hennaavond, kiezen velen rood of andere warme kleuren.
 
-| Moment | Wat gasten kunnen verwachten |
+## Hoeveel geld geeft u?
+
+Er is geen vast bedrag. Geef wat u ook zou geven bij een andere bruiloft van iemand die u even na
+staat. Contant geld in een envelop is gewoon. Wie goud wil geven, koopt bij een Turkse juwelier een
+kleine gouden munt, bijvoorbeeld een çeyrek.
+
+Zet uw naam op de envelop, dan kan het paar u later bedanken. Cadeaus voor in huis zijn zeldzaam.
+Vraag er eerst naar.
+
+## Wat is takı?
+
+Takı betekent sieraad. Zo heet ook het deel van de avond waarin gasten hun geschenk geven. Het paar
+staat vooraan, de gasten vormen een rij, feliciteren en geven de envelop af. Goud en biljetten
+worden vaak aan een lint gespeld. Daarna volgt een foto.
+
+Soms leest iemand namen en geschenken voor door de microfoon. Dat is bedoeld als dank. Bewaar uw
+envelop dus tot dit moment en geef hem niet al bij de deur af.
+
+## Hoe laat moet u er zijn?
+
+Vraag naar twee tijden: wanneer gaat de zaal open en wanneer komt het paar binnen? Daar zit vaak een
+uur tussen. Kom een halfuur voor de binnenkomst. Het eten volgt meestal pas daarna, dus een hapje
+vooraf kan geen kwaad.
+
+## De avond in het kort
+
+| Moment | Wat u doet |
 |---|---|
-| Aankomst | Begroeting door de familie, de zaal loopt langzaam vol |
-| Binnenkomst van het paar | Eigen muziek, vaak een live-element, iedereen staat en applaudisseert |
-| Ceremonieel deel | Toespraken, ringceremonie, rode sjerp: het rustigste deel van de avond |
-| Takı | Gasten komen naar voren en overhandigen hun cadeau zichtbaar |
-| Eten | Later dan een Duits draaiboek zou doen verwachten |
-| Dansprogramma | Halay, Roman Havası, Turkse en internationale nummers afwisselend |
-| Afsluiting | Meestal veel later dan bij een Duits feest |
+| Aankomst | de ouders bij de ingang begroeten, een plaats zoeken |
+| Binnenkomst van het paar | opstaan, klappen, het pad vrijlaten |
+| Eerste dans | kijken tot iedereen wordt uitgenodigd |
+| Eten en toespraken | aan tafel blijven |
+| Halay | achteraan in de rij aansluiten |
+| Takı | in de rij staan, feliciteren, envelop geven |
+| Taart | dichterbij komen, foto’s vanaf de tweede rij |
+| Afscheid | even naar het paar en de ouders |
 
-De volgorde verschilt per familie. Als het uw eerste keer is, is de presentatie het eenvoudigste
-houvast: bij een gemengde gastenlijst worden aankondigingen normaal in het Duits en Turks gedaan.
+## Hoe danst u de halay als u hem niet kent?
 
-## De binnenkomst: het moment dat niemand mag missen
+1. Ga achteraan staan. Vooraan geeft iemand met een doek de passen aan.
+2. Pak de pink of de hand van uw buur.
+3. Let op de voeten naast u en maak kleine passen.
+4. Blijf een paar rondes. Het patroon herhaalt zich.
 
-De binnenkomst van het paar is het eerste grote hoogtepunt van de avond en wordt bewust geënsceneerd:
-eigen muziek, vaak een live-element en licht langs de route naar het podium. In veel families gaat er
-een apart programmaonderdeel aan vooraf: de gelin çıkarma, het moment waarop de bruid bij haar
-ouderlijk huis wordt opgehaald of de zaal in wordt geleid.
+Ook Turkse gasten kennen niet elke variant. Pakt iemand uw hand, dan is dat een uitnodiging.
+Vriendelijk nee schudden mag.
 
-Voor gasten betekent dat: op tijd in de zaal zijn, opstaan, het middenpad vrijhouden en niet in het
-beeld van de fotograaf gaan staan. Foto's met de telefoon zijn bijna overal welkom, vanaf de tweede rij.
+## Wat zegt u tegen het bruidspaar?
 
-## Het cadeau: hoe takı werkt
+| Turks | Betekenis | Voor wie |
+|---|---|---|
+| Tebrikler | gefeliciteerd | iedereen |
+| Allah mesut etsin | moge God jullie gelukkig maken | het paar |
+| Bir yastıkta kocayın | word samen oud, letterlijk op één kussen | het paar |
+| Hayırlı olsun | moge het goed brengen | de ouders |
 
-Op een Duitse bruiloft verdwijnt de envelop discreet in een doos. Op een Turkse bruiloft is het
-overhandigen van het cadeau een eigen programmaonderdeel: takı. Het paar staat vooraan, gasten komen
-een voor een, als stel of als familie naar voren, en het cadeau wordt zichtbaar overhandigd:
-traditioneel geld, of goud dat aan een lint op de jurk en het pak wordt gespeld. De presentatie
-begeleidt dit deel vaak.
+Gewoon gefeliciteerd zeggen is net zo welkom.
 
-Wat dat in de praktijk betekent:
+## Eten en alcohol
 
-- **Geld in een envelop en goud zijn allebei normaal.** Een gewoon cadeau is de uitzondering.
-- **Er bestaat geen bedragentabel**, en niemand van buitenaf kan er geloofwaardig een opstellen. Laat u
-  leiden door hoe dicht u bij de familie staat.
-- **Schrijf uw naam vooraf op de envelop.** Bij een grote gastenlijst is die naam de enige kans van het
-  paar om u achteraf persoonlijk te bedanken.
-- **Wacht op het moment.** Het cadeau tussendoor aan tafel overhandigen is goed bedoeld, maar haalt de
-  betekenis uit het ritueel.
+Elke familie beslist dat zelf. Staat er geen wijn op tafel, vraag er dan niet naar. Varkensvlees is
+er bij islamitische families meestal niet. Geef allergieën of vegetarische wensen door als u uw
+komst bevestigt.
 
-Het takı-moment is openbaar, maar warm: de aandacht ligt bij het paar, niet bij een afzonderlijke envelop.
+## Veelgestelde vragen
 
-## Kledingvoorschrift: wat mensen echt dragen
+### Mag u eerder weggaan?
 
-Turkse bruiloften zijn meestal formeler dan een gemiddeld Duits feest. Een pak of een donker colbert met
-pantalon, een jurk of een nette broekpak zijn de veilige keuze. Twee punten komen steeds terug:
+Ja. Veel ouderen en gezinnen met kinderen gaan na de takı of na de taart. Neem even afscheid.
 
-- **Wit blijft voorbehouden aan de bruid**: dezelfde regel als op een Duitse bruiloft.
-- **Hoe conservatief het kledingvoorschrift is, verschilt sterk per familie.** Als u de familie niet goed
-  kent, is een klassiek formele keuze altijd veilig.
+### Zijn kinderen welkom?
 
-Belangrijker dan de snit van een jurk: comfortabele schoenen. Er wordt lang gedanst, en het begint
-eerder dan Duitse gasten meestal verwachten.
+Meestal wel. Staat alleen uw naam op de uitnodiging, vraag het dan na.
 
-## Halay voor beginners: u wordt erbij gehaald
+### Geeft u ook iets op de hennaavond?
 
-Halay is een kettingdans: dansers haken hun pinken in elkaar of houden een doek vast en bewegen in een
-rij of open kring, geleid door één persoon vooraan die het tempo en de figuren bepaalt. Het is een
-gezamenlijke dans, en juist daarom pakt iemand op een gegeven moment uw hand. Dat is bedoeld als
-uitnodiging, niet als uitdaging.
-
-Een eerlijk overlevingsplan voor de basispas:
-
-1. **Sluit aan het einde van de ketting aan**, niet in het midden. Daar is de pas het eenvoudigst.
-2. **Kijk naar de voeten van de persoon twee plaatsen voor u**, niet naar uw eigen voeten.
-3. **Maak kleine passen.** Het basispatroon beweegt vooral zijwaarts, heeft één accent in het ritme en
-   herhaalt zich.
-4. **Probeer niet te leiden.** Figuren, tempowisselingen en het einde komen allemaal van de kop van de
-   ketting.
-5. **Geef het twee of drie rondes.** Daarna zit het patroon meestal goed genoeg.
-
-Er bestaat geen enkele halaypas: regionale varianten verschillen in pasvolgorde en tempo. Voor een gast
-zonder voorkennis is dat een opluchting: ook Turkse gasten dansen niet elke variant blind.
-
-## Etiquette: wat goed valt en wat niet
-
-| Valt goed | Beter vermijden |
-|---|---|
-| Op de aangekondigde begintijd aankomen | Kort voor het eten binnenkomen |
-| Kort de ouders aan beide kanten begroeten | Alleen het paar begroeten en doorlopen |
-| Op uw beurt wachten bij de takı | De envelop tussendoor aan tafel overhandigen |
-| Meedansen, ook zonder de passen te kennen | De hele avond opvallend blijven zitten |
-| Fotograferen vanaf de tweede rij | Tijdens de binnenkomst het middenpad op stappen |
-| Eén muziekverzoek beleefd bij de draaitafel doen | Herhaaldelijk vragen, of midden in de ceremonie naar de draaitafel gaan |
-
-Twee vragen komen bijzonder vaak voor. Of er alcohol wordt geschonken, is de beslissing van de familie en
-verschilt per feest: wat er op tafel staat, is het antwoord. En niet iedereen kennen is normaal: de
-uitgebreide familie en de bredere kennissenkring horen vanzelfsprekend op de lijst.
-
-## Als er ook een kına gecesi is
-
-Sommige uitnodigingen gelden voor een tweede avond: de kına gecesi, meestal de avond ervoor,
-traditioneel een vrouwenfeest en tegenwoordig in veel families open voor alle gasten. Die begint
-emotioneler en langzamer dan de bruiloft zelf: de binnenkomst van de bruid en het hennaritueel staan
-centraal, waarna de avond overgaat in een feest. Het is een zelfstandig feest, geen kleinere voorproef
-van de bruiloft. Of daar een apart cadeau gebruikelijk is, vraagt u het best na bij degene die de
-uitnodiging heeft doorgegeven.
-
-## Conclusie
-
-Gast zijn op een Turkse bruiloft vraagt geen specialistische kennis, maar drie dingen: op tijd komen, het
-cadeau klaar hebben voor het takı-moment en de dansvloer niet ontwijken. Al het andere wijst zich in de
-loop van de avond vanzelf, niet in de laatste plaats door een presentatie die elk programmaonderdeel in
-beide talen aankondigt. Wie zo'n feest plant, vindt in het overzicht van bruiloften en evenementen en de
-pagina over Turkse bruiloften in Stuttgart het logische vertrekpunt.
+Dat verschilt per familie. Vraag het aan een vriendin of zus van de bruid.
 `.trim();
 
 export const tuerkischeHochzeitAlsGastPost: BlogPost = {
@@ -813,8 +627,8 @@ export const tuerkischeHochzeitAlsGastPost: BlogPost = {
   publishedAt: '2026-08-23',
   updatedAt: '2026-08-23',
   tags: ['tuerkische-hochzeit', 'gaeste', 'etikette', 'halay', 'dresscode'],
-  readingTimeMinutes: 5,
-  links: ['/tuerkischer-dj-stuttgart', '/hochzeit-events'],
+  readingTimeMinutes: 4,
+  links: ['/tuerkische-hochzeit', '/deutsch-tuerkische-hochzeit', '/hochzeit-events'],
   relatedAnswers: ['halay-repertoire', 'timeline-diff', 'bilingual-hosting'],
   relatedCities: ['esslingen', 'ludwigsburg'],
   relatedPosts: [
@@ -824,74 +638,80 @@ export const tuerkischeHochzeitAlsGastPost: BlogPost = {
   ],
   translations: {
     de: {
-      title: 'Als Gast auf einer türkischen Hochzeit: Ablauf, Geschenk, Halay',
+      title: 'Als Gast auf einer türkischen Hochzeit: Kleidung, Geschenk, Halay',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Als Gast auf einer türkischen Hochzeit brauchen Sie kein Spezialwissen, aber drei Orientierungspunkte: den Taki-Moment, an dem das Geschenk sichtbar überreicht wird, einen Dresscode, der festlicher ausfällt als gewohnt, und einen Halay-Grundschritt, in den Sie irgendwann hineingezogen werden. Dieser Guide erklärt den Abend aus Gästesicht.',
+        'Festlich anziehen, Geld oder Gold im beschrifteten Umschlag mitbringen, zur Takı nach vorn gehen und beim Halay am Ende der Reihe mitlaufen: Viel mehr müssen Sie als Gast auf einer türkischen Hochzeit nicht wissen.',
       body: tuerkischeHochzeitAlsGastDe,
       seo: {
-        metaTitle: 'Türkische Hochzeit als Gast: Etikette | DJ Veys',
+        metaTitle: 'Türkische Hochzeit als Gast: Kleidung & Geschenk | DJ Veys',
         metaDescription:
-          'Zu einer türkischen Hochzeit eingeladen? Ablauf, Taki und Geschenk, Dresscode, Halay-Grundschritt und Etikette — was Gäste vorher wissen sollten.',
+          'Eingeladen zu einer türkischen Hochzeit? Was Sie anziehen, wie viel Geld passt, wie die Takı abläuft und wie Sie beim Halay mitkommen.',
       },
     },
     tr: {
       slug: 'turk-dugunune-katilan-alman-misafirler',
-      title: 'Türk düğününe giden Alman misafirler: bilinmesi gerekenler',
+      title: 'Alman misafirlere Türk düğünü nasıl anlatılır?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Karma bir davetli listesinde Alman misafirler akışı bilmedikleri için çekingen kalır: takının ne zaman ve nasıl yapıldığı, kıyafetin ne kadar şık olması gerektiği, halaya girmenin şart olup olmadığı. Bu rehber akşamı sırayla anlatıyor — okumak ya da davetlilere iletmek için.',
+        'Alman misafirlerinize saati, kıyafeti, takıyı ve halayı düğünden önce kısaca anlatın. Aşağıda cevaplar ve WhatsApp’tan gönderebileceğiniz Almanca bir metin var.',
       body: tuerkischeHochzeitAlsGastTr,
       seo: {
-        metaTitle: 'Alman Misafirlere Türk Düğünü Rehberi | DJ Veys',
+        metaTitle: 'Alman Misafirler İçin Türk Düğünü Rehberi | DJ Veys',
         metaDescription:
-          'Türk düğününe giden bir Alman misafir neyi bilmeli? Akış, takı, kıyafet, halayın temel adımı ve görgü kuralları tek tek açıklanıyor.',
+          'Alman misafirlerin en çok sorduğu beş şey: saat, kıyafet, takı miktarı, takı merasimi ve halay. WhatsApp’tan iletilecek Almanca hazır mesajla.',
       },
     },
     en: {
       slug: 'turkish-wedding-as-a-guest',
-      title: 'Invited to a Turkish wedding: a guest\'s guide',
+      title: 'A guest at a Turkish wedding: what to wear, what to give, how to join in',
+      updatedAt: '2026-12-31',
       excerpt:
-        'As a guest at a Turkish wedding you need no specialist knowledge, but three points of orientation: the taki moment, where the gift is presented visibly, a dress code that runs more formal than you may expect, and a basic halay step you will eventually be pulled into. This guide walks through the evening from the guest\'s side.',
+        'Dress up, bring money or gold in an envelope with your name on it and keep it until the takı. For the halay, join at the end of the line. You do not need to know more than that.',
       body: tuerkischeHochzeitAlsGastEn,
       seo: {
-        metaTitle: 'Turkish Wedding as a Guest: Guide | DJ Veys',
+        metaTitle: 'Turkish Wedding Guest Guide: Dress & Gifts | DJ Veys',
         metaDescription:
-          'Invited to a Turkish wedding? Running order, the taki gift moment, dress code, a basic halay step and etiquette explained for first-time guests.',
+          'Invited to a Turkish wedding? What to wear, how much to give, what takı means, when to arrive and how to join the halay without knowing the steps.',
       },
     },
     es: {
       slug: 'invitado-a-una-boda-turca',
-      title: 'Invitado a una boda turca: la guía para invitados',
+      title: 'Invitado a una boda turca: cómo vestir, qué regalar y cómo bailar',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Como invitado a una boda turca no necesita conocimientos especiales, pero sí tres puntos de orientación: el momento del takı, en el que el regalo se entrega de forma visible, una vestimenta más formal de lo que quizá espere y un paso básico de halay al que tarde o temprano le sacarán. Esta guía recorre la noche desde el lado del invitado.',
+        'Vayan de fiesta y lleven dinero u oro en un sobre con su nombre. Guárdenlo hasta el takı. En el halay, únanse por el final de la fila. No hace falta saber nada más.',
       body: tuerkischeHochzeitAlsGastEs,
       seo: {
-        metaTitle: 'Invitado a una boda turca: guía práctica | DJ Veys',
+        metaTitle: 'Invitado a una boda turca: ropa y regalo | DJ Veys',
         metaDescription:
-          'Invitado a una boda turca: entrada, takı y regalo, vestimenta, halay para principiantes y etiqueta.',
+          'Qué ponerse en una boda turca, cuánto dinero regalar, qué es el takı, a qué hora llegar y cómo unirse al halay sin conocer los pasos.',
       },
     },
     fr: {
       slug: 'invite-a-un-mariage-turc',
-      title: 'Invité à un mariage turc : le guide de l\'invité',
+      title: 'Invité à un mariage turc : que porter, qu’offrir et comment danser',
+      updatedAt: '2026-12-31',
       excerpt:
-        'En tant qu\'invité à un mariage turc, vous n\'avez besoin d\'aucune connaissance particulière, mais de trois repères : le moment du takı, où le cadeau est remis de façon visible, une tenue plus habillée que vous ne l\'imaginez peut-être, et un pas de halay de base dans lequel on finira par vous entraîner. Ce guide parcourt la soirée du point de vue de l\'invité.',
+        'Habillez-vous pour la fête et glissez de l’argent ou de l’or dans une enveloppe à votre nom. Gardez-la jusqu’au takı. Pour le halay, rejoignez le bout de la ligne. Rien d’autre n’est attendu.',
       body: tuerkischeHochzeitAlsGastFr,
       seo: {
-        metaTitle: 'Invité à un mariage turc : le guide pratique | DJ Veys',
+        metaTitle: 'Invité à un mariage turc : tenue, cadeau | DJ Veys',
         metaDescription:
-          'À quoi s\'attendre en tant qu\'invité à un mariage turc : entrée, takı et cadeau, tenue, halay pour débutants et usages.',
+          'Que porter à un mariage turc, combien offrir, qu’est-ce que le takı, à quelle heure arriver et comment rejoindre le halay sans connaître les pas.',
       },
     },
     nl: {
       slug: 'uitgenodigd-op-een-turkse-bruiloft',
-      title: 'Uitgenodigd op een Turkse bruiloft: een gids voor gasten',
+      title: 'Te gast op een Turkse bruiloft: kleding, cadeau en meedansen',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Als gast op een Turkse bruiloft heeft u geen specialistische kennis nodig, maar wel drie oriëntatiepunten: het takı-moment, waarop het cadeau zichtbaar wordt overhandigd, een kledingvoorschrift dat formeler is dan u misschien verwacht, en een basispas van de halay waar u vroeg of laat bij wordt gehaald. Deze gids loopt de avond door vanuit de gast.',
+        'Kleed u feestelijk en neem geld of goud mee in een envelop met uw naam. Geef die pas af bij de takı. Bij de halay sluit u achteraan aan. Meer voorkennis hebt u niet nodig.',
       body: tuerkischeHochzeitAlsGastNl,
       seo: {
-        metaTitle: 'Uitgenodigd op een Turkse bruiloft: de gids | DJ Veys',
+        metaTitle: 'Te gast op een Turkse bruiloft: kleding, cadeau | DJ Veys',
         metaDescription:
-          'Wat u als gast op een Turkse bruiloft kunt verwachten: binnenkomst, takı en cadeau, kleding, halay voor beginners en etiquette.',
+          'Uitgenodigd voor een Turkse bruiloft? Wat u aantrekt, wat u geeft, wat takı is, hoe laat u komt en hoe u meedoet met de halay zonder de passen te kennen.',
       },
     },
   },

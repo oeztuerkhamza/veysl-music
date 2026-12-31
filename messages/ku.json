@@ -11,12 +11,13 @@
     "guide": "Rêbername",
     "europe": "DJ li Ewropayê",
     "gallery": "Galerî",
-    "epk": "EPK",
+    "epk": "Veysel kî ye",
     "contact": "Têkilî",
     "booking": "Dîrokê bipirsin",
     "menu": "Menû",
     "close": "Bigirin",
-    "language": "Ziman"
+    "language": "Ziman",
+    "alsoIn": "Ev rûpel bi zimanên din"
   },
   "cta": {
     "primary": "Dîrokê bipirsin & teklîfê bistînin",
@@ -51,39 +52,39 @@
     },
     "services": {
       "title": "Dawet & Şahî — Xizmet | DJ Veys",
-      "description": "DJ ji bo dawet, nîşan, şeva henê, after-party û şahiyên şîrketan. Di her xizmetê de çi heye — bi zelalî hatiye ravekirin."
+      "description": "DJ ji bo şahiya şîrketê, gala û after-party li Stuttgartê, bi saz, gîtar an orkestraya zindî. Pêşkêşî bi Almanî, Tirkî û Îngilîzî."
     },
     "packages": {
-      "title": "Paket & Biha — DJ'ê dawetê | DJ Veys",
-      "description": "Sê paketên zelal ji bo dawet û şahiyan: berfirehî, saet, teknîk û ekstra bi carekê. Teklîfa taybet di nav 24 saetan de."
+      "title": "Biha û paketên DJ’ê dawetê li Stuttgartê | DJ Veys",
+      "description": "Sê paketên DJ’ê dawetê li Stuttgartê: saet, hejmara mêvanan û teknîk li ber hev. Teklîf piştî hevpeyvîna plansaziyê tê."
     },
     "weddings": {
-      "title": "Dawetên Rastîn — Referans & Mekan | DJ Veys",
-      "description": "Dawetên rastîn, meydanên govendê yên rastîn: klîpên referansê, gotinên cot û organîzatoran û mekanên me yên hevkar."
+      "title": "Dawetên rastîn — referans û salon | DJ Veys",
+      "description": "Dawetên rastîn ên DJ Veys bi dîrok, salon, hejmara mêvanan, vîdyo û wêneyan. Şahiyên ji 40 heta 350 mêvanî."
     },
     "music": {
       "title": "Muzîk & Set — Mîksên DJ'ê dawetê | DJ Veys",
       "description": "Setên dawet û şahiyan ji bo guhdarîkirinê: ji pêşwaziyê ber bi şîvê û peaktime ve. Almanî, tirkî, navneteweyî."
     },
     "process": {
-      "title": "Pêvajo & Pirsên pir têne kirin — DJ'ê dawetê | DJ Veys",
-      "description": "Ji hevpeyvîna yekem heta stranê dawî: pêvajo di çar gavan de û bersivên pirsên herî zêde derbarê rezervasyona DJ'î de."
+      "title": "Pêvajoya daweta bi DJ û pirsên pir tên kirin | DJ Veys",
+      "description": "Daweta bi DJ: ji hevpeyvîna yekem heta strana dawî di çar gavan de, û bersivên pirsên herî zêde yên li ser rezervekirina DJ."
     },
     "booking": {
       "title": "Dîrokê bipirsin & teklîfê bixwazin | DJ Veys",
-      "description": "Dîrokê binivîsin, valahiyê kontrol bikin, teklîfa bê mecbûrîyet bistînin — bersiv di nav 24 saetan de."
+      "description": "DJ ji bo daweta xwe: dîrokê hilbijêrin û bipirsin. Di nav 24 saetan de hûn dizanin ka ew roj vala ye. Bêyî mecbûriyet."
     },
     "gallery": {
-      "title": "Galerî & Vîdyo — DJ'ê dawetê | DJ Veys",
-      "description": "Wêne, aftermovie û reelsên ji dawet û şahiyan bi DJ Veys re – setên DJ, muzîka zindî ya bi saz û gîtarê û moderasyon di kar de."
+      "title": "Galerî: wêneyên DJ’ê dawetê | DJ Veys",
+      "description": "Wêneyên ji dawet û şahiyên bi DJ Veys ji Stuttgartê: maseya DJ li salonê, muzîkjenên zindî, saz, pêşkêşî û teknîk."
     },
     "epk": {
-      "title": "EPK & Hevkar — Press Kit | DJ Veys",
-      "description": "Jînenîgarî, wêneyên çapemeniyê, technical rider û mekanên hevkar ji bo daxistinê."
+      "title": "Veysel Durmuş – DJ û muzîkjen ji Stuttgartê | DJ Veys",
+      "description": "Kî li pişt DJ Veys e: Veysel Durmuş ji Stuttgartê, DJ, muzîkjenê zindî yê saz û gîtarê, pêşkêşî bi Almanî, Tirkî û Îngilîzî."
     },
     "contact": {
-      "title": "Têkilî — DJ Veys",
-      "description": "Rasterast bi WhatsApp, telefon an E-mailê. Em di nav 24 saetan de bersivê didin."
+      "title": "Têkilî — DJ’ê dawetê li Stuttgartê | DJ Veys",
+      "description": "DJ’ê dawetê li Stuttgartê bi WhatsApp, telefon an e-mailê. Di nav 24 saetan de hûn dizanin ka dîroka we vala ye."
     },
     "imprint": {
       "title": "Impressum | DJ Veys",
@@ -100,20 +101,20 @@
       "eyebrow": "DJ'ê dawetê · Muzîka zindî · Pêşkêşî",
       "title": "DJ'ê dawetê Stuttgart —",
       "titleAccent": "ew deng ku her kes wê ji bîr neke.",
-      "subtitle": "Ji nota yekem a pêşwaziyê heta stranê dawî yê saet çaran ê sibehê — şeveke bi rêzeke hunerî û meydaneke govendê ku tu carî vala nabe.",
-      "availability": "Dîrokên {year}an kêm dibin — valahiyê rasterast kontrol bikin."
+      "subtitle": "Muzîka kurdî, tirkî û navneteweyî, saza zindî û pêşkêşî bi Almanî, Tirkî û Îngilîzî: ji pêşwaziyê heta strana dawî.",
+      "availability": "Ji bo dîroka xwe ya {year}an niha bipirsin — bersiv derbarê valahiyê di nav 24 saetan de."
     },
-    "intro": "{name} ji {years} salan zêdetir e ku wek DJ'ê dawetê, muzîkjenê zindî yê saz û gîtarê û pêşkêşvanê ji bajarê {city} kar dike. Ew dawet û şahiyan li seranserê Baden-Württemberg, li tevahiya Almanyayê û Ewropayê bi rê ve dibe — bi Almanî, Tirkî û Îngilîzî zindî pêşkêş dike û li ser dawetên alman-tirk û pirçandî pispor e.",
+    "intro": "<person>{name}</person> ji {years} salan zêdetir e ku wek DJ'ê dawetê, muzîkjenê zindî yê saz û gîtarê û pêşkêşvanê ji bajarê {city} kar dike. Ew dawet û şahiyan li seranserê Baden-Württemberg, li tevahiya Almanyayê û Ewropayê bi rê ve dibe — bi Almanî, Tirkî û Îngilîzî zindî pêşkêş dike û li ser dawetên alman-tirk û pirçandî pispor e.",
     "trust": {
       "title": "Hûn dikarin di roja dawetê de li ser çi bawer bin",
       "items": {
         "planning": {
           "title": "Hevpeyvîna kesane ya berê",
-          "text": "Beriya her dawetê hevpeyvîneke berfireh derbarê pêvajo, tama muzîkê, stranên nexwestî û demjimêrê de."
+          "text": "Beriya her dawetê hevpeyvîneke berfireh: rêza şevê, zewqa muzîkê, stranên ku hûn naxwazin û demjimêr."
         },
         "tech": {
           "title": "Sîstema deng & ronahiyê ya xwe",
-          "text": "Teknîka profesyonel, kabloyên pak, sazkirineke ku bala xwe nakişîne — bi amûrê yedek ê li cih re."
+          "text": "Teknîka profesyonel, bi kabloyên rêkûpêk û bi awayekî ku bala mirov nakişîne tê sazkirin. Amûreke yedek li cih amade ye."
         },
         "contract": {
           "title": "Peymana nivîskî",
@@ -152,7 +153,8 @@
       "eyebrow": "Paket",
       "title": "Bi hesabê zelal",
       "subtitle": "Sê paketên zelal wek xala destpêkê — berfirehiya dawî her tim bi taybetî tê diyarkirin.",
-      "cta": "Detay & biha"
+      "cta": "Detay & biha",
+      "details": "Pakêta {name} bibînin"
     },
     "music": {
       "eyebrow": "Muzîk",
@@ -190,7 +192,7 @@
     "serviceAreas": {
       "eyebrow": "Herêma xizmetê",
       "title": "DJ'ê dawetê ji bo Stuttgart û derdorê",
-      "subtitle": "Li van bajarên derdora Stuttgartê bi rêkûpêk tê rezervekirin — û li her derê ku şahî lê heye.",
+      "subtitle": "DJ Veys tê van bajarên derdora Stuttgartê. Heke hûn li cihekî din şahiyê dikin, ew tê wir jî.",
       "coreTitle": "Herêma sereke — Stuttgart & Baden-Württemberg",
       "germanyTitle": "Li seranserê Almanyayê",
       "europeTitle": "Li seranserê Ewropayê",
@@ -199,7 +201,7 @@
     "finalCta": {
       "eyebrow": "Gava pêş",
       "title": "Dîroka we hê vala ye?",
-      "subtitle": "Di bin du deqîqeyan de valahiyê kontrol bikin û teklîfeke bê mecbûrîyet bistînin — bersiv di nav 24 saetan de.",
+      "subtitle": "Nivîsandina dîrok û cih ne du deqîqe ye. Di nav 24 saetan de hûn dizanin ka ew roj vala ye. Teklîf piştî hevpeyvîna plansaziyê tê.",
       "reassurance": "Bê mecbûrîyet · Bê lêçûnên veşartî · Bersiv di 24 saetan de"
     }
   },
@@ -207,26 +209,26 @@
     "hero": {
       "eyebrow": "Dawet & Şahî",
       "title": "Yek DJ, çar şahî, yek standard",
-      "subtitle": "Çi merasîma zewacê li baxçeyê tiriyan be, çi gala şîrketê li salona balê — amadekarî her tim eynî ye: bi hûrgulî."
+      "subtitle": "DJ’ê dawet û şahiyan ji Stuttgartê: ji bo dawet, destgirtin, after-party û şahiya şîrketê."
     },
     "items": {
       "wedding": {
         "title": "Dawet",
         "tagline": "Tevahiya rojê ji yek destî",
-        "text": "Merasîma zewacê, pêşwazî, muzîka şîvê, dansa yekem û şahî — rêzeke hunerî ya baldar li ser tevahiya rojê, bi we û organîzatora we re hatiye plankirin.",
+        "text": "Merasîma zewacê, pêşwazî, xwarin, dansa yekem û şahî: hûn muzîka her beşê ji berê ve bi hev re diyar dikin, heke bixwazin bi organîzatorê dawetê re.",
         "features": [
           "Muzîka merasîmê bi mîkrofona bêtêl",
           "Muzîka pêşwazî û şîvê",
-          "Koreografî ji bo dansa yekem",
+          "Lihevkirina muzîka dansa yekem",
           "Hevrêzî bi wênekêş, catering û mekanê re"
         ]
       },
       "engagement": {
         "title": "Nîşan & Şeva henê",
         "tagline": "Du çand, yek şev",
-        "text": "Nîşan, şeva henê û şahiyên destgirtinê bi hesteke rast ji bo kevneşopî û demjimêrê — repertuwarên tirkî, kurdî, erebî û navneteweyî bi ewlehî tên hev.",
+        "text": "Nîşan, şeva henê û şahiya destgirtinê bi muzîka tirkî, kurdî û navneteweyî. Ketina salonê û merasîm ji berê ve tên axaftin.",
         "features": [
-          "Govend, Halay, Roman havası & setên navneteweyî",
+          "Govend, halay, Roman Havası û setên navneteweyî",
           "Pêşkêşiya zindî bi Almanî, Tirkî û Îngilîzî",
           "Hevrêzî bi muzîkjenên zindî û def û zirneyê re",
           "Plana pêvajoyê ji bo derketina bûk û zavê û merasîman"
@@ -235,9 +237,9 @@
       "afterparty": {
         "title": "After-Party",
         "tagline": "Dema ku şeva rastîn dest pê dike",
-        "text": "Piştî şîvê karakterê şevê diguhere. Tam ji bo vê konseptek cuda heye: atmosfera ronahiyê, bilindahiya deng û pêla saetên dawî.",
+        "text": "Piştî xwarinê dema govendê ye. Ronahî û bilindahiya deng tên guhertin, û muzîk gav bi gav zûtir dibe.",
         "features": [
-          "Seta peaktime bi rêza xwe ya hunerî",
+          "Seteke DJ ya cuda ji bo lûtkeya şevê",
           "Dîzayna ronahiyê ji bo guherîna meydana govendê",
           "Dirêjkirina bi saetan tê rezervekirin",
           "Lihevanîn bi qaîdeyên dengê yên mekanê re"
@@ -246,11 +248,11 @@
       "corporate": {
         "title": "Şahiya şîrketê",
         "tagline": "Profesyonel, bêdeng, li ser dem",
-        "text": "Şahiya havînê, şahiya Noelê, gala an lansmana hilberê: peymanên zelal, teknîka pak, demjimêrên pêbawer — û muzîka ku li marqeyê tê, ne ya tesadufî.",
+        "text": "Şahiya havînê, şahiya Noelê, gala an danasîna hilbereke nû: saet û teknîk ji berê ve tên diyarkirin. Muzîk li gorî şîrketa we ye.",
         "features": [
           "Teknîk ji bo axaftin, xelatdan û panelan",
           "Sazkirineke ku bala xwe nakişîne li cihên fermî",
-          "Fatûre bi MwSt. ya diyarkirî",
+          "Fatûreya rêkûpêk ji bo hesabdariya we",
           "Yek kesê têkiliyê heta dawiya şahiyê"
         ]
       }
@@ -260,7 +262,7 @@
       "items": [
         "Hevpeyvîna yekem a bê mecbûrîyet",
         "Hevpeyvîna plansaziyê ya kesane beriya rojê",
-        "Lîsteya daxwazên muzîkê ya taybet bi lîsteya stranên nexwestî re",
+        "Lîsteya daxwazên we, bi stranên ku hûn naxwazin re",
         "Sazkirin û berhevkirin li derveyî dema lêxistinê",
         "Amûrên yedek li cih",
         "Sîgorta berpirsiyariyê & peymana nivîskî"
@@ -269,7 +271,7 @@
     "capabilitiesStrip": {
       "eyebrow": "Ji DJ'tiyê zêdetir",
       "title": "Yek kesê têkiliyê ji bo muzîk, pêşkêşî û teknîkê",
-      "subtitle": "DJ, muzîkjen û pêşkêşvan di yek kesî de — lihevhatî, ne ji cihên cuda kirîn.",
+      "subtitle": "DJ, muzîkjen û pêşkêşvan di yek kesî de. Hûn her tiştî bi wî re diaxivin.",
       "items": {
         "wedding-dj": {
           "label": "DJ'ê dawetê",
@@ -289,24 +291,62 @@
         },
         "orchestra": {
           "label": "DJ & Orkestra",
-          "text": "Koma zindî bi borîzanan re ji bo derketina mezin — her tişt ji yek destî."
+          "text": "Li ser daxwazê orkestrayeke zindî bi borîzanan bi seta DJ re lê dide."
         },
         "traditional-turkish": {
           "label": "Kevneşopiyên tirkî",
-          "text": "Gelin Çıkarma, bando û def û zirne — kêliyên kevneşopî yên daweteke tirkî, di dema xwe ya rast de."
+          "text": "Gelin çıkarma (derxistina bûkê), bando û li ser daxwazê def û zirne, li gorî rêza roja we."
         },
         "av-rental": {
           "label": "Teknîka deng, ronahî & organîzasyonê",
           "text": "Teknîka xwe, bi profesyonelî tê sazkirin û ji bo kirêyê jî amade ye."
         }
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Muzîka zindî ya tirkî û orkestra ji bo dawetê",
+        "paragraphs": [
+          "DJ Veys bi xwe li saz û gîtarê dide. Bi sazê Türk Sanat Müziği (muzîka klasîk a tirkî) jî zindî dibe, mînak di dema xwarinê de.",
+          "Li ser daxwazê orkestrayeke zindî bi borîzanan jî tê. Pêkhateya wê ji bo şahiya we tê axaftin, ji bo wê paketeke sabit nîne.",
+          "Ji bo şahiyên olî <islamicWedding>bernameyeke bi Qur’an, dua û îlahî</islamicWedding> heye."
+        ]
+      },
+      {
+        "title": "DJ ji bo şeva henê, nîşan û destgirtinê",
+        "paragraphs": [
+          "Di nîşanê de pêşî bi gelemperî ketina salonê, gustîlk û takı (pêvekirina zêr û diyariyan) tên. Piştre govend tê girtin. Di şeva henê de ji bo danîna henê stranên hêdî tên lêdan, piştre gelek caran şahî dest pê dike.",
+          "Daxuyanî û muzîk ji berê ve tên axaftin, heke bixwazin bi Almanî û Tirkî. Muzîka kurdî di repertuarê de ye. Lê pêşkêşî bi Kurdî nayê kirin."
+        ]
+      },
+      {
+        "title": "DJ ji bo rojbûn, salveger û şahiyên taybet",
+        "paragraphs": [
+          "Rojbûneke mezin an salvegerek jî muzîka ji bo çend nifşan dixwaze. Hûn ji berê ve dibêjin ka çi were lêdan û çi qet neyê lêdan. Zimanê daxuyaniyan jî tê axaftin: Almanî, Tirkî an Îngilîzî.",
+          "Teknîk li gorî mezinahiya odeyê û hejmara mêvanan e. Herduyan di <booking>daxwazê</booking> de binivîsin, digel dîrok, cih û saeta dawiyê ya ku hûn dixwazin. Hûn dikarin di <gallery>galeriyê</gallery> de DJ Veys li ber maseya DJ û bi sazê bibînin."
+        ]
+      },
+      {
+        "title": "DJ ji bo şahiya şîrketê",
+        "paragraphs": [
+          "Di şahiya şîrketê de divê axaftin û xelatdan baş werin bihîstin. Ji bo vê mîkrofona bêtêl û sîstema dengê heye. Pêşkêşî bi Almanî, Tirkî û Îngilîzî dibe.",
+          "Zû ji salonê bipirsin ka deng dikare çiqas bilind be û şahî kengî biqede. Dîrok û bernameyê di <booking>daxwazê</booking> de binivîsin. Herwiha bibêjin ka mêvan piştî beşa fermî dê bireqisin."
+        ]
+      },
+      {
+        "title": "Kirêkirina teknîka deng û ronahiyê li Stuttgartê",
+        "paragraphs": [
+          "DJ Veys teknîka deng, ronahî û şahiyê bêyî rezervekirina DJ jî dide kirê. Ew teknîka wî bi xwe ye, û bi awayekî profesyonel tê sazkirin.",
+          "Dîrok, cih, hejmara mêvanan û cureyê odeyê binivîsin. Herwiha bibêjin ka hûn ji bo axaftinan mîkrofon an ji bo meydana govendê ronahî dixwazin. Berfirehî û şert bi <booking>forma daxwazê</booking> tên lihevkirin. Bersivên li ser teknîk û xerabûnê di <questions>pirsên pir tên kirin</questions> de ne."
+        ]
+      }
+    ]
   },
   "packages": {
     "hero": {
       "eyebrow": "Paket & Biha",
       "title": "Berfirehiya zelal, bihayê zelal",
-      "subtitle": "Ev sê paket piraniya dawetan digirin nav xwe. Her tiştê zêdetir bi taybetî tê hesibandin — bêyî zêdebûna ji bo şêwirmendiyê."
+      "subtitle": "Sê paket: heta 6 saet û 80 mêvan, heta 10 saet û 150 mêvan, an bêyî sînorekî diyar. Rêwîtî heta 50 km li derdora Stuttgartê di nav de ye."
     },
     "hours": "Dema lêxistinê",
     "hoursValue": "{hours} saet",
@@ -317,9 +357,9 @@
     "includes": "Tê de heye",
     "cta": "Ji bo vî paketî bipirsin",
     "customTitle": "Tu paket tam li we nayê?",
-    "customText": "Daweta li derveyî welat, şahiya çend rojan, meydaneke duyem an muzîkjenên zindî — roja xwe ji me re vebêjin, em bi taybetî hesab dikin.",
+    "customText": "Daweta li derveyî welat, şahiya çend rojan, meydaneke govendê ya duyem an muzîkjenên zindî: şahiya xwe ji me re binivîsin. Hûn ji bo wê teklîfeke cuda distînin.",
     "customCta": "Teklîfa taybet bixwazin",
-    "note": "Hemû biha bi rêwîtiya heta 50 km re ne. Şertên dawî di teklîfa nivîskî de tên diyarkirin.",
+    "note": "Rêwîtî heta 50 km li derdora Stuttgartê di nav de ye. Şertên girêdayî di teklîfa nivîskî de ne.",
     "items": {
       "essential": {
         "name": "Essential",
@@ -341,7 +381,7 @@
           "Heta 10 saetan dema lêxistinê",
           "Muzîk ji bo merasîma zewacê & pêşwaziyê",
           "Sîstema dengê ji bo heta 150 mêvanan",
-          "Dîzayna ronahiyê ya berfireh bi uplightan re",
+          "Ronahiya berfireh bi spotên li erdê",
           "Seta duyem a hoparloran ji bo salona alî",
           "Hevaltiya dansa yekem",
           "Du hevpeyvînên plansaziyê"
@@ -349,19 +389,76 @@
       },
       "prestige": {
         "name": "Prestige",
-        "tagline": "Bê tawîz",
-        "description": "Ji bo şahiyên mezin, mekanên taybet û şevên ku divê kes ji bîr neke.",
+        "tagline": "Ji bo şahiyên mezin",
+        "description": "Ji bo şahiyên ji 150 mêvanî zêdetir, salonên bi çend beşan û şevên dirêj.",
         "features": [
           "Dema lêxistinê bê sînorê diyarkirî",
           "Sîstema dengê ji bo 150+ mêvanan, çend beş",
-          "Moving head, haze & konsepta ronahiyê ya taybet",
+          "Ronahiyên livok, dûmana sehneyê û plana ronahiyê ya taybet",
           "Teknîsyen li cih di tevahiya şahiyê de",
-          "Derketineke taybet & sound design ji bo kêliyên girîng",
+          "Muzîk û dengên taybet ji bo ketina salonê û kêliyên girîng",
           "Serdana mekanê ya berê",
           "Hevpeyvînên plansaziyê bê sînor"
         ]
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Kîjan paket li daweta we tê?",
+        "paragraphs": [
+          "Hejmara mêvanan, dema muzîkê û hejmara odeyan diyar dikin. Sê şahiyên jêrîn nimûne ne ku alîkariya we bikin.",
+          "Dema muzîkê ji strana yekem heta strana dawî bihesibînin. Di dawetên tirkî de ketina bûk û zava û takı (pêvekirina zêr û diyariyan) jî tên hesibandin."
+        ],
+        "points": [
+          "Şeveke bi 70 mêvanan, xwarin û govend: Essential",
+          "Merasîma zewacê li derve, pêşwazî û şahî bi 130 mêvanan: Signature",
+          "250 mêvan, çend beş û ketineke mezin a salonê: Prestige"
+        ]
+      },
+      {
+        "title": "Di her paketê de çi heye?",
+        "paragraphs": [
+          "Paket bi taybetî di dema muzîkê, hejmara mêvanan û ronahiyê de ji hev cuda ne. Beriya dawetê hûn bi vîdyo an telefonê bi DJ Veys re li ser rêza şevê û muzîkê diaxivin. Amadekarî di <process>çar gavan</process> de tê ravekirin. Bersivên din di <questions>pirsên pir tên kirin</questions> de ne."
+        ],
+        "points": [
+          "Hevpeyvîna plansaziyê beriya dawetê",
+          "Lîsteya daxwazan û lîsteya stranên ku hûn naxwazin",
+          "Mîkrofona bêtêl ji bo axaftinan",
+          "Sazkirin û berhevkirin li derveyî dema muzîkê",
+          "Amûrên yedek li cih",
+          "Peymana nivîskî"
+        ]
+      },
+      {
+        "title": "Çi cuda tê hesibandin?",
+        "paragraphs": [
+          "Hin daxwaz ji paketekê derbas dibin. Ew di teklîfê de cuda tên nivîsandin, û hûn beriya rezervekirinê biryarê didin.",
+          "Zû bifikirin ka hûn seta DJ, komeke zindî an herduyan dixwazin. Heke hûn def û zirneyê bixwazin, wê jî zû bibêjin."
+        ],
+        "points": [
+          "Dema muzîkê ya zêde, saet bi saet",
+          "Rêwîtiya ji 50 km zêdetir, heke pêwîst be bi mayîna şevê",
+          "Orkestraya zindî bi borîzanan",
+          "Def û zirne li ser daxwazê",
+          "Meydaneke govendê ya duyem"
+        ]
+      },
+      {
+        "title": "Şeva henê, nîşan û dawetê bi hev re plan bikin",
+        "paragraphs": [
+          "Gelek malbat di çend şevan de şahiyê dikin. Her şev mêvanên xwe, salona xwe û rêza xwe heye. Ji ber vê yekê dibe ku ji bo her yekê dem û teknîkeke cuda pêwîst be.",
+          "Hemû dîrokan di <booking>daxwazekê</booking> de binivîsin. Wê demê hûn dikarin muzîk, ziman û teknîkê bi hev re biaxivin. Herwiha binivîsin ka hûn di kîjan şevê de def û zirne dixwazin."
+        ]
+      },
+      {
+        "title": "Biha: teklîfa xwe çawa distînin",
+        "paragraphs": [
+          "Biha li gorî dema muzîkê, hejmara mêvanan, teknîk û rêwîtiyê ye. Ji ber vê yekê li vir hejmarek nîne.",
+          "Hûn dîrok û cih dinivîsin. Di nav 24 saetan de hûn dizanin ka ew roj vala ye. Di hevpeyvîna plansaziyê de hûn hûrguliyan diaxivin. Piştre teklîfa nivîskî tê.",
+          "Gavên din di rûpela <process>pêvajoyê</process> de ne."
+        ]
+      }
+    ]
   },
   "upload":   {
     "metaTitle": "Wêneyan bar bike — DJ Veys",
@@ -433,16 +530,39 @@
     "hero": {
       "eyebrow": "Referans",
       "title": "Dawetên rastîn",
-      "subtitle": "Ne wêneyên stokê, ne klîpên deyn — kêlî ji şevên ku bi rastî pêk hatine."
+      "subtitle": "Şahiyên DJ Veys bi dîrok, cih û hejmara mêvanan, digel vîdyo û wêneyan."
     },
-    "venuesTitle": "Mekan & Hevkar",
-    "venuesSubtitle": "Mekanên ku pir tên rezervekirin, ku teknîk, rê û akustîka wan ji berê ve tê zanîn.",
-    "empty": "Galeriya referansê niha tê tijîkirin. Hûn dikarin ji bo mekanê xwe nimûneyan bipirsin.",
+    "venuesTitle": "Salonên ku DJ Veys lê muzîk daye",
+    "venuesSubtitle": "Van salonan qebûl kiriye ku navê wan were nivîsandin.",
+    "empty": "Li vir hê tu dawet nehatiye weşandin. Hûn dikarin wêne û vîdyoyan ji me bixwazin.",
     "guests": "mêvan",
     "venue": "Mekan",
     "story": "Derbarê vê şevê",
     "photos": "Wêne",
-    "videos": "Vîdyo"
+    "videos": "Vîdyo",
+    "sections": [
+      {
+        "title": "Dawetên ji {minGuests} heta {maxGuests} mêvanî",
+        "paragraphs": [
+          "Di daweta herî biçûk a li vir de {minGuests} mêvan hebûn ({minCity}), di ya herî mezin de {maxGuests} ({maxCity}).",
+          "Bi zêdebûna mêvanan re cih, sîstema dengê û dema sazkirinê jî mezin dibin. Rêza şevê jî diguhere: pîrozbahî û takı (pêvekirina zêr û diyariyan) dirêjtir dikişînin. Ji bo vê yekê beriya govenda yekem a dirêj dem bihêlin. <packages>Sê paket</packages> nîşan didin ka bi her yekê re çi teknîk tê."
+        ]
+      },
+      {
+        "title": "Kîjan reqs hatin lîstin?",
+        "paragraphs": [
+          "Di nivîsên weşandî de halay, zeybek û çiftetelli derbas dibin. Def û zirne û after-party jî hebûn. Li Aalenê tevahiya malbatê bi hev re zeybek lîst. Roman Havası jî di repertuarê de ye.",
+          "Ji berê ve ji me re bibêjin ka malbatên we ji kîjan herêmê ne û kîjan reqs ji wan re girîng in."
+        ]
+      },
+      {
+        "title": "Daweta we dê çawa be?",
+        "paragraphs": [
+          "Ne hewce ye ku şahiya we mîna yek ji van dawetan be. Stranên ji bo ketina salonê û dansa yekem, reqsên herdu malbatan û stranên ku hûn naxwazin binivîsin.",
+          "Amadekarî di <process>çar gavan</process> de ye. Ka dîroka we vala ye, bi <booking>forma daxwazê</booking> bipirsin. Li wir zimanên pêşkêşiyê jî binivîsin: Almanî, Tirkî an Îngilîzî."
+        ]
+      }
+    ]
   },
   "music": {
     "hero": {
@@ -496,8 +616,8 @@
   "process": {
     "hero": {
       "eyebrow": "Pêvajo",
-      "title": "Em çawa bi hev re dixebitin",
-      "subtitle": "Ji peyama yekem heta berhevkirinê bi zelalî — da ku hûn di roja dawetê de li tiştekî nefikirin."
+      "title": "Daweta bi DJ: çar gav",
+      "subtitle": "Hûn bi DJ Veys bi vî awayî rezerve dikin û amadekariyê dikin, ji peyama yekem heta berhevkirina teknîkê. Ji bo plana saet bi saet a rojê li rêbernameyên jêrîn binêrin."
     },
     "steps": {
       "one": {
@@ -506,15 +626,15 @@
       },
       "two": {
         "title": "Nasîn & teklîf",
-        "text": "Di hevpeyvîneke bi vîdyo an rûbirû de em pêvajo, tama muzîkê û teknîkê zelal dikin. Piştre teklîfeke nivîskî tê."
+        "text": "Bi vîdyo an telefonê em rêza şevê, zewqa muzîkê û teknîkê diaxivin. Piştre hûn teklîfa nivîskî distînin."
       },
       "three": {
         "title": "Rezervasyon & plansaziya hûr",
-        "text": "Piştî peymanê em demjimêr, lîsteya daxwazan, stranên nexwestî û kêliyên girîng bi hûrgulî derbas dikin — li gorî mekan û organîzatorê."
+        "text": "Piştî peymanê em demjimêr, lîsteya daxwazan, stranên ku hûn naxwazin û kêliyên girîng diaxivin, bi salon û organîzatorê dawetê re."
       },
       "four": {
         "title": "Roja bi xwe",
-        "text": "Sazkirina zû, kontrola dengê beriya hatina mêvanan, hebûneke bêdeng, meydaneke govendê ya tijî. Berhevkirin piştî govenda dawî."
+        "text": "Sazkirin û ceribandina deng beriya hatina mêvanan diqedin. Piştre muzîk û daxuyanî li gorî plana we ne. Berhevkirin piştî strana dawî dest pê dike."
       }
     },
     "faqTitle": "Pirsên pir têne kirin",
@@ -526,11 +646,11 @@
       },
       {
         "q": "DJ'ekî dawetê çiqas dike?",
-        "a": "Biha li gorî dema lêxistinê, hejmara mêvanan, hewcedariya teknîkê û rêwîtiyê tê diyarkirin. Sê paketên vê rûpelê çarçoveya asayî nîşan didin; teklîfa girêdayî piştî hevpeyvîna plansaziyê tê."
+        "a": "Biha li gorî dema muzîkê, hejmara mêvanan, teknîk û rêwîtiyê ye. Sê paketên li rûpela paketan nîşan didin ka di her yekê de çi heye. Teklîfa girêdayî piştî hevpeyvîna plansaziyê tê."
       },
       {
         "q": "Em dikarin stranan bi xwe diyar bikin?",
-        "a": "Erê. Hûn lîsteyeke birêkûpêk ji bo stranên pêwîst, stranên xwestî û yên bi tundî nexwestî distînin. Daxwazên mêvanan ên şevê tenê dema ku li çarçoveya we tên, tên lêxistin."
+        "a": "Erê. Hûn lîsteyekê ji bo stranên ku divê werin lêdan, stranên ku hûn dixwazin û stranên ku hûn naxwazin distînin. Daxwazên mêvanan ên wê şevê tenê heke li gorî daxwazên we bin tên lêdan."
       },
       {
         "q": "Hûn muzîka merasîma zewacê jî digirin ser xwe?",
@@ -538,11 +658,11 @@
       },
       {
         "q": "Hûn di dawetên kurdî û tirkî de jî lê didin?",
-        "a": "Erê. Govend, halay, Roman havası, arabesk û lîsteyên tirkî yên rojane parçeyên repertuwara sabît in — bi setên almanî û navneteweyî re tên hev. Pêşkêşiya zindî bi Almanî, Tirkî û Îngilîzî tê kirin (ne bi Kurmancî)."
+        "a": "Erê. Govend, halay, Roman Havası, arabesk û stranên tirkî yên rojane parçeyên bingehîn ên repertuarê ne, digel muzîka almanî û navneteweyî. Muzîka kurdî jî heye. Pêşkêşî bi Almanî, Tirkî û Îngilîzî ye, ne bi Kurdî."
       },
       {
         "q": "Ger teknîk xera bibe çi dibe?",
-        "a": "Bi bingehîn amûrên yedek li cih in: laptopa duyem, controllerê yedek û amplîfîkatorê rezerv. Xerabûna amûrekê şevê nabire."
+        "a": "Her tim amûrên yedek li cih in: laptopeke duyem, kontrolereke yedek û amplîfîkatoreke yedek. Heke amûrek xera bibe, şev dom dike."
       },
       {
         "q": "Sazkirin û berhevkirin çiqas dikişîne?",
@@ -565,39 +685,39 @@
   "islamic": {
     "meta": {
       "title": "Daweta îslamî bi DJ — dua, îlahî û şahî | DJ Veys",
-      "description": "Tilaweta Qur’anê, dua û îlahiya zindî — û piştre meydaneke govendê ya tijî. Yek rêza bernameyê, yek sîstema dengî, yek kes. Stuttgart û seranserê Almanyayê."
+      "description": "Xwendina Qur’anê, dua û îlahiya zindî, piştre heke hûn bixwazin govend. Yek rêza şevê, yek sîstema dengê, yek kes. Li Stuttgartê û seranserê Almanyayê."
     },
     "hero": {
       "eyebrow": "Dawetên îslamî û olî",
-      "title": "Dua û meydana govendê, di heman şevê de",
-      "subtitle": "Tilaweta Qur’anê, dua û îlahî li vir dikevin nav rêza bernameyê, ne nav rezervasyoneke cuda. Piştî wê şahî dest pê dike — herdu ji yek destî, bi pêşkêşiya almanî, tirkî û îngilîzî."
+      "title": "Daweta îslamî bi DJ: dua û govend di şevekê de",
+      "subtitle": "Veysel bi xwe Qur’anê dixwîne, duayê dike û heke hûn bixwazin piştre muzîka DJ lê dide. Ew ji Stuttgartê ye û bi Almanî, Tirkî û Îngilîzî pêşkêş dike."
     },
     "intro": {
       "eyebrow": "Pirsa rastîn",
-      "title": "Ma ev herdu bi rastî bi hev re dibin?",
-      "body": "Hema hema her cot li vê xalê du pêşniyarên cuda distîne — yek ji bo beşa olî, yek ji bo şahiyê — û neçar dimîne ku derbasbûnan bi xwe birêve bibe. Şev tam li wir xera dibe: muzîk di nîvê strana de tê birrîn, mêvan nizanin ka dê rûnin an na, û piştî duayê salon sar dibe, ji ber ku kes wê dîsa nade tevgerê. Li vir herdu yek rêza bernameyê ne, ji aliyê wî kesî ve hatiye nivîsandin ku wê şevê bi xwe jî pêk tîne."
+      "title": "Ma ev herdu bi hev re dibin?",
+      "body": "Erê, heke derbasbûn were plankirin. Pirsgirêk dema derdikeve ku muzîk di nîvê stranê de tê birîn, kes nizane kengî rûne, an jî salon piştî duayê bêdeng dimîne. Ji ber vê yekê tîlawet, dua, îlahî û şahî di yek rêza şevê de ne. Wê rêzê ew kes dinivîse ku şevê bi xwe jî birêve dibe."
     },
     "verse": {
       "eyebrow": "Ew tişta ku êvar li ser radiweste",
-      "title": "Ayetek û duayek ku aidî vê êvarê ne",
+      "title": "Ayetek û duayek ji bo dawetê",
       "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
       "source": "Qur’ana Pîroz, sûreya Rûm 30:21",
       "duaLead": "Û duaya ku bi kevneşopî ji bo bûk û zavayê tê xwendin:",
       "duaArabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
-      "duaTranslit": "Bârakallâhu leke, ve bâreke aleyke, ve cemea beynekumâ fî hayr.",
+      "duaTranslit": "Barekellahu leke, we bareke eleyke, we cemee beynekuma fî xeyr.",
       "duaSource": "Ebû Dawûd û Tirmizî rîwayet kirine",
       "text": "Û ji nîşanên Wî ev e: ji we bi xwe ji bo we hevjîn afirandin, da ku hûn li cem wan aramiyê bibînin, û Wî di navbera we de hezkirin û dilovanî danî. Bêguman di vê de ji bo komeke ku difikire nîşan hene.",
       "duaText": "Xwedê te pîroz bike, bereketa Xwe li ser te bike û we herduyan di xêrê de bigihîne hev."
     },
     "recitation": {
       "eyebrow": "Cudahî",
-      "title": "Tilawetê ez bi xwe dixwînim",
-      "body": "Tilaweta Qur’anê ne ji tomarekê tê û ne jî ji mêvanekî derve yê ku di navbera du bernameyan de derbas dibe: Veysel Durmuş bi xwe dixwîne. Di pratîkê de wateya vê ev e ku tilawet, dua, îlahî, pêşkêşî û seta DJ hemû di destê yek kesî de ne — ji ber vê yekê derbasbûna ji peyva dawî bo daxuyaniya yekem êdî ne rîsk e, lê beşek ji planê ye."
+      "title": "Qur’anê Veysel bi xwe dixwîne",
+      "body": "Tîlawet ne ji tomarekê tê û ne jî ji mêvanekî zêde: Veysel Durmuş bi xwe dixwîne. Dua, îlahî, pêşkêşî û seta DJ jî ew dike. Hûn her tiştî bi yek kesî re diaxivin, û derbasbûna bo daxuyaniya yekem tê plankirin."
     },
     "program": {
       "eyebrow": "Pêkhate",
       "title": "Şev ji çi pêk tê",
-      "lead": "Bi serbestî tên hev. Di hevpeyvîna plansaziyê de bi hev re diyar dikin ka kîjan ji van dê di dawetê we de hebe — û kîjan bi zelalî tune be.",
+      "lead": "Hûn dikarin bi dilê xwe tevlihev bikin. Di hevpeyvîna plansaziyê de hûn diyar dikin ka çi di şahiya we de hebe û çi nebe.",
       "optionalLabel": "Bi daxwaz",
       "items": {
         "tilawet": {
@@ -618,7 +738,7 @@
         },
         "djset": {
           "title": "Seta DJ & pêşkêşî",
-          "text": "Tirkî, almanî û navneteweyî tevlihev, ne di blokên cuda de. Pêşkêşî zindî bi almanî, tirkî û îngilîzî."
+          "text": "Govend û stranên tirkî, almanî û navneteweyî, di blokên ku li mêvanên we tên de. Pêşkêşî bi Almanî, Tirkî û Îngilîzî ye, ne bi Kurdî."
         },
         "afterparty": {
           "title": "After Wedding Party",
@@ -629,8 +749,8 @@
     "timeline": {
       "eyebrow": "Rêza nimûne",
       "title": "Şeveke wisa bi rastî çawa diçe",
-      "lead": "Nimûneyek ji pratîkê. Demjimêr, rêzik û dirêjiya her blokê li gorî mekan û hejmara mêvanên we diguhere.",
-      "note": "Ev rêz nimûneyek e, ne pêşniyarek. Rêza bernameya we ya rastîn di hevpeyvîna plansaziyê de derdikeve û paşê bi nivîskî dikeve peymanê.",
+      "lead": "Nimûneyek. Saet, rêz û dirêjiya her blokê li gorî salon û hejmara mêvanên we ne.",
+      "note": "Ev rêz nimûneyek e, ne teklîfek e. Rêza şeva we di hevpeyvîna plansaziyê de tê amadekirin.",
       "steps": {
         "welcome": {
           "title": "Pêşwazî",
@@ -654,11 +774,11 @@
         },
         "entrance": {
           "title": "Ketina cotê",
-          "text": "Daxuyanî bi almanî û tirkî, ronahî li ser cotê, muzîk li gorî hilbijartina we."
+          "text": "Daxuyanî bi Almanî û Tirkî, ronahî li ser bûk û zava, muzîk li gorî bijartina we."
         },
         "dance": {
           "title": "Meydana govendê",
-          "text": "Halay, Roman Havası, stranên tirkî yên nûjen û setên navneteweyî — tevlihev, ne di blokan de."
+          "text": "Govend, Roman Havası, stranên tirkî yên nû û stranên navneteweyî di blokên li pey hev de. Heke hûn muzîka govendê nexwazin, ev beş tune ye."
         },
         "close": {
           "title": "Girtin",
@@ -674,9 +794,43 @@
     "cta": {
       "eyebrow": "Dîrok",
       "title": "Ma dîroka we hîn vala ye?",
-      "subtitle": "Dîrok, cih û hejmara texmînî ya mêvanan ji me re bişînin. Bersiva derbarê valahiyê bi piranî di nav 24 saetan de tê.",
+      "subtitle": "Dîrok, cih, hejmara mêvanan a texmînî bişînin û binivîsin ka hûn muzîka govendê dixwazin. Di nav 24 saetan de hûn dizanin ka ew roj vala ye.",
       "button": "Dîrokê bipirse"
-    }
+    },
+    "sections": [
+      {
+        "title": "Rêza şevê bi tîlawet, dua û îlahî",
+        "paragraphs": [
+          "Beşa olî gelek caran di destpêka şevê de ye, beriya xwarinê. Wê demê mêvan hatine û guhdar in, û deng hê nizm e. Pêşî daxuyaniyeke kurt bi Almanî û Tirkî rave dike ka çi tê.",
+          "Ji bo tîlawetê mîkrofoneke cuda bêyî olan û efekt heye. Muzîk hêdî hêdî tê kêmkirin, ji nişka ve nayê birîn. Piştre îlahiya zindî şevê dibe beşa şahiyê. Ji bo amadekariyê zêdetir di <guideIslamic>rêbernameya daweta îslamî</guideIslamic> de heye."
+        ],
+        "points": [
+          "Kî Qur’anê bixwîne: <about>Veysel Durmuş</about>, an kesek ji malbata we jî?",
+          "Dua di kîjan demê de be?",
+          "Mêvan ji bo wê rûnin?"
+        ]
+      },
+      {
+        "title": "Bi govend an bêyî govend: hûn biryarê didin",
+        "paragraphs": [
+          "Hin cot piştî beşa olî meydaneke govendê ya tijî dixwazin. Hinên din şeveke aram bêyî muzîka govendê dixwazin. Hûn dikarin herduyan jî rezerve bikin. Vê di daxwazê de binivîsin, da ku plansazî li gorî wê be.",
+          "Bêyî govendê îlahî, Türk Sanat Müziği bi sazê û muzîka amûran a aram şevê tijî dikin. Bi govendê re halay, Roman Havası û stranên navneteweyî tên. After-wedding party di nav çerxeke biçûk de jî dibe. Bi herdu malbatan re biaxivin ka çi li wan tê."
+        ],
+        "points": [
+          "Di dema xwarinê de muzîka amûran: erê an na?",
+          "Muzîka govendê: qet, ji saetekê û pê ve, an tevahiya şevê piştî duayê?",
+          "Kîjan stran û gotin neyên lêdan?"
+        ]
+      },
+      {
+        "title": "Nîkah û şahî di heman rojê de",
+        "paragraphs": [
+          "Hin malbat nîkah û şahiyê di rojekê de dikin. Kî nîkahê bike û li ku be, malbatên we biryar didin. Ji bo planê saet, ode û riya bo salonê girîng in.",
+          "Heke nîkah li salonê be, bêdengî û mîkrofoneke ku her kes fêm bike pêwîst e. Heke beriya wê li cihekî din be, em heta pêşwaziyê demeke zêde dihêlin. Merasîma fermî ya zewacê (Standesamt) ji vê cuda ye. Dema muzîkê û teknîkê di <packages>paketan</packages> de bidin ber hev. Rezervekirin di rûpela <process>pêvajoyê</process> de tê ravekirin.",
+          "Herwiha diyar bikin ka kî mêvanan piştî nîkahê dîsa vedixwîne xwarinê an şahiyê."
+        ]
+      }
+    ]
   },
   "answers": {
     "hero": {
@@ -725,7 +879,7 @@
     "hero": {
       "eyebrow": "Daxwaz",
       "title": "Dîroka we hê vala ye?",
-      "subtitle": "Sê gavên kurt, di bin du deqîqeyan de. Hûn di nav 24 saetan de bersiveke kesane distînin — bê mecbûrîyet."
+      "subtitle": "Sê gavên kurt, ne du deqîqe. Di nav 24 saetan de hûn dizanin ka dîroka we vala ye. Bêyî mecbûriyet."
     },
     "stepLabel": "Gava {current} ji {total}",
     "steps": {
@@ -852,27 +1006,79 @@
       "title": "Hûn tercîh dikin rasterast biaxivin?",
       "text": "Ji bo dîrokên nêz û pirsên vekirî riya herî zû WhatsApp e.",
       "responseTime": "Dema bersivê bi gelemperî di bin 24 saetan de ye."
-    }
+    },
+    "sections": [
+      {
+        "title": "Rezervekirina DJ’ê dawetê: çi amade bikin?",
+        "paragraphs": [
+          "Agahiyên we çiqas zelal bin, pirsên paşê ewqas kêm dibin. Tiştên ku hê ne diyar in vala bihêlin. Rûpela <packages>paketan</packages> nîşan dide ka kîjan dema muzîkê û hejmara mêvanan li hev tên. Hûn dikarin stranên ku hûn naxwazin ji niha ve binivîsin."
+        ],
+        "points": [
+          "Dîroka şahiyê",
+          "Bajar û salon, heke tê zanîn",
+          "Hejmara mêvanan a texmînî",
+          "Kîjan şev: şeva henê, nîşan, dawet",
+          "Zimanên pêşkêşiyê: Almanî, Tirkî, Îngilîzî (bi Kurdî nîne)"
+        ]
+      },
+      {
+        "title": "Piştî şandinê çi dibe?",
+        "paragraphs": [
+          "Bi e-mailê piştrastkirinek ji we re tê. Di nav 24 saetan de hûn dizanin ka dîroka we vala ye.",
+          "Piştre hevpeyvîna plansaziyê bi vîdyo an telefonê tê. Mijar rêza şevê, muzîk û salon in. Paşê hûn teklîfa nivîskî distînin. Dîrok tenê bi peymanê tê rezervekirin.",
+          "Gavên heta roja dawetê di rûpela <process>pêvajoyê</process> de ne. Pirsên din di <questions>pirsên pir tên kirin</questions> de tên bersivandin."
+        ]
+      },
+      {
+        "title": "Dîrok hê ne diyar e an du şev hene?",
+        "paragraphs": [
+          "Form dîrokekê dixwaze. Heke ya we hê ne diyar be, rojên ku dibin bi WhatsApp ji me re binivîsin.",
+          "Heke hûn du şevan şahiyê dikin, di formê de dîroka yekem hilbijêrin. Ya duyem di qada peyamê de binivîsin, bi cih û hejmara mêvanan. Wê demê herdu şev bi hev re tên axaftin. Bersivên din di <questions>pirsên pir tên kirin</questions> de ne."
+        ]
+      }
+    ]
   },
   "gallery": {
     "hero": {
       "eyebrow": "Galerî",
-      "title": "Wêne & vîdyo",
-      "subtitle": "Aftermovie, reels û wêneyên ji dawet û şahiyan."
+      "title": "Wêneyên DJ’ê dawetê",
+      "subtitle": "Wêneyên ji dawet û şahiyan: maseya DJ li salonê, muzîkjenên zindî, saz, pêşkêşî û teknîk."
     },
     "filterAll": "Hemû",
     "filterPhoto": "Wêne",
     "filterVideo": "Vîdyo",
-    "empty": "Galerî niha tê amadekirin."
+    "empty": "Galerî niha tê amadekirin.",
+    "sections": [
+      {
+        "title": "Wêne çi nîşan didin?",
+        "paragraphs": [
+          "Wêne xebata DJ Veys li salonê nîşan didin. Hûn dibînin ka maseya DJ, ronahî û hoparlor di şahiyekê de çawa dikarin werin danîn.",
+          "Xizmetên li pişt van wêneyan di rûpela <services>dawet û şahiyan</services> de ne. Zêdetir li ser wî di rûpela <about>derbarê DJ Veys</about> de heye."
+        ],
+        "points": [
+          "Maseya DJ li salonên şahiyê",
+          "Saz, zindî tê lêdan",
+          "Pêşkêşî bi mîkrofonê li cem muzîkjenên zindî",
+          "Efektên ronahiyê û mija li ser erdê",
+          "Teknîka ku beriya şahiyê hatiye sazkirin"
+        ]
+      },
+      {
+        "title": "Vîdyoyên dawetên rastîn hene?",
+        "paragraphs": [
+          "Erê. Vîdyoyên dawetên ku pêk hatine di rûpela <weddings>dawetên rastîn</weddings> de ne. Li wir ji bo her şahiyê dîrok, bajar, salon û hejmara mêvanan jî heye.",
+          "Dema temaşe dikin, li daxuyaniyan û li derbasbûna ji stranekê bo stranekê guhdarî bikin. Bifikirin ka hûn kîjan beşan di daweta xwe de dixwazin. Wan di <booking>daxwaza</booking> xwe de binivîsin, wê demê ew di hevpeyvîna plansaziyê de tên axaftin."
+        ]
+      }
+    ]
   },
   "epk": {
     "hero": {
-      "eyebrow": "Press Kit",
-      "title": "EPK & hevkar",
-      "subtitle": "Materyal ji bo mekan, organîzator, ajans û çapemeniyê — rasterast ji bo daxistinê."
+      "eyebrow": "Derbarê DJ Veys",
+      "title": "Veysel Durmuş: DJ, muzîkjen û pêşkêşvan",
+      "subtitle": "Ew kesê ku di êvara şahiya we de li ber maseya DJ’yê ye, sazê hildide û mîkrofonê digire."
     },
-    "bioShort": "Jînenîgariya kurt",
-    "bioLong": "Guhertoya dirêj",
+    "bioShort": "Bi kurtî",
     "bio": {
       "short": "Veysel Durmuş ji 12 salan zêdetir e ku wek DJ, muzîkjen û pêşkêşvan ji bo dawet û şahiyên alman-tirk, tirkî û pirçandî kar dike. Ji 200 şahiyan zêdetir bi rê ve biriye, bi saz û gîtarê zindî lê xistiye û bi sê zimanan pêşkêş kiriye: Almanî, Tirkî, Îngilîzî.",
       "long": [
@@ -880,12 +1086,13 @@
         "Bi pîşe ew wek pisporê enformatîkê (Informatiker) dixebite — rastbûn û disîplîna plansaziyê ya vî karî rasterast li her bûyerê tîne: pêvajoyeke baldar, teknîkeke pak, bê sûrprîz.",
         "Di jiyana xwe ya taybet de ew bezvanê maratonê û triatletek e. Ne kêm caran e ku sibeha dawetekê hê 10 kîlometreyan dibeze, da ku êvarê bi enerjiyeke tam li ser meydana govendê be. Piştî demsala dawetan ew ji bo enerjî berhevkirinê diçe çiyayan, kampê li Alpan.",
         "Gotinên wî bi xwe rewşê baş vedibêjin: „Armanca min ne tenê lêxistina muzîkê ye. Armanca min afirandina hestan e.“ Û: „Tenê yê ku bi xwe tijî enerjî be, dikare vê enerjiyê bide yên din.“"
+      ],
+      "headings": [
+        "Ji zarokatiyê ve muzîkjen",
+        "Bi pîşeya xwe pisporê IT’yê",
+        "Sibeha dawetê deh kîlometre",
+        "Bi gotinên xwe"
       ]
-    },
-    "stats": {
-      "years": "{years}+ sal tecrûbe wek DJ & muzîkjen",
-      "events": "{events}+ dawet & şahiyên birêvebirî",
-      "languages": "Pêşkêşî bi Almanî, Tirkî & Îngilîzî"
     },
     "downloads": "Daxistin",
     "downloadPress": "Wêneyên çapemeniyê (ZIP)",
@@ -894,7 +1101,31 @@
     "downloadPending": "Di amadekariyê de",
     "partnersTitle": "Mekan & hevkar",
     "pressTitle": "Çapemenî & behskirin",
-    "contactTitle": "Têkiliya bookingê"
+    "contactTitle": "Têkiliya rasterast",
+    "personalStoryAlt": "Veysel Durmuş li derve li ser rûniştekekê bağlama lê dixe, li paş wî rez û gundek",
+    "roles": {
+      "title": "Ew di şahiya we de çi dike",
+      "items": [
+        {
+          "title": "DJ",
+          "text": "Halay, Roman Havası û popa tirkî li kêleka hîtên almanî û navneteweyî. Ew li gorî mêvanên we lê dixe, ne li gorî lîsteyeke amade."
+        },
+        {
+          "title": "Muzîka zindî",
+          "text": "Saz û gîtarê bi xwe lê dixe; heke hûn bixwazin, orkestraya zindî ya bi amûrên bayê jî tevlî dibe."
+        },
+        {
+          "title": "Pêşkêşî",
+          "text": "Bi Almanî, Tirkî û Îngilîzî, da ku her du malbat her beşê bernameyê fêm bikin."
+        },
+        {
+          "title": "Beşa olî",
+          "text": "Di dawetên îslamî de Quranê bi xwe dixwîne û paşê derbasî şahiyê dibe."
+        }
+      ]
+    },
+    "contactText": "Pirsên mekanan, organîzatoran û çapemeniyê jî tên heman navnîşana daxwazên dawetê.",
+    "setupDetailAlt": "Veysel Durmuş li ber maseya xwe ya DJ’yê ya ronîkirî, li salonê mija nizm û ronahiya atmosferê"
   },
   "city": {
     "eyebrow": "DJ'ê dawetê li cih",
@@ -973,12 +1204,39 @@
     "emailText": "Ji bo daxwazên berfireh û belgeyan",
     "phoneText": "Duşem – Îne, saet 10 – 18",
     "areaTitle": "Herêma xizmetê",
-    "areaText": "Bi rêkûpêk li {areas} tê rezervekirin — û li her derê ku şahî lê heye.",
+    "areaText": "DJ Veys ji bo şahiya we tê van deran: {areas}, û cihên din jî. Rêwîtî heta 50 km li derdora Stuttgartê di nav de ye.",
     "formCta": "Biçin forma daxwazê",
     "formSectionEyebrow": "Peyamekê binivîsin",
     "socialTitle": "Bişopînin",
     "instagramCta": "Li Instagramê bişopînin",
-    "youtubeCta": "Li YouTubeyê abone bibin"
+    "youtubeCta": "Li YouTubeyê abone bibin",
+    "sections": [
+      {
+        "title": "WhatsApp, telefon an e-mail?",
+        "paragraphs": [
+          "Ji bo pirsîna dîrokekê <booking>forma daxwazê</booking> ya herî zelal e, ji ber ku dîrok, cih û hejmara mêvanan tê de ne. Gelek bersiv di <questions>pirsên pir tên kirin</questions> de jî hene. Di peyama xwe ya yekem de dîrok û cih binivîsin."
+        ],
+        "points": [
+          "WhatsApp: pirsên kurt û dîrokên nêzîk",
+          "Telefon: Duşem heta Înê, saet 10 – 18",
+          "E-mail: daxwazên dirêj û belge, wek rêza şevê an plana salonê"
+        ]
+      },
+      {
+        "title": "Ji Stuttgart-Obertürkheimê heta salona we",
+        "paragraphs": [
+          "DJ Veys li Stuttgart-Obertürkheimê ye. Hûn dikarin wî li seranserê Baden-Württemberg, Almanyayê û Ewropayê rezerve bikin. Heke salona we ji Stuttgartê ji 50 km dûrtir be, rêwîtî di teklîfê de cuda tê nivîsandin. Ji ber vê yekê cihê salona xwe di daxwazê de binivîsin.",
+          "Hûn dikarin bi Almanî, Tirkî an Îngilîzî binivîsin û biaxivin."
+        ]
+      },
+      {
+        "title": "Salon, organîzator, çapemenî û kirêkirina teknîkê",
+        "paragraphs": [
+          "Hûn ji bo cotekî plan dikin, salonekê birêve dibin an li ser dawetan dinivîsin? Forma li ser vê rûpelê bi kar bînin û mijara guncav hilbijêrin. Bi vî awayî pirsa we digihîje cihê rast.",
+          "Agahiyên li ser wî di rûpela <about>derbarê DJ Veys</about> de ne. Heke hûn tenê teknîkê kirê bikin, pêşî beşa di rûpela <services>dawet û şahiyan</services> de bixwînin. Piştre dîrok, cih û mezinahiya odeyê bişînin."
+        ]
+      }
+    ]
   },
   "contactForm": {
     "title": "Pirseke din heye?",
@@ -1283,8 +1541,7 @@
     "youtubeStrip": {
       "eyebrow": "YouTube",
       "title": "Vîdeoyên herî nû",
-      "cta": "Li kanalê abone bibin",
-      "empty": "Vîdeoyên nû di demeke nêz de tên. Ji niha ve abone bibin."
+      "cta": "Li kanalê abone bibin"
     }
   },
   "regions": {
@@ -1489,7 +1746,9 @@
         "eyebrow": "Xwendin bes nake?",
         "title": "Werin em li ser dîroka we biaxivin",
         "subtitle": "Bê mecbûrîyet kontrol bikin ka dîroka we ya bijare hê vala ye — bersiv di nav 24 saetan de."
-      }
+      },
+      "sourcesTitle": "Çavkanî",
+      "sourceChecked": "hat kontrolkirin: {date}"
     }
   }
 }

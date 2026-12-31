@@ -3,10 +3,13 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/seo';
 import { gallery } from '@/content/gallery';
+import { photoAlt } from '@/content/photo-alts';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { PageHero } from '@/components/pages/page-hero';
 import { GalleryExplorer } from '@/components/pages/gallery-explorer';
+import { ProseSections } from '@/components/pages/prose-sections';
 import { FinalCta } from '@/components/pages/final-cta';
 import { buildSimplePageJsonLd } from '@/components/pages/page-json-ld';
 import { JsonLd } from '@/lib/json-ld';
@@ -49,7 +52,7 @@ export default async function GaleriePage({ params }: PageProps) {
       <Section>
         <Container>
           <GalleryExplorer
-            items={gallery}
+            items={gallery.map((item) => ({ ...item, alt: photoAlt(item.src, locale) ?? item.alt }))}
             labels={{
               all: t('filterAll'),
               photo: t('filterPhoto'),
@@ -62,7 +65,10 @@ export default async function GaleriePage({ params }: PageProps) {
         </Container>
       </Section>
 
+      <ProseSections namespace="gallery" locale={locale} />
+
       <FinalCta />
+      <PageLanguages locale={locale} pathname="/galerie" />
     </>
   );
 }

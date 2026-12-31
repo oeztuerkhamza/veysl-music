@@ -1,552 +1,591 @@
 import type { BlogPost } from './types';
 
-/** Primary keyword (DE): "ablauf hochzeitsabend zeitplan" / "dramaturgie hochzeitsfeier". */
+/** Primary keyword (DE): "welche musik wann hochzeit" / "musik sektempfang hochzeit". */
 export const dramaturgieDe = `
-## Ein Hochzeitsabend ist Dramaturgie, kein gleichmäßiger Verlauf
+Gute Hochzeitsmusik steigert sich. Beim Empfang bleibt sie im Hintergrund, beim Essen wird sie noch
+leiser, nach dem Eröffnungstanz nimmt sie Fahrt auf. Wer schon um neun Uhr die größten Hits spielt,
+hat um Mitternacht nichts mehr übrig.
 
-Der häufigste Planungsfehler bei der Musik einer Hochzeit ist, die Lautstärke und
-Energie über den Abend gleichmäßig zu verteilen — als wäre eine Hochzeit eine
-durchgehende Party ab Sektempfang. Tatsächlich funktioniert ein guter Hochzeitsabend
-wie eine Kurve mit bewussten Höhen und Tälern: ruhige Phasen zum Ankommen und Reden,
-ein Spannungsaufbau zum Dinner hin, und ein bewusst gesetzter Höhepunkt, die sogenannte
-Peaktime, statt eines flachen Dauerbeschusses aus Musik.
+## Welche Musik passt zu welchem Teil des Abends?
 
-## Die vier Phasen im Überblick
+| Teil | Lautstärke | Tempo | Was gut passt |
+|---|---|---|---|
+| Empfang | man versteht sein Gegenüber mühelos | ruhig | Akustik, Jazz, leichter Pop, Saz |
+| Einzug | laut, ein bis zwei Minuten | nach Lied | ein Lied, das Sie beide ausgesucht haben |
+| Essen | am leisesten | langsam | Soul, Klavier, Türk Sanat Müziği |
+| Eröffnungstanz | mittel | langsam bis mittel | Ihr Lied |
+| Erste Tanzrunde | steigt | mittel | bekannte Lieder für alle Altersgruppen |
+| Haupttanzphase | laut | schnell, mit Pausen | Pop, Halay, Schlager, 90er, aktuelle Hits |
+| Schluss | mittel bis laut | erst schnell, dann ruhig | Lieder zum Mitsingen |
 
-| Phase | Ziel | Typische Musik |
-|---|---|---|
-| Sektempfang | Ankommen, Begrüßung, erste Gespräche | Ruhig, im Hintergrund, gesprächsfreundlich |
-| Dinner & Reden | Aufmerksamkeit für den Moment, nicht ablenken | Getragener, dezenter Lautstärkepegel |
-| Spannungsaufbau | Übergang vom Sitzen zum Tanzen | Tempo steigt schrittweise, erste Tanzimpulse |
-| Peaktime | Der energetische Höhepunkt des Abends | Tanzbar, generationenübergreifend, hohe Energie |
+Die Uhrzeiten dazu finden Sie in der Hochzeits-Timeline.
 
-Nach der Peaktime folgt meist eine Ausklangphase, in der Tempo und Lautstärke wieder
-sinken — für Gäste, die früher gehen, und für einen ruhigeren, aber noch tanzbaren
-Ausklang für alle, die bleiben. Diese vier Phasen laufen selten exakt nacheinander ab,
-sondern gehen fließend ineinander über — genau dieser fließende Übergang ist es, der
-einen Abend rund wirken lässt, statt ihn in spürbar getrennte Blöcke zu zerlegen.
+## Musik zum Sektempfang: Was eignet sich?
 
-## Warum Timing wichtiger ist als die einzelnen Songs
+Die Gäste sehen sich nach langer Zeit wieder und wollen reden. Wählen Sie Stücke mit wenig Gesang,
+die nicht jeder sofort mitsummt. Kennen die Gäste jedes Lied, warten sie schon auf die Tanzfläche.
 
-Zwei identische Playlists können völlig unterschiedlich wirken, je nachdem, wann welcher
-Song gespielt wird. Ein energiegeladener Song direkt nach der Begrüßung verpufft, weil
-noch niemand tanzen will. Derselbe Song 90 Minuten später, nach Dinner und Reden, kann
-die Tanzfläche sofort füllen. Die Dramaturgie eines Abends ist deshalb weniger eine
-Frage der Musikauswahl als eine Frage des Timings.
+Draußen verschwindet leise Musik schnell. Zwei kleine Lautsprecher an verschiedenen Stellen klingen
+angenehmer als ein lauter.
 
-## Wie die Peaktime bewusst aufgebaut wird
+## Was läuft beim Essen?
 
-Die Peaktime entsteht selten von allein — sie wird vorbereitet:
+Der Maßstab ist die Großmutter am Nachbartisch: Versteht sie ihr Gegenüber, stimmt die Lautstärke.
+Bei Reden geht die Musik ganz aus. Ein Lied blendet man dafür in einigen Sekunden aus und schneidet
+es nicht mitten im Refrain ab.
 
-1. **Programmpunkte wie Anschnitt oder Bouquet-Wurf** kurz vor dem geplanten
-   Energieaufbau platzieren, nicht mittendrin.
-2. **Tempo schrittweise steigern**, statt abrupt von ruhiger Dinnermusik in volle
-   Lautstärke zu wechseln.
-3. **Bekannte, generationenübergreifende Songs** gezielt für den Beginn der Peaktime
-   einplanen, damit möglichst viele Gäste gleichzeitig auf die Tanzfläche kommen.
-4. **Reserve-Momente einplanen**, etwa für einen zweiten Energieschub später am Abend,
-   falls die erste Welle abflaut.
+Setzen Sie ältere Gäste nicht direkt neben einen Lautsprecher. Das lässt sich im Sitzplan leicht
+berücksichtigen.
 
-## Typische Fehler in der Dramaturgie
+## Wann wird es lauter?
 
-- **Zu früher Energieaufbau**, sodass die eigentliche Peaktime schon "verbraucht" ist,
-  bevor der Großteil der Gäste bereit ist.
-- **Zu viele ruhige Programmpunkte hintereinander**, die den Schwung aus dem Abend
-  nehmen.
-- **Kein bewusster Übergang zwischen den Phasen**, sodass Stimmungswechsel abrupt und
-  nicht organisch wirken.
-- **Die Dramaturgie wird nicht mit Fotograf oder Location abgestimmt**, sodass wichtige
-  Fotomomente in die falsche Phase fallen.
+Wenn die Teller weitgehend abgeräumt sind und das Paar getanzt hat. Die ersten drei oder vier Lieder
+entscheiden viel. Sie sollten so bekannt sein, dass auch Onkel und Schwiegermutter mitkommen. Neue
+Lieder und schnelle Mixe kommen später besser an, wenn die Freunde unter sich sind.
 
-## Die Rolle der Moderation in der Dramaturgie
+## Wie bleibt die Tanzfläche voll?
 
-Musik allein trägt die Kurve eines Abends nicht — die Moderation dazwischen entscheidet
-mit, wie fließend Übergänge wirken. Eine kurze, gut platzierte Ansage vor dem
-Energieaufbau kann Gäste gezielt auf die Tanzfläche holen, während eine unpassende oder
-zu lange Ansage genau in diesem Moment den Schwung nimmt. Moderation und Musik sollten
-deshalb als ein gemeinsames Werkzeug gedacht werden, nicht als zwei getrennte
-Programmpunkte. Gerade bei mehrsprachigen Gästelisten kommt hinzu, dass eine Ansage in
-der falschen Sprache im falschen Moment die Energie einer ganzen Gästegruppe kurzzeitig
-aus dem Geschehen herausnimmt, bevor die Musik sie wieder einholen kann.
+Nach zwanzig Minuten Vollgas brauchen alle etwas zu trinken. Legt der DJ dann noch einmal zu, leert
+sich die Fläche. Besser funktioniert ein Wechsel:
 
-## Wie das Brautpaar die Dramaturgie mitgestalten kann
+1. drei oder vier schnelle Lieder derselben Richtung
+2. ein Richtungswechsel, etwa von Pop zu Halay
+3. ein oder zwei langsame Lieder für Paare
+4. wieder schneller, mit einem Lied, das alle kennen
 
-Der grobe Spannungsbogen — von Sektempfang über Dinner bis Peaktime — sollte gemeinsam
-im Planungsgespräch entworfen werden, nicht vom DJ allein vorgegeben. Das Brautpaar
-bestimmt Reihenfolge und Schwerpunkte der Programmpunkte wie Reden, Anschnitt oder
-Spiele; die musikalische Umsetzung dazwischen liegt dann in professioneller Hand, damit
-zwischen den Programmpunkten keine Lücken entstehen.
+Torte, Takı und Gruppenfotos sind natürliche Pausen. Verteilen Sie sie über den Abend, damit
+dazwischen getanzt werden kann.
 
-## Was passiert, wenn die Peaktime zu früh kommt?
+## Was bremst den Abend?
 
-Ein konkretes Szenario, das in der Praxis häufig vorkommt: Ein besonders tanzfreudiger
-Freundeskreis drängt schon während des Dinners auf die Tanzfläche, lange bevor der
-eigentliche Ablauf das vorsieht. Ein erfahrener DJ reagiert darauf nicht mit einem
-abrupten Stopp, sondern mit einer bewussten Dosierung — ein, zwei tanzbare Songs als
-kurzes Ventil, danach zurück zu ruhigerer Musik, damit die eigentliche Peaktime später
-noch ihre volle Wirkung entfalten kann. Diese Fähigkeit, auf den Raum zu reagieren, ohne
-den geplanten Bogen zu verlieren, unterscheidet erfahrene Anbieter von reinen
-Playlist-Abspielern.
+- **Reden nach dem Eröffnungstanz.** Alle setzen sich, und es dauert, bis sie wieder aufstehen.
+- **Ein Spiel zur besten Tanzzeit.** Zwölf Personen spielen, der Rest schaut zu.
+- **Wünsche im Minutentakt.** Zehn Musikrichtungen in einer halben Stunde halten niemanden auf der
+  Fläche.
+- **Paarfotos zur Tanzzeit.** Ohne das Paar geht auch die Tanzfläche auseinander. Klären Sie die
+  Zeit vorher mit dem Fotografen.
 
-## Der zweite Energieschub
+## Woran erkennt ein DJ, was als Nächstes kommt?
 
-Nicht jede Hochzeit hat nur einen einzigen Höhepunkt. Bei längeren Feiern, die bis in
-die frühen Morgenstunden gehen, bewährt sich häufig ein zweiter, bewusst gesetzter
-Energieschub — etwa gegen ein oder zwei Uhr, wenn ein Teil der älteren Gäste bereits
-gegangen ist und die verbleibende Gästeschaft noch einmal neuen Schwung bekommen soll.
-Dieser zweite Peak sollte im Vorfeld mitgedacht werden, statt zu hoffen, dass die
-Energie des ersten Höhepunkts von selbst bis zum Ende trägt.
+Er schaut öfter in den Raum als auf den Bildschirm:
 
-## Wie sich die Dramaturgie an die Location anpasst
+- Stehen Gäste mit dem Glas am Rand der Tanzfläche, fehlt oft nur das richtige Lied.
+- Ziehen die Älteren ihre Jacken an, spielt er jetzt das Lied, auf das sie gewartet haben.
+- Tanzen nur noch die Jüngeren, darf die Musik neuer werden.
+- Wird es im Raum leerer, klingt dieselbe Einstellung lauter. Dann regelt er nach.
 
-Nicht jede Location erlaubt dieselbe Kurve. Ein Saal mit früher Sperrzeit oder
-vertraglich festgelegter Endzeit verlangt eine komprimiertere Dramaturgie, bei der die
-Peaktime früher einsetzt und intensiver, aber kürzer verläuft. Eine Location ohne feste
-zeitliche Beschränkung erlaubt dagegen einen längeren, sanfteren Spannungsaufbau. Diese
-Rahmenbedingungen sollten von Anfang an in die Planung der Dramaturgie einfließen, nicht
-erst nachträglich als Einschränkung auffallen.
+Deshalb hilft ein minutengenauer Plan mit allen Titeln wenig. Geben Sie die festen Momente und Ihre
+Tabu-Lieder vor und lassen Sie die Reihenfolge offen.
 
-## Fazit
+## Was, wenn der Saal um Mitternacht schließt?
 
-Ein gut durchdachter Hochzeitsabend ist kein Zufallsprodukt aus guten Songs, sondern das
-Ergebnis bewusster Dramaturgie: Wann wird es ruhig, wann steigt die Energie, wann liegt
-der Höhepunkt? Wer diese Kurve von Anfang an mitdenkt, statt sie dem DJ am Abend selbst
-zu überlassen, bekommt einen Abend, der sich in der Erinnerung rund anfühlt. Der genaue
-Ablauf für die eigene Feier wird im Planungsgespräch gemeinsam festgelegt — ein guter
-Einstieg dafür ist die Übersicht zum Buchungsablauf.
+Dann beginnt alles früher. Legen Sie das Essen eine Stunde nach vorn und die Reden zwischen die
+Gänge. Die Haupttanzphase wird kürzer, aber sie darf nicht wegfallen. Sprechen Sie das letzte Lied
+ab, damit der Abend nicht mit eingeschaltetem Saallicht endet.
+
+## Häufige Fragen
+
+### Welche Musik spielt man zum Einzug des Brautpaars?
+
+Ein Lied, das nach wenigen Sekunden erkennbar ist. Schreiben Sie dem DJ auf, ab welcher Stelle es
+laufen soll.
+
+### Wie lange sollte die Party dauern?
+
+Planen Sie vom Eröffnungstanz bis zum letzten Lied vier bis fünf Stunden. In dieser Zeit liegen
+Torte und Pausen schon mit drin.
+
+### Soll die Musik beim Essen ganz aus sein?
+
+Besser nicht. Ohne Musik hört man jedes Besteck, und die Tische sprechen leiser.
 `.trim();
 
 export const dramaturgieTr = `
-## Bir düğün akşamı bir dramaturjidir, düz bir seyir değil
+İyi bir düğün akışında müzik sakin başlar, yemekten sonra yükselir ve arada bilerek yavaşlar. En
+yüksek sesi ve en hızlı halayı baştan harcarsanız akşamın sonu boş kalır. Saat saat bir örnek için
+düğün program akışı rehberimize bakın; bu yazı müziğin kendisini anlatıyor.
 
-Düğün müziğinde en sık yapılan planlama hatası, ses ve enerjiyi akşam boyunca eşit
-şekilde dağıtmaktır — sanki düğün, kokteylden itibaren kesintisiz bir partiymiş gibi.
-Oysa iyi bir düğün akşamı bilinçli iniş ve çıkışları olan bir eğri gibi işler: karşılama
-ve sohbet için sakin bölümler, yemeğe doğru artan bir gerilim ve düz, sürekli bir müzik
-bombardımanı yerine bilinçli olarak yerleştirilmiş bir zirve, yani "peaktime".
+## Akşamın bölümlerinde müzik nasıl değişir?
 
-## Dört aşamaya genel bakış
+| Bölüm | Ses | Tempo | Ne çalar |
+|---|---|---|---|
+| Karşılama | Alçak, sohbet duyulur | Sakin | Enstrümantal, akustik, hafif pop |
+| Çiftin girişi | Yüksek, kısa süre | Seçilen şarkıya göre | Giriş müziği, isterseniz davul zurna |
+| Yemek | En alçak | Yavaş | Türk Sanat Müziği, sakin türküler, yumuşak pop |
+| İlk dans ve aile dansı | Orta | Yavaştan ortaya | Seçtiğiniz parçalar |
+| İlk halaylar | Yükselir | Orta | Herkesin bildiği halaylar |
+| Ana dans bölümü | Yüksek | Hızlı, dalgalı | Halay, oyun havaları, Roman havası, pop |
+| Son bölüm | Orta yüksek | Sona doğru yükselip biter | Sevilen halaylar ve birlikte söylenen şarkılar |
 
-| Aşama | Hedef | Tipik müzik |
-|---|---|---|
-| Kokteyl karşılaması | Geliş, karşılama, ilk sohbetler | Sakin, fonda, sohbete uygun |
-| Yemek ve konuşmalar | Ana odaklanmak, dikkat dağıtmamak | Ağırbaşlı, düşük ses seviyesi |
-| Gerilim inşası | Oturmaktan dansa geçiş | Tempo kademeli olarak yükselir, ilk dans dürtüleri |
-| Zirve zamanı | Akşamın enerjik doruk noktası | Dans edilebilir, kuşaklar arası, yüksek enerji |
+## Karşılamada müzik ne kadar yüksek olmalı?
 
-Zirveden sonra genellikle tempo ve sesin tekrar düştüğü bir kapanış aşaması gelir —
-erken ayrılan davetliler için ve kalanlar için daha sakin ama hâlâ dans edilebilir bir
-final.
+Misafirler birbirini yeni görüyor. İki kişi yan yana bağırmadan konuşabilmeli. Bu bölümde sözlü ve
+çok tanıdık parçalar az olursa iyi olur, yoksa insanlar pisti beklemeye başlar. Davul zurna
+çalacaksa bunu girişe saklayın, etkisi daha büyük olur.
 
-## Neden zamanlama tek tek şarkılardan daha önemli
+## Yemekte ne çalar?
 
-Aynı iki çalma listesi, hangi şarkının ne zaman çalındığına bağlı olarak tamamen farklı
-etki yaratabilir. Karşılamadan hemen sonra enerjik bir şarkı sönük kalır, çünkü henüz
-kimse dans etmek istemez. Aynı şarkı 90 dakika sonra, yemek ve konuşmaların ardından,
-dans pistini anında doldurabilir.
+Yemek, akşamın dinlenme bölümüdür. Masadaki teyze karşısındakini duyabilmeli. Türk Sanat Müziği
+burada güzel oturur; saz eşliğinde canlı okunan birkaç eser de olabilir. Hoparlöre yakın masalara
+büyükleri oturtmayın.
 
-## Zirve nasıl bilinçli olarak inşa edilir
+Konuşma yapılacaksa müzik tamamen kısılır. Şarkıyı ortasından kesmek yerine birkaç saniyede yavaşça
+indirmek daha hoş durur.
 
-1. **Pasta kesimi ya da buket atma gibi program noktalarını**, ortasında değil,
-   planlanan enerji artışından hemen önce yerleştirin.
-2. **Tempoyu kademeli olarak yükseltin**, sakin yemek müziğinden aniden tam sese
-   geçmek yerine.
-3. **Bilinen, kuşaklar arası şarkıları** bilinçli olarak zirvenin başına planlayın ki
-   mümkün olduğunca çok davetli aynı anda dans pistine gelsin.
-4. **Yedek anlar planlayın**, örneğin ilk dalga sönerse akşamın ilerleyen saatlerinde
-   ikinci bir enerji patlaması için.
+## İlk halay ne zaman açılmalı?
 
-## Dramaturjideki tipik hatalar
+Tabaklar büyük ölçüde toplandığında. Herkes yemek yerken açılan halay yarım kalır. Çok beklemek de
+masalardaki havayı düşürür. İlk halay kolay ve orta tempolu olsun ki yaşlılar, çocuklar ve ilk kez
+oynayanlar da girebilsin. Hızlı bölümler sonraya kalsın.
 
-- **Çok erken enerji artışı**, böylece asıl zirve, davetlilerin çoğu hazır olmadan
-  "tükenmiş" olur.
-- **Art arda çok fazla sakin program noktası**, akşamın momentumunu alır.
-- **Aşamalar arasında bilinçli bir geçiş olmaması**, atmosfer değişimlerinin ani ve
-  organik olmayan hissettirmesi.
+## Pist ne zaman dinlenmeli?
 
-## Zirve çok erken gelirse ne olur?
+Uzun bir halaydan sonra insanlar terler, ayakkabılar sıkar, su aranır. O sırada daha da hızlanmak
+pisti boşaltır. İyi bir sıra şöyledir:
 
-Pratikte sık karşılaşılan somut bir senaryo: özellikle dans etmeyi seven bir arkadaş
-grubu, akışın öngördüğünden çok önce, daha yemek sırasında dans pistine yönelir.
-Deneyimli bir DJ buna ani bir durdurmayla değil, bilinçli bir dozajla tepki verir — kısa
-bir rahatlama olarak bir-iki dans edilebilir şarkı, ardından tekrar sakin müziğe dönüş,
-ki asıl zirve daha sonra tam etkisini gösterebilsin.
+1. İki üç halay ya da oyun havası.
+2. Bir pop bölümü, herkes bildiği gibi oynar.
+3. Bir iki yavaş parça, çiftler için.
+4. Yeniden yükseliş, örneğin Roman havası.
 
-## İkinci enerji patlaması
+Takı, pasta ve aile fotoğrafları da doğal molalardır. Bunları art arda koymayın, aralarına dans
+girsin.
 
-Her düğünün tek bir zirvesi olmaz. Sabahın erken saatlerine kadar süren daha uzun
-kutlamalarda, genellikle bilinçli olarak yerleştirilmiş ikinci bir enerji patlaması işe
-yarar — örneğin saat bir ya da ikide, yaşlı davetlilerin bir kısmı ayrıldıktan sonra
-kalan davetlilere yeni bir ivme kazandırmak için.
+## DJ salonda neye bakar?
 
-## Dramaturji mekâna nasıl uyarlanır
+Hazır liste yol gösterir, kararı salon verir. Dikkat edilecek işaretler:
 
-Her mekân aynı eğriye izin vermez. Erken kapanış saati ya da sözleşmeyle belirlenmiş
-bitiş saati olan bir salon, zirvenin daha erken başladığı, daha yoğun ama daha kısa
-sürdüğü daha sıkıştırılmış bir dramaturji gerektirir. Sabit bir zaman kısıtlaması olmayan
-bir mekân ise daha uzun, daha yumuşak bir gerilim inşasına izin verir.
+- **Pistin kenarı:** Ayakta bekleyen varsa doğru parçayı bekliyor demektir.
+- **Halayın başı:** Başı çeken yorulduysa tempo düşmeli.
+- **Masalar:** Büyükler paltolarını almaya başladıysa onların halayı şimdi çalınmalı.
+- **Yaş dağılımı:** Pistte yalnız gençler kaldıysa daha yeni parçalara geçilebilir.
+- **Salonun sesi:** Salon doldukça ve boşaldıkça ses ayarı yeniden yapılır.
 
-## Sunumun dramaturjideki rolü
+Bu yüzden DJ’e her dakikası yazılı bir liste vermek işe yaramaz. Vazgeçemediğiniz anları ve
+istemediğiniz şarkıları verin, sırayı ona bırakın.
 
-Müzik tek başına bir akşamın eğrisini taşımaz — arasındaki sunum, geçişlerin ne kadar
-akıcı hissettirdiğini de belirler. Enerji artışından önce yapılan kısa, iyi
-yerleştirilmiş bir anons, davetlileri bilinçli olarak dans pistine çekebilirken, uygunsuz
-ya da çok uzun bir anons tam da bu anda momentumu alabilir. Çok dilli davetli
-listelerinde, yanlış anda yanlış dilde yapılan bir anons, bir davetli grubunun enerjisini
-kısa süreliğine olaydan koparabilir, müzik onları tekrar yakalayana kadar.
+## Program anları müziği nasıl etkiler?
 
-## Sonuç
+Konuşma, oyun ya da sürpriz video her seferinde pisti boşaltır ve müziğin yeniden yükselmesi birkaç
+parça sürer. Bu yüzden bunları yemek saatine toplamak işe yarar. Arkadaşlarınız bir sürpriz
+hazırlıyorsa DJ’e haber versinler. Video için ses bağlantısı, oyun için mikrofon önceden hazır
+olmalı.
 
-İyi düşünülmüş bir düğün akşamı, iyi şarkıların rastgele bir ürünü değil, bilinçli bir
-dramaturjinin sonucudur: ne zaman sakinleşir, ne zaman enerji yükselir, zirve nerede
-yer alır? Bu eğriyi baştan birlikte düşünen çiftler, hatırlandığında bütünlüklü
-hissettiren bir akşam yaşar.
+Fotoğrafçıya da aynı sırayı gönderin. Çift dış çekime çıkacaksa o sırada büyük halay ya da önemli
+bir an planlanmasın.
+
+## Son halay nasıl planlanır?
+
+Akşam kendiliğinden sönmesin. Salonun bitiş saatini Mietvertrag’dan, yani kira sözleşmesinden
+kontrol edin. Son yarım saatte kimin halayının çalınacağını DJ ile konuşun. Sevilen bir halayla
+yükselip ardından birlikte söylenen bir parçayla bitirmek çoğu salonda güzel bir kapanış olur.
+
+DJ Veys’in yayımlanan düğünlerinde halayın yanında zeybek, çiftetelli ve after party de yer aldı.
+Sizin akışınızda hangilerinin olacağını ailenizin alışkanlığı belirler.
+
+## Sık sorulanlar
+
+### Ses çok yüksek diye şikâyet gelirse ne yapılır?
+
+Aileden bir kişiyi sorumlu seçin, DJ’e yalnız o iletsin. Hoparlöre yakın masaların yerini
+değiştirmek de çoğu zaman yardım eder.
+
+### Halay bütün gece çalabilir mi?
+
+Çalabilir, ama araya başka parçalar girince oynayanlar dinlenir ve halaya yeniden istekle kalkar.
+
+### Arkadaşlar yemek bitmeden oynamak isterse?
+
+Bir iki parça açılıp sonra yeniden sakine dönülebilir. Büyük halayı sofralar toplanana kadar
+saklayın.
 `.trim();
 
 export const dramaturgieEn = `
-## A wedding evening is dramaturgy, not a flat, even flow
+Good wedding music builds up. It stays in the background while guests arrive, gets quieter over
+dinner and picks up speed after the first dance. If the biggest hits have been played by nine
+o’clock, midnight will feel empty.
 
-The most common planning mistake with wedding music is spreading volume and energy
-evenly across the evening — as if the wedding were one continuous party from the
-champagne reception onward. In reality, a good wedding evening works like a curve with
-deliberate highs and lows: calm phases for arrival and conversation, a build-up toward
-dinner, and a deliberately placed peak — "peak time" — rather than a flat, constant
-wall of music.
+## Which music fits which part of the evening?
 
-## The four phases at a glance
+| Part | Volume | Tempo | What works |
+|---|---|---|---|
+| Drinks reception | easy to talk over | calm | acoustic, jazz, light pop, saz |
+| Entrance | loud, a minute or two | depends on the song | a song the two of you picked |
+| Dinner | quietest of all | slow | soul, piano, classical Turkish songs |
+| First dance | medium | slow to medium | your song |
+| First round of dancing | rising | medium | songs every generation knows |
+| Main party | loud | fast, with breathers | pop, halay, nineties, current hits |
+| Ending | medium to loud | fast, then slow | songs to sing along to |
 
-| Phase | Goal | Typical music |
-|---|---|---|
-| Champagne reception | Arrival, welcome, first conversations | Calm, background, conversation-friendly |
-| Dinner & speeches | Attention on the moment, no distraction | Restrained, low volume |
-| Build-up | Transition from sitting to dancing | Tempo rises gradually, first dance impulses |
-| Peak time | The evening's energetic high point | Danceable, cross-generational, high energy |
+For the matching clock times, see our sample wedding timeline.
 
-After peak time, a wind-down phase usually follows, with tempo and volume dropping
-again — for guests leaving earlier, and a calmer but still danceable finish for
-everyone staying.
+## What should play while guests arrive?
 
-## Why timing matters more than the individual songs
+People have not seen each other for months and want to talk. Pick pieces with few vocals that do not
+make everyone hum along. If guests know every song, they start looking for the dance floor.
 
-Two identical playlists can land completely differently depending on when each song is
-played. A high-energy track right after the welcome falls flat because no one wants to
-dance yet. The same song 90 minutes later, after dinner and speeches, can fill the
-dance floor instantly.
+Outdoors, quiet music gets lost. Two small speakers in different spots sound better than one loud
+one.
 
-## How peak time gets built deliberately
+## How loud should dinner music be?
 
-1. **Place moments like the cake cutting or bouquet toss** shortly before the planned
-   energy build-up, not in the middle of it.
-2. **Raise the tempo gradually** rather than jumping abruptly from calm dinner music to
-   full volume.
-3. **Deliberately schedule well-known, cross-generational songs** at the start of peak
-   time so as many guests as possible hit the dance floor together.
-4. **Plan reserve moments**, for example a second energy boost later in the night if
-   the first wave fades.
+Look at the oldest guest at the next table. If they can follow the conversation, the level is right.
+Music stops completely for speeches. Fade it out over a few seconds instead of cutting it off in the
+middle of a chorus.
 
-## Common dramaturgy mistakes
+Do not seat older relatives right next to a speaker. That is easy to solve on the seating plan.
 
-- **Building energy too early**, so the actual peak is already "used up" before most
-  guests are ready.
-- **Too many calm programme points in a row**, draining the evening's momentum.
-- **No deliberate transition between phases**, so mood shifts feel abrupt rather than
-  organic.
+## When does the party start?
 
-## What happens if peak time arrives too early?
+When most plates are gone and you two have danced. The first three or four songs matter a lot.
+Uncles and mothers-in-law should recognise them. New releases and quick mixes work better later,
+when your friends have the floor to themselves.
 
-A concrete scenario that comes up often in practice: an especially dance-eager group of
-friends pushes toward the dance floor already during dinner, well before the running
-order calls for it. An experienced DJ doesn't respond with an abrupt stop, but with
-deliberate dosing — one or two danceable songs as a brief release valve, then back to
-calmer music, so the actual peak can still deliver its full effect later.
+## How do you keep the dance floor full?
 
-## The second energy boost
+After twenty minutes at full speed, everybody needs a drink. If the DJ pushes even harder at that
+point, the floor empties. A change works better:
 
-Not every wedding has only one high point. At longer celebrations running into the
-early morning, a second, deliberately placed energy boost often works well — around 1
-or 2am, once some older guests have left and the remaining crowd needs fresh momentum.
+1. Three or four fast songs in the same style
+2. A change of direction, for example from pop to halay
+3. One or two slow songs for couples
+4. Back up again with something everyone knows
 
-## How the dramaturgy adapts to the venue
+Cake, group photos and the takı, when guests give gold or money, are natural breaks. Spread them out
+so there is time to dance in between.
 
-Not every venue allows the same curve. A hall with an early closing time or a
-contractually fixed end time calls for a more compressed dramaturgy, where peak time
-starts earlier and runs more intense but shorter. A venue without a fixed time
-constraint allows a longer, gentler build-up instead.
+## What slows a wedding party down?
 
-## The role of hosting in the dramaturgy
+- **Speeches after the first dance.** Everyone sits down, and it takes a while to get them up again.
+- **A game at the best dancing time.** Twelve people play and the rest watch.
+- **A request every minute.** Ten styles in half an hour keep nobody on the floor.
+- **Couple photos during the party.** When you leave, the floor thins out. Agree the time with your
+  photographer beforehand.
 
-Music alone doesn't carry an evening's curve — the hosting in between also decides how
-smooth transitions feel. A short, well-placed announcement before an energy build-up
-can deliberately draw guests to the dance floor, while an ill-fitting or overlong
-announcement can drain momentum at exactly that moment. On multilingual guest lists, an
-announcement in the wrong language at the wrong moment can briefly pull a whole guest
-group out of the action before the music catches them again.
+## How does a DJ choose the next song?
 
-## Conclusion
+By watching the room more often than the screen:
 
-A well-thought-out wedding evening isn't a random product of good songs — it's the
-result of deliberate dramaturgy: when things go quiet, when the energy rises, where the
-peak sits. Couples who think through that curve from the start get an evening that
-feels whole in memory.
+- Guests stand at the edge with a glass: the right song is probably all that is missing.
+- Older guests put on their coats: now is the time for the song they have been waiting for.
+- Only the younger crowd is dancing: the music can get newer.
+- The room empties: the same setting suddenly sounds louder, so the level comes down.
+
+That is why a minute-by-minute song plan rarely helps. Fix the important moments, list the songs you
+never want to hear and leave the order open.
+
+## What if the venue closes at midnight?
+
+Start everything earlier. Move dinner forward by an hour and place speeches between courses. The
+main party gets shorter, but do not drop it. Agree on the last song, so the evening does not end
+with the house lights coming on mid-dance.
+
+## Frequently asked questions
+
+### What is a good entrance song?
+
+One that people recognise within a few seconds. Tell the DJ the exact point where it should start.
+
+### How long should the dancing last?
+
+Allow four to five hours from the first dance to the last song. That already includes cake and
+breaks.
+
+### Should we turn the music off during dinner?
+
+Better not. Without music you hear every fork, and tables start to whisper.
 `.trim();
 
 export const dramaturgieEs = `
-## Una noche de boda es dramaturgia, no un flujo uniforme
+La buena música de boda va de menos a más. En el cóctel se queda de fondo, en la cena baja todavía
+más y después del primer baile toma velocidad. Si los grandes éxitos ya han sonado a las nueve, a
+medianoche no queda nada.
 
-El error de planificación más habitual con la música de una boda es repartir el volumen y la
-energía de forma pareja a lo largo de la noche, como si la boda fuera una fiesta continua
-desde el cóctel de bienvenida. En realidad, una buena noche de boda funciona como una curva
-con altos y bajos deliberados: fases tranquilas para llegar y conversar, una tensión que
-crece hacia la cena y un punto álgido colocado a propósito, el llamado «peak time», en lugar
-de un bombardeo de música plano y constante.
+## ¿Qué música va con cada momento?
 
-## Las cuatro fases de un vistazo
+| Momento | Volumen | Ritmo | Qué funciona |
+|---|---|---|---|
+| Cóctel | se habla sin esfuerzo | tranquilo | acústica, jazz, pop suave, saz |
+| Entrada | alto, uno o dos minutos | según la canción | una canción que elijan los dos |
+| Cena | el más bajo | lento | soul, piano, canción turca clásica |
+| Primer baile | medio | de lento a medio | su canción |
+| Primeras canciones de baile | sube | medio | temas que conozcan todas las edades |
+| Fiesta | alto | rápido, con respiros | pop, halay, años noventa, éxitos actuales |
+| Final | de medio a alto | rápido y luego lento | canciones para cantar juntos |
 
-| Fase | Objetivo | Música típica |
-|---|---|---|
-| Cóctel de bienvenida | Llegada, recibimiento, primeras conversaciones | Tranquila, de fondo, que permita hablar |
-| Cena y discursos | Atención en el momento, sin distracciones | Contenida, a volumen bajo |
-| Subida de energía | Transición de estar sentados a bailar | El tempo sube poco a poco, primeros impulsos para bailar |
-| Peak time | El punto álgido de energía de la noche | Bailable, para todas las generaciones, con mucha energía |
+Las horas correspondientes están en nuestro ejemplo de horario de boda.
 
-Después del peak time suele venir una fase de descenso, con el tempo y el volumen bajando de
-nuevo: para quienes se marchan antes, y un cierre más sereno pero todavía bailable para todos
-los que se quedan.
+## ¿Qué suena mientras llegan los invitados?
 
-## Por qué el momento importa más que cada canción
+La gente lleva tiempo sin verse y quiere hablar. Elijan piezas con poca voz, que no hagan tararear a
+todos. Si conocen cada canción, ya están buscando la pista.
 
-Dos listas idénticas pueden funcionar de forma completamente distinta según el momento en que
-suena cada canción. Un tema de mucha energía justo después de la bienvenida se queda sin
-efecto, porque nadie quiere bailar todavía. La misma canción 90 minutos más tarde, tras la
-cena y los discursos, puede llenar la pista al instante.
+Al aire libre, la música suave se pierde enseguida. Dos altavoces pequeños en sitios distintos
+suenan mejor que uno solo muy fuerte.
 
-## Cómo se construye el peak time de forma deliberada
+## ¿A qué volumen se pone la música en la cena?
 
-1. **Coloque momentos como el corte de la tarta o el lanzamiento del ramo** poco antes de la
-   subida de energía prevista, no en mitad de ella.
-2. **Suba el tempo poco a poco** en lugar de pasar de golpe de una música de cena tranquila al
-   volumen máximo.
-3. **Programe a propósito canciones conocidas y de todas las generaciones** al comienzo del
-   peak time, para que el mayor número posible de invitados llegue a la pista a la vez.
-4. **Prevea momentos de reserva**, por ejemplo un segundo impulso de energía más avanzada la
-   noche si la primera ola se apaga.
+Miren al invitado de más edad de la mesa de al lado. Si sigue la conversación, el volumen es
+correcto. En los discursos la música se apaga del todo. Bájenla en unos segundos y no la corten en
+pleno estribillo.
 
-## Errores frecuentes de dramaturgia
+No sienten a los mayores junto a un altavoz. Se resuelve fácilmente en el plano de mesas.
 
-- **Subir la energía demasiado pronto**, de modo que el verdadero punto álgido ya está «gastado»
-  antes de que la mayoría de los invitados esté preparada.
-- **Demasiados puntos tranquilos del programa seguidos**, que agotan el impulso de la noche.
-- **Ninguna transición deliberada entre fases**, de modo que los cambios de ambiente resultan
-  bruscos en lugar de orgánicos.
+## ¿Cuándo empieza la fiesta?
 
-## ¿Qué ocurre si el peak time llega demasiado pronto?
+Cuando casi todos los platos están retirados y ustedes ya han bailado. Las tres o cuatro primeras
+canciones pesan mucho. También los tíos y las suegras deben reconocerlas. Las novedades y las
+mezclas rápidas funcionan mejor más tarde, cuando los amigos se quedan con la pista.
 
-Un caso concreto que se da a menudo en la práctica: un grupo de amigos especialmente
-bailones empuja hacia la pista ya durante la cena, mucho antes de lo que marca el programa.
-Un DJ con experiencia no responde con un corte brusco, sino con una dosificación deliberada:
-una o dos canciones bailables como breve válvula de escape y luego de vuelta a una música más
-tranquila, para que el verdadero punto álgido siga teniendo todo su efecto más adelante.
+## ¿Cómo se mantiene la pista llena?
 
-## El segundo impulso de energía
+Tras veinte minutos a toda velocidad, todos tienen sed. Si el DJ aprieta más, la pista se vacía.
+Funciona mejor alternar:
 
-No todas las bodas tienen un solo punto álgido. En celebraciones más largas que llegan hasta
-la madrugada, un segundo impulso de energía colocado a propósito suele funcionar bien: hacia
-la una o las dos de la mañana, cuando algunos invitados mayores ya se han marchado y el
-público que queda necesita un nuevo empuje.
+1. tres o cuatro canciones rápidas del mismo estilo
+2. un cambio de dirección, por ejemplo del pop al halay
+3. una o dos lentas para las parejas
+4. otra subida con algo que todos conozcan
 
-## Cómo se adapta la dramaturgia al lugar
+La tarta, las fotos de grupo y el takı, cuando los invitados entregan oro o dinero, son pausas
+naturales. Repártanlas para que quede tiempo de baile entre una y otra.
 
-No todos los lugares permiten la misma curva. Un salón con hora de cierre temprana o con una
-hora de finalización fijada por contrato exige una dramaturgia más comprimida, en la que el
-peak time empieza antes y resulta más intenso pero más corto. Un lugar sin límite horario
-permite, en cambio, una subida más larga y gradual.
+## ¿Qué frena una noche de boda?
 
-## El papel de la presentación en la dramaturgia
+- **Discursos después del primer baile.** Todos se sientan y cuesta que se levanten.
+- **Un juego en la mejor hora.** Doce personas juegan y el resto mira.
+- **Una petición por minuto.** Diez estilos en media hora no retienen a nadie.
+- **Fotos de pareja en plena fiesta.** Sin ustedes, la pista se dispersa. Acuerden la hora con el
+  fotógrafo.
 
-La música por sí sola no sostiene la curva de una noche: la presentación entre medias también
-decide lo fluidas que resultan las transiciones. Un aviso breve y bien situado antes de una
-subida de energía puede llevar a los invitados a la pista con intención, mientras que un aviso
-poco acertado o demasiado largo puede apagar el impulso justo en ese momento. En listas de
-invitados con varios idiomas, un aviso en el idioma equivocado en el momento equivocado puede
-sacar brevemente a todo un grupo de la acción antes de que la música vuelva a atraparlo.
+## ¿Cómo elige un DJ la siguiente canción?
 
-## Conclusión
+Mira más la sala que la pantalla:
 
-Una noche de boda bien pensada no es el producto casual de buenas canciones, sino el
-resultado de una dramaturgia deliberada: cuándo se calma, cuándo sube la energía y dónde está
-el punto álgido. Las parejas que piensan esa curva desde el principio consiguen una noche que
-se recuerda como un todo.
+- Hay invitados en el borde con la copa en la mano: suele faltar solo la canción adecuada.
+- Los mayores se ponen el abrigo: es la hora de la canción que esperaban.
+- Solo bailan los jóvenes: la música puede ser más nueva.
+- La sala se vacía: el mismo ajuste suena más fuerte, así que baja el volumen.
+
+Por eso una lista cerrada minuto a minuto ayuda poco. Fijen los momentos importantes, apunten las
+canciones que no quieren oír y dejen abierto el orden.
+
+## ¿Y si el salón cierra a medianoche?
+
+Todo empieza antes. Adelanten la cena una hora y pongan los discursos entre plato y plato. La fiesta
+será más corta, pero no la quiten. Acuerden la última canción para que la noche no termine con las
+luces del salón encendidas de golpe.
+
+## Preguntas frecuentes
+
+### ¿Qué canción elegir para la entrada?
+
+Una que se reconozca en pocos segundos. Digan al DJ desde qué punto debe empezar.
+
+### ¿Cuánto debe durar el baile?
+
+Calculen de cuatro a cinco horas entre el primer baile y la última canción. La tarta y las pausas ya
+están incluidas.
+
+### ¿Se puede cenar sin música?
+
+Mejor que no. Sin ella se oye cada cubierto y las mesas empiezan a susurrar.
 `.trim();
 
 export const dramaturgieFr = `
-## Une soirée de mariage est une dramaturgie, pas un déroulé uniforme
+Une bonne musique de mariage monte peu à peu. Elle reste en fond au vin d’honneur, baisse encore
+pendant le repas et accélère après l’ouverture de bal. Si tous les tubes sont passés à 21 heures, il
+ne reste rien pour minuit.
 
-L'erreur de planification la plus fréquente pour la musique d'un mariage consiste à répartir le
-volume et l'énergie de façon égale sur toute la soirée, comme si le mariage était une fête
-continue dès le vin d'honneur. En réalité, une bonne soirée de mariage fonctionne comme une
-courbe faite de hauts et de bas voulus : des phases calmes pour arriver et discuter, une montée en
-tension vers le dîner, et un point culminant placé délibérément, le fameux « peak time », plutôt
-qu'un mur de musique plat et constant.
+## Quelle musique pour quel moment ?
 
-## Les quatre phases en un coup d'œil
+| Moment | Volume | Tempo | Ce qui convient |
+|---|---|---|---|
+| Vin d’honneur | on se parle sans effort | calme | acoustique, jazz, pop légère, saz |
+| Entrée des mariés | fort, une ou deux minutes | selon le titre | une chanson choisie à deux |
+| Repas | le plus bas | lent | soul, piano, chanson turque classique |
+| Ouverture de bal | moyen | lent à moyen | votre chanson |
+| Premières danses | en hausse | moyen | des titres connus de toutes les générations |
+| Cœur de la soirée | fort | rapide, avec des pauses | pop, halay, années 90, tubes actuels |
+| Fin | moyen à fort | rapide puis lent | des chansons à reprendre en chœur |
 
-| Phase | Objectif | Musique typique |
-|---|---|---|
-| Vin d'honneur | Arrivée, accueil, premières conversations | Calme, en fond, propice à la conversation |
-| Dîner et discours | Attention sur le moment, aucune distraction | Retenue, à faible volume |
-| Montée en puissance | Passer de la position assise à la danse | Le tempo monte progressivement, premières envies de danser |
-| Peak time | Le point culminant de l'énergie de la soirée | Dansante, intergénérationnelle, très énergique |
+Vous trouverez les horaires dans notre exemple de planning.
 
-Après le peak time vient généralement une phase de redescente, où le tempo et le volume baissent à
-nouveau : pour les invités qui partent plus tôt, et pour offrir une fin plus douce mais encore
-dansante à tous ceux qui restent.
+## Que passer pendant le vin d’honneur ?
 
-## Pourquoi le moment compte plus que chaque chanson
+Vos invités ne se sont pas vus depuis longtemps et veulent discuter. Choisissez des morceaux avec
+peu de chant, que tout le monde ne fredonne pas aussitôt. S’ils connaissent chaque titre, ils
+cherchent déjà la piste.
 
-Deux playlists identiques peuvent produire un effet complètement différent selon le moment où
-chaque morceau est joué. Un titre très énergique juste après l'accueil tombe à plat, car personne
-n'a encore envie de danser. Le même titre 90 minutes plus tard, après le dîner et les discours,
-peut remplir la piste instantanément.
+Dehors, une musique douce se perd vite. Deux petites enceintes à des endroits différents sonnent
+mieux qu’une seule trop forte.
 
-## Comment construire délibérément le peak time
+## Quel volume pendant le repas ?
 
-1. **Placez les moments comme la découpe du gâteau ou le lancer du bouquet** peu avant la montée
-   d'énergie prévue, et non au milieu de celle-ci.
-2. **Augmentez le tempo progressivement** plutôt que de passer brusquement d'une musique de dîner
-   calme au volume maximal.
-3. **Programmez délibérément des chansons connues et intergénérationnelles** au début du peak time,
-   afin que le plus grand nombre d'invités rejoigne la piste en même temps.
-4. **Prévoyez des moments de réserve**, par exemple une deuxième relance d'énergie plus tard dans
-   la nuit si la première vague retombe.
+Regardez l’invité le plus âgé de la table voisine. S’il suit la conversation, le volume est bon. La
+musique s’arrête complètement pour les discours. Baissez-la en quelques secondes, sans couper un
+refrain.
 
-## Erreurs de dramaturgie fréquentes
+Ne placez pas les aînés juste à côté d’une enceinte. Le plan de table règle la question.
 
-- **Faire monter l'énergie trop tôt**, si bien que le véritable point culminant est déjà « épuisé »
-  avant que la plupart des invités ne soient prêts.
-- **Trop de moments calmes du programme d'affilée**, qui vident la soirée de son élan.
-- **Aucune transition voulue entre les phases**, de sorte que les changements d'ambiance semblent
-  brusques plutôt que naturels.
+## Quand la fête commence-t-elle ?
 
-## Que se passe-t-il si le peak time arrive trop tôt ?
+Quand la plupart des assiettes sont débarrassées et que vous avez dansé tous les deux. Les trois ou
+quatre premiers titres comptent beaucoup. Les oncles et les belles-mères doivent les reconnaître.
+Les nouveautés et les enchaînements rapides passent mieux plus tard, quand vos amis occupent la
+piste.
 
-Un scénario concret qui se présente souvent en pratique : un groupe d'amis particulièrement
-amateurs de danse pousse vers la piste dès le dîner, bien avant ce que prévoit le programme. Un DJ
-expérimenté ne répond pas par un arrêt brutal, mais par un dosage réfléchi : une ou deux chansons
-dansantes comme brève soupape, puis retour à une musique plus calme, pour que le véritable point
-culminant produise encore tout son effet plus tard.
+## Comment garder la piste pleine ?
 
-## La deuxième relance d'énergie
+Après vingt minutes à fond, tout le monde a soif. Si le DJ accélère encore, la piste se vide.
+Alternez plutôt :
 
-Tous les mariages n'ont pas qu'un seul point culminant. Lors des fêtes plus longues qui se
-prolongent jusqu'au petit matin, une deuxième relance d'énergie placée délibérément fonctionne
-souvent bien : vers une ou deux heures du matin, lorsque certains invités plus âgés sont partis et
-que le public restant a besoin d'un nouvel élan.
+1. trois ou quatre titres rapides du même style
+2. un changement de direction, par exemple de la pop au halay
+3. un ou deux slows pour les couples
+4. une nouvelle montée avec un titre que tous connaissent
 
-## Comment la dramaturgie s'adapte au lieu
+Le gâteau, les photos de groupe et le takı, quand les invités offrent de l’or ou de l’argent, sont
+des pauses naturelles. Répartissez ces moments pour laisser de la place à la danse.
 
-Tous les lieux ne permettent pas la même courbe. Une salle avec une heure de fermeture précoce ou
-une heure de fin fixée par contrat impose une dramaturgie plus resserrée, où le peak time commence
-plus tôt et se révèle plus intense mais plus court. Un lieu sans contrainte horaire permet au
-contraire une montée plus longue et plus douce.
+## Qu’est-ce qui casse l’ambiance ?
 
-## Le rôle de l'animation dans la dramaturgie
+- **Des discours après l’ouverture de bal.** Tout le monde se rassoit et met du temps à se relever.
+- **Un jeu au meilleur moment.** Douze personnes jouent, les autres regardent.
+- **Une demande par minute.** Dix styles en une demi-heure ne retiennent personne.
+- **Des photos de couple pendant la fête.** Sans vous, la piste se disperse. Fixez l’heure avec le
+  photographe.
 
-La musique seule ne porte pas la courbe d'une soirée : l'animation entre les morceaux décide aussi
-de la fluidité des transitions. Une annonce brève et bien placée avant une montée d'énergie peut
-attirer délibérément les invités sur la piste, tandis qu'une annonce mal choisie ou trop longue
-peut briser l'élan précisément à ce moment-là. Avec une liste d'invités multilingue, une annonce
-dans la mauvaise langue au mauvais moment peut sortir brièvement tout un groupe de l'action avant
-que la musique ne le rattrape.
+## Comment un DJ choisit-il le titre suivant ?
 
-## Conclusion
+Il regarde la salle plus souvent que son écran :
 
-Une soirée de mariage bien pensée n'est pas le fruit du hasard de bonnes chansons, mais le
-résultat d'une dramaturgie voulue : quand tout se calme, quand l'énergie monte, où se situe le
-point culminant. Les couples qui réfléchissent à cette courbe dès le départ obtiennent une soirée
-dont on se souvient comme d'un tout.
+- Des invités restent au bord, un verre à la main : il manque souvent le bon titre.
+- Les aînés prennent leur manteau : c’est le moment de la chanson qu’ils attendaient.
+- Seuls les jeunes dansent : la musique peut devenir plus récente.
+- La salle se vide : le même réglage paraît plus fort, il baisse donc le son.
+
+Une liste minutée sert donc rarement. Fixez les moments importants, notez les titres que vous ne
+voulez pas entendre et laissez l’ordre ouvert.
+
+## Et si la salle ferme à minuit ?
+
+Tout commence plus tôt. Avancez le repas d’une heure et placez les discours entre les plats. La fête
+sera plus courte, mais gardez-la. Choisissez le dernier titre ensemble, pour que la soirée ne
+finisse pas sous les néons.
+
+## Questions fréquentes
+
+### Quelle chanson pour l’entrée des mariés ?
+
+Une chanson que l’on reconnaît en quelques secondes. Indiquez au DJ à quel endroit elle doit
+démarrer.
+
+### Combien de temps faut-il prévoir pour danser ?
+
+Comptez quatre à cinq heures entre l’ouverture de bal et le dernier titre. Le gâteau et les pauses
+sont compris.
+
+### Faut-il couper la musique pendant le repas ?
+
+Mieux vaut la garder très basse. Sans elle, on entend chaque couvert et les tables se mettent à
+chuchoter.
 `.trim();
 
 export const dramaturgieNl = `
-## Een bruiloftsavond is dramaturgie, geen vlak verloop
+Goede bruiloftsmuziek bouwt op. Bij de ontvangst blijft ze op de achtergrond, tijdens het diner gaat
+ze nog zachter en na de openingsdans komt er vaart in. Zijn alle grote hits om negen uur al geweest,
+dan blijft er voor middernacht niets over.
 
-De meest gemaakte planningsfout bij de muziek van een bruiloft is volume en energie gelijkmatig over
-de avond te verdelen, alsof de bruiloft vanaf de ontvangst één doorlopend feest is. In werkelijkheid
-werkt een goede bruiloftsavond als een curve met bewuste hoogte- en dieptepunten: rustige fases om
-aan te komen en te praten, een spanningsopbouw richting het diner en een bewust geplaatst hoogtepunt,
-de zogeheten peaktime, in plaats van een vlakke, constante muur van muziek.
+## Welke muziek past bij welk deel van de avond?
 
-## De vier fases in één oogopslag
+| Deel | Volume | Tempo | Wat werkt |
+|---|---|---|---|
+| Ontvangst | praten gaat moeiteloos | rustig | akoestisch, jazz, lichte pop, saz |
+| Binnenkomst | luid, een of twee minuten | hangt van het nummer af | een nummer dat u samen kiest |
+| Diner | het zachtst | langzaam | soul, piano, klassieke Turkse liederen |
+| Openingsdans | middel | langzaam tot middel | uw nummer |
+| Eerste dansronde | loopt op | middel | nummers die elke leeftijd kent |
+| Feest | luid | snel, met adempauzes | pop, halay, jaren negentig, hits van nu |
+| Slot | middel tot luid | eerst snel, dan rustig | meezingers |
 
-| Fase | Doel | Typische muziek |
-|---|---|---|
-| Ontvangst | Aankomst, welkom, eerste gesprekken | Rustig, op de achtergrond, gespreksvriendelijk |
-| Diner en speeches | Aandacht voor het moment, geen afleiding | Ingetogen, laag volume |
-| Opbouw | Overgang van zitten naar dansen | Het tempo stijgt geleidelijk, eerste dansimpulsen |
-| Peaktime | Het energieke hoogtepunt van de avond | Dansbaar, voor alle generaties, veel energie |
+De tijden die daarbij horen, staan in ons voorbeeld van een dagplanning.
 
-Na de peaktime volgt meestal een afbouwfase waarin tempo en volume weer dalen: voor gasten die eerder
-vertrekken, en voor een rustiger maar nog steeds dansbaar slot voor iedereen die blijft.
+## Wat draait u bij de ontvangst?
 
-## Waarom timing belangrijker is dan de afzonderlijke nummers
+Gasten hebben elkaar lang niet gezien en willen bijpraten. Kies muziek met weinig zang die niet
+iedereen meteen meeneuriet. Kent men elk nummer, dan kijkt men al naar de dansvloer.
 
-Twee identieke playlists kunnen volledig anders uitpakken, afhankelijk van wanneer elk nummer wordt
-gedraaid. Een energiek nummer direct na het welkom valt plat, omdat nog niemand wil dansen. Hetzelfde
-nummer 90 minuten later, na diner en speeches, kan de dansvloer meteen vullen.
+Buiten verwaait zachte muziek snel. Twee kleine boxen op verschillende plekken klinken prettiger dan
+één harde.
 
-## Hoe de peaktime bewust wordt opgebouwd
+## Hoe hard mag muziek tijdens het diner?
 
-1. **Plan momenten als het aansnijden van de taart of het gooien van het boeket** kort vóór de
-   geplande energieopbouw, niet er middenin.
-2. **Verhoog het tempo geleidelijk** in plaats van abrupt van rustige dinermuziek naar vol volume te
-   springen.
-3. **Plan bewust bekende nummers voor alle generaties** aan het begin van de peaktime, zodat zoveel
-   mogelijk gasten tegelijk de dansvloer op gaan.
-4. **Plan reservemomenten**, bijvoorbeeld een tweede energieboost later in de nacht als de eerste
-   golf wegebt.
+Let op de oudste gast aan de tafel naast u. Kan die het gesprek volgen, dan klopt het volume. Bij
+een speech gaat de muziek helemaal uit. Laat een nummer rustig wegzakken en breek het niet af in het
+refrein.
 
-## Veelgemaakte dramaturgiefouten
+Zet oudere familieleden niet vlak naast een box. In de tafelschikking lost u dat zo op.
 
-- **De energie te vroeg opbouwen**, waardoor het eigenlijke hoogtepunt al is «opgebruikt» voordat de
-  meeste gasten er klaar voor zijn.
-- **Te veel rustige programmaonderdelen achter elkaar**, die de vaart uit de avond halen.
-- **Geen bewuste overgang tussen de fases**, waardoor stemmingswisselingen abrupt in plaats van
-  natuurlijk aanvoelen.
+## Wanneer begint het feest?
 
-## Wat als de peaktime te vroeg komt?
+Als de meeste borden weg zijn en u samen hebt gedanst. De eerste drie of vier nummers zijn
+belangrijk. Ook ooms en schoonmoeders moeten ze herkennen. Nieuwe muziek en snelle mixen doen het
+later beter, als de vrienden onder elkaar zijn.
 
-Een concreet scenario dat in de praktijk vaak voorkomt: een bijzonder dansgrage vriendengroep wil al
-tijdens het diner de dansvloer op, ruim voordat het draaiboek dat voorziet. Een ervaren dj reageert
-niet met een abrupte stop, maar met bewuste dosering: één of twee dansbare nummers als korte uitlaatklep,
-daarna terug naar rustigere muziek, zodat het eigenlijke hoogtepunt later nog zijn volle effect kan
-hebben.
+## Hoe blijft de dansvloer vol?
 
-## De tweede energieboost
+Na twintig minuten op volle snelheid heeft iedereen dorst. Gaat de dj dan nog harder, dan loopt de
+vloer leeg. Afwisselen werkt beter:
 
-Niet elke bruiloft heeft maar één hoogtepunt. Bij langere feesten die tot in de vroege ochtend duren,
-werkt een tweede, bewust geplaatste energieboost vaak goed: rond één of twee uur 's nachts, wanneer
-een deel van de oudere gasten is vertrokken en het overgebleven publiek nieuwe vaart nodig heeft.
+1. drie of vier snelle nummers in dezelfde stijl
+2. een andere richting, bijvoorbeeld van pop naar halay
+3. een of twee langzame nummers voor stellen
+4. weer omhoog met iets wat iedereen kent
 
-## Hoe de dramaturgie zich aanpast aan de locatie
+Taart, groepsfoto’s en de takı, het moment waarop gasten goud of geld geven, zijn natuurlijke
+pauzes. Verdeel ze over de avond, zodat er tussendoor gedanst wordt.
 
-Niet elke locatie maakt dezelfde curve mogelijk. Een zaal met een vroege sluitingstijd of een
-contractueel vastgelegde eindtijd vraagt om een compactere dramaturgie, waarin de peaktime eerder
-begint en intenser maar korter is. Een locatie zonder vaste tijdsgrens laat juist een langere, rustigere
-opbouw toe.
+## Wat remt een feestavond af?
 
-## De rol van de presentatie in de dramaturgie
+- **Speeches na de openingsdans.** Iedereen gaat zitten en het duurt even voor ze weer staan.
+- **Een spel op het beste moment.** Twaalf mensen spelen, de rest kijkt toe.
+- **Elke minuut een verzoekje.** Tien stijlen in een halfuur houden niemand op de vloer.
+- **Fotosessie tijdens het feest.** Zonder het bruidspaar dunt de vloer uit. Spreek de tijd vooraf
+  af met de fotograaf.
 
-Muziek alleen draagt de curve van een avond niet: ook de presentatie tussendoor bepaalt hoe soepel de
-overgangen aanvoelen. Een korte, goed geplaatste aankondiging vóór een energieopbouw kan gasten bewust
-naar de dansvloer trekken, terwijl een ongelukkige of te lange aankondiging juist op dat moment de vaart
-eruit kan halen. Bij meertalige gastenlijsten kan een aankondiging in de verkeerde taal op het
-verkeerde moment een hele gastengroep kort uit de actie halen, voordat de muziek hen weer meeneemt.
+## Hoe kiest een dj het volgende nummer?
 
-## Conclusie
+Hij kijkt vaker naar de zaal dan naar zijn scherm:
 
-Een goed doordachte bruiloftsavond is geen toevallig product van goede nummers, maar het resultaat van
-bewuste dramaturgie: wanneer het rustig wordt, wanneer de energie stijgt en waar het hoogtepunt ligt.
-Bruidsparen die die curve vanaf het begin doordenken, krijgen een avond die in de herinnering als één
-geheel voelt.
+- Gasten staan met een glas langs de kant: vaak ontbreekt alleen het juiste nummer.
+- Ouderen trekken hun jas aan: nu komt het lied waarop zij wachtten.
+- Alleen de jongeren dansen nog: de muziek mag nieuwer.
+- De zaal wordt leger: dezelfde stand klinkt harder, dus gaat het volume terug.
+
+Een lijst met elk nummer op de minuut helpt daarom weinig. Leg de vaste momenten vast, noteer wat u
+niet wilt horen en laat de volgorde open.
+
+## Wat als de zaal om middernacht sluit?
+
+Dan begint alles eerder. Zet het diner een uur naar voren en houd speeches tussen de gangen. Het
+feest wordt korter, maar schrap het niet. Spreek het laatste nummer af, zodat de avond niet eindigt
+met het zaallicht dat ineens aangaat.
+
+## Veelgestelde vragen
+
+### Welk nummer kiest u voor de binnenkomst?
+
+Een nummer dat mensen binnen een paar seconden herkennen. Geef de dj door vanaf welk punt het moet
+beginnen.
+
+### Hoelang duurt het dansen?
+
+Reken op vier tot vijf uur tussen openingsdans en laatste nummer. Taart en pauzes zitten daar al in.
+
+### Kan de muziek uit tijdens het eten?
+
+Liever niet. Zonder muziek hoort u elk stuk bestek en gaan de tafels fluisteren.
 `.trim();
 
 export const dramaturgiePost: BlogPost = {
@@ -558,81 +597,87 @@ export const dramaturgiePost: BlogPost = {
   publishedAt: '2026-08-25',
   updatedAt: '2026-07-25',
   tags: ['planung', 'dramaturgie', 'ablauf', 'musik'],
-  readingTimeMinutes: 6,
+  readingTimeMinutes: 4,
   links: ['/ablauf', '/pakete'],
   relatedAnswers: ['run-of-show', 'planning-call'],
   relatedCities: ['reutlingen', 'karlsruhe'],
   relatedPosts: ['hochzeits-timeline-musterablauf', 'musikwuensche-no-go-liste'],
   translations: {
     de: {
-      title: 'Vom Sektempfang bis zur Peaktime: die Dramaturgie eines Hochzeitsabends',
+      title: 'Welche Musik läuft wann auf der Hochzeit? Vom Empfang bis zum letzten Lied',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Ein guter Hochzeitsabend ist eine Kurve aus bewussten Höhen und Tälern, kein gleichmäßiger Dauerbeschuss aus Musik. Dieser Guide erklärt die vier Phasen eines Abends und wie die Peaktime bewusst aufgebaut wird.',
+        'Beim Empfang leise und ohne viel Gesang, beim Essen noch leiser, nach dem Eröffnungstanz lauter und schneller, dazwischen bewusst langsame Lieder. So hält die Tanzfläche bis zum Schluss durch.',
       body: dramaturgieDe,
       seo: {
-        metaTitle: 'Dramaturgie des Hochzeitsabends erklärt | DJ Veys',
+        metaTitle: 'Hochzeitsmusik: Was läuft wann am Abend? | DJ Veys',
         metaDescription:
-          'Sektempfang, Dinner, Peaktime: Wie die musikalische Dramaturgie eines Hochzeitsabends bewusst aufgebaut wird, mit Phasen-Tabelle und typischen Fehlern.',
+          'Musik für Sektempfang, Essen, Eröffnungstanz und Party: Lautstärke, Tempo und Stil für jeden Teil der Hochzeit, dazu Tipps für eine volle Tanzfläche.',
       },
     },
     tr: {
       slug: 'dugun-aksami-dramaturjisi',
-      title: 'Kokteylden zirveye: bir düğün akşamının dramaturjisi',
+      title: 'Düğünde müzik akışı: karşılamadan son halaya',
+      updatedAt: '2026-12-31',
       excerpt:
-        'İyi bir düğün akşamı, düz bir müzik bombardımanı değil, bilinçli iniş ve çıkışları olan bir eğridir. Bu rehber, bir akşamın dört aşamasını ve zirvenin bilinçli olarak nasıl inşa edildiğini anlatıyor.',
+        'Müzik akşam boyunca basamak basamak yükselir: karşılamada sohbete yer bırakır, yemekte geri çekilir, sonra halayla açılır. Araya konan sakin parçalar pisti son halaya kadar ayakta tutar.',
       body: dramaturgieTr,
       seo: {
-        metaTitle: 'Düğün Akşamının Dramaturjisi | DJ Veys',
+        metaTitle: 'Düğün Müzik Akışı: Kokteylden Son Halaya | DJ Veys',
         metaDescription:
-          'Kokteyl, yemek, zirve: bir düğün akşamının müzikal dramaturjisi nasıl bilinçli inşa edilir? Aşama tablosu ve tipik hatalarla birlikte.',
+          'Düğünde ses ve tempo nasıl yükselir, yemekte ne çalar, pist ne zaman dinlenmeli ve DJ salonda neye bakar: akşamın müzik akışı.',
       },
     },
     en: {
       slug: 'wedding-evening-dramaturgy',
-      title: 'From champagne reception to peak time: the dramaturgy of a wedding evening',
+      title: 'Wedding music: what to play from the drinks reception to the last song',
+      updatedAt: '2026-12-31',
       excerpt:
-        'A good wedding evening is a curve of deliberate highs and lows, not a flat wall of constant music. This guide explains the four phases of an evening and how peak time gets built deliberately.',
+        'Keep it quiet while guests arrive, quieter still over dinner, and build up after the first dance. If you play all the big hits by nine o’clock, there is nothing left for midnight.',
       body: dramaturgieEn,
       seo: {
-        metaTitle: 'The Dramaturgy of a Wedding Evening | DJ Veys',
+        metaTitle: 'Wedding Music: What to Play and When | DJ Veys',
         metaDescription:
-          'Champagne reception, dinner, peak time: how the musical dramaturgy of a wedding evening is deliberately built, with a phase table and common mistakes.',
+          'Which music fits the drinks reception, dinner, first dance and party? A table with volume and tempo, plus tips for keeping the dance floor full.',
       },
     },
     es: {
       slug: 'dramaturgia-de-una-noche-de-boda',
-      title: 'Del cóctel al peak time: la dramaturgia de una noche de boda',
+      title: 'Música para la boda: qué poner desde el cóctel hasta la última canción',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Una buena noche de boda es una curva de altos y bajos deliberados, no un bombardeo plano y constante de música. Esta guía explica las cuatro fases de una noche y cómo se construye el peak time de forma deliberada.',
+        'Empiecen con suavidad en el cóctel, bajen más durante la cena y suban después del primer baile. Si los grandes éxitos suenan antes de las nueve, no queda nada para la medianoche.',
       body: dramaturgieEs,
       seo: {
-        metaTitle: 'La dramaturgia de una noche de boda | DJ Veys',
+        metaTitle: 'Música para la boda: qué poner y cuándo | DJ Veys',
         metaDescription:
-          'Cóctel, cena, peak time: cómo se construye de forma deliberada la dramaturgia musical de una noche de boda, con tabla de fases y errores habituales.',
+          'Qué música va con el cóctel, la cena, el primer baile y la fiesta. Tabla con volumen y ritmo, y consejos para que la pista siga llena.',
       },
     },
     fr: {
       slug: 'dramaturgie-soiree-de-mariage',
-      title: 'Du vin d\'honneur au peak time : la dramaturgie d\'une soirée de mariage',
+      title: 'Musique de mariage : que jouer du vin d’honneur au dernier titre ?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Une bonne soirée de mariage est une courbe faite de hauts et de bas voulus, pas un mur de musique plat et constant. Ce guide explique les quatre phases d\'une soirée et comment construire délibérément le peak time.',
+        'Commencez en douceur au vin d’honneur, baissez encore pendant le repas, puis montez après l’ouverture de bal. Si tous les tubes passent avant 21 heures, il ne reste rien pour minuit.',
       body: dramaturgieFr,
       seo: {
-        metaTitle: 'La dramaturgie d\'une soirée de mariage | DJ Veys',
+        metaTitle: 'Musique de mariage : quoi jouer et quand | DJ Veys',
         metaDescription:
-          'Vin d\'honneur, dîner, peak time : comment construire la dramaturgie musicale d\'une soirée de mariage, avec tableau des phases et erreurs fréquentes.',
+          'Quelle musique pour le vin d’honneur, le repas, l’ouverture de bal et la fête ? Tableau avec volume et tempo, et conseils pour garder la piste pleine.',
       },
     },
     nl: {
       slug: 'dramaturgie-van-een-bruiloftsavond',
-      title: 'Van ontvangst tot peaktime: de dramaturgie van een bruiloftsavond',
+      title: 'Bruiloftsmuziek: wat draait u van ontvangst tot laatste nummer?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Een goede bruiloftsavond is een curve van bewuste hoogte- en dieptepunten, geen vlakke muur van constante muziek. Deze gids legt de vier fases van een avond uit en hoe de peaktime bewust wordt opgebouwd.',
+        'Begin zacht bij de ontvangst, nog zachter tijdens het diner en bouw op na de openingsdans. Wie om negen uur alle grote hits al heeft gedraaid, houdt voor middernacht niets over.',
       body: dramaturgieNl,
       seo: {
-        metaTitle: 'De dramaturgie van een bruiloftsavond | DJ Veys',
+        metaTitle: 'Bruiloftsmuziek: welke muziek wanneer? | DJ Veys',
         metaDescription:
-          'Ontvangst, diner, peaktime: hoe de muzikale dramaturgie van een bruiloftsavond bewust wordt opgebouwd, met fasetabel en veelgemaakte fouten.',
+          'Welke muziek past bij ontvangst, diner, openingsdans en feest? Tabel met volume en tempo, en tips om de dansvloer op uw bruiloft vol te houden.',
       },
     },
   },

@@ -184,6 +184,17 @@ function mapOpeningHours(value: SiteSettingsDoc['openingHours']): OpeningHoursEn
 }
 
 /**
+ * The year couples are asking about right now. A configured year goes stale
+ * silently: at the end of December 2026 the home page still offered 2026
+ * dates. So the configured value can only move the season forward, never hold
+ * it back. From October on, enquiries are for the following year.
+ */
+function seasonYear(configured: number, now = new Date()): number {
+  const current = now.getMonth() >= 9 ? now.getFullYear() + 1 : now.getFullYear();
+  return Math.max(configured, current);
+}
+
+/**
  * Resolve the effective site settings: CMS overrides merged over
  * `src/content/site.ts`. Safe to call from any Server Component; cached for
  * 5 minutes, and falls back to the static file entirely if the DB is down.
@@ -197,7 +208,7 @@ export async function getSite(): Promise<ResolvedSite> {
     social: { ...site.social },
     stats: { ...site.stats, hostingLanguages: [...site.stats.hostingLanguages] },
     reviews: { ...site.reviews, isPublishable: site.reviews.isPublishable },
-    season: { ...site.season },
+    season: { year: seasonYear(site.season.year) },
     openingHours: [],
   };
 
@@ -251,7 +262,7 @@ export async function getSite(): Promise<ResolvedSite> {
       instagramFollowers: pickNumber(stats.instagramFollowers, base.stats.instagramFollowers),
       hostingLanguages: pickStringArray(stats.hostingLanguages, base.stats.hostingLanguages),
     },
-    season: { year: pickNumber(season.year, base.season.year) },
+    season: { year: seasonYear(pickNumber(season.year, base.season.year)) },
     reviews: {
       googlePlaceId: pickString(reviews.googlePlaceId, base.reviews.googlePlaceId),
       rating: mergedRating,

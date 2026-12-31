@@ -89,8 +89,8 @@ every other provider ignores it.
 - **Instagram automatic fallback**: set `INSTAGRAM_ACCESS_TOKEN` and
   `INSTAGRAM_BUSINESS_ACCOUNT_ID` — no code change. Only used once both the CMS and the
   code-level curated list are empty for Instagram.
-- **YouTube**: works out of the box as the final fallback. Set `YOUTUBE_CHANNEL_ID` only if
-  you want to skip the runtime handle-to-channel-id resolution (§4).
+- **YouTube**: works out of the box as the final fallback. Set `YOUTUBE_CHANNEL_ID` only to
+  point the feed at a different channel (§4).
 
 ---
 
@@ -138,10 +138,10 @@ the primary path anymore.
 `https://www.youtube.com/feeds/videos.xml?channel_id=<UC…>` is a public Atom feed YouTube
 serves for every channel, with **no API key, no OAuth, no quota**. `YouTubeRssProvider`:
 
-1. Resolves the channel's internal `UC…` id — either from `YOUTUBE_CHANNEL_ID` if set, or by
-   fetching the public `@handle` page (`site.social.youtube`) and scraping the
-   `"channelId":"UC…"` string YouTube embeds in that page's HTML. The resolved id is cached
-   in memory for 24h so this only happens roughly once a day.
+1. Uses the channel's internal `UC…` id, fixed in the provider for `@djveysofficial` and
+   overridable with `YOUTUBE_CHANNEL_ID`. (Until December 2026 it was scraped from the public
+   `@handle` page. YouTube does not answer server requests for that page reliably: a consent
+   redirect, then a 404. The home page then showed an empty section.)
 2. Fetches the feed XML and parses it with a small regex-based parser (deliberately not a
    new dependency — the feed shape is small and stable; see CONTRACT.md's "no heavy deps
    without asking").
@@ -204,7 +204,7 @@ because the collection doesn't exist yet, and starts working the moment it does.
 | Layer | Mechanism | Duration |
 |---|---|---|
 | `CmsProvider` → Payload | Local API (`payload.find(...)`) — a direct DB call, not `fetch()`, so there is no HTTP cache layer to invalidate | Always current per request — deliberate: the whole point of "hand-pick from the admin panel" is that publishing a change shows up immediately, not up to an hour later |
-| Provider → upstream API/RSS | `fetch(url, { next: { revalidate } })` (Next Data Cache) | ~1h (YouTube feed, Instagram Graph API); 24h (YouTube channel-id resolution) |
+| Provider → upstream API/RSS | `fetch(url, { next: { revalidate } })` (Next Data Cache) | ~1h (YouTube feed, Instagram Graph API) |
 | Image bytes | `src/lib/social/media-cache.ts` — downloaded once, written to disk, re-checked against upstream at most every 12h | Served indefinitely from disk; browser/CDN `Cache-Control: public, max-age=604800, immutable` (content-addressed by URL hash, so this is safe) |
 | `/api/social` JSON route | Response header, not Next route caching (`dynamic = 'force-dynamic'`, same pattern as `/api/faq`) | `max-age=300, s-maxage=3600, stale-while-revalidate=86400` |
 

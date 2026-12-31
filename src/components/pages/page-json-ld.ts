@@ -104,11 +104,29 @@ export function buildProcessJsonLd({
  * verifiable social proof, and deliberately not an `aggregateRating` (a
  * follower count is not a rating). The unverified Google review count stays
  * gated inside `localBusinessSchema()` as before — nothing here opens that gate.
+ *
+ * Seit Dezember 2026 ist `/epk` die Seite über die Person, deshalb umschließt
+ * ein `ProfilePage`-Knoten den `Person`-Eintrag. `bio` ist die Kurzbiografie,
+ * die die Seite selbst zeigt.
  */
-export function buildEpkJsonLd({ locale, homeLabel, pageLabel }: PageJsonLdBase): Record<string, unknown>[] {
+export function buildEpkJsonLd({
+  locale,
+  homeLabel,
+  pageLabel,
+  bio,
+}: PageJsonLdBase & { bio: string }): Record<string, unknown>[] {
   const pageUrl = absoluteUrl('/epk', locale);
   return [
-    asRecord(personSchema(locale)),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ProfilePage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: pageLabel,
+      inLanguage: localeTags[locale],
+      isPartOf: { '@id': `${absoluteUrl('/', defaultLocale)}#website` },
+      mainEntity: personSchema(locale, bio),
+    },
     asRecord(musicGroupSchema(locale)),
     asRecord(organizationSchema()),
     asRecord(trail(locale, homeLabel, pageLabel, pageUrl)),

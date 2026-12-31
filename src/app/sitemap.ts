@@ -161,6 +161,8 @@ interface LocalizedEntry {
   locales: readonly Locale[];
   /** ISO date of the last substantive content edit, when the content module tracks one. See the `lastmod` policy below. */
   lastModified?: string;
+  /** Per-locale edit date, for clusters whose languages are edited separately (blog articles). */
+  lastModifiedByLocale?: Partial<Record<Locale, string>>;
 }
 
 /** Resolves one entry's slug for one locale — the shared rule for every cluster below. */
@@ -183,13 +185,14 @@ function slugFor(entry: LocalizedEntry, locale: Locale): string {
  * exactly this case is to leave the field out rather than guess.
  *
  * Who has a real date today:
- * - blog articles → `postModifiedAt(post)` (per article, the most precise signal here)
- * - blog index    → `latestBlogUpdate()` — newest article edit in the corpus
+ * - blog articles → `postModifiedAt(post, locale)` (per article and language, the most precise signal here)
+ * - blog index    → `latestBlogUpdate(locale)` — newest article edit in that language
  * - `/fragen`     → `latestAnswerUpdate()` — newest edit in the answer corpus
+ * - city pages    → `updatedAt` in `src/content/cities.ts` and
+ *   `src/content/destination-cities.ts`, for the cities that carry one
  *
- * Who does not, and therefore gets no `lastmod`: the plain static pages,
- * the city cluster (`src/content/cities.ts` tracks no dates) and the Europe
- * cluster (`src/content/regions.ts` likewise). If either content module grows
+ * Who does not, and therefore gets no `lastmod`: the plain static pages and
+ * the Europe cluster (`src/content/regions.ts` tracks no dates). If it grows
  * an `updatedAt`, wire it through `LocalizedEntry.lastModified` above and it
  * flows into the output with no other change.
  */
@@ -215,6 +218,7 @@ async function loadPublishedCities(): Promise<LocalizedEntry[]> {
     return getAllCities().map((city) => ({
       slug: city.slug,
       locales: getReadyLocalesForCity(city),
+      lastModified: city.updatedAt,
     }));
   } catch {
     return [];
@@ -268,8 +272,7 @@ async function loadPublishedBlogPosts(): Promise<LocalizedEntry[]> {
         // sitemap cannot drift into listing URLs that no longer exist.
         slugByLocale: Object.fromEntries(locales.map((l) => [l, getPostSlug(post, l)])),
         locales,
-        // The one place on this site with a genuine per-URL edit date.
-        lastModified: postModifiedAt(post),
+        lastModifiedByLocale: Object.fromEntries(locales.map((l) => [l, postModifiedAt(post, l)])),
       };
     });
   } catch {
@@ -307,12 +310,15 @@ async function loadPublishedVenues(): Promise<Array<{ slug: string; locales: rea
  * contradiction the comment in `src/components/blog/blog-seo.ts` warned about
  * while this file did the opposite. Same guard as the loaders above.
  */
-async function loadBlogIndexLocales(): Promise<{ locales: readonly Locale[]; lastModified?: string }> {
+async function loadBlogIndexLocales(): Promise<Pick<LocalizedEntry, 'locales' | 'lastModifiedByLocale'>> {
   try {
     const { BLOG_LOCALES, latestBlogUpdate } = await import('@/content/blog');
     // An index page changes when its newest entry changes — that is a real
     // signal, unlike the build timestamp this used to carry.
-    return { locales: BLOG_LOCALES, lastModified: latestBlogUpdate() };
+    return {
+      locales: BLOG_LOCALES,
+      lastModifiedByLocale: Object.fromEntries(BLOG_LOCALES.map((l) => [l, latestBlogUpdate(l)])),
+    };
   } catch {
     return { locales: [] };
   }
@@ -499,6 +505,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const locale of city.locales) {
       entries.push({
         url: absoluteUrl(CITY_PATHNAME, locale, { stadt: city.slug }),
+        ...(city.lastModified && { lastModified: city.lastModified }),
         changeFrequency: CITY_ROUTE_CONFIG.changeFrequency,
         priority: CITY_ROUTE_CONFIG.priority,
         alternates: { languages },
@@ -515,6 +522,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const locale of DESTINATION_LOCALES) {
       entries.push({
         url: absoluteUrl(DESTINATION_PATHNAME, locale, { stadt: city.slug }),
+        ...(city.updatedAt && { lastModified: city.updatedAt }),
         changeFrequency: DESTINATION_ROUTE_CONFIG.changeFrequency,
         priority: DESTINATION_ROUTE_CONFIG.priority,
         alternates: { languages },
@@ -576,7 +584,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       for (const locale of blogIndex.locales) {
         entries.push({
           url: absoluteUrl('/ratgeber', locale),
-          ...(blogIndex.lastModified && { lastModified: blogIndex.lastModified }),
+          lastModified: blogIndex.lastModifiedByLocale?.[locale],
           changeFrequency: BLOG_INDEX_ROUTE_CONFIG.changeFrequency,
           priority: BLOG_INDEX_ROUTE_CONFIG.priority,
           alternates: { languages: blogIndexLanguages },
@@ -595,7 +603,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       for (const locale of post.locales) {
         entries.push({
           url: absoluteUrl(BLOG_ARTICLE_PATHNAME, locale, { slug: slugFor(post, locale) }),
-          ...(post.lastModified && { lastModified: post.lastModified }),
+          lastModified: post.lastModifiedByLocale?.[locale],
           changeFrequency: BLOG_ARTICLE_ROUTE_CONFIG.changeFrequency,
           priority: BLOG_ARTICLE_ROUTE_CONFIG.priority,
           alternates: { languages },

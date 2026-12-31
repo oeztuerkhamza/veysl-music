@@ -3,8 +3,9 @@ import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { absoluteUrl, buildMetadata } from '@/lib/seo';
 import { JsonLd } from '@/lib/json-ld';
-import { getAllRegions, getRegionBySlug, resolveLocalized } from '@/content/regions';
+import { countryValues, getAllRegions, getRegionBySlug } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { RegionHero } from '@/components/reach/region-hero';
 import { RegionLogistics } from '@/components/reach/region-logistics';
 import { RegionChanges } from '@/components/reach/region-changes';
@@ -38,13 +39,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const region = getRegionBySlug(land);
   if (!region || !region.locales.includes(locale)) return {};
 
-  const countryName = resolveLocalized(region.name, locale) ?? region.name.de;
-
   return buildMetadata({
     locale,
     pathname: '/hochzeits-dj-europa/[land]',
     params: { land: region.slug },
-    values: { country: countryName },
+    values: countryValues(region, locale),
     availableLocales: region.locales,
   });
 }
@@ -84,6 +83,12 @@ export default async function RegionCountryPage({ params }: PageProps) {
       <DestinationCityLinks cities={getDestinationCitiesByRegionSlug(region.slug)} locale={locale} />
       <RegionNearby region={region} locale={locale} />
       <RegionCta region={region} locale={locale} />
+      <PageLanguages
+        locale={locale}
+        pathname="/hochzeits-dj-europa/[land]"
+        params={{ land: region.slug }}
+        availableLocales={region.locales}
+      />
     </>
   );
 }

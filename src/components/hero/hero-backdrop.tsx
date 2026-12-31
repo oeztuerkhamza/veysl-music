@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import { getLocale } from 'next-intl/server';
+import type { Locale } from '@/i18n/routing';
 import { getSlotFallback, resolveSlot } from '@/content/site-images';
 
 /**
@@ -26,24 +28,24 @@ import { getSlotFallback, resolveSlot } from '@/content/site-images';
  * - It is `position: absolute` inside a section that is already
  *   `min-h-[100svh]`, so it occupies no layout box of its own: **CLS stays 0**
  *   whether the photo loads fast, slow, or never.
- * - `priority` marks it as the one preloaded image on the page, so it is
- *   fetched in the first wave rather than after hydration — which is what
- *   makes a hero photo either invisible in the metrics or the worst thing on
- *   the page.
+ * - It is not preloaded. Since the full-screen clip (`HeroVideoBand`) opens
+ *   the page, this photo sits on the second screen; preloading it made it
+ *   compete with the clip's poster, which is the LCP element. Lazy loading
+ *   fetches it well before anyone scrolls to it.
  * - `sizes="100vw"` lets Next serve a width-matched variant instead of a
  *   desktop-sized file to a phone, and `next.config.ts` already puts AVIF
  *   ahead of WebP, so the transferred bytes are a fraction of the upload.
  * - The scrim below is a CSS gradient, not a second image request.
- * - The headline stays plain server-rendered text on top. It usually remains
- *   the LCP element; where the photo takes over, it is a preloaded AVIF at
- *   the right dimensions, which is the fast version of that trade.
+ * - The headline stays plain server-rendered text on top.
  *
  * The one real cost is bytes on the wire for the photo itself. That is worth
  * saying plainly rather than pretending otherwise — a wedding site with no
  * photograph converts worse than one that loads 80 KB slower.
  */
 export async function HeroBackdrop() {
-  const image = (await resolveSlot('home.hero.background')) ?? getSlotFallback('home.hero.background');
+  const locale = (await getLocale()) as Locale;
+  const image =
+    (await resolveSlot('home.hero.background', locale)) ?? getSlotFallback('home.hero.background', locale);
 
   return (
     /**
@@ -69,7 +71,6 @@ export async function HeroBackdrop() {
             // reader read decoration before content.
             alt=""
             fill
-            priority
             sizes="100vw"
             // Portrait photo with Veysel on the right: on wide windows the crop
             // keeps him and the LOVE letters in frame instead of the ceiling.

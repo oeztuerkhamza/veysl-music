@@ -116,6 +116,14 @@ export interface BlogSeo {
   metaDescription: string;
 }
 
+/** Eine im Text belegte Angabe: wer sie macht, wo sie steht und wann sie geprüft wurde. */
+export interface BlogSource {
+  label: string;
+  url: string;
+  /** ISO-Datum (YYYY-MM-DD), an dem die Seite geöffnet und mit dem Text verglichen wurde. */
+  checkedAt: string;
+}
+
 export interface BlogLocaleContent {
   /**
    * Locale-specific URL slug. Omit to reuse the post's canonical `slug`.
@@ -148,6 +156,15 @@ export interface BlogLocaleContent {
   /** MDX-ready markdown body. H1 is NOT repeated here — rendering owns the H1 from `title`. */
   body: string;
   seo: BlogSeo;
+  /**
+   * ISO-Datum der letzten inhaltlichen Änderung **dieser Sprachfassung**. Nur
+   * setzen, wenn sie später bearbeitet wurde als der Artikel insgesamt
+   * (`BlogPost.updatedAt`), sonst meldet jede Sprache eine Änderung, die nur
+   * eine betrifft. Lesen über `postModifiedAt(post, locale)`.
+   */
+  updatedAt?: string;
+  /** Quellen der Zahlen und Regeln im Text, sichtbar unter dem Artikel. */
+  sources?: BlogSource[];
 }
 
 /**

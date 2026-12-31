@@ -2,624 +2,553 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "davul zurna halay hochzeit". */
 export const davulZurnaDe = `
-## Drei Begriffe, die oft durcheinandergeworfen werden
+Davul und Zurna sind die lautesten Gäste einer türkischen Hochzeit: eine große Trommel und ein
+Blasinstrument aus Holz, gespielt von zwei Musikern ohne Verstärker. Sie holen die Braut mit ab,
+führen das Paar in den Saal und bringen die ersten Reihen zum Halay.
 
-Davul-Zurna, Halay und Roman Havası tauchen in Gesprächen über türkische Hochzeiten
-häufig nebeneinander auf, meinen aber unterschiedliche Dinge: ein Instrumentenpaar, ein
-Tanz und ein Musikstil. Wer die drei auseinanderhält, kann bei der eigenen Feier
-gezielter planen, statt pauschal "traditionelle Musik" zu bestellen.
+## Was bedeuten Davul, Zurna, Halay und Roman Havası?
 
-## Davul-Zurna: das Instrumentenpaar
-
-Davul (eine große, laute Rahmentrommel) und Zurna (ein durchdringendes, oboenähnliches
-Blasinstrument) bilden gemeinsam ein traditionelles Duo, das seit Generationen bei
-Hochzeiten, Verlobungen und Festen im gesamten türkischen Kulturraum gespielt wird.
-Typischerweise kommt Davul-Zurna beim Einzug des Brautpaars oder zu Beginn einer
-Zeremonie zum Einsatz — laut, unüberhörbar, mit hohem Aufforderungscharakter zum
-Mitfeiern.
-
-## Halay: der Tanz, nicht die Musik
-
-Halay ist in erster Linie ein Tanz — ein Reigen- oder Kettentanz, bei dem sich die
-Teilnehmenden an den Händen oder kleinen Fingern fassen und in einer Linie oder einem
-Kreis tanzen, angeführt von einer Person mit einem Tuch oder einer erhobenen Hand. Zur
-Halay-Musik zählen sowohl traditionelle Stücke mit Davul-Zurna als auch moderne
-Produktionen mit demselben rhythmischen Grundmuster. Halay ist damit weniger ein
-Musikgenre als eine Tanzform, die zu unterschiedlicher Musik funktioniert.
-
-## Roman Havası: ein eigener musikalischer Stil
-
-Roman Havası bezeichnet einen eigenständigen musikalischen Stil mit Wurzeln in der
-Musik der Roma-Community in der Türkei — charakterisiert durch eine mitreißende,
-oft schnelle Rhythmik und einen unverwechselbaren, tanzfreudigen Charakter. Anders als
-Halay ist Roman Havası in erster Linie eine musikalische, nicht primär eine
-tänzerische Kategorie, wird aber ebenfalls sehr tanzintensiv rezipiert.
-
-## Übersichtstabelle
-
-| Begriff | Was es ist | Typischer Einsatz im Ablauf |
+| Begriff | Was es ist | Wo es herkommt |
 |---|---|---|
-| Davul-Zurna | Instrumentenpaar (Trommel & Blasinstrument) | Einzug, Zeremonie-Beginn, punktuelle Live-Momente |
-| Halay | Tanzform (Reigen-/Kettentanz) | Peaktime, gemeinschaftliche Tanzmomente |
-| Roman Havası | Musikalischer Stil | Peaktime, energiegeladene Tanzphasen |
+| Davul | große Trommel mit zwei Fellen, gespielt mit Schlägel und dünnem Stock | Anatolien |
+| Zurna | Blasinstrument aus Holz mit scharfem, weit tragendem Ton | Anatolien |
+| Halay | Tanz in der Reihe, oft zu Davul und Zurna | vor allem Mittel-, Ost- und Südostanatolien |
+| Horon | schneller Reihentanz, meist zur Kemençe | Schwarzes Meer |
+| Zeybek | langsamer Tanz mit großen Armbewegungen | Ägäis |
+| Karşılama | Tanz, bei dem man sich gegenübersteht | Thrakien und Marmararegion |
+| Roman Havası | Tanzmusik im 9/8-Takt | Roma-Musiker, vor allem aus Thrakien |
 
-## Was Live-Davul-Zurna organisatorisch bedeutet
+Halay ist also ein Tanz und keine Musikrichtung. Im kurdischen Repertoire heißt der Reihentanz
+Govend.
 
-Ein Live-Auftritt mit Davul und Zurna unterscheidet sich technisch von aufgelegter
-Musik: Er braucht kein Mikrofon im klassischen Sinn, dafür aber Platz für die
-Musiker, eine Abstimmung mit der Location zu Lautstärke und Uhrzeit — Davul-Zurna ist
-akustisch sehr präsent — und ein klares Zeitfenster im Ablauf, das nicht kurzfristig
-verschoben werden kann, ohne die Musiker selbst zu koordinieren.
+## Wann spielen Davul und Zurna?
 
-## Wie sich die drei sinnvoll in den Abend einfügen
+Die Zeiten sind Richtwerte. Was üblich ist, entscheidet die Familie.
 
-Ein häufiges Muster: Davul-Zurna eröffnet einen zeremoniellen Moment — etwa den Einzug
-oder den Beginn der Kına Gecesi — mit hoher Live-Präsenz. Sobald der Fokus später auf
-die Tanzfläche wechselt, übernehmen Halay-Titel und Roman Havası als tanzbare,
-gemeinschaftsstiftende Elemente, oft durchmischt mit türkischen Charts und
-internationalen Sets, statt als isolierter Block zu laufen.
+| Moment | Dauer | Vorher klären |
+|---|---|---|
+| Abfahrt beim Bräutigam | 15 bis 20 Minuten | Wann fahren die Autos los? |
+| Gelin Alma vor der Haustür | 20 bis 30 Minuten | Nachbarn, Parkplätze, Platz zum Tanzen |
+| Einzug in den Saal | 10 bis 15 Minuten | Wer gibt das Zeichen zum Aufhören? |
+| Später am Abend | ein Block von 15 bis 20 Minuten | Wie übernimmt der DJ? |
 
-## Für Gäste ohne Vorkenntnisse: eine kurze Verständnishilfe
+Bei der Takı stört die Trommel eher, weil Namen angesagt werden.
 
-Bei gemischten Gästelisten hilft es, allen drei Begriffen einmal kurz einen Kontext zu
-geben — sei es durch eine Zeile in der Hochzeitszeitung, eine kurze Ansage des
-Moderators, oder einfach mündlich unter Freunden weitergegeben. Gäste, die verstehen,
-dass Halay ein gemeinschaftlicher Tanz ist, an dem jeder mitmachen kann, trauen sich
-eher auf die Tanzfläche als Gäste, die nur eine fremde Melodie hören, ohne den
-Zusammenhang zu kennen.
+## Wie laut ist das im Saal?
 
-## Warum Timing hier besonders wichtig ist
+Sehr laut. Beide Instrumente sind für draußen gemacht. In einem Saal mit niedriger Decke reichen
+zwei Musiker, um jedes Gespräch zu beenden. Das hilft:
 
-Live-Davul-Zurna braucht ein exaktes Zeitfenster im Ablauf — anders als aufgelegte
-Musik lässt sich ein Live-Auftritt nicht spontan verlängern oder verkürzen, ohne dass
-es unrund wirkt. Deshalb sollte die Dauer des Live-Einsatzes und der Übergang zurück
-zum DJ-Programm bereits im Planungsgespräch konkret festgelegt werden.
+- Der Vermieter weiß Bescheid und ist einverstanden.
+- Babys und ältere Gäste sitzen nicht am Weg der Musiker.
+- Drinnen bleibt der Einsatz kurz, die lange Runde läuft vor der Tür.
+- Es gibt keine Musik aus den Lautsprechern, solange die Trommel spielt.
 
-## Wie Halay tatsächlich getanzt wird
+Vor dem Haus der Braut hört die ganze Straße mit. Sagen Sie den Nachbarn die Uhrzeit und fragen Sie
+beim Ordnungsamt Ihrer Stadt nach, was erlaubt ist.
 
-Für Gäste, die mit Halay nicht vertraut sind, lohnt sich eine kurze Erklärung, damit sie
-sich nicht ausgeschlossen fühlen: Die Teilnehmenden fassen sich an den kleinen Fingern
-oder an einem Tuch und bewegen sich in einer Linie oder einem Kreis, angeführt von einer
-Person, die die Schrittfolge vorgibt. Neue Tänzerinnen und Tänzer können sich jederzeit
-am Ende der Kette einreihen. Ein kurzer Hinweis des Moderators zu Beginn — wie man
-mitmacht, ohne die Schrittfolge perfekt zu kennen — nimmt vielen Gästen die Hemmschwelle
-und füllt die Tanzfläche schneller.
+## Halay tanzen: So machen Gäste mit
 
-## Regionale Varianten von Halay
+1. Reihen Sie sich hinten ein. Vorn führt der Halaybaşı mit einem Tuch, dieser Platz ist vergeben.
+2. Haken Sie den kleinen Finger bei Ihrem Nachbarn ein.
+3. Machen Sie nach, was die Füße nebenan tun. Nach wenigen Takten beginnt die Schrittfolge von vorn.
+4. Wird die Musik schneller, machen Sie kleinere Schritte.
+5. Wenn Sie genug haben, lassen Sie los und verbinden die beiden Nachbarn miteinander.
 
-Halay ist kein einheitlicher Tanz, sondern hat je nach Region unterschiedliche
-Variationen in Schrittfolge und Tempo — von ruhigeren, getrageneren Formen bis zu
-schnellen, energiegeladenen Varianten. Familien aus unterschiedlichen Teilen der Türkei
-bringen häufig ihre eigene, vertraute Version mit. Das ist kein Widerspruch, sondern ein
-Grund, im Vorgespräch zu fragen, welche Variante der eigenen Familie besonders vertraut
-ist.
+Jede Region hat eigene Schritte. Sagen Sie dem DJ, woher beide Familien kommen, dann passt das Stück
+zu den Füßen.
 
-## Wie sich Roman Havası klanglich von Halay-Musik unterscheidet
+## Wie geht es nach der Trommel weiter?
 
-Musikalisch unterscheidet sich Roman Havası oft durch ihre Instrumentierung und ihr
-Tempo von klassischer Halay-Musik: mehr Klarinette und Akkordeon, ein oft synkopierterer
-Rhythmus, und eine Tendenz zu schnellerem, virtuoserem Spiel. In der Praxis werden beide
-Stile häufig im selben Set kombiniert, da sie sich energetisch gut ergänzen, statt sich
-gegenseitig auszuschließen.
+Der Übergang gelingt, wenn keine Pause entsteht. Die Musiker beenden ihr Stück auf ein vereinbartes
+Zeichen, und der DJ startet sofort einen Halay in ähnlichem Tempo. Die Reihe tanzt weiter, während
+Davul und Zurna Platz machen. Roman Havası passt später, wenn alle warm sind: Der Takt ist
+ungewohnter und jeder tanzt für sich.
 
-## Wie viel Zeit im Ablauf für diese Elemente eingeplant werden sollte
+## Davul Zurna buchen: Checkliste
 
-Als grobe Orientierung: Ein Live-Davul-Zurna-Einsatz zum Einzug dauert meist fünf bis
-zehn Minuten, ausreichend für einen wirkungsvollen, aber nicht ermüdenden Moment. Halay-
-und Roman-Havası-Blöcke innerhalb der Peaktime lassen sich dagegen flexibler gestalten
-und mehrfach über den Abend verteilen, statt sie in einem einzigen, langen Block zu
-konzentrieren — so bleibt die Energie über den gesamten Abend verteilt statt sich früh
-zu erschöpfen.
+- Datum, Adressen und Uhrzeiten, auch das Ende
+- Zahl der Musiker
+- Preis mit Anfahrt und Wartezeit
+- Regel für Verspätung und Verlängerung
+- Ersatz, falls jemand krank wird
+- Stücke aus der Region Ihrer Familie
+- Plan für Regen vor der Haustür
+- Trinkgeld: Gäste stecken den Musikern oft Scheine zu
 
-## Fazit
+Bei DJ Veys können Sie Davul und Zurna mit anfragen. Einsatz und Übergang stimmt er dann mit den
+Musikern ab.
 
-Davul-Zurna, Halay und Roman Havası sind drei unterschiedliche Bausteine — ein
-Instrumentenpaar, ein Tanz und ein Musikstil —, die gemeinsam einen großen Teil der
-musikalischen Identität türkischer und deutsch-türkischer Hochzeiten ausmachen. Wer sie
-gezielt statt pauschal einplant, bekommt einen Abend, der genau die richtigen Momente
-mit echter Live-Energie und die richtigen Momente mit durchgehendem Tanzprogramm
-verbindet. Mehr zum Repertoire gibt es auf der Musik-Seite.
+## Häufige Fragen
+
+### Kann der DJ Davul und Zurna auch einspielen?
+
+Ja, es gibt gute Aufnahmen, und die Lautstärke bleibt regelbar. Für kleine Säle ist das oft die
+bessere Wahl.
+
+### Passt Davul Zurna zu einer deutsch-türkischen Hochzeit?
+
+Gerade dort. Ein kurzer Hinweis am Mikrofon genügt, damit alle wissen, was passiert und dass sie
+mittanzen dürfen.
+
+### Braucht man Davul und Zurna auf jeder türkischen Hochzeit?
+
+Nein. Manche Familien aus Städten oder von der Schwarzmeerküste verzichten darauf. Fragen Sie die
+Eltern, bevor Sie buchen.
 `.trim();
 
 export const davulZurnaTr = `
-## Sık karıştırılan üç kavram
+Almanya’daki Türk düğünlerinde davul zurna en çok iki yerde çalar: gelin alırken kapıda ve gelin
+damat salona girerken. İyi olması için saat, süre, yer ve halaya geçiş önceden konuşulmalıdır.
 
-Davul-zurna, halay ve Roman havası, Türk düğünleri hakkındaki sohbetlerde sık sık yan
-yana geçer, ama farklı şeyler ifade eder: bir enstrüman ikilisi, bir dans ve bir müzik
-tarzı. Üçünü birbirinden ayırt edenler, kendi düğünlerinde genel geçer bir "geleneksel
-müzik" istemek yerine daha hedefli planlama yapabilir.
+## Davul zurna ne zaman çalar, ne kadar sürer?
 
-## Davul-zurna: enstrüman ikilisi
+Ailenin geleneği belirler. Aşağıdaki süreler yalnızca başlangıç noktasıdır:
 
-Davul (büyük, gür sesli bir çerçeve davulu) ve zurna (delici, obuaya benzer bir nefesli
-çalgı) birlikte, nesillerdir tüm Türk kültür coğrafyasında düğünlerde, nişanlarda ve
-şenliklerde çalınan geleneksel bir ikili oluşturur. Genellikle çiftin girişinde ya da
-bir törenin başında kullanılır — yüksek sesli, göz ardı edilemez, kutlamaya katılma
-çağrısı güçlü.
-
-## Halay: müzik değil, dans
-
-Halay öncelikle bir danstır — katılımcıların ellerinden ya da serçe parmaklarından
-tutuşarak, önde tuz taşıyan ya da elini kaldıran bir kişinin liderliğinde bir sıra ya da
-daire hâlinde yaptığı bir zincir dansı. Halay müziği hem geleneksel davul-zurna
-parçalarını hem de aynı ritmik temel örüntüye sahip modern prodüksiyonları kapsar.
-
-## Roman havası: kendine has bir müzik tarzı
-
-Roman havası, Türkiye'deki Roman toplumunun müziğinde köklere sahip, kendine has bir
-müzik tarzını ifade eder — sürükleyici, genellikle hızlı bir ritim ve benzersiz, dans
-etmeye davet eden bir karakterle tanımlanır.
-
-## Genel bakış tablosu
-
-| Kavram | Ne olduğu | Akışta tipik kullanım |
+| An | Yaklaşık süre | Önceden netleşecek konu |
 |---|---|---|
-| Davul-zurna | Enstrüman ikilisi (davul & nefesli çalgı) | Giriş, tören başlangıcı, belirli canlı anlar |
-| Halay | Dans türü (zincir/daire dansı) | Zirve zamanı, ortak dans anları |
-| Roman havası | Müzik tarzı | Zirve zamanı, enerjik dans bölümleri |
+| Damat evinden yola çıkış | 15–20 dakika | Araçlar kaçta hareket edecek |
+| Gelin alma, kapının önü | 20–30 dakika | Komşular, park yeri, halay alanı |
+| Salon girişi | 10–15 dakika | Nereden başlayıp nerede susacak |
+| Kına gecesi girişi ya da eğlencesi | aileye göre | Kına ritüeli sırasında çalacak mı |
+| Gecenin ilerleyen saati, halay | 15–20 dakikalık blok | DJ ya da orkestra ne zaman devralacak |
 
-## Üçü akşama nasıl anlamlı şekilde yerleştirilir
+Ekibe yalnızca başlangıç saatini değil, bitiş saatini de söyleyin. Beklerken geçen sürenin ücrete
+sayılıp sayılmadığını sorun.
 
-Sık görülen bir örüntü: davul-zurna, giriş ya da kına gecesinin başlangıcı gibi törensel
-bir anı yüksek canlı varlıkla açar. Odak daha sonra dans pistine kaydığında, halay
-parçaları ve Roman havası, genellikle Türkçe hit müzikler ve uluslararası setlerle
-harmanlanarak, dans edilebilir, birleştirici unsurlar olarak devreye girer.
+## Gelin alma sırasında davul zurna nerede durmalı?
 
-## Canlı davul-zurnanın organizasyonel anlamı
+Kapının tam önü yerine birkaç adım yanı daha rahattır. Gelinin ve ailesinin geçeceği yol açık
+kalmalıdır. Fotoğrafçı hem kapıyı hem çalanları görebilmelidir.
 
-Davul ve zurnayla canlı bir performans, teknik olarak çalınan müzikten farklıdır: klasik
-anlamda bir mikrofona ihtiyaç duymaz, ama müzisyenler için yer, mekânla ses seviyesi ve
-saat konusunda koordinasyon — davul-zurna akustik olarak çok baskındır — ve müzisyenlerle
-ayrıca koordine edilmeden son anda değiştirilemeyecek net bir zaman dilimi gerektirir.
+Gelinin evden çıktığı an için bir işaret kararlaştırın. Vedalaşma sırasında davulun susup
+susmayacağını aileyle konuşun. Bazı aileler bu anda yalnızca yavaş bir ezgi ister, bazıları
+sessizlik.
 
-## Halay gerçekte nasıl dans edilir
+## Komşular ve Ordnungsamt için ne yapmalı?
 
-Halay'a aşina olmayan davetliler için kısa bir açıklama, kendilerini dışlanmış
-hissetmemeleri açısından faydalıdır: katılımcılar serçe parmaklarından ya da bir
-mendilden tutuşur ve adım sırasını belirleyen bir kişinin liderliğinde bir sıra ya da
-daire hâlinde hareket eder. Yeni dansçılar her zaman zincirin ucuna katılabilir.
-Sunucunun başında yapacağı kısa bir açıklama — adım sırasını mükemmel bilmeden nasıl
-katılınacağına dair — birçok davetlinin çekincesini alır ve dans pistini daha hızlı
-doldurur.
+Davul ve zurna sokağın tamamında duyulur. Komşulara birkaç gün önce saatini söyleyin ya da kapıya
+kısa bir not asın. Apartmanda oturuyorsanız ev yönetimine de haber verin.
 
-## Halay'ın bölgesel farkları
+Sokakta davul zurna çaldırmayı düşünen aileler, kendi şehirlerinin Ordnungsamt’ına, yani kamu düzeni
+dairesine önceden sorar. Gün, saat, adres ve yaklaşık süreyi yazın. Gelen cevabı saklayın. Pazar
+günleri, öğle ve akşam saatleri için ayrıca sorun.
 
-Halay tek tip bir dans değildir, bölgeye göre adım sırası ve tempoda farklı
-varyasyonlara sahiptir — daha sakin, daha ağırbaşlı biçimlerden hızlı, enerjik
-varyantlara kadar. Türkiye'nin farklı bölgelerinden gelen aileler genellikle kendi
-tanıdık versiyonlarını getirir. Bu bir çelişki değil, ön görüşmede hangi versiyonun
-kendi ailenize özellikle tanıdık geldiğini sormak için bir nedendir.
+## Kapalı salonda davul zurna çok mu yüksek olur?
 
-## Roman havası, halay müziğinden sesçe nasıl ayrılır
+Evet. Davul büyüktür, iki yüzü de derilidir ve çok gür ses verir. Zurna da mikrofona ihtiyaç
+duymadan salonu doldurur.
 
-Müzikal olarak Roman havası, enstrümantasyonu ve temposuyla klasik halay müziğinden
-sıklıkla ayrılır: daha fazla klarnet ve akordeon, genellikle daha senkoplu bir ritim ve
-daha hızlı, daha virtüöz çalma eğilimi. Pratikte iki tarz genellikle aynı sette
-birleştirilir, çünkü birbirini dışlamak yerine enerjik olarak birbirini iyi tamamlarlar.
+Bunun için şunlara dikkat edin:
 
-## Akışta bu unsurlar için ne kadar süre ayrılmalı
+- Salona önceden davul zurna geleceğini söyleyin. Bazı salonların kendi kuralı vardır.
+- Ses sınırlayıcı cihaz varsa davulda devreye girip elektriği kesip kesmediğini sorun.
+- Çalanlar masaların arasında uzun süre durmasın.
+- Bebekli aileleri ve yaşlıları giriş güzergâhından uzak oturtun.
+- İçeride kısa tutun; uzun halayı gerekirse salonun izin verdiği dış alanda yapın.
 
-Kaba bir yönlendirme olarak: girişte canlı davul-zurna genellikle beş-on dakika sürer,
-etkili ama yorucu olmayan bir an için yeterli. Zirve zamanı içindeki halay ve Roman
-havası blokları ise daha esnek şekillendirilebilir ve tek, uzun bir blokta
-yoğunlaştırmak yerine akşam boyunca birkaç kez dağıtılabilir — böylece enerji erken
-tükenmek yerine tüm akşama yayılır.
+## Salon girişi nasıl planlanır?
 
-## Ön bilgisi olmayan davetliler için kısa bir anlayış rehberi
+Çalanlar kapının yanında, mikrofonlardan uzakta beklesin. Gelin ve damadın yürüyeceği yol boş
+kalsın. Fotoğrafçıya nereden başlayacaklarını söyleyin.
 
-Karma davetli listelerinde, üç kavrama da kısaca bir bağlam vermek yardımcı olur — ister
-düğün gazetesinde bir satırla, ister sunucunun kısa bir açıklamasıyla, ister arkadaşlar
-arasında sözlü olarak aktarılsın. Halay'ın herkesin katılabileceği ortak bir dans
-olduğunu anlayan davetliler, sadece bağlamını bilmeden yabancı bir melodi duyan
-davetlilere göre dans pistine çıkmaya daha çok cesaret eder.
+Girişte en sık yaşanan karışıklık, davul ile hoparlörden gelen müziğin aynı anda çalmasıdır. Sırayı
+baştan belirleyin:
 
-## Sonuç
+1. Misafirler ayağa davet edilir, DJ müziği kısar.
+2. Davul zurna kapıda başlar.
+3. Gelin damat salona girer, dans alanına yürür.
+4. Aileler ve yakınlar kısa bir halaya katılır.
+5. Davul zurna son vuruşu yapar, DJ ilk dansın şarkısını başlatır.
 
-Davul-zurna, halay ve Roman havası — bir enstrüman ikilisi, bir dans ve bir müzik tarzı
-— birlikte Türk ve Alman-Türk düğünlerinin müzikal kimliğinin büyük bir kısmını
-oluşturur. Bunları genel geçer değil hedefli planlayan çiftler, tam doğru anları gerçek
-canlı enerjiyle ve tam doğru anları kesintisiz bir dans programıyla birleştiren bir
-akşam yaşar.
+İşareti kimin vereceği belli olsun. Sunucu ya da aileden tek bir kişi yeterlidir.
+
+## Davul zurnadan halaya ve DJ’e nasıl geçilir?
+
+İki yol vardır. Davul zurna halayı canlı açar, sonra DJ benzer tempoda bir halay parçasıyla
+devralır. Ya da halayı DJ başlatır, davul zurna en kalabalık anda içeri girer.
+
+Her iki yolda da halayın yöresini konuşun. Ailenizin bildiği havalar çalınırsa büyükler de kalkar.
+Halay başı mendil sallarken müzik yarıda kesilmesin diye bloğun sonunu kimin işaret edeceğini
+belirleyin. Roman havası gibi hızlı bölümleri davuldan sonraya bırakmak da bir seçenektir.
+
+## Davul zurna ekibiyle anlaşırken ne konuşulmalı?
+
+Bu listeyi ekibe yazılı gönderin:
+
+- Kaç kişi gelecek: bir davul bir zurna mı, daha fazlası mı?
+- Hangi adreslerde, hangi saatlerde çalacaklar?
+- Gelin evinden salona kendileri mi geçecek?
+- Ücrete neler dahil, gecikme olursa nasıl hesaplanacak?
+- Kapora, iptal ve hastalık durumunda ne olacak?
+- Yağmurda kapı önü planı ne olacak?
+- Ailenizin istediği yöre havalarını biliyorlar mı?
+
+DJ Veys’le çalışırken davul zurna istek üzerine programa dahil edilir ve DJ programıyla zamanlaması
+önceden konuşulur.
+
+## Sık sorulanlar
+
+### Davul zurna için sokakta izin gerekir mi?
+
+Bunun cevabını şehrinizin Ordnungsamt’ından alın. Sorarken adresi, günü ve saati belirtin.
+
+### Davul zurnayı kim ayarlar?
+
+Aile kendisi tutabilir ya da DJ’den programa dahil etmesini isteyebilir. Her iki durumda saatleri
+DJ’e bildirin.
+
+### Takı sırasında davul çalmalı mı?
+
+Anonslar duyulacaksa çalmaması daha iyidir. O bölümde alçak sesli müzik yeterlidir.
 `.trim();
 
 export const davulZurnaEn = `
-## Three terms that often get mixed up
+Davul and zurna are a large drum and a wooden wind instrument, played by two musicians without any
+amplification. At a Turkish wedding they are there when the bride leaves her home and when the
+couple enter the hall. Halay is the line dance that forms almost by itself once they begin.
 
-Davul-zurna, halay and Roman Havası come up together often in conversations about
-Turkish weddings, but they mean different things: an instrument pair, a dance, and a
-musical style. Telling the three apart lets you plan your own celebration with more
-precision than simply ordering "traditional music".
+## What do the words mean?
 
-## Davul-zurna: the instrument pair
-
-The davul (a large, loud frame drum) and the zurna (a piercing, oboe-like wind
-instrument) together form a traditional duo played for generations at weddings,
-engagements and festivals across the Turkish cultural sphere. It's typically used for
-the couple's entrance or the start of a ceremony — loud, impossible to miss, and highly
-inviting to join in.
-
-## Halay: the dance, not the music
-
-Halay is primarily a dance — a line or chain dance where participants hold hands or
-link little fingers and move in a line or circle, led by one person with a scarf or a
-raised hand. Halay music includes both traditional davul-zurna pieces and modern
-productions built on the same rhythmic pattern.
-
-## Roman Havası: a musical style in its own right
-
-Roman Havası refers to a distinct musical style rooted in the music of the Roma
-community in Turkey, characterised by a driving, often fast rhythm and an
-unmistakable, dance-inviting character.
-
-## Overview table
-
-| Term | What it is | Typical use in the running order |
+| Word | What it is | Where it comes from |
 |---|---|---|
-| Davul-zurna | Instrument pair (drum & wind instrument) | Entrance, start of ceremony, selective live moments |
-| Halay | Dance form (line/chain dance) | Peak time, communal dance moments |
-| Roman Havası | Musical style | Peak time, high-energy dance segments |
+| Davul | large drum with two skins, played with a mallet and a thin stick | Anatolia |
+| Zurna | wooden wind instrument with a sharp, far-reaching sound | Anatolia |
+| Halay | line dance, often to davul and zurna | mainly central, eastern and south-eastern Anatolia |
+| Horon | fast line dance, usually to the kemençe fiddle | Black Sea coast |
+| Zeybek | slow dance with wide arm movements | Aegean region |
+| Karşılama | dance in which partners face each other | Thrace and Marmara |
+| Roman Havası | dance music in 9/8 time | Roma musicians, above all from Thrace |
 
-## How the three fit meaningfully into the evening
+So halay is a dance and not a style of music. Kurdish families call their line dance govend.
 
-A common pattern: davul-zurna opens a ceremonial moment — the entrance, or the start of
-kına gecesi — with strong live presence. Once the focus later shifts to the dance
-floor, halay tracks and Roman Havası take over as danceable, unifying elements, often
-blended with Turkish charts and international sets.
+## When do davul and zurna play?
 
-## What live davul-zurna means organisationally
+Treat the lengths as a rough guide. Every family has its own habits.
 
-A live performance with davul and zurna differs technically from recorded music: it
-doesn't need a microphone in the classic sense, but it does need space for the
-musicians, coordination with the venue on volume and timing — davul-zurna is
-acoustically very present — and a clear time slot in the running order that can't be
-shifted at short notice without coordinating with the musicians themselves.
+| Moment | Length | Settle beforehand |
+|---|---|---|
+| Leaving the groom’s house | 15 to 20 minutes | when the cars set off |
+| Collecting the bride at her door | 20 to 30 minutes | neighbours, parking, room to dance |
+| Entrance into the hall | 10 to 15 minutes | who gives the signal to stop |
+| Later on, for halay | one block of 15 to 20 minutes | how the DJ takes over |
 
-## How halay is actually danced
+## How loud is it indoors?
 
-For guests unfamiliar with halay, a short explanation helps them not feel excluded:
-participants link little fingers or hold a scarf and move in a line or circle, led by
-one person who sets the step sequence. New dancers can join the end of the chain at any
-time. A brief note from the host at the start — how to join in without knowing the
-steps perfectly — lowers the barrier for many guests and fills the dance floor faster.
+Very. Both instruments were made for the open air. Under a low ceiling, two players are enough to
+end every conversation. These points help:
 
-## Regional variations of halay
+- The venue knows about it and has agreed.
+- Babies and older guests are not seated along the musicians’ route.
+- Indoors the set stays short, and the long round happens outside.
+- The speakers are silent while the drum is playing.
 
-Halay isn't a single uniform dance — it has different variations in step sequence and
-tempo depending on the region, from calmer, more restrained forms to fast, high-energy
-variants. Families from different parts of Turkey often bring their own familiar
-version. That's not a contradiction, but a reason to ask during the planning call which
-variant is especially familiar to your own family.
+## How do you dance halay?
 
-## How Roman Havası sounds different from halay music
+1. Join at the end of the line, never at the front. The leader at the front holds a cloth.
+2. Hook your little finger into your neighbour’s.
+3. Watch the feet beside you. The steps repeat after a few bars.
+4. When the music speeds up, take smaller steps.
+5. To leave, let go and join the hands of the two people next to you.
 
-Musically, Roman Havası often differs from classic halay music in its instrumentation
-and tempo: more clarinet and accordion, often a more syncopated rhythm, and a tendency
-toward faster, more virtuosic playing. In practice, both styles are often combined
-within the same set, since they complement each other energetically rather than
-competing.
+Steps differ from region to region. Nobody expects a guest to know them.
 
-## How much time to budget for these elements in the running order
+## What happens after the drum?
 
-As a rough guide: a live davul-zurna moment for the entrance usually runs five to ten
-minutes, enough for an impactful but not tiring moment. Halay and Roman Havası blocks
-within peak time, by contrast, can be shaped more flexibly and spread across the
-evening several times rather than concentrated into one long block — keeping the energy
-distributed across the whole night instead of burning out early.
+The change works when there is no gap. The musicians finish on an agreed signal, and the DJ starts a
+halay at a similar speed straight away, so the line keeps moving. Roman Havası suits a later hour,
+once everybody has warmed up. The rhythm is less familiar and people dance on their own.
 
-## A short explainer for guests with no prior knowledge
+## Checklist for hiring the musicians
 
-For mixed guest lists, it helps to give all three terms brief context — whether through
-a line in the wedding programme, a short note from the host, or simply passed along
-verbally among friends. Guests who understand that halay is a communal dance anyone can
-join are far more likely to step onto the floor than guests who just hear an unfamiliar
-melody without knowing the context.
+- Date, addresses and times, including the end
+- Number of players
+- Price with travel and waiting time
+- What happens if you run late
+- A replacement in case of illness
+- Tunes from your family’s region
+- A plan for rain
 
-## Conclusion
+Guests often hand banknotes to the musicians while they play. It is a custom, not a duty.
 
-Davul-zurna, halay and Roman Havası — an instrument pair, a dance and a musical style —
-together make up a large part of the musical identity of Turkish and German-Turkish
-weddings. Couples who plan them deliberately rather than generically get an evening
-that pairs exactly the right moments with genuine live energy and exactly the right
-moments with a continuous dance programme.
+DJ Veys, based in Stuttgart, can add davul and zurna to the programme on request.
+
+## Frequently asked questions
+
+### Is davul zurna religious music?
+
+No. It belongs to weddings, village festivals and folk dancing.
+
+### Can a DJ play recorded davul zurna?
+
+Yes, and the volume stays under control. In small rooms that is often the better choice.
+
+### Does every Turkish wedding have davul and zurna?
+
+No. It depends on the region and the family. On the Black Sea coast, for example, you are more
+likely to hear a kemençe.
 `.trim();
 
 export const davulZurnaEs = `
-## Tres términos que a menudo se confunden
+El davul y la zurna son un tambor grande y un instrumento de viento de madera. Los tocan dos músicos
+sin amplificador y, en una boda turca, acompañan la salida de la novia de su casa y la entrada en el
+salón. El halay es el baile en fila que nace casi solo cuando empiezan.
 
-Davul-zurna, halay y Roman Havası aparecen juntos con frecuencia en las conversaciones sobre
-bodas turcas, pero significan cosas distintas: una pareja de instrumentos, un baile y un
-estilo musical. Saber distinguir los tres permite planificar la propia celebración con más
-precisión que pidiendo simplemente «música tradicional».
+## ¿Qué significa cada palabra?
 
-## Davul-zurna: la pareja de instrumentos
-
-El davul (un gran tambor de marco, sonoro y potente) y la zurna (un instrumento de viento
-penetrante, parecido al oboe) forman juntos un dúo tradicional que se toca desde hace
-generaciones en bodas, compromisos y fiestas de todo el ámbito cultural turco. Suele usarse
-para la entrada de los novios o el inicio de una ceremonia: fuerte, imposible de pasar por
-alto y muy invitador a sumarse.
-
-## Halay: el baile, no la música
-
-El halay es ante todo un baile: un baile en fila o en cadena en el que los participantes se
-agarran de la mano o se enlazan por el dedo meñique y se mueven en línea o en círculo,
-guiados por una persona con un pañuelo o con una mano en alto. La música del halay incluye
-tanto piezas tradicionales de davul-zurna como producciones modernas construidas sobre el
-mismo patrón rítmico.
-
-## Roman Havası: un estilo musical propio
-
-Roman Havası designa un estilo musical propio, con raíces en la música de la comunidad romaní
-de Turquía, caracterizado por un ritmo impulsor, a menudo rápido, y un carácter inconfundible
-que invita a bailar.
-
-## Tabla resumen
-
-| Término | Qué es | Uso típico en el programa |
+| Palabra | Qué es | De dónde viene |
 |---|---|---|
-| Davul-zurna | Pareja de instrumentos (tambor e instrumento de viento) | Entrada, inicio de la ceremonia, momentos puntuales en directo |
-| Halay | Forma de baile (en fila o en cadena) | Peak time, momentos de baile comunitario |
-| Roman Havası | Estilo musical | Peak time, tramos de baile de mucha energía |
+| Davul | tambor grande con dos parches, tocado con una maza y una vara fina | Anatolia |
+| Zurna | instrumento de viento de madera, de sonido penetrante | Anatolia |
+| Halay | baile en fila, a menudo con davul y zurna | sobre todo Anatolia central, oriental y sudoriental |
+| Horon | baile rápido en fila, normalmente con kemençe | mar Negro |
+| Zeybek | baile lento de gestos amplios | costa del Egeo |
+| Karşılama | baile en el que uno se coloca frente a otro | Tracia y región de Mármara |
+| Roman Havası | música de baile en compás de 9/8 | músicos romaníes, sobre todo de Tracia |
 
-## Cómo encajan los tres de forma coherente en la noche
+El halay, por tanto, es un baile y no un género musical. En las familias kurdas se habla de govend.
 
-Un patrón frecuente: el davul-zurna abre un momento ceremonial, como la entrada o el inicio
-de la kına gecesi, con una fuerte presencia en directo. Cuando después el foco pasa a la
-pista de baile, los temas de halay y el Roman Havası toman el relevo como elementos bailables
-y unificadores, a menudo mezclados con éxitos turcos y sets internacionales.
+## ¿Cuándo suenan el davul y la zurna?
 
-## Qué supone organizativamente el davul-zurna en directo
+Las duraciones son orientativas. Cada familia tiene su costumbre.
 
-Una actuación en directo con davul y zurna se diferencia técnicamente de la música grabada:
-no necesita un micrófono en el sentido clásico, pero sí espacio para los músicos, coordinación
-con el lugar en cuanto a volumen y horario (el davul-zurna tiene una presencia acústica muy
-fuerte) y una franja horaria clara en el programa que no puede moverse de un momento a otro
-sin ponerse de acuerdo con los propios músicos.
+| Momento | Duración | Qué hablar antes |
+|---|---|---|
+| Salida de casa del novio | 15 a 20 minutos | a qué hora arrancan los coches |
+| Recogida de la novia, ante su puerta | 20 a 30 minutos | vecinos, aparcamiento, espacio para bailar |
+| Entrada en el salón | 10 a 15 minutos | quién da la señal para parar |
+| Más tarde, para el halay | un bloque de 15 a 20 minutos | cómo continúa el DJ |
 
-## Cómo se baila realmente el halay
+## ¿Suena muy fuerte en un salón?
 
-Para los invitados que no conocen el halay, una breve explicación ayuda a que no se sientan
-excluidos: los participantes se enlazan por el meñique o sostienen un pañuelo y se mueven en
-línea o en círculo, guiados por una persona que marca la secuencia de pasos. Quienes se
-estrenan pueden incorporarse al final de la cadena en cualquier momento. Una breve nota del
-presentador al comienzo, explicando cómo unirse sin dominar los pasos, baja la barrera para
-muchos invitados y llena la pista más rápido.
+Sí. Los dos instrumentos nacieron para tocarse al aire libre. En un salón de techo bajo, dos músicos
+bastan para que nadie pueda conversar. Ayuda lo siguiente:
 
-## Variaciones regionales del halay
+- El dueño del salón lo sabe y está de acuerdo.
+- Los bebés y las personas mayores se sientan lejos del recorrido.
+- Dentro se toca poco tiempo y la ronda larga se hace fuera.
+- Los altavoces callan mientras suena el tambor.
 
-El halay no es un baile único y uniforme: según la región tiene variaciones en la secuencia
-de pasos y en el tempo, desde formas más calmadas y contenidas hasta variantes rápidas y de
-mucha energía. Las familias de distintas partes de Turquía suelen traer su propia versión
-conocida. Eso no es una contradicción, sino un motivo para preguntar en la reunión de
-planificación qué variante resulta especialmente familiar a su propia familia.
+## Cómo se baila el halay
 
-## En qué se distingue el sonido del Roman Havası del de la música de halay
+1. Colóquense al final de la fila, nunca al principio. Delante guía una persona con un pañuelo.
+2. Enlacen el dedo meñique con el de la persona de al lado.
+3. Miren los pies del vecino. Los pasos se repiten cada pocos compases.
+4. Si la música se acelera, den pasos más cortos.
+5. Para salir, suelten las manos y unan a las dos personas que tenían a los lados.
 
-Musicalmente, el Roman Havası suele diferenciarse de la música clásica de halay por su
-instrumentación y su tempo: más clarinete y acordeón, un ritmo a menudo más sincopado y una
-tendencia a una interpretación más rápida y virtuosa. En la práctica, ambos estilos suelen
-combinarse dentro del mismo set, ya que se complementan energéticamente en lugar de competir.
+Cada región tiene sus propios pasos. Nadie espera que un invitado los conozca.
 
-## Cuánto tiempo reservar para estos elementos en el programa
+## ¿Qué viene después del tambor?
 
-Como orientación: un momento de davul-zurna en directo para la entrada suele durar entre
-cinco y diez minutos, suficiente para un momento impactante pero no agotador. Los bloques de
-halay y Roman Havası dentro del peak time, en cambio, pueden darse de forma más flexible y
-repartirse varias veces a lo largo de la noche en lugar de concentrarse en un único bloque
-largo, de modo que la energía se distribuya por toda la noche y no se agote pronto.
+Lo mejor es que no haya silencio. Los músicos terminan con una señal acordada y el DJ pone enseguida
+un halay de velocidad parecida, así la fila sigue bailando. El Roman Havası encaja más tarde, cuando
+la gente ya ha entrado en calor: el compás es menos habitual y cada uno baila por su cuenta.
 
-## Una breve explicación para invitados sin conocimientos previos
+## Lista para contratar a los músicos
 
-En listas de invitados mixtas ayuda dar a los tres términos un breve contexto: con una línea
-en el programa de la boda, una breve nota del presentador o simplemente de palabra entre
-amigos. Los invitados que entienden que el halay es un baile comunitario al que puede unirse
-cualquiera tienen muchas más probabilidades de salir a la pista que quienes solo oyen una
-melodía desconocida sin conocer el contexto.
+- Fecha, direcciones y horas, también la de final
+- Número de músicos
+- Precio con desplazamiento y tiempo de espera
+- Qué pasa si hay retraso
+- Sustituto en caso de enfermedad
+- Piezas de la región de la familia
+- Plan para la lluvia
 
-## Conclusión
+Los invitados suelen dar billetes a los músicos mientras tocan. Es una costumbre, no una obligación.
 
-Davul-zurna, halay y Roman Havası (una pareja de instrumentos, un baile y un estilo musical)
-conforman juntos buena parte de la identidad musical de las bodas turcas y germano-turcas. Las
-parejas que los planifican de forma deliberada y no genérica obtienen una noche que combina
-exactamente los momentos adecuados con auténtica energía en directo y exactamente los momentos
-adecuados con un programa de baile continuo.
+DJ Veys, de Stuttgart, puede incluir davul y zurna en el programa si se lo piden.
+
+## Preguntas frecuentes
+
+### ¿El davul y la zurna son música religiosa?
+
+No. Acompañan bodas, fiestas y bailes populares.
+
+### ¿Puede el DJ poner davul y zurna grabados?
+
+Sí, y así se controla el volumen. En salones pequeños suele ser la mejor solución.
+
+### ¿En todas las bodas turcas hay davul y zurna?
+
+No. Depende de la región y de la familia. En la costa del mar Negro, por ejemplo, se oye más la
+kemençe.
 `.trim();
 
 export const davulZurnaFr = `
-## Trois termes souvent confondus
+Le davul et la zurna sont un gros tambour et un instrument à vent en bois, joués par deux musiciens
+sans amplification. Lors d’un mariage turc, ils accompagnent la mariée qui quitte sa maison, puis
+l’arrivée du couple dans la salle. Le halay est la danse en ligne qui se forme dès qu’ils
+commencent.
 
-Davul-zurna, halay et Roman Havası reviennent souvent ensemble dans les conversations sur les
-mariages turcs, mais ils désignent des choses différentes : un duo d'instruments, une danse et un
-style musical. Savoir les distinguer permet de planifier sa propre fête avec plus de précision que
-de commander simplement de la « musique traditionnelle ».
+## Que veulent dire ces mots ?
 
-## Davul-zurna : le duo d'instruments
-
-Le davul (un grand tambour sur cadre, puissant et sonore) et la zurna (un instrument à vent
-perçant, proche du hautbois) forment ensemble un duo traditionnel joué depuis des générations lors
-des mariages, des fiançailles et des fêtes dans toute l'aire culturelle turque. On l'utilise
-typiquement pour l'entrée du couple ou le début d'une cérémonie : fort, impossible à manquer et
-très invitant.
-
-## Halay : la danse, pas la musique
-
-Le halay est avant tout une danse : une danse en ligne ou en chaîne où les participants se tiennent
-par la main ou par le petit doigt et avancent en ligne ou en cercle, menés par une personne tenant
-un foulard ou levant la main. La musique de halay comprend aussi bien des pièces traditionnelles de
-davul-zurna que des productions modernes construites sur le même schéma rythmique.
-
-## Roman Havası : un style musical à part entière
-
-Roman Havası désigne un style musical à part entière, enraciné dans la musique de la communauté rom
-de Turquie, caractérisé par un rythme entraînant, souvent rapide, et un caractère inimitable qui
-invite à danser.
-
-## Tableau récapitulatif
-
-| Terme | Ce que c'est | Usage typique dans le programme |
+| Mot | Ce que c’est | Origine |
 |---|---|---|
-| Davul-zurna | Duo d'instruments (tambour et instrument à vent) | Entrée, début de cérémonie, moments live ciblés |
-| Halay | Forme de danse (en ligne ou en chaîne) | Peak time, moments de danse collective |
-| Roman Havası | Style musical | Peak time, séquences de danse très énergiques |
+| Davul | gros tambour à deux peaux, joué avec une mailloche et une baguette fine | Anatolie |
+| Zurna | instrument à vent en bois, au son aigu qui porte loin | Anatolie |
+| Halay | danse en ligne, souvent sur davul et zurna | surtout Anatolie centrale, de l’Est et du Sud-Est |
+| Horon | danse en ligne rapide, le plus souvent sur la kemençe | mer Noire |
+| Zeybek | danse lente aux gestes amples | région égéenne |
+| Karşılama | danse où l’on se place face à face | Thrace et région de Marmara |
+| Roman Havası | musique de danse à 9/8 | musiciens roms, surtout de Thrace |
 
-## Comment intégrer les trois de façon cohérente dans la soirée
+Le halay est donc une danse et non un genre musical. Les familles kurdes appellent leur danse en
+ligne govend.
 
-Un schéma fréquent : le davul-zurna ouvre un moment cérémoniel, comme l'entrée ou le début de la
-kına gecesi, avec une forte présence live. Lorsque l'attention se déplace ensuite vers la piste,
-les titres de halay et le Roman Havası prennent le relais comme éléments dansants et fédérateurs,
-souvent mêlés aux tubes turcs et aux sets internationaux.
+## Quand jouent le davul et la zurna ?
 
-## Ce que le davul-zurna en live implique sur le plan organisationnel
+Les durées sont indicatives. Chaque famille a ses habitudes.
 
-Une prestation live avec davul et zurna se distingue techniquement de la musique enregistrée : elle
-n'a pas besoin de micro au sens classique, mais d'espace pour les musiciens, d'une coordination avec
-le lieu sur le volume et l'horaire (le davul-zurna est acoustiquement très présent) et d'un créneau
-clair dans le programme qui ne peut pas être déplacé au dernier moment sans s'accorder avec les
-musiciens eux-mêmes.
+| Moment | Durée | À régler avant |
+|---|---|---|
+| Départ de chez le marié | 15 à 20 minutes | l’heure de départ des voitures |
+| On vient chercher la mariée chez elle | 20 à 30 minutes | voisins, stationnement, place pour danser |
+| Entrée dans la salle | 10 à 15 minutes | qui donne le signal de fin |
+| Plus tard, pour le halay | un bloc de 15 à 20 minutes | comment le DJ enchaîne |
 
-## Comment on danse vraiment le halay
+## Est-ce très fort à l’intérieur ?
 
-Pour les invités qui ne connaissent pas le halay, une courte explication les aide à ne pas se
-sentir exclus : les participants se tiennent par le petit doigt ou tiennent un foulard et avancent
-en ligne ou en cercle, menés par une personne qui donne l'enchaînement des pas. Les débutants peuvent
-rejoindre la fin de la chaîne à tout moment. Une petite indication de l'animateur au début,
-expliquant comment se joindre à la danse sans maîtriser parfaitement les pas, abaisse la barrière
-pour de nombreux invités et remplit la piste plus vite.
+Oui. Ces instruments sont faits pour le plein air. Sous un plafond bas, deux musiciens suffisent à
+couvrir toutes les conversations. Voici ce qui aide :
 
-## Les variantes régionales du halay
+- Le loueur de la salle est prévenu et d’accord.
+- Les bébés et les personnes âgées ne sont pas assis sur le passage.
+- À l’intérieur, on joue peu de temps, la longue ronde se fait dehors.
+- Les enceintes se taisent tant que le tambour joue.
 
-Le halay n'est pas une danse unique et uniforme : selon la région, il présente des variantes dans
-l'enchaînement des pas et le tempo, des formes plus calmes et retenues jusqu'aux variantes rapides
-et très énergiques. Les familles venant de différentes régions de Turquie apportent souvent leur
-propre version familière. Ce n'est pas une contradiction, mais une raison de demander lors de
-l'entretien de préparation quelle variante est particulièrement familière à votre famille.
+## Comment danser le halay ?
 
-## En quoi le Roman Havası sonne différemment de la musique de halay
+1. Placez-vous au bout de la ligne, jamais devant. En tête, une personne mène avec un mouchoir.
+2. Accrochez votre petit doigt à celui du voisin.
+3. Regardez les pieds à côté de vous. Les pas se répètent après quelques mesures.
+4. Quand la musique accélère, faites des pas plus petits.
+5. Pour sortir, lâchez les mains et reliez vos deux voisins.
 
-Musicalement, le Roman Havası se distingue souvent de la musique de halay classique par son
-instrumentation et son tempo : davantage de clarinette et d'accordéon, un rythme souvent plus
-syncopé et une tendance à un jeu plus rapide et plus virtuose. En pratique, les deux styles sont
-souvent combinés dans un même set, car ils se complètent sur le plan énergétique au lieu de se
-concurrencer.
+Les pas changent selon la région. Personne n’attend d’un invité qu’il les connaisse.
 
-## Combien de temps prévoir pour ces éléments dans le programme
+## Et après le tambour ?
 
-À titre indicatif : un moment de davul-zurna live pour l'entrée dure généralement de cinq à dix
-minutes, assez pour un moment marquant mais pas lassant. Les blocs de halay et de Roman Havası
-pendant le peak time peuvent en revanche être modulés plus librement et répartis plusieurs fois au
-cours de la soirée plutôt que concentrés en un seul long bloc, afin que l'énergie se répartisse sur
-toute la nuit au lieu de s'épuiser trop tôt.
+L’enchaînement réussit s’il n’y a pas de silence. Les musiciens s’arrêtent sur un signal convenu et
+le DJ lance aussitôt un halay au même tempo. La ligne continue ainsi de danser. Le Roman Havası
+vient mieux plus tard, quand tout le monde est échauffé. Le rythme est moins familier et chacun
+danse pour soi.
 
-## Une courte explication pour les invités sans connaissances préalables
+## Liste pour réserver les musiciens
 
-Avec une liste d'invités mixte, il est utile de donner un bref contexte aux trois termes : par une
-ligne dans le programme du mariage, une courte indication de l'animateur ou simplement de bouche à
-oreille entre amis. Les invités qui comprennent que le halay est une danse collective à laquelle
-chacun peut se joindre sont bien plus enclins à rejoindre la piste que ceux qui entendent seulement
-une mélodie inconnue sans en connaître le contexte.
+- Date, adresses et horaires, fin comprise
+- Nombre de musiciens
+- Prix avec trajet et temps d’attente
+- Règle en cas de retard
+- Remplaçant en cas de maladie
+- Morceaux de la région de votre famille
+- Solution en cas de pluie
 
-## Conclusion
+Les invités glissent souvent un billet aux musiciens pendant qu’ils jouent. C’est un usage, pas une
+obligation.
 
-Davul-zurna, halay et Roman Havası (un duo d'instruments, une danse et un style musical) forment
-ensemble une grande partie de l'identité musicale des mariages turcs et germano-turcs. Les couples
-qui les planifient délibérément plutôt que de façon générique obtiennent une soirée qui associe
-précisément les bons moments à une véritable énergie live, et précisément les bons moments à un
-programme de danse continu.
+DJ Veys, installé à Stuttgart, peut ajouter davul et zurna au programme sur demande.
+
+## Questions fréquentes
+
+### Est-ce une musique religieuse ?
+
+Non. Elle accompagne les mariages, les fêtes de village et les danses populaires.
+
+### Un DJ peut-il passer du davul zurna enregistré ?
+
+Oui, et le volume reste réglable. Dans une petite salle, c’est souvent le meilleur choix.
+
+### Y a-t-il du davul zurna à chaque mariage turc ?
+
+Non. Cela dépend de la région et de la famille. Sur la côte de la mer Noire, on entend plutôt la
+kemençe.
 `.trim();
 
 export const davulZurnaNl = `
-## Drie begrippen die vaak door elkaar worden gehaald
+Davul en zurna zijn een grote trom en een houten blaasinstrument, bespeeld door twee muzikanten
+zonder versterker. Op een Turkse bruiloft klinken ze als de bruid haar huis verlaat en als het paar
+de zaal binnenkomt. Halay is de rijdans die vanzelf ontstaat zodra ze beginnen.
 
-Davul-zurna, halay en Roman Havası komen in gesprekken over Turkse bruiloften vaak samen ter sprake,
-maar ze betekenen iets anders: een instrumentenpaar, een dans en een muziekstijl. Wie de drie uit
-elkaar kan houden, kan het eigen feest nauwkeuriger plannen dan door simpelweg «traditionele muziek»
-te bestellen.
+## Wat betekenen de woorden?
 
-## Davul-zurna: het instrumentenpaar
-
-De davul (een grote, luide lijsttrom) en de zurna (een doordringend, hobo-achtig blaasinstrument)
-vormen samen een traditioneel duo dat al generaties lang wordt gespeeld op bruiloften, verlovingen en
-feesten in het hele Turkse cultuurgebied. Het wordt doorgaans gebruikt voor de binnenkomst van het
-bruidspaar of het begin van een ceremonie: luid, onmogelijk te missen en zeer uitnodigend om mee te
-doen.
-
-## Halay: de dans, niet de muziek
-
-Halay is in de eerste plaats een dans: een rij- of kettingdans waarbij de deelnemers elkaars hand of
-pink vasthouden en in een rij of kring bewegen, geleid door één persoon met een sjaal of een geheven
-hand. Halaymuziek omvat zowel traditionele davul-zurnastukken als moderne producties die op hetzelfde
-ritmische patroon zijn gebouwd.
-
-## Roman Havası: een eigen muziekstijl
-
-Roman Havası is een eigen muziekstijl met wortels in de muziek van de Romagemeenschap in Turkije,
-gekenmerkt door een stuwend, vaak snel ritme en een onmiskenbaar, tot dansen uitnodigend karakter.
-
-## Overzichtstabel
-
-| Begrip | Wat het is | Typisch gebruik in het draaiboek |
+| Woord | Wat het is | Waar het vandaan komt |
 |---|---|---|
-| Davul-zurna | Instrumentenpaar (trom en blaasinstrument) | Binnenkomst, begin van de ceremonie, gerichte livemomenten |
-| Halay | Dansvorm (rij- of kettingdans) | Peaktime, gezamenlijke dansmomenten |
-| Roman Havası | Muziekstijl | Peaktime, energieke dansblokken |
+| Davul | grote trom met twee vellen, bespeeld met een klopper en een dunne stok | Anatolië |
+| Zurna | houten blaasinstrument met een scherpe klank die ver draagt | Anatolië |
+| Halay | rijdans, vaak op davul en zurna | vooral Midden-, Oost- en Zuidoost-Anatolië |
+| Horon | snelle rijdans, meestal op de kemençe | Zwarte Zee |
+| Zeybek | langzame dans met grote armbewegingen | Egeïsche kust |
+| Karşılama | dans waarbij u tegenover elkaar staat | Thracië en de Marmararegio |
+| Roman Havası | dansmuziek in 9/8-maat | Romamuzikanten, vooral uit Thracië |
 
-## Hoe de drie zinvol in de avond passen
+Halay is dus een dans en geen muziekstijl. Koerdische families noemen hun rijdans govend.
 
-Een veelvoorkomend patroon: davul-zurna opent een ceremonieel moment, zoals de binnenkomst of het
-begin van de kına gecesi, met een sterke livepresentie. Wanneer de aandacht later naar de dansvloer
-verschuift, nemen halaynummers en Roman Havası het over als dansbare, verbindende elementen, vaak
-gemengd met Turkse hits en internationale sets.
+## Wanneer spelen davul en zurna?
 
-## Wat live davul-zurna organisatorisch betekent
+De tijden zijn een richtlijn. Elke familie heeft haar eigen gewoonte.
 
-Een liveoptreden met davul en zurna verschilt technisch van opgenomen muziek: er is geen microfoon in
-de klassieke zin nodig, maar wel ruimte voor de muzikanten, afstemming met de locatie over volume en
-tijdstip (davul-zurna is akoestisch zeer aanwezig) en een duidelijk tijdslot in het draaiboek dat niet
-op het laatste moment kan worden verschoven zonder overleg met de muzikanten zelf.
+| Moment | Duur | Vooraf afspreken |
+|---|---|---|
+| Vertrek bij de bruidegom | 15 tot 20 minuten | hoe laat de auto’s vertrekken |
+| De bruid ophalen, voor de deur | 20 tot 30 minuten | buren, parkeren, ruimte om te dansen |
+| Binnenkomst in de zaal | 10 tot 15 minuten | wie het teken geeft om te stoppen |
+| Later op de avond, voor halay | een blok van 15 tot 20 minuten | hoe de dj het overneemt |
 
-## Hoe halay echt wordt gedanst
+## Hoe hard klinkt het binnen?
 
-Voor gasten die halay niet kennen, helpt een korte uitleg om zich niet buitengesloten te voelen: de
-deelnemers haken hun pinken in elkaar of houden een sjaal vast en bewegen in een rij of kring, geleid
-door één persoon die de pasvolgorde bepaalt. Nieuwe dansers kunnen op elk moment aan het einde van de
-ketting aansluiten. Een korte opmerking van de presentator aan het begin, over hoe je meedoet zonder de
-passen perfect te kennen, verlaagt voor veel gasten de drempel en vult de dansvloer sneller.
+Heel hard. Beide instrumenten zijn gemaakt voor buiten. In een zaal met een laag plafond maken twee
+muzikanten elk gesprek onmogelijk. Dit helpt:
 
-## Regionale varianten van halay
+- De verhuurder weet ervan en gaat akkoord.
+- Baby’s en oudere gasten zitten niet langs de route.
+- Binnen blijft het kort, de lange ronde is buiten.
+- Uit de boxen komt niets zolang de trom speelt.
 
-Halay is geen eenvormige dans: afhankelijk van de regio zijn er varianten in pasvolgorde en tempo, van
-rustigere, ingetogen vormen tot snelle, energieke varianten. Families uit verschillende delen van
-Turkije nemen vaak hun eigen vertrouwde versie mee. Dat is geen tegenstrijdigheid, maar een reden om in
-het voorgesprek te vragen welke variant voor de eigen familie het meest vertrouwd is.
+## Zo danst u mee met de halay
 
-## Hoe Roman Havası anders klinkt dan halaymuziek
+1. Sluit achteraan aan, nooit vooraan. Vooraan leidt iemand met een doek.
+2. Haak uw pink in die van uw buur.
+3. Kijk naar de voeten naast u. De passen herhalen zich na een paar maten.
+4. Wordt de muziek sneller, maak dan kleinere passen.
+5. Wilt u stoppen, laat dan los en verbind de twee mensen naast u.
 
-Muzikaal verschilt Roman Havası vaak van klassieke halaymuziek in instrumentatie en tempo: meer
-klarinet en accordeon, een vaak gesyncopeerder ritme en een neiging tot sneller, virtuozer spel. In de
-praktijk worden beide stijlen vaak binnen dezelfde set gecombineerd, omdat ze elkaar energetisch
-aanvullen in plaats van te concurreren.
+Elke streek heeft eigen passen. Niemand verwacht dat een gast ze kent.
 
-## Hoeveel tijd u voor deze elementen in het draaiboek reserveert
+## Wat komt er na de trom?
 
-Als richtlijn: een live davul-zurnamoment voor de binnenkomst duurt meestal vijf tot tien minuten,
-genoeg voor een indrukwekkend maar niet vermoeiend moment. Halay- en Roman Havası-blokken binnen de
-peaktime kunnen daarentegen flexibeler worden ingevuld en meerdere keren over de avond worden verdeeld
-in plaats van in één lang blok te worden geconcentreerd, zodat de energie over de hele nacht verdeeld
-blijft en niet vroeg opbrandt.
+De overgang lukt als er geen stilte valt. De muzikanten stoppen op een afgesproken teken en de dj
+start meteen een halay in hetzelfde tempo. Zo danst de rij door. Roman Havası past later op de
+avond, als iedereen warm is. De maat is minder vertrouwd en ieder danst voor zich.
 
-## Een korte uitleg voor gasten zonder voorkennis
+## Checklist voor het boeken
 
-Bij gemengde gastenlijsten helpt het om de drie begrippen kort context te geven: met een regel in het
-bruiloftsprogramma, een korte opmerking van de presentator of gewoon mondeling onder vrienden. Gasten
-die begrijpen dat halay een gezamenlijke dans is waar iedereen aan mee kan doen, stappen veel eerder de
-dansvloer op dan gasten die alleen een onbekende melodie horen zonder de context te kennen.
+- Datum, adressen en tijden, ook de eindtijd
+- Aantal muzikanten
+- Prijs met reiskosten en wachttijd
+- Afspraak bij vertraging
+- Vervanging bij ziekte
+- Stukken uit de streek van uw familie
+- Plan voor regen
 
-## Conclusie
+Gasten geven de muzikanten tijdens het spelen vaak een biljet. Dat is een gebruik, geen plicht.
 
-Davul-zurna, halay en Roman Havası (een instrumentenpaar, een dans en een muziekstijl) vormen samen een
-groot deel van de muzikale identiteit van Turkse en Duits-Turkse bruiloften. Bruidsparen die ze bewust
-in plaats van generiek plannen, krijgen een avond die precies de juiste momenten combineert met echte
-liveenergie en precies de juiste momenten met een doorlopend dansprogramma.
+DJ Veys uit Stuttgart neemt davul en zurna op verzoek op in het programma.
+
+## Veelgestelde vragen
+
+### Is davul zurna religieuze muziek?
+
+Nee. De instrumenten horen bij bruiloften, dorpsfeesten en volksdans.
+
+### Kan een dj davul zurna ook afspelen?
+
+Ja, en dan blijft het volume te regelen. In kleine zalen is dat vaak de betere keuze.
+
+### Hoort davul zurna bij elke Turkse bruiloft?
+
+Nee. Het hangt af van de streek en de familie. Aan de Zwarte Zee hoort u bijvoorbeeld eerder de
+kemençe.
 `.trim();
 
 export const davulZurnaPost: BlogPost = {
@@ -631,81 +560,107 @@ export const davulZurnaPost: BlogPost = {
   publishedAt: '2026-09-15',
   updatedAt: '2026-07-25',
   tags: ['musik', 'tuerkische-hochzeit', 'davul-zurna', 'halay'],
-  readingTimeMinutes: 5,
-  links: ['/tuerkischer-dj-stuttgart', '/hochzeit-events'],
+  readingTimeMinutes: 4,
+  links: ['/tuerkische-hochzeit', '/kurdische-hochzeit', '/tuerkischer-dj-stuttgart', '/hochzeit-events'],
   relatedAnswers: ['halay-repertoire', 'davul-zurna', 'orchestra-vs-dj'],
   relatedPosts: ['dj-live-band-oder-beides', 'tuerkische-hochzeit-ablauf-musik-timing'],
   translations: {
     de: {
-      title: 'Davul-Zurna, Halay und Roman Havası — was wann gespielt wird',
+      title: 'Davul Zurna, Halay und Roman Havası: Bedeutung und Einsatz auf der Hochzeit',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Davul-Zurna, Halay und Roman Havası werden oft durcheinandergeworfen, meinen aber ein Instrumentenpaar, einen Tanz und einen Musikstil. Dieser Guide erklärt die Unterschiede und zeigt, wann welches Element im Ablauf sinnvoll ist.',
+        'Davul und Zurna sind Trommel und Blasinstrument der türkischen Hochzeit und spielen live bei Brautabholung und Einzug. Halay ist der Reihentanz dazu, Roman Havası ein schneller Musikstil.',
       body: davulZurnaDe,
       seo: {
-        metaTitle: 'Davul-Zurna, Halay & Roman Havası erklärt | DJ Veys',
+        metaTitle: 'Davul Zurna und Halay auf der Hochzeit | DJ Veys',
         metaDescription:
-          'Was ist der Unterschied zwischen Davul-Zurna, Halay und Roman Havası? Erklärung der drei Begriffe und wann sie im Hochzeitsablauf eingesetzt werden.',
+          'Was sind Davul und Zurna, wie tanzt man Halay, was ist Roman Havası? Dauer, Lautstärke und Ablauf auf der Hochzeit, mit Checkliste zum Buchen.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, Stichwörter davul, zurna, halay, zeybek, horon, karşılama (Türkisch)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Sonia Tamar Seeman, Music and Anthropology 11: Roman Oyun Havaları (Englisch)', url: 'https://www2.umbc.edu/MA/index/number11/seeman/see_9.htm', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'davul-zurna-halay-roman-havasi',
-      title: 'Davul-zurna, halay ve Roman havası — ne zaman ne çalınır',
+      title: 'Almanya’da davul zurna: gelin alma, salon girişi ve halaya geçiş',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Davul-zurna, halay ve Roman havası sık sık karıştırılır, ama bir enstrüman ikilisini, bir dansı ve bir müzik tarzını ifade eder. Bu rehber farkları açıklıyor ve hangi unsurun akışta ne zaman anlamlı olduğunu gösteriyor.',
+        'Davul zurna en çok gelin alma sırasında ve salon girişinde çalar. Süreyi, duracakları yeri ve halaya geçişi salon ve DJ ile önceden konuşmanız gerekir; davul kapalı alanda çok yüksek duyulur.',
       body: davulZurnaTr,
       seo: {
-        metaTitle: 'Davul-Zurna, Halay & Roman Havası | DJ Veys',
+        metaTitle: 'Almanya’da Davul Zurna: Gelin Alma, Salon Girişi | DJ Veys',
         metaDescription:
-          'Davul-zurna, halay ve Roman havası arasındaki fark nedir? Üç kavramın açıklaması ve düğün akışında ne zaman kullanıldıkları.',
+          'Davul zurna ne zaman çalar, ne kadar sürer, salonda nerede durur? Gelin alma, giriş, komşular ve DJ ile anlaşma için pratik bilgiler.',
       },
     },
     en: {
       slug: 'turkish-wedding-music-davul-zurna-halay',
-      title: 'Davul-zurna, halay and Roman Havası — what gets played when',
+      title: 'Davul, zurna and halay: the music and dances of a Turkish wedding',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Davul-zurna, halay and Roman Havası are often mixed up, but they refer to an instrument pair, a dance and a musical style. This guide explains the differences and shows when each fits into the running order.',
+        'The davul is a big drum, the zurna a piercing wooden wind instrument. Together they announce the big moments of a Turkish wedding. Halay is the line dance that forms as soon as they start.',
       body: davulZurnaEn,
       seo: {
-        metaTitle: 'Davul-Zurna, Halay & Roman Havası Explained | DJ Veys',
+        metaTitle: 'Davul, Zurna and Halay Explained | DJ Veys',
         metaDescription:
-          "What's the difference between davul-zurna, halay and Roman Havası? An explanation of all three and when they fit into a wedding's running order.",
+          'What are davul and zurna, how do you dance halay and what is Roman Havası? When they are played at a Turkish wedding, how long and how loud.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, entries davul, zurna, halay, zeybek, horon, karşılama (Turkish)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Sonia Tamar Seeman, Music and Anthropology 11: Roman Oyun Havaları', url: 'https://www2.umbc.edu/MA/index/number11/seeman/see_9.htm', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'davul-zurna-halay-roman-havasi-musica-boda-turca',
-      title: 'Davul-zurna, halay y Roman Havası: qué suena y cuándo',
+      title: 'Davul, zurna y halay: la música y los bailes de una boda turca',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Davul-zurna, halay y Roman Havası suelen confundirse, pero designan una pareja de instrumentos, un baile y un estilo musical. Esta guía explica las diferencias y muestra cuándo encaja cada uno en el programa.',
+        'El davul es un gran tambor y la zurna un instrumento de viento de sonido agudo. Juntos abren los momentos fuertes de una boda turca. El halay es el baile en fila que los acompaña.',
       body: davulZurnaEs,
       seo: {
-        metaTitle: 'Davul-zurna, halay y Roman Havası explicados | DJ Veys',
+        metaTitle: 'Davul, zurna y halay en una boda turca | DJ Veys',
         metaDescription:
-          'Qué son el davul-zurna, el halay y el Roman Havası y cuándo encajan en una boda turca o germano-turca: con tabla resumen y consejos de planificación.',
+          'Qué son el davul, la zurna, el halay y el Roman Havası, cuándo suenan en una boda turca, cuánto duran y cómo se baila el halay paso a paso.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, entradas davul, zurna, halay, zeybek, horon, karşılama (en turco)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Sonia Tamar Seeman, Music and Anthropology 11: Roman Oyun Havaları (en inglés)', url: 'https://www2.umbc.edu/MA/index/number11/seeman/see_9.htm', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'davul-zurna-halay-roman-havasi-mariage-turc',
-      title: 'Davul-zurna, halay et Roman Havası : ce qui se joue et quand',
+      title: 'Davul, zurna et halay : musique et danses d’un mariage turc',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Davul-zurna, halay et Roman Havası sont souvent confondus, mais ils désignent un duo d\'instruments, une danse et un style musical. Ce guide explique les différences et montre quand chacun trouve sa place dans le programme.',
+        'Le davul est un gros tambour, la zurna un instrument à vent au son perçant. Ensemble, ils ouvrent les grands moments d’un mariage turc. Le halay est la danse en ligne qui les accompagne.',
       body: davulZurnaFr,
       seo: {
-        metaTitle: 'Davul-zurna, halay et Roman Havası expliqués | DJ Veys',
+        metaTitle: 'Davul, zurna et halay : le mariage turc | DJ Veys',
         metaDescription:
-          'Davul-zurna, halay et Roman Havası : ce qu\'ils sont et quand ils trouvent leur place dans un mariage turc ou germano-turc, avec tableau récapitulatif.',
+          'Que sont le davul et la zurna, comment danse-t-on le halay, qu’est-ce que le Roman Havası ? Moments, durée et volume lors d’un mariage turc.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu : Güncel Türkçe Sözlük, entrées davul, zurna, halay, zeybek, horon, karşılama (en turc)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Sonia Tamar Seeman, Music and Anthropology 11 : Roman Oyun Havaları (en anglais)', url: 'https://www2.umbc.edu/MA/index/number11/seeman/see_9.htm', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'davul-zurna-halay-roman-havasi-turkse-bruiloft',
-      title: 'Davul-zurna, halay en Roman Havası: wat er wanneer klinkt',
+      title: 'Davul, zurna en halay: muziek en dans op een Turkse bruiloft',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Davul-zurna, halay en Roman Havası worden vaak door elkaar gehaald, maar ze staan voor een instrumentenpaar, een dans en een muziekstijl. Deze gids legt de verschillen uit en laat zien wanneer elk ervan in het draaiboek past.',
+        'De davul is een grote trom, de zurna een houten blaasinstrument met een scherpe klank. Samen openen ze de grote momenten van een Turkse bruiloft. Halay is de rijdans die erbij hoort.',
       body: davulZurnaNl,
       seo: {
-        metaTitle: 'Davul-zurna, halay en Roman Havası uitgelegd | DJ Veys',
+        metaTitle: 'Davul, zurna en halay uitgelegd | DJ Veys',
         metaDescription:
-          'Wat davul-zurna, halay en Roman Havası zijn en wanneer ze passen op een Turkse of Duits-Turkse bruiloft, met overzichtstabel.',
+          'Wat zijn davul en zurna, hoe danst u halay en wat is Roman Havası? Wanneer ze klinken op een Turkse bruiloft, hoelang en hoe hard.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, trefwoorden davul, zurna, halay, zeybek, horon, karşılama (Turks)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Sonia Tamar Seeman, Music and Anthropology 11: Roman Oyun Havaları (Engels)', url: 'https://www2.umbc.edu/MA/index/number11/seeman/see_9.htm', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

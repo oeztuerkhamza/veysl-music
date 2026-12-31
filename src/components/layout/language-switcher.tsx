@@ -22,7 +22,10 @@ import { cn } from '@/lib/utils';
  * 2026-10-16 listet 273 Adressen als 404: 224 davon liegen in ku/ar/nl/fr/es,
  * 42 tragen in de/tr/en den Slug einer anderen Sprache — beides Adressen,
  * die dieser Umschalter erzeugen konnte. (Ob ein Teil auch aus älteren
- * Sitemaps stammt, lässt der Export nicht erkennen.)
+ * Sitemaps stammt, lässt der Export nicht erkennen.) Nachtrag 2026-12-31:
+ * Dieselben falschen Adressen standen im HTTP-Header `Link`, den next-intl auf
+ * jeder Seite mitschickte. Seit `alternateLinks: false` in
+ * `src/i18n/routing.ts` entfällt er.
  *
  * Die hreflang-Tags der Seite sind die einzige Stelle, die beides schon
  * richtig weiß: `buildMetadata()` setzt sie pro Seite mit den

@@ -102,6 +102,9 @@ await pool(urls, async (url) => {
   const res = await fetch(base + localPath(url), { redirect: 'manual' }).catch(() => null);
   if (!res) return err(url, 'nicht erreichbar');
   if (res.status !== 200) return err(url, `Status ${res.status}`);
+  // next-intl kann hreflang zusätzlich als HTTP-Header senden und rät dabei
+  // Adressen, die es nicht gibt (siehe `alternateLinks` in src/i18n/routing.ts).
+  if (/hreflang=/i.test(res.headers.get('link') ?? '')) err(url, 'hreflang im HTTP-Header Link (erwartet: nur im HTML und in der Sitemap)');
   pages.set(url, parse(await res.text()));
 });
 

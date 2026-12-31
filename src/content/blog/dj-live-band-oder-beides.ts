@@ -2,582 +2,586 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "hochzeit dj oder live band". */
 export const djLiveBandDe = `
-## Eine Entscheidung, die früher fallen sollte als gedacht
+Wollen Sie bis in die Nacht tanzen, nehmen Sie einen DJ. Er spielt ohne Pause und hat Musik für
+jedes Alter dabei. Eine Band lohnt sich, wenn Sie Konzertstimmung möchten, Platz für eine Bühne
+haben und mehr Geld für Musik einplanen. Viele Paare verbinden beides.
 
-"DJ oder Live-Band?" ist eine der ersten großen Musikfragen bei der Hochzeitsplanung —
-und eine, bei der viele Paare zu spät merken, dass es nicht nur diese zwei Optionen
-gibt. Zwischen einem reinen DJ-Set und einer vollständigen Live-Band existiert ein
-Mittelweg, der in der deutschen Hochzeitsbranche selten angeboten wird, in der
-türkischen und deutsch-türkischen Hochzeitskultur aber fest verankert ist: DJ-Set und
-Live-Musik aus einer Hand, kombiniert statt getrennt gebucht.
+## DJ oder Band: der Vergleich in einer Tabelle
 
-## Die klassischen zwei Optionen im Vergleich
-
-| Kriterium | Reines DJ-Set | Vollständige Live-Band |
+| Punkt | DJ | Live-Band |
 |---|---|---|
-| Musikalische Flexibilität | Sehr hoch — praktisch jedes Lied verfügbar | Begrenzt auf das Repertoire und die Besetzung der Band |
-| Authentizität des Klangs | Original-Aufnahme | Eigene Interpretation, oft mit mehr Energie im Raum |
-| Kosten | In der Regel niedriger | In der Regel höher, besonders mit größerer Besetzung |
-| Umbaupausen | Keine | Teilweise nötig zwischen Sets oder bei Instrumentenwechsel |
-| Moderation | Oft im Leistungsumfang enthalten | Abhängig vom Anbieter, nicht immer Teil der Band |
+| Preis | meist 1.000 bis 2.000 Euro für acht Stunden mit Ton und Licht | zu viert oder fünft etwa 1.800 bis 3.500 Euro, mit Bläsern ab etwa 3.500 Euro |
+| Spielzeit | durchgehend | etwa drei bis vier Stunden, verteilt auf zwei oder drei Sets |
+| Pausen | keine | zwei bis drei, je 20 bis 30 Minuten |
+| Auswahl | fast jedes Lied, auch spontan | was die Band geprobt hat |
+| Platz | 4 bis 6 Quadratmeter | 15 bis 30 Quadratmeter Bühne |
+| Klang | so, wie die Gäste das Lied kennen | eine eigene Version |
 
-## Die dritte Option: DJ & Live-Musik kombiniert
+Das sind Marktwerte, keine Preise von DJ Veys. Der DJ-Preis stammt aus veröffentlichten Preislisten,
+die unser Ratgeber zu den Kosten auswertet. Die Angaben zur Band stammen von einem DJ, der seit über
+25 Jahren auf Hochzeiten arbeitet, veröffentlicht auf party-music.info im Oktober 2026. Ein Ratgeber
+der Agentur dpa rechnet für eine Band mit mindestens 1.500 Euro.
 
-Statt sich zwischen den beiden Extremen zu entscheiden, lässt sich ein DJ-Set gezielt
-mit Live-Elementen anreichern — etwa mit Saz oder Gitarre für einzelne Momente wie den
-Sektempfang, die Zeremonie oder einen akustischen Auftakt vor dem eigentlichen DJ-Set.
-Bei größeren Feiern, insbesondere im türkischen und deutsch-türkischen Kontext, geht
-das noch weiter: eine Live-Band inklusive Bläsern ergänzt das DJ-Programm durchgehend —
-ein Format, das im Umfeld von Hochzeits-DJs oft als "DJ & Orkestra" bezeichnet wird.
+## Wann passt welche Lösung?
 
-Der Vorteil dieser Kombination: Die musikalische Bandbreite eines DJ-Sets bleibt
-erhalten — praktisch jeder Musikwunsch ist verfügbar — während bestimmte Momente durch
-echte Live-Musik ein Gewicht bekommen, das eine reine Wiedergabe nicht erreicht. Für
-viele Paare ist genau das der entscheidende Unterschied zwischen einem Abend, der
-gut funktioniert, und einem Abend, an den sich Gäste noch Jahre später konkret
-erinnern.
+**Nur DJ.** Ihre Gäste kommen aus mehreren Generationen oder Ländern, Sie wollen lange tanzen, oder
+der Raum ist klein.
 
-## Wann welche Option wirklich Sinn ergibt
+**Nur Band.** Sie lieben eine bestimmte Richtung, etwa Jazz oder Swing, und der Abend endet nicht zu
+spät. Klären Sie, was in den Pausen läuft.
 
-- **Reines DJ-Set:** wenn maximale musikalische Flexibilität und ein kalkulierbares
-  Budget im Vordergrund stehen, etwa bei kleineren oder unkomplizierteren Feiern.
-- **Vollständige Live-Band:** wenn ein bestimmtes Genre — etwa Jazz oder eine
-  spezifische Bandbesetzung — den ganzen Abend tragen soll und musikalische
-  Vielfalt zweitrangig ist.
-- **DJ mit punktuellen Live-Elementen:** wenn bestimmte Momente wie Zeremonie,
-  Sektempfang oder Eröffnungstanz eine persönliche, unverwechselbare Note bekommen
-  sollen, ohne auf die Flexibilität eines DJ-Sets zu verzichten.
-- **DJ & Live-Orchester durchgehend:** bei größeren, tanzintensiven Feiern mit
-  türkischem oder deutsch-türkischem Publikum, bei denen Halay und Live-Bläser
-  einen festen Platz im Ablauf haben.
+**DJ mit einzelnen Live-Momenten.** Zur Trauung, zum Empfang oder zum ersten Tanz spielt jemand
+live, den Rest übernimmt der DJ. Für ein Duo am Nachmittag und einen DJ ab dem Abendessen nennt
+party-music.info zusammen 1.800 bis 2.800 Euro.
 
-## Wie sich die Entscheidung im Laufe der Planung noch ändern kann
+**Band und DJ im Wechsel.** Die Band spielt ihre Sets bis etwa 23 Uhr. Der DJ füllt die Pausen und
+übernimmt danach die Nacht. Laut party-music.info ist das ab etwa 100 Gästen verbreitet.
 
-Viele Paare starten mit einer klaren Vorstellung — "auf jeden Fall eine Band" oder
-"auf keinen Fall Live-Musik" — und passen diese Meinung im Laufe der Planung an, sobald
-klar wird, was für die eigene Feier praktisch möglich und finanziell sinnvoll ist. Das
-ist normal und kein Zeichen von Unentschlossenheit. Ein gutes Vorgespräch nimmt genau
-diese Unsicherheit auf und zeigt konkrete Optionen auf, statt eine frühe, vielleicht
-unüberlegte Aussage als endgültig zu behandeln.
+## Was ist bei einer türkischen Hochzeit anders?
 
-## Was bei einer Kombination organisatorisch zu beachten ist
+Dort ist Live-Musik oft fest eingeplant: ein Solist mit Orkestra, eine Saz oder Davul und Zurna zum
+Einzug. Live-Musiker können einen Halay verlängern, solange die Reihe tanzt. Deutsche und
+internationale Lieder hat ein Orkestra seltener im Programm. Bei gemischten Gästen steht deshalb
+häufig ein DJ daneben.
 
-Sobald DJ und Live-Musiker gemeinsam auftreten, wird Timing zum entscheidenden Faktor:
-Wann übernimmt wer, wie lang dauert der Live-Anteil, und wie klingt der Übergang
-zwischen Playback und Live-Klang? Anbieter, bei denen DJ-Set und Live-Musik aus einer
-Hand kommen, haben hier einen praktischen Vorteil — die Abstimmung entfällt, weil es
-keine zwei getrennten Anbieter mit zwei getrennten Zeitplänen gibt.
+DJ Veys legt auf und spielt selbst Saz und Gitarre. Für größere Feiern bietet er eine Live-Band mit
+Bläsern an, auf Türkisch heißt das „DJ & Orkestra“. Beides kommt dann von einem Anbieter, und Sie
+müssen keine zwei Zeitpläne abgleichen.
 
-## Was eine Live-Band tatsächlich braucht
+## Welche Momente gewinnen durch Live-Musik?
 
-Wer sich für eine Live-Band oder eine DJ-Live-Kombination entscheidet, sollte einige
-praktische Punkte mitdenken, die bei einem reinen DJ-Set entfallen: mehr Platz auf oder
-neben der Bühne, mehr Stromanschlüsse, teils eine eigene Bühnenbeleuchtung und einen
-längeren Auf- und Abbau. Auch der Soundcheck dauert bei mehreren Live-Musikern in der
-Regel länger als bei einem DJ-Setup — das sollte bereits bei der Zeitplanung mit der
-Location berücksichtigt werden, nicht erst am Veranstaltungstag auffallen.
+| Moment | Passt gut | Worauf Sie achten |
+|---|---|---|
+| Trauung | Gesang, Gitarre, Klavier | Strom und Mikrofon am Ort der Trauung |
+| Empfang | Saz oder Gitarre | leise genug für Gespräche |
+| Einzug | Davul und Zurna, Bläser | freier Weg von der Tür bis zur Tanzfläche |
+| Erster Tanz | Gesang oder ein Instrument | vorher einmal anhören, das Tempo kann abweichen |
+| Halay | Davul und Zurna, Orkestra | Lautstärke in kleinen Räumen |
 
-## Wie sich die Kosten zwischen den Optionen unterscheiden
+## So klappt die Übergabe zwischen Band und DJ
 
-Ohne konkrete Zahlen zu nennen, lässt sich die grobe Tendenz beschreiben: Die Kosten
-steigen in der Regel mit der Anzahl der beteiligten Live-Musiker. Ein reines DJ-Set
-kalkuliert eine Person, punktuelle Live-Elemente wie Saz oder Gitarre kommen mit
-überschaubarem Mehraufwand dazu, während eine vollständige Live-Band oder ein
-durchgehendes Orchester mit mehreren Musikerinnen und Musikern naturgemäß mehr
-Honorare, mehr Technik und mehr Logistik bedeutet. Wer ein festes Budget hat, sollte
-diese Größenordnung früh im Gespräch klären, bevor sich Erwartungen an ein bestimmtes
-Format festsetzen.
+1. Eine gemeinsame Anlage vereinbaren und festhalten, wer sie stellt.
+2. Die Band schickt dem DJ ihre Liederliste, damit nichts doppelt läuft.
+3. Zwei Uhrzeiten festlegen: das Ende der Band und den Beginn der langen DJ-Strecke.
+4. Ein Zeichen ausmachen. Der DJ blendet ein, während der letzte Ton noch klingt.
+5. Den Soundcheck so legen, dass er vor den ersten Gästen fertig ist.
 
-## Ein Blick auf die Publikumsreaktion
+## Fragen an die Band
 
-Ein Aspekt, der in der reinen Kosten-Nutzen-Abwägung oft fehlt: Live-Musik erzeugt eine
-andere Art von Aufmerksamkeit als aufgelegte Musik. Gäste hören bei einem Live-Auftritt
-bewusster hin, filmen häufiger mit, und der Moment wird oft stärker als besonders
-empfunden — gerade weil er nicht beliebig wiederholbar ist. Das spricht nicht gegen ein
-DJ-Set, das seine eigenen Stärken hat, sondern zeigt, warum eine gezielte Kombination
-aus beidem für viele Paare den größten Effekt bringt: die Verlässlichkeit und
-Flexibilität eines DJ-Sets für den Großteil des Abends, ergänzt um einzelne Live-Momente
-mit besonderem Gewicht.
+- Wie viele Musiker kommen, und stehen ihre Namen im Vertrag?
+- Wie lange dauern Aufbau und Soundcheck?
+- Wie viele getrennte Stromkreise brauchen Sie?
+- Lernen Sie unser Lied für den ersten Tanz, und was kostet das?
+- Was läuft in Ihren Pausen?
+- Was geschieht, wenn die Sängerin oder der Sänger krank wird?
 
-## Fazit
+## Häufige Fragen
 
-"DJ oder Live-Band" ist die falsche Frage, wenn man sie als reines Entweder-Oder
-versteht. Die eigentlich relevante Frage lautet: Welche Momente des Abends profitieren
-von echter Live-Musik, und wo ist die Flexibilität eines DJ-Sets wichtiger? Bei DJ Veys
-sind beide Bausteine ohnehin aus einer Hand — DJ-Set, Live-Musik auf Saz und Gitarre
-sowie bei größeren Feiern die Live-Orchester-Option mit Bläsern werden gemeinsam im
-Planungsgespräch auf die eigene Feier zugeschnitten. Details dazu finden sich auf der
-Musik-Seite, konkrete Fragen lassen sich unverbindlich anfragen.
+### Warum ist eine Band teurer als ein DJ?
+
+Weil jeder Musiker eine Gage bekommt und mehr Technik mitfährt. Ein Duo kann so viel kosten wie ein
+DJ, spielt aber deutlich kürzer.
+
+### Reicht eine Band ohne DJ?
+
+Für ein Fest, das früh endet, ja. Der dpa-Ratgeber rät wegen der Spielpausen dazu, eine Band mit
+einem DJ zu kombinieren.
+
+### Stört eine Band beim Essen?
+
+Ohne Schlagzeug und in kleiner Besetzung nicht. Viele Paare nehmen für diesen Teil ein Duo.
+
+### Wer moderiert, wenn eine Band spielt?
+
+Das müssen Sie festlegen. Bei zwei Sprachen übernimmt es am besten die Person, die beide spricht,
+egal ob sie zur Band gehört oder auflegt.
 `.trim();
 
 export const djLiveBandNl = `
-## Een beslissing die eerder hoort te vallen dan gedacht
+Wilt u tot diep in de nacht dansen, kies dan een dj. Hij draait zonder pauze en heeft muziek voor
+elke leeftijd bij zich. Een band is de moeite waard als u concertsfeer wilt, plaats hebt voor een
+podium en meer geld voor muziek uittrekt. Veel paren combineren beide.
 
-"Dj of liveband?" is een van de eerste grote muziekvragen bij het plannen van een
-bruiloft — en een waarbij veel paren te laat merken dat het niet bij die twee opties
-blijft. Tussen een kale dj-set en een volledige liveband ligt een tussenweg die in de
-Duitse bruiloftsbranche zelden wordt aangeboden, maar in de Turkse en Duits-Turkse
-bruiloftscultuur stevig verankerd is: dj-set en live muziek uit één hand, gecombineerd in
-plaats van los geboekt.
+## Dj of band: de vergelijking in één tabel
 
-## De twee klassieke opties vergeleken
-
-| Criterium | Kale dj-set | Volledige liveband |
+| Punt | Dj | Liveband |
 |---|---|---|
-| Muzikale flexibiliteit | Zeer hoog — vrijwel elk nummer beschikbaar | Beperkt tot repertoire en bezetting van de band |
-| Authenticiteit van het geluid | De originele opname | Een eigen interpretatie, vaak met meer energie in de zaal |
-| Kosten | Doorgaans lager | Doorgaans hoger, zeker bij een grotere bezetting |
-| Ompauzes | Geen | Soms nodig tussen sets of bij wisseling van instrument |
-| Presentatie | Vaak inbegrepen | Afhankelijk van de aanbieder, niet altijd onderdeel van de band |
+| Prijs | meestal 1.000 tot 2.000 euro voor acht uur met geluid en licht | vier of vijf muzikanten circa 1.800 tot 3.500 euro, met blazers vanaf circa 3.500 euro |
+| Speeltijd | doorlopend | ongeveer drie tot vier uur, in twee of drie sets |
+| Pauzes | geen | twee tot drie, elk 20 tot 30 minuten |
+| Keuze | bijna elk nummer, ook spontaan | wat de band heeft ingestudeerd |
+| Ruimte | 4 tot 6 vierkante meter | podium van 15 tot 30 vierkante meter |
+| Klank | zoals de gasten het nummer kennen | een eigen versie |
 
-## De derde optie: dj en live muziek gecombineerd
+Dit zijn marktprijzen uit Duitsland, niet de prijzen van DJ Veys. De dj-prijs komt uit gepubliceerde
+prijslijsten, die onze gids over de kosten vergelijkt. De cijfers over de band komen van een dj die
+al meer dan 25 jaar op bruiloften werkt, gepubliceerd op party-music.info in oktober 2026. Een gids
+van het persbureau dpa gaat voor een band uit van minstens 1.500 euro.
 
-In plaats van te kiezen tussen de twee uitersten laat een dj-set zich gericht verrijken
-met live-elementen — bijvoorbeeld met saz of gitaar voor losse momenten als de ontvangst,
-de ceremonie of een akoestische opmaat vóór de eigenlijke dj-set. Bij grotere feesten,
-vooral in Turkse en Duits-Turkse context, gaat dat nog verder: een liveband inclusief
-blazers vult het dj-programma doorlopend aan — een formaat dat onder bruiloft-dj's vaak
-"DJ & Orkestra" heet.
+## Wanneer past welke oplossing?
 
-Het voordeel van die combinatie: de muzikale breedte van een dj-set blijft behouden —
-vrijwel elk muziekverzoek is mogelijk — terwijl bepaalde momenten door echte live muziek
-een gewicht krijgen dat een weergave niet haalt. Voor veel paren is precies dat het
-verschil tussen een avond die goed werkt en een avond waaraan gasten zich jaren later nog
-concreet herinneren.
+**Alleen een dj.** Uw gasten zijn van meerdere generaties of uit meerdere landen, u wilt lang dansen
+of de zaal is klein.
 
-## Wanneer welke optie echt zinvol is
+**Alleen een band.** U houdt van een bepaalde stijl, zoals jazz of swing, en de avond loopt niet te
+laat door. Spreek af wat er in de pauzes klinkt.
 
-- **Kale dj-set:** als maximale muzikale flexibiliteit en een voorspelbaar budget
-  vooropstaan, bijvoorbeeld bij kleinere of eenvoudiger feesten.
-- **Volledige liveband:** als één bepaald genre — jazz bijvoorbeeld, of een specifieke
-  bezetting — de hele avond moet dragen en muzikale breedte bijzaak is.
-- **Dj met losse live-elementen:** als bepaalde momenten zoals de ceremonie, de ontvangst
-  of de openingsdans een persoonlijke, onmiskenbare toon moeten krijgen, zonder de
-  flexibiliteit van een dj-set op te geven.
-- **Dj en live-orkest doorlopend:** bij grotere, dansintensieve feesten met Turks of
-  Duits-Turks publiek, waar halay en live blazers een vaste plek in het verloop hebben.
+**Dj met losse livemomenten.** Bij de ceremonie, de ontvangst of de eerste dans speelt iemand live,
+de rest doet de dj. Voor een duo in de middag en een dj vanaf het diner noemt party-music.info samen
+1.800 tot 2.800 euro.
 
-## Hoe de keuze tijdens de planning nog kan veranderen
+**Band en dj afwisselend.** De band speelt haar sets tot ongeveer 23:00. De dj vult de pauzes en
+neemt daarna de nacht over. Volgens party-music.info is dat gebruikelijk vanaf ongeveer 100 gasten.
 
-Veel paren beginnen met een duidelijk idee — "sowieso een band" of "absoluut geen live
-muziek" — en stellen dat gaandeweg bij zodra duidelijk wordt wat voor hun eigen feest
-praktisch mogelijk en financieel verstandig is. Dat is normaal en geen teken van
-besluiteloosheid. Een goed voorgesprek neemt precies die onzekerheid op en laat concrete
-opties zien, in plaats van een vroege, misschien ondoordachte uitspraak als definitief te
-behandelen.
+## Wat is anders op een Turkse bruiloft?
 
-## Waar u bij een combinatie organisatorisch op moet letten
+Daar is livemuziek vaak een vast onderdeel: een solist met orkestra, een saz (snaarinstrument met
+lange hals) of davul en zurna bij de binnenkomst. De davul is een grote trom, de zurna een schelle
+blaasfluit. Livemuzikanten kunnen een halay, de rijdans, verlengen zolang de rij danst. Duitse en
+internationale nummers heeft een orkestra minder vaak op het programma. Bij gemengd gezelschap staat
+er daarom vaak een dj naast.
 
-Zodra dj en livemuzikanten samen optreden, wordt timing de beslissende factor: wanneer
-neemt wie het over, hoe lang duurt het live-deel, en hoe klinkt de overgang tussen
-weergave en live geluid? Aanbieders bij wie dj-set en live muziek uit één hand komen,
-hebben hier een praktisch voordeel — de afstemming vervalt, omdat er geen twee losse
-aanbieders met twee losse tijdschema's zijn.
+DJ Veys draait en speelt zelf saz en gitaar. Voor grotere feesten biedt hij een liveband met blazers
+aan, in het Turks ‘DJ & Orkestra’. Dan komt alles van één aanbieder en hoeft u geen twee planningen
+op elkaar af te stemmen.
 
-## Wat een liveband werkelijk nodig heeft
+## Welke momenten hebben baat bij livemuziek?
 
-Wie voor een liveband of een dj-livecombinatie kiest, moet een paar praktische punten
-meenemen die bij een kale dj-set wegvallen: meer ruimte op of naast het podium, meer
-stroomaansluitingen, soms eigen podiumverlichting en een langere op- en afbouw. Ook de
-soundcheck duurt bij meerdere livemuzikanten doorgaans langer dan bij een dj-opstelling —
-dat hoort al bij de tijdsplanning met de locatie te worden meegenomen, niet pas op de dag
-zelf op te vallen.
+| Moment | Past goed | Waar u op let |
+|---|---|---|
+| Ceremonie | zang, gitaar, piano | stroom en microfoon op de plek |
+| Ontvangst | saz of gitaar | zacht genoeg om te praten |
+| Binnenkomst | davul en zurna, blazers | vrije weg van de deur tot de dansvloer |
+| Eerste dans | zang of één instrument | vooraf beluisteren, het tempo kan afwijken |
+| Halay | davul en zurna, orkestra | volume in kleine ruimtes |
 
-## Hoe de kosten tussen de opties verschillen
+## Zo verloopt de wissel tussen band en dj
 
-Zonder concrete bedragen te noemen laat de grove tendens zich beschrijven: de kosten
-stijgen in de regel met het aantal betrokken livemuzikanten. Een kale dj-set rekent met
-één persoon, losse live-elementen als saz of gitaar komen daar met overzichtelijke
-meerkosten bij, terwijl een volledige liveband of een doorlopend orkest met meerdere
-muzikanten vanzelf meer gages, meer techniek en meer logistiek betekent. Wie een vast
-budget heeft, kan die orde van grootte beter vroeg in het gesprek uitzoeken, voordat
-verwachtingen zich aan één bepaald formaat vastzetten.
+1. Spreek één gezamenlijke geluidsinstallatie af en leg vast wie haar levert.
+2. De band stuurt de dj haar nummerlijst, zodat niets dubbel klinkt.
+3. Leg twee tijden vast: het einde van de band en het begin van het lange dj-deel.
+4. Spreek een teken af. De dj start terwijl de laatste toon nog klinkt.
+5. Plan de soundcheck zo dat hij klaar is voor de eerste gasten.
 
-## Een blik op de reactie van het publiek
+## Vragen aan de band
 
-Een aspect dat in de kale kosten-batenafweging vaak ontbreekt: live muziek wekt een ander
-soort aandacht dan gedraaide muziek. Gasten luisteren bij een liveoptreden bewuster, filmen
-vaker mee, en het moment wordt vaak sterker als bijzonder ervaren — juist omdat het niet
-zomaar herhaalbaar is. Dat pleit niet tegen een dj-set, dat zijn eigen sterke kanten heeft,
-maar laat zien waarom een gerichte combinatie van beide voor veel paren het grootste effect
-oplevert: de betrouwbaarheid en flexibiliteit van een dj-set voor het grootste deel van de
-avond, aangevuld met losse livemomenten met bijzonder gewicht.
+- Hoeveel muzikanten komen er, en staan hun namen in het contract?
+- Hoe lang duren opbouw en soundcheck?
+- Hoeveel aparte stroomgroepen hebt u nodig?
+- Studeert u ons nummer voor de eerste dans in, en wat kost dat?
+- Wat klinkt er tijdens uw pauzes?
+- Wat gebeurt er als de zangeres of zanger ziek wordt?
 
-## Conclusie
+## Veelgestelde vragen
 
-"Dj of liveband" is de verkeerde vraag zodra je haar als zuiver of-of opvat. De werkelijk
-relevante vraag luidt: welke momenten van de avond profiteren van echte live muziek, en
-waar is de flexibiliteit van een dj-set belangrijker? Bij DJ Veys komen beide bouwstenen
-sowieso uit één hand — dj-set, live muziek op saz en gitaar, en bij grotere feesten de
-live-orkestoptie met blazers worden samen in het planningsgesprek op het eigen feest
-toegesneden. Details staan op de muziekpagina; concrete vragen kunnen vrijblijvend gesteld
-worden.
+### Waarom is een band duurder dan een dj?
+
+Omdat elke muzikant een gage krijgt en er meer apparatuur meegaat. Een duo kan evenveel kosten als
+een dj, maar speelt duidelijk korter.
+
+### Is een band zonder dj genoeg?
+
+Voor een feest dat vroeg eindigt wel. De dpa-gids raadt vanwege de pauzes aan een band met een dj te
+combineren.
+
+### Stoort een band tijdens het eten?
+
+Zonder drums en in kleine bezetting niet. Veel paren kiezen voor dit deel een duo.
+
+### Wie presenteert als er een band speelt?
+
+Dat moet u vastleggen. Bij twee talen is degene die beide spreekt het meest geschikt, of die nu bij
+de band hoort of draait.
 `.trim();
 
 export const djLiveBandFr = `
-## Une décision à prendre plus tôt qu'on ne le croit
+Pour danser jusque tard dans la nuit, choisissez un DJ. Il joue sans pause et a de la musique pour
+tous les âges. Un groupe vaut la peine si vous voulez une ambiance de concert, avez la place pour
+une scène et un budget musique plus large. Beaucoup de couples réunissent les deux.
 
-« DJ ou groupe live ? » est l'une des premières grandes questions musicales de
-l'organisation d'un mariage — et l'une de celles où beaucoup de couples réalisent trop
-tard qu'il n'y a pas que ces deux options. Entre un simple set DJ et un groupe live
-complet existe une voie intermédiaire, rarement proposée dans le secteur allemand du
-mariage mais solidement ancrée dans la culture turque et germano-turque : set DJ et
-musique live assurés par le même prestataire, combinés plutôt que réservés séparément.
+## DJ ou groupe : quelles différences ?
 
-## Les deux options classiques comparées
-
-| Critère | Set DJ seul | Groupe live complet |
+| Critère | DJ | Groupe live |
 |---|---|---|
-| Souplesse musicale | Très élevée — pratiquement chaque titre disponible | Limitée au répertoire et à la formation du groupe |
-| Authenticité du son | L'enregistrement original | Une interprétation propre, souvent avec plus d'énergie dans la salle |
-| Coût | En général plus bas | En général plus élevé, surtout avec une grande formation |
-| Pauses techniques | Aucune | Parfois nécessaires entre les sets ou lors d'un changement d'instrument |
-| Animation | Souvent comprise dans la prestation | Selon le prestataire, pas toujours assurée par le groupe |
+| Prix | le plus souvent 1 000 à 2 000 euros pour huit heures, son et lumière compris | à quatre ou cinq musiciens, environ 1 800 à 3 500 euros, avec cuivres à partir de 3 500 euros environ |
+| Temps de jeu | en continu | environ trois à quatre heures, en deux ou trois passages |
+| Pauses | aucune | deux à trois, de 20 à 30 minutes |
+| Choix | presque tous les titres, même à l’improviste | ce que le groupe a répété |
+| Place | 4 à 6 mètres carrés | 15 à 30 mètres carrés de scène |
+| Son | la chanson telle que les invités la connaissent | une version propre au groupe |
 
-## La troisième option : DJ et musique live combinés
+Ce sont des prix du marché en Allemagne, pas ceux de DJ Veys. Le prix du DJ vient de tarifs publiés,
+que notre guide sur les coûts compare. Les chiffres sur les groupes viennent d’un DJ qui travaille
+dans les mariages depuis plus de 25 ans. Ils ont été publiés sur party-music.info en octobre 2026.
+Un guide de l’agence de presse dpa compte au moins 1 500 euros pour un groupe.
 
-Plutôt que de trancher entre les deux extrêmes, un set DJ peut être enrichi de façon
-ciblée d'éléments live — au saz ou à la guitare, pour des moments précis comme le vin
-d'honneur, la cérémonie ou une ouverture acoustique avant le set proprement dit. Sur les
-grandes fêtes, en particulier en contexte turc et germano-turc, cela va plus loin : un
-groupe live avec cuivres accompagne le programme DJ en continu — un format souvent appelé
-« DJ & Orkestra » dans le milieu des DJ de mariage.
+## Quelle formule pour quel mariage ?
 
-L'avantage de cette combinaison : l'étendue musicale d'un set DJ reste intacte —
-pratiquement toute demande est réalisable — tandis que certains moments gagnent, grâce à
-la musique live, un poids qu'une simple diffusion n'atteint pas. Pour beaucoup de couples,
-c'est précisément la différence entre une soirée qui fonctionne bien et une soirée dont
-les invités se souviennent encore concrètement des années plus tard.
+**DJ seul.** Vos invités viennent de plusieurs générations ou pays, vous voulez danser longtemps, ou
+la salle est petite.
 
-## Quand chaque option a vraiment du sens
+**Groupe seul.** Vous aimez un style précis, comme le jazz ou le swing, et la soirée ne finit pas
+trop tard. Prévoyez ce qui passe pendant les pauses.
 
-- **Set DJ seul :** quand la souplesse musicale maximale et un budget maîtrisé priment,
-  par exemple pour des fêtes plus petites ou plus simples.
-- **Groupe live complet :** quand un genre précis — le jazz, ou une formation
-  particulière — doit porter toute la soirée et que la variété musicale passe au second
-  plan.
-- **DJ avec des éléments live ponctuels :** quand certains moments comme la cérémonie, le
-  vin d'honneur ou l'ouverture de bal doivent recevoir une touche personnelle et
-  reconnaissable, sans renoncer à la souplesse d'un set DJ.
-- **DJ et orchestre live en continu :** sur les grandes fêtes très dansantes, avec un
-  public turc ou germano-turc, où le halay et les cuivres live ont une place fixe dans le
-  déroulé.
+**DJ avec des moments en direct.** Quelqu’un joue pour la cérémonie, le vin d’honneur ou l’ouverture
+de bal, le DJ fait le reste. Pour un duo l’après-midi et un DJ dès le dîner, party-music.info
+indique 1 800 à 2 800 euros au total.
 
-## Comment la décision peut encore évoluer en cours de préparation
+**Groupe et DJ en alternance.** Le groupe joue jusque vers 23 h. Le DJ comble les pauses puis prend
+la nuit. Selon party-music.info, la formule est courante à partir d’environ 100 invités.
 
-Beaucoup de couples partent d'une idée arrêtée — « un groupe, c'est certain » ou « surtout
-pas de live » — et l'ajustent au fil de la préparation, dès qu'apparaît ce qui est
-concrètement possible et financièrement raisonnable pour leur fête. C'est normal et ce
-n'est pas de l'indécision. Un bon entretien préalable accueille précisément cette
-incertitude et montre des options concrètes, au lieu de traiter une déclaration précoce,
-peut-être irréfléchie, comme définitive.
+## Qu’est-ce qui change pour un mariage turc ?
 
-## Ce qu'il faut anticiper sur le plan de l'organisation
+La musique en direct y est souvent prévue d’office : un chanteur avec orchestre, un saz (luth turc)
+ou davul et zurna (tambour et hautbois) pour l’entrée. Des musiciens peuvent prolonger un halay, la
+danse en ligne, tant que la ligne tourne. Un orchestre turc a plus rarement des titres allemands et
+internationaux à son répertoire. Avec des invités mélangés, un DJ est donc souvent présent à côté.
 
-Dès que DJ et musiciens live se produisent ensemble, le timing devient déterminant : qui
-prend le relais et quand, combien de temps dure la partie live, et comment sonne la
-transition entre diffusion et son live ? Les prestataires qui assurent set DJ et musique
-live eux-mêmes ont ici un avantage pratique — la coordination disparaît, puisqu'il n'y a
-pas deux prestataires distincts avec deux plannings distincts.
+DJ Veys mixe et joue lui-même du saz et de la guitare. Pour les grandes fêtes, il propose un groupe
+avec cuivres, appelé en turc « DJ & Orkestra ». Les deux viennent alors d’un seul prestataire, sans
+deux plannings à accorder.
 
-## Ce dont un groupe live a réellement besoin
+## Quels moments gagnent à avoir de la musique en direct ?
 
-Qui opte pour un groupe live ou une combinaison DJ-live doit intégrer quelques points
-pratiques qui n'existent pas avec un set DJ seul : plus de place sur ou à côté de la
-scène, davantage de prises électriques, parfois un éclairage de scène dédié et un montage
-comme un démontage plus longs. La balance dure elle aussi généralement plus longtemps avec
-plusieurs musiciens qu'avec une installation DJ — cela doit figurer dès la planification
-horaire avec le lieu, et non se découvrir le jour de l'événement.
+| Moment | Convient bien | À surveiller |
+|---|---|---|
+| Cérémonie | chant, guitare, piano | courant et micro sur place |
+| Vin d’honneur | saz ou guitare | assez bas pour discuter |
+| Entrée | davul et zurna, cuivres | passage libre de la porte à la piste |
+| Ouverture de bal | chant ou un instrument | l’écouter une fois avant, le tempo peut différer |
+| Halay | davul et zurna, orchestre | volume dans les petites salles |
 
-## Comment les coûts diffèrent selon les options
+## Comment passer du groupe au DJ sans temps mort ?
 
-Sans avancer de chiffres, la tendance générale se laisse décrire : les coûts augmentent en
-règle générale avec le nombre de musiciens live impliqués. Un set DJ compte une personne,
-des éléments live ponctuels comme le saz ou la guitare s'ajoutent avec un surcoût
-raisonnable, tandis qu'un groupe live complet ou un orchestre présent toute la soirée
-suppose naturellement plus de cachets, plus de matériel et plus de logistique. Qui dispose
-d'un budget fixe a intérêt à clarifier cet ordre de grandeur tôt dans l'échange, avant que
-les attentes ne se figent sur un format précis.
+1. Convenir d’une sono commune et noter qui la fournit.
+2. Le groupe envoie sa liste de titres au DJ pour éviter les doublons.
+3. Fixer deux heures : la fin du groupe et le début de la longue partie du DJ.
+4. Convenir d’un signal. Le DJ enchaîne pendant que la dernière note résonne encore.
+5. Placer les essais de son pour qu’ils finissent avant les premiers invités.
 
-## Un regard sur la réaction du public
+## Quelles questions poser au groupe ?
 
-Un aspect souvent absent du calcul coût-bénéfice : la musique live suscite une attention
-d'une autre nature que la musique diffusée. Lors d'une prestation live, les invités
-écoutent plus consciemment, filment plus souvent, et le moment est plus fortement perçu
-comme exceptionnel — précisément parce qu'il n'est pas reproductible à volonté. Cela ne
-plaide pas contre un set DJ, qui a ses propres forces, mais montre pourquoi une
-combinaison ciblée des deux produit, pour beaucoup de couples, le plus grand effet : la
-fiabilité et la souplesse d'un set DJ sur l'essentiel de la soirée, complétées par
-quelques moments live au poids particulier.
+- Combien de musiciens viennent, et leurs noms sont-ils au contrat ?
+- Combien de temps durent l’installation et les essais ?
+- De combien de circuits électriques séparés avez-vous besoin ?
+- Apprenez-vous notre chanson d’ouverture de bal, et à quel coût ?
+- Qu’entend-on pendant vos pauses ?
+- Que se passe-t-il si la chanteuse ou le chanteur tombe malade ?
 
-## Conclusion
+## Questions fréquentes
 
-« DJ ou groupe live » est la mauvaise question dès qu'on la pose comme une alternative
-stricte. La vraie question est : quels moments de la soirée gagnent à être joués en live,
-et où la souplesse d'un set DJ compte-t-elle davantage ? Chez DJ Veys, les deux briques
-viennent de toute façon du même prestataire — set DJ, musique live au saz et à la guitare,
-et pour les grandes fêtes l'option orchestre live avec cuivres sont ajustées ensemble à
-votre fête lors de l'entretien de préparation. Les détails figurent sur la page musique ;
-les questions concrètes peuvent être posées sans engagement.
+### Pourquoi un groupe coûte-t-il plus cher qu’un DJ ?
+
+Chaque musicien touche un cachet et le matériel est plus lourd. Un duo peut coûter autant qu’un DJ,
+mais joue bien moins longtemps.
+
+### Un groupe suffit-il sans DJ ?
+
+Pour une fête qui finit tôt, oui. À cause des pauses, le guide de la dpa conseille d’associer groupe
+et DJ.
+
+### Un groupe gêne-t-il pendant le repas ?
+
+Sans batterie et en petite formation, non. Beaucoup de couples prennent un duo pour ce moment.
+
+### Qui anime quand un groupe joue ?
+
+À vous de le décider. Avec deux langues, mieux vaut la personne qui parle les deux, qu’elle joue
+dans le groupe ou qu’elle mixe.
 `.trim();
 
 export const djLiveBandEs = `
-## Una decisión que conviene tomar antes de lo que se piensa
+Si quieren bailar hasta tarde, elijan un DJ. No hace pausas y lleva música para todas las edades. Un
+grupo en directo compensa si buscan ambiente de concierto, tienen sitio para un escenario y destinan
+más dinero a la música. Muchas parejas combinan las dos cosas.
 
-«¿DJ o grupo en directo?» es una de las primeras grandes preguntas musicales al organizar
-una boda, y una en la que muchas parejas se dan cuenta demasiado tarde de que no existen
-solo esas dos opciones. Entre una sesión de DJ a secas y un grupo en directo completo hay
-un camino intermedio que en el sector nupcial alemán se ofrece pocas veces, pero que en la
-cultura de boda turca y germano-turca está firmemente arraigado: sesión de DJ y música en
-directo de la misma mano, combinadas en lugar de contratadas por separado.
+## ¿DJ o grupo en directo? Comparación rápida
 
-## Las dos opciones clásicas comparadas
-
-| Criterio | Solo sesión de DJ | Grupo en directo completo |
+| Aspecto | DJ | Grupo en directo |
 |---|---|---|
-| Flexibilidad musical | Muy alta: prácticamente cualquier canción disponible | Limitada al repertorio y a la formación del grupo |
-| Autenticidad del sonido | La grabación original | Una interpretación propia, a menudo con más energía en la sala |
-| Coste | Por lo general más bajo | Por lo general más alto, sobre todo con una formación grande |
-| Pausas de montaje | Ninguna | A veces necesarias entre sets o al cambiar de instrumento |
-| Presentación | Suele estar incluida | Depende del proveedor, no siempre forma parte del grupo |
+| Precio | normalmente de 1.000 a 2.000 euros por ocho horas, con sonido y luz | con cuatro o cinco músicos, unos 1.800 a 3.500 euros; con vientos, desde unos 3.500 euros |
+| Tiempo de música | continuo | unas tres o cuatro horas, en dos o tres pases |
+| Pausas | ninguna | dos o tres, de 20 a 30 minutos cada una |
+| Repertorio | casi cualquier canción, también sobre la marcha | lo que el grupo tiene ensayado |
+| Espacio | de 4 a 6 metros cuadrados | un escenario de 15 a 30 metros cuadrados |
+| Sonido | la canción tal como la conocen los invitados | una versión propia |
 
-## La tercera opción: DJ y música en directo combinados
+Son precios de mercado en Alemania, no las tarifas de DJ Veys. El precio del DJ sale de listas de
+precios publicadas, que analiza nuestra guía de costes. Los datos sobre grupos son de un DJ
+con más de 25 años trabajando en bodas y se publicaron en party-music.info en octubre de 2026. Una
+guía de la
+agencia alemana dpa calcula al menos 1.500 euros para un grupo. 
 
-En lugar de elegir entre los dos extremos, una sesión de DJ puede enriquecerse de forma
-selectiva con elementos en directo: por ejemplo con saz o guitarra para momentos concretos
-como el cóctel, la ceremonia o una apertura acústica antes de la sesión propiamente dicha.
-En celebraciones grandes, sobre todo en contexto turco y germano-turco, se va más lejos:
-un grupo en directo con metales acompaña el programa del DJ de forma continua, un formato
-que en el entorno de los DJ de bodas suele llamarse «DJ & Orkestra».
+## ¿Qué opción les conviene?
 
-La ventaja de esa combinación: se mantiene la amplitud musical de una sesión de DJ
-—prácticamente cualquier petición es posible— mientras que determinados momentos ganan,
-gracias a la música en directo, un peso que una reproducción no alcanza. Para muchas
-parejas esa es exactamente la diferencia entre una noche que funciona bien y una noche que
-los invitados recuerdan en detalle años después.
+**Solo DJ.** Tienen invitados de varias generaciones o países, quieren bailar muchas horas o la sala
+es pequeña.
 
-## Cuándo tiene sentido cada opción
+**Solo grupo.** Les apasiona un estilo concreto, como el jazz o el swing, y la fiesta no acaba muy
+tarde. Aclaren qué sonará en las pausas.
 
-- **Solo sesión de DJ:** cuando priman la máxima flexibilidad musical y un presupuesto
-  previsible, por ejemplo en celebraciones más pequeñas o sencillas.
-- **Grupo en directo completo:** cuando un género concreto —jazz, o una formación
-  determinada— debe sostener toda la noche y la variedad musical es secundaria.
-- **DJ con elementos en directo puntuales:** cuando ciertos momentos como la ceremonia, el
-  cóctel o el primer baile deben tener un tono personal e inconfundible, sin renunciar a
-  la flexibilidad de una sesión de DJ.
-- **DJ y orquesta en directo de forma continua:** en celebraciones grandes y muy bailadas
-  con público turco o germano-turco, donde el halay y los metales en directo tienen un
-  lugar fijo en el desarrollo.
+**DJ con momentos en vivo.** Alguien toca en directo en la ceremonia, el cóctel o el primer baile, y
+el DJ se ocupa del resto. Para un dúo por la tarde y un DJ desde la cena, party-music.info indica
+entre 1.800 y 2.800 euros en total.
 
-## Cómo puede cambiar la decisión durante la organización
+**Grupo y DJ por turnos.** El grupo toca sus pases hasta las 23:00 aproximadamente. El DJ cubre las
+pausas y después lleva el resto de la noche. Según party-music.info, es habitual a partir de unos
+100
+invitados.
 
-Muchas parejas parten de una idea clara —«un grupo, seguro» o «música en directo, de
-ninguna manera»— y la ajustan a lo largo de la preparación en cuanto se ve qué es
-prácticamente posible y financieramente razonable para su propia celebración. Es normal y
-no es indecisión. Una buena reunión previa recoge justamente esa incertidumbre y muestra
-opciones concretas, en lugar de tratar como definitiva una afirmación temprana y quizá
-poco meditada.
+## ¿Qué cambia en una boda turca?
 
-## Qué hay que tener en cuenta organizativamente en una combinación
+La música en vivo suele estar prevista desde el principio: un cantante con orquesta, un saz (laúd de
+mástil largo) o davul y zurna (tambor y oboe tradicionales) para la entrada. Los músicos pueden
+alargar un halay, el baile en fila, mientras la gente siga bailando. Las orquestas turcas suelen
+tener menos canciones alemanas e internacionales en su repertorio. Por eso, con invitados mezclados,
+muchas veces hay además
+un DJ.
 
-En cuanto el DJ y los músicos en directo actúan juntos, el timing se vuelve el factor
-decisivo: cuándo toma el relevo cada uno, cuánto dura la parte en directo y cómo suena la
-transición entre reproducción y sonido en vivo. Los proveedores en los que la sesión de DJ
-y la música en directo salen de la misma mano tienen aquí una ventaja práctica: la
-coordinación desaparece, porque no hay dos proveedores distintos con dos calendarios
-distintos.
+DJ Veys pincha y toca él mismo el saz y la guitarra. Para celebraciones grandes ofrece un grupo en
+directo con vientos, que en turco se anuncia como «DJ & Orkestra». Así todo viene de un mismo
+proveedor
+y ustedes no tienen que cuadrar dos horarios.
 
-## Qué necesita realmente un grupo en directo
+## ¿Qué momentos ganan con la música en directo?
 
-Quien se decide por un grupo en directo o por una combinación DJ-directo debe contemplar
-algunos puntos prácticos que no existen con una sesión de DJ a secas: más espacio en el
-escenario o junto a él, más tomas de corriente, a veces iluminación de escenario propia y
-un montaje y desmontaje más largos. También la prueba de sonido suele durar más con varios
-músicos que con un equipo de DJ; eso debe entrar ya en la planificación horaria con el
-lugar, y no descubrirse el día del evento.
+| Momento | Qué queda bien | En qué fijarse |
+|---|---|---|
+| Ceremonia | voz, guitarra, piano | corriente y micrófono en el lugar |
+| Cóctel | saz o guitarra | volumen que permita conversar |
+| Entrada | davul y zurna, vientos | paso libre desde la puerta hasta la pista |
+| Primer baile | voz o un instrumento | escucharlo antes, porque el ritmo puede cambiar |
+| Halay | davul y zurna, orquesta | volumen en salas pequeñas |
 
-## Cómo se diferencian los costes entre las opciones
+## ¿Cómo se hace el relevo entre grupo y DJ?
 
-Sin dar cifras concretas, la tendencia general puede describirse: los costes suben por
-regla general con el número de músicos en directo implicados. Una sesión de DJ calcula una
-persona; los elementos en directo puntuales como saz o guitarra se suman con un
-sobrecoste razonable, mientras que un grupo completo o una orquesta durante toda la noche
-implica por naturaleza más cachés, más equipo y más logística. Quien tenga un presupuesto
-cerrado hará bien en aclarar pronto ese orden de magnitud, antes de que las expectativas
-se fijen en un formato concreto.
+1. Acuerden un equipo de sonido común y quién lo pone.
+2. El grupo envía su lista de canciones al DJ para que nada se repita.
+3. Fijen dos horas: cuándo termina el grupo y cuándo empieza el bloque largo del DJ.
+4. Pacten una señal. El DJ entra mientras todavía suena la última nota.
+5. Programen la prueba de sonido para que acabe antes de que lleguen los invitados.
 
-## Una mirada a la reacción del público
+## ¿Qué preguntar al grupo?
 
-Un aspecto que suele faltar en el cálculo puro de coste y beneficio: la música en directo
-genera un tipo de atención distinto al de la música pinchada. Ante una actuación en vivo
-los invitados escuchan con más conciencia, graban más a menudo y el momento se percibe con
-más fuerza como algo especial, precisamente porque no es repetible a voluntad. Eso no
-habla en contra de una sesión de DJ, que tiene sus propias virtudes, sino que muestra por
-qué una combinación selectiva de ambas produce para muchas parejas el mayor efecto: la
-fiabilidad y flexibilidad de una sesión de DJ durante la mayor parte de la noche,
-completada con momentos en directo de peso especial.
+- ¿Cuántos músicos vienen y figuran sus nombres en el contrato?
+- ¿Cuánto tardan en montar y probar el sonido?
+- ¿Cuántos circuitos eléctricos separados necesitan?
+- ¿Aprenderán la canción de nuestro primer baile y cuánto cuesta?
+- ¿Qué suena en sus pausas?
+- ¿Qué pasa si la cantante o el cantante enferma?
 
-## Conclusión
+## Preguntas frecuentes
 
-«DJ o grupo en directo» es la pregunta equivocada en cuanto se plantea como un o lo uno o
-lo otro. La pregunta realmente relevante es: qué momentos de la noche ganan con música en
-directo de verdad, y dónde importa más la flexibilidad de una sesión de DJ. En DJ Veys
-ambas piezas vienen de todos modos de la misma mano —sesión de DJ, música en directo con
-saz y guitarra y, en celebraciones grandes, la opción de orquesta en directo con metales—
-y se ajustan conjuntamente a la propia celebración en la reunión de planificación. Los
-detalles están en la página de música; las dudas concretas pueden plantearse sin
-compromiso.
+### ¿Por qué un grupo cuesta más que un DJ?
+
+Porque cada músico cobra su parte y hay que transportar más equipo. Un dúo puede costar lo mismo que
+un DJ, pero toca bastante menos tiempo.
+
+### ¿Basta con un grupo, sin DJ?
+
+Para una fiesta que termina pronto, sí. La guía de dpa aconseja combinar el grupo con un DJ por las
+pausas.
+
+### ¿Un grupo molesta durante la cena?
+
+Sin batería y con pocos músicos, no. Muchas parejas eligen un dúo para esa parte.
+
+### ¿Quién presenta si toca un grupo?
+
+Deben decidirlo ustedes. Si hay dos idiomas, lo mejor es que lo haga quien hable ambos, sea del
+grupo o sea el DJ.
 `.trim();
 
 export const djLiveBandTr = `
-## Aslında düşünülenden daha erken verilmesi gereken bir karar
+Geniş bir repertuvar ve molasız bir akşam istiyorsanız DJ yeterli olur. Solistin halayı canlı
+götürmesini istiyorsanız orkestra gerekir. Pek çok aile için en rahat yol ikisinin birlikte
+çalışmasıdır.
 
-"DJ mi, canlı grup mu?" düğün planlamasındaki ilk büyük müzik sorularından biri — ve
-birçok çiftin sadece bu iki seçenek olmadığını geç fark ettiği bir konu. Sade bir DJ
-seti ile tam bir canlı grup arasında, Alman düğün sektöründe nadiren sunulan ama Türk
-ve Alman-Türk düğün kültüründe köklü bir orta yol var: tek elden, birleştirilmiş DJ
-seti ve canlı müzik.
+## DJ ile düğün orkestrası arasındaki fark nedir?
 
-## Klasik iki seçeneğin karşılaştırması
-
-| Kriter | Sade DJ seti | Tam canlı grup |
+| Konu | DJ | Müzik grubu / orkestra |
 |---|---|---|
-| Müzikal esneklik | Çok yüksek — pratikte her şarkı mevcut | Grubun repertuvarı ve kadrosuyla sınırlı |
-| Sesin özgünlüğü | Orijinal kayıt | Kendi yorumu, genellikle mekânda daha fazla enerji |
-| Maliyet | Genellikle daha düşük | Genellikle daha yüksek, özellikle geniş kadroda |
-| Kurulum molaları | Yok | Setler arası ya da enstrüman değişiminde bazen gerekli |
-| Sunum | Genellikle hizmet kapsamında | Sağlayıcıya bağlı, her zaman grubun parçası değil |
+| Repertuvar | Çok geniş, orijinal kayıtlar | Grubun ve solistin bildiği parçalar |
+| Halay | Hazır kayıtla, istenen yöreden | Canlı, zincire göre uzayıp kısalabilir |
+| Yer | Bir masa ve hoparlörler | Sahne ve daha geniş alan |
+| Mola | Gerekmez | Belirli aralarla gerekir |
+| Kurulum | Daha kısa | Ses denemesi daha uzun |
+| Ücret | Genelde daha düşük | Kişi sayısı arttıkça yükselir |
 
-## Üçüncü seçenek: DJ ve canlı müziğin birleşimi
+## DJ neyi iyi yapar?
 
-İki uçtan birini seçmek yerine, bir DJ seti belirli anlar için canlı unsurlarla
-zenginleştirilebilir — kokteyl karşılaması, tören ya da asıl DJ setinden önceki akustik
-bir açılış için saz veya gitar gibi. Büyük etkinliklerde, özellikle Türk ve Alman-Türk
-bağlamında, bu daha da ileri gider: nefesli çalgılar da dahil bir canlı grup, DJ
-programını sürekli olarak tamamlar — bu format düğün DJ'leri arasında sık sık "DJ &
-Orkestra" olarak anılır.
+Dedenizin istediği türküden gençlerin Almanca şarkısına kadar geçiş yapabilir. Türkçe pop, arabesk,
+Roman havası, zeybek, çiftetelli ve uluslararası parçalar aynı akşama sığar.
 
-## Hangi seçenek gerçekten ne zaman mantıklı
+Az yer kaplar ve ses seviyesini yemek, takı ve dans için ayrı ayrı ayarlar. Karışık misafirli
+düğünlerde bu esneklik işinize yarar. Sunuculuğu da üstleniyorsa anons ve müzik tek elden yürür.
 
-- **Sade DJ seti:** maksimum müzikal esneklik ve öngörülebilir bir bütçe öncelikliyse.
-- **Tam canlı grup:** belirli bir tür ya da kadro tüm akşamı taşıyacaksa ve müzikal
-  çeşitlilik ikinci planda kalabiliyorsa.
-- **Belirli anlarda canlı unsurlu DJ:** tören, kokteyl ya da açılış dansı gibi anların
-  kişisel, benzersiz bir dokunuş kazanması isteniyorsa.
-- **Sürekli DJ & canlı orkestra:** halay ve canlı nefesli çalgıların akışta sabit bir
-  yeri olduğu, Türk ya da Alman-Türk davetli kitlesine sahip büyük, dans yoğun
-  etkinliklerde.
+## Orkestra ve solist neyi iyi yapar?
 
-## Bir canlı grubun gerçekten neye ihtiyacı var
+İyi bir solist salonu okur. Halay coşunca parçayı uzatır, aileyi adıyla davet eder, yöreye göre
+okur. Canlı saz ve nefesliler girişte ve halayda ayrı bir hava verir.
 
-Canlı bir grup ya da DJ-canlı kombinasyonunu tercih edenler, sade bir DJ setinde ortaya
-çıkmayan bazı pratik noktaları da düşünmeli: sahnede ya da sahne yanında daha fazla yer,
-daha fazla elektrik bağlantısı, bazen kendine ait bir sahne ışıklandırması ve daha uzun
-kurulum-toplama süresi. Birden fazla canlı müzisyenle ses kontrolü de genellikle bir DJ
-kurulumuna göre daha uzun sürer — bu, etkinlik gününde fark edilmek yerine mekânla
-yapılan zaman planlamasına baştan dahil edilmeli.
+Sınırı da vardır. Her isteği çalamayabilir ve sevdiğiniz şarkı orijinalinden farklı duyulur. Bu
+yüzden karar vermeden önce grubu bir düğünde ya da kesilmemiş bir videoda dinleyin.
 
-## Seçenekler arasında maliyet nasıl farklılaşır
+## Orkestra için salonda ne gerekir?
 
-Somut rakam vermeden, kaba eğilimi tarif etmek mümkün: maliyetler genellikle katılan
-canlı müzisyen sayısıyla birlikte artar. Sade bir DJ seti tek bir kişiyi hesaba katar,
-saz ya da gitar gibi belirli anlardaki canlı unsurlar makul bir ek maliyetle eklenir,
-tam bir canlı grup ya da birden fazla müzisyenli sürekli bir orkestra ise doğal olarak
-daha fazla ücret, daha fazla ekipman ve daha fazla lojistik demektir.
+- **Yer:** Müzisyen sayısına göre bir sahne ya da boş bir köşe. Bu alan dans pistinden gitmesin.
+- **Elektrik:** Fazladan priz ve mümkünse ayrı hat.
+- **Zaman:** Kurulum ve ses denemesi misafirlerden önce bitmeli.
+- **Mola:** Arada ne çalacağı ve molanın takı ya da yemekle çakışıp çakışmayacağı.
+- **Yemek:** Müzisyenler için masa ya da servis, sözleşmede yazıyorsa.
+- **Ses:** Salondaki ses sınırlayıcı canlı davulla devreye girebilir, önceden sorun.
 
-## Kararın planlama sürecinde değişebileceğine dair
+## İkisi birlikte bir akşamda nasıl yürür?
 
-Birçok çift net bir fikirle başlar — "kesinlikle bir grup olsun" ya da "kesinlikle canlı
-müzik olmasın" — ve planlama ilerledikçe, kendi düğünleri için pratikte ne mümkün ve
-finansal olarak mantıklı olduğu netleştikçe bu görüşü uyarlar. Bu normaldir, kararsızlık
-işareti değildir. İyi bir ön görüşme tam olarak bu belirsizliği ele alır ve erken,
-belki düşünülmeden verilmiş bir ifadeyi kesin olarak değil, somut seçenekler sunarak
-karşılar.
+Aşağıdaki dağılım bir örnektir:
 
-## Sonuç
+1. **Karşılama ve yemek:** DJ alçak sesli müzik çalar ya da saz canlı eşlik eder.
+2. **Giriş ve ilk dans:** DJ, seçtiğiniz kayıtla.
+3. **İlk halay bloku:** Orkestra ve solist.
+4. **Takı:** Anonslar, arkada hafif müzik.
+5. **İkinci canlı blok:** Halay ve yöre havaları.
+6. **Gece:** DJ ile pop, Roman havası, Almanca ve uluslararası parçalar.
 
-"DJ mi, canlı grup mu" sorusu, sadece bir ya-ya da olarak anlaşılırsa yanlış bir
-sorudur. Asıl önemli soru şu: akşamın hangi anları gerçek canlı müzikten fayda görür,
-nerede bir DJ setinin esnekliği daha önemli? DJ Veys'de her iki bileşen zaten tek elden
-geliyor — DJ seti, saz ve gitarda canlı müzik ve büyük etkinliklerde nefesli çalgılı
-canlı orkestra seçeneği, planlama görüşmesinde düğününüze göre birlikte şekillendirilir.
+Buradaki asıl konu geçişlerdir. DJ ve orkestra ayrı kişilerse hangisinin ne zaman başlayacağını,
+aynı ses sistemini kullanıp kullanmayacaklarını ve son sözün kimde olduğunu yazın.
+
+DJ Veys saz ve gitarı kendisi canlı çalar. İsteyene nefeslilerin de olduğu “DJ & Orkestra” seçeneği
+vardır. Böylece geçişler tek elden planlanır.
+
+## İlk görüşmede ne sorulmalı?
+
+- Kaç kişi sahnede olacak?
+- Solist kim, hangi dillerde ve yörelerden okuyor?
+- Toplam kaç saat, bunun ne kadarı canlı?
+- Molalar ne kadar ve arada müzik kimden?
+- Ses sistemi fiyata dahil mi?
+- Solist hastalanırsa yerine kim gelir?
+- Uzatma saati nasıl hesaplanır?
+
+## Karar verirken nereden başlamalı?
+
+Önce iki aileye halayın onlar için ne kadar önemli olduğunu sorun. Sonra salonun sahne imkânına ve
+bitiş saatine bakın. En son bütçeyi koyun.
+
+Canlı müziği yalnızca bir bölüm için istiyorsanız bunu açıkça söyleyin. Bütün akşam orkestra ile iki
+saatlik canlı blok farklı tekliflerdir.
+
+## Sık sorulanlar
+
+### Orkestra olursa sunuculuk kim yapar?
+
+Bazen solist, bazen DJ, bazen ayrı bir sunucu. Alman misafirler de varsa iki dilde anons yapabilecek
+kişiyi seçin.
+
+### Küçük salonda orkestra olur mu?
+
+Kadroya ve salona bağlı. Yer darsa tek canlı enstrüman ve DJ daha rahat çözümdür.
+
+### DJ halayı canlı müzik olmadan taşıyabilir mi?
+
+Evet. Ailenizin yöresini ve sevdiği havaları önceden bildirirseniz kayıtlarla da halay saatlerce
+sürebilir.
 `.trim();
 
 export const djLiveBandEn = `
-## A decision that should happen earlier than most couples expect
+If you want to dance late into the night, book a DJ, who plays without breaks and has music for
+every age. A band is worth it if you want a concert feel, have room for a stage and can spend more
+on music. Many couples combine the two.
 
-"DJ or live band?" is one of the first big music questions in wedding planning — and
-one where many couples realise too late that it isn't a binary choice. Between a bare
-DJ set and a full live band sits a middle path, rarely offered in the German wedding
-industry but firmly established in Turkish and German-Turkish wedding culture: a DJ set
-and live music from one supplier, combined rather than booked separately.
+## Wedding DJ or band: how do they compare?
 
-## The classic two options compared
-
-| Criterion | Bare DJ set | Full live band |
+| Point | DJ | Live band |
 |---|---|---|
-| Musical flexibility | Very high — practically any song is available | Limited to the band's repertoire and line-up |
-| Authenticity of sound | Original recording | Own interpretation, often more energy in the room |
-| Cost | Usually lower | Usually higher, especially with a larger line-up |
-| Set-up gaps | None | Sometimes needed between sets or instrument changes |
-| Hosting | Often included in the scope | Depends on the provider, not always part of the band |
+| Price | usually 1,000 to 2,000 euros for eight hours with sound and light | four or five players about 1,800 to 3,500 euros, with horns from about 3,500 euros |
+| Playing time | continuous | about three to four hours, in two or three sets |
+| Breaks | none | two to three, 20 to 30 minutes each |
+| Choice of songs | almost any, also on the spot | what the band has rehearsed |
+| Space | 4 to 6 square metres | a stage of 15 to 30 square metres |
+| Sound | the song as your guests know it | the band’s own version |
 
-## The third option: DJ and live music combined
+These are market figures in Germany, not DJ Veys’s prices. The DJ price comes from published price
+lists, which our cost guide compares. The band figures come from a DJ with more than 25 years of
+weddings behind him, published on party-music.info in October 2026. A guide from the German press
+agency dpa puts a band at 1,500 euros or more. 
 
-Instead of choosing between the two extremes, a DJ set can be deliberately enriched
-with live elements — saz or guitar for specific moments such as the champagne
-reception, the ceremony, or an acoustic opener before the DJ set proper. At larger
-celebrations, especially in a Turkish or German-Turkish context, this goes further: a
-live band including horns supports the DJ programme throughout — a format often
-described among wedding DJs as "DJ & Orkestra".
+## Which option suits which wedding?
 
-## When each option genuinely makes sense
+**DJ only.** Your guests span several generations or countries, you want to dance for a long time,
+or the room is small.
 
-- **Bare DJ set:** when maximum musical flexibility and a predictable budget matter
-  most, for example at smaller or simpler celebrations.
-- **Full live band:** when a specific genre or line-up should carry the whole evening
-  and musical variety is secondary.
-- **DJ with selective live elements:** when specific moments like the ceremony,
-  champagne reception or first dance should get a personal, unrepeatable touch without
-  giving up a DJ set's flexibility.
-- **DJ & live orchestra throughout:** at larger, dance-heavy celebrations with a
-  Turkish or German-Turkish crowd, where halay and live horns have a fixed place in the
-  running order.
+**Band only.** You love one style, such as jazz or swing, and the evening does not end very late.
+Settle what plays during the breaks.
 
-## What a live band actually requires
+**DJ with a few live moments.** Somebody plays live at the ceremony, the drinks reception or the
+first dance, and the DJ does the rest. For a duo in the afternoon and a DJ from dinner,
+party-music.info gives 1,800 to 2,800 euros in total.
 
-Couples opting for a live band or a DJ-plus-live combination should think through a few
-practical points that a bare DJ set doesn't raise: more space on or beside the stage,
-more power connections, sometimes dedicated stage lighting, and a longer set-up and
-tear-down. Sound checks with several live musicians also typically take longer than
-with a DJ setup — this should be built into the timing discussion with the venue in
-advance, not discovered on the day of the event.
+**Band and DJ in turns.** The band plays its sets until about 23:00. The DJ fills the breaks and
+then takes over the night. According to party-music.info this is common from about 100 guests.
 
-## How costs differ between the options
+## What is different at a Turkish wedding?
 
-Without naming concrete figures, the rough tendency is worth describing: costs
-generally rise with the number of live musicians involved. A bare DJ set calculates for
-one person, selective live elements like saz or guitar add a manageable extra, while a
-full live band or a continuous orchestra with several musicians naturally means more
-fees, more equipment and more logistics.
+Live music is often a fixed part of the plan there: a singer with an orkestra (a band), a saz (a
+long-necked lute), or davul and zurna for the couple’s entrance. Davul and zurna are a large drum
+and a reed pipe.
 
-## Why the decision can still shift during planning
+Live players can stretch a halay, the line dance, for as long as the line keeps going. An orkestra
+is less likely to have German and international songs in its repertoire. With mixed guests, a DJ
+therefore often stands alongside.
 
-Many couples start with a firm idea — "definitely a band" or "definitely no live music"
-— and adjust that view as planning progresses and it becomes clear what's practically
-possible and financially sensible for their own wedding. That's normal, not a sign of
-indecision. A good planning call is built to absorb exactly that uncertainty, offering
-concrete options rather than treating an early, possibly unconsidered statement as
-final.
+DJ Veys plays records and also saz and guitar himself. For larger parties he offers a live band with
+horns, known in Turkish as ‘DJ & Orkestra’. You book both from one supplier and do not have to match
+two timetables.
 
-## Conclusion
+## Which moments gain from live music?
 
-"DJ or live band" is the wrong question if read as a strict either/or. The real
-question is: which moments of the evening benefit from genuine live music, and where
-does a DJ set's flexibility matter more? With DJ Veys, both building blocks already come
-from one source — the DJ set, live music on saz and guitar, and, for larger events, the
-live-orchestra option with horns are shaped together for your wedding during the
-planning call.
+| Moment | Works well | Watch out for |
+|---|---|---|
+| Ceremony | voice, guitar, piano | power and a microphone at the spot |
+| Drinks reception | saz or guitar | quiet enough for conversation |
+| Couple’s entrance | davul and zurna, horns | a clear path from the door to the dance floor |
+| First dance | voice or one instrument | hear it once beforehand, the tempo can differ |
+| Halay | davul and zurna, orkestra | volume in small rooms |
+
+## How do band and DJ hand over smoothly?
+
+1. Agree on one shared sound system and who provides it.
+2. The band sends the DJ its song list, so nothing is played twice.
+3. Fix two times: when the band finishes and when the long DJ stretch begins.
+4. Agree a signal. The DJ fades in while the last note is still sounding.
+5. Plan the soundcheck so that it ends before the first guests arrive.
+
+## What should you ask a wedding band?
+
+- How many musicians are coming, and are their names in the contract?
+- How long do setting up and soundcheck take?
+- How many separate power circuits do you need?
+- Will you learn our first dance song, and what does that cost?
+- What plays during your breaks?
+- What happens if the singer falls ill?
+
+## Frequently asked questions
+
+### Why does a band cost more than a DJ?
+
+Each musician is paid a fee and more equipment travels with them. A duo can cost as much as a DJ but
+plays for much less time.
+
+### Is a band without a DJ enough?
+
+For a party that ends early, yes. Because of the breaks, the dpa guide advises pairing a band with a
+DJ.
+
+### Will a band disturb the meal?
+
+Not if it is a small line-up without drums. Many couples book a duo for that part.
+
+### Who hosts when a band is playing?
+
+You have to decide. With two languages, give the job to the person who speaks both, whether they
+belong to the band or are the DJ.
 `.trim();
 
 export const djLiveBandPost: BlogPost = {
@@ -589,81 +593,112 @@ export const djLiveBandPost: BlogPost = {
   publishedAt: '2026-08-18',
   updatedAt: '2026-07-25',
   tags: ['musik', 'live-band', 'dj', 'entscheidungshilfe'],
-  readingTimeMinutes: 6,
-  links: ['/epk'],
+  readingTimeMinutes: 4,
+  links: ['/hochzeit-events', '/epk'],
   relatedAnswers: ['orchestra-vs-dj', 'live-vs-dj'],
   relatedPosts: ['davul-zurna-halay-roman-havasi', 'hochzeits-dj-checkliste'],
   translations: {
     de: {
-      title: 'DJ, Live-Band oder beides? Die Entscheidungshilfe',
+      title: 'DJ oder Band für die Hochzeit? Kosten, Pausen und Platz im Vergleich',
+      updatedAt: '2026-12-31',
       excerpt:
-        '"DJ oder Live-Band" ist eine falsche Entweder-Oder-Frage — zwischen beiden Extremen liegt eine Kombination aus DJ-Set und punktueller Live-Musik, die musikalische Flexibilität und echten Live-Klang verbindet. Dieser Guide zeigt, wann welche Option wirklich passt.',
+        'Ein DJ spielt ohne Pause und kostet meist weniger. Eine Band sorgt für die Momente, in denen alle hinschauen. Mit Marktpreisen, Platzbedarf und einem Plan, wie beides an einem Abend zusammenpasst.',
       body: djLiveBandDe,
       seo: {
-        metaTitle: 'DJ, Live-Band oder beides? Entscheidungshilfe | DJ Veys',
+        metaTitle: 'DJ oder Band für die Hochzeit? Kostenvergleich | DJ Veys',
         metaDescription:
-          'DJ oder Live-Band zur Hochzeit — oder beides? Vergleichstabelle, die Kombi-Option "DJ & Orkestra" und wann welche Lösung wirklich passt.',
+          'DJ oder Live-Band für die Hochzeit? Marktpreise, Spielpausen, Platz und Strom im Vergleich, dazu die Lösung mit DJ und Live-Musik zusammen.',
       },
+      sources: [
+        { label: 'party-music.info: Was kostet eine Hochzeitsband? (12. Oktober 2026)', url: 'https://party-music.info/magazin/was-kostet-eine-hochzeitsband', checkedAt: '2026-12-31' },
+        { label: 'dpa-Ratgeber: So plant ihr die perfekte Hochzeit', url: 'https://www.rheinpfalz.de/startseite_artikel,-so-plant-ihr-die-perfekte-hochzeit-_arid,5754815.html', checkedAt: '2026-12-31' },
+        { label: 'Herzblatt Journal: DJ Hochzeit Kosten, Auswertung von 15 Preislisten', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'dj-mi-canli-grup-mu',
-      title: 'DJ mi, canlı grup mu, yoksa ikisi birden mi?',
+      title: 'Düğünde DJ mi, orkestra mı, yoksa ikisi birlikte mi?',
+      updatedAt: '2026-12-31',
       excerpt:
-        '"DJ mi, canlı grup mu" yanlış bir ya-ya da sorusudur — iki uç arasında, müzikal esnekliği gerçek canlı sesle birleştiren, DJ seti ve belirli anlarda canlı müziğin bir kombinasyonu var. Bu rehber, hangi seçeneğin gerçekten ne zaman uygun olduğunu gösteriyor.',
+        'DJ çok geniş bir repertuvarı ve kesintisiz akışı getirir, orkestra ve solist canlı halay havasını. İkisi birlikte de olur; karar salonun yerine, sürenize, bütçenize ve ailelerin beklentisine bağlı.',
       body: djLiveBandTr,
       seo: {
-        metaTitle: 'DJ mi, Canlı Grup mu? Karar Rehberi | DJ Veys',
+        metaTitle: 'Düğünde DJ mi, Orkestra mı, İkisi mi? | DJ Veys',
         metaDescription:
-          'Düğünde DJ mi canlı grup mu, yoksa ikisi birden mi? Karşılaştırma tablosu, "DJ & Orkestra" kombinasyonu ve hangi çözümün ne zaman uygun olduğu.',
+          'DJ mi, müzik grubu mu? Yer, süre, mola ve halay açısından farkları, ikisinin birlikte nasıl yürüdüğünü ve ilk görüşmede soracaklarınızı okuyun.',
       },
     },
     en: {
       slug: 'dj-live-band-or-both',
-      title: 'DJ, live band, or both? A decision guide',
+      title: 'DJ or band for your wedding? Cost, breaks and space compared',
+      updatedAt: '2026-12-31',
       excerpt:
-        '"DJ or live band" is the wrong either/or question — between the two extremes sits a combination of a DJ set and selective live music that blends musical flexibility with genuine live sound. This guide shows when each option genuinely fits.',
+        'A DJ plays without breaks and usually costs less. A band creates the moments when everybody looks up, and many couples book both for one evening.',
       body: djLiveBandEn,
       seo: {
-        metaTitle: 'DJ, Live Band, or Both? A Decision Guide | DJ Veys',
+        metaTitle: 'Wedding DJ or Band? Costs Compared | DJ Veys',
         metaDescription:
-          'DJ or live band for your wedding — or both? A comparison table, the "DJ & Orkestra" combination, and when each solution genuinely fits.',
+          'DJ or live band for your wedding? Market prices in Germany, breaks between sets, space and power compared, plus how to combine the two.',
       },
+      sources: [
+        { label: 'party-music.info: what does a wedding band cost? (12 October 2026, German)', url: 'https://party-music.info/magazin/was-kostet-eine-hochzeitsband', checkedAt: '2026-12-31' },
+        { label: 'dpa guide to planning a wedding (German)', url: 'https://www.rheinpfalz.de/startseite_artikel,-so-plant-ihr-die-perfekte-hochzeit-_arid,5754815.html', checkedAt: '2026-12-31' },
+        { label: 'Herzblatt Journal: wedding DJ costs, 15 price lists analysed (German)', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'dj-liveband-of-allebei',
-      title: 'Dj, liveband of allebei? Een beslisgids',
+      title: 'Dj of band op de bruiloft? Kosten, pauzes en ruimte vergeleken',
+      updatedAt: '2026-12-31',
       excerpt:
-        '"Dj of liveband" is de verkeerde of-of-vraag — tussen beide uitersten ligt een combinatie van een dj-set en gerichte live muziek die muzikale flexibiliteit verbindt met echt live geluid. Deze gids laat zien wanneer welke optie werkelijk past.',
+        'Een dj draait zonder pauze en kost meestal minder. Een band zorgt voor momenten waarop iedereen kijkt. Met Duitse marktprijzen, ruimte en een plan om beide op één avond te combineren.',
       body: djLiveBandNl,
       seo: {
-        metaTitle: 'Dj, liveband of allebei? Beslisgids | DJ Veys',
+        metaTitle: 'Dj of band op de bruiloft? Kosten vergeleken | DJ Veys',
         metaDescription:
-          'Dj of liveband voor uw bruiloft — of allebei? Een vergelijkingstabel, de "DJ & Orkestra"-combinatie en wanneer elke oplossing echt past.',
+          'Dj of liveband op uw bruiloft? Marktprijzen in Duitsland, pauzes, ruimte en stroom vergeleken, plus de oplossing met dj en livemuziek samen.',
       },
+      sources: [
+        { label: 'party-music.info: wat kost een bruiloftsband? (12 oktober 2026, Duits)', url: 'https://party-music.info/magazin/was-kostet-eine-hochzeitsband', checkedAt: '2026-12-31' },
+        { label: 'dpa-gids over het plannen van een bruiloft (Duits)', url: 'https://www.rheinpfalz.de/startseite_artikel,-so-plant-ihr-die-perfekte-hochzeit-_arid,5754815.html', checkedAt: '2026-12-31' },
+        { label: 'Herzblatt Journal: kosten van een bruiloft-dj, analyse van 15 prijslijsten (Duits)', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'dj-groupe-live-ou-les-deux',
-      title: 'DJ, groupe live ou les deux ? Guide de décision',
+      title: 'DJ ou groupe pour le mariage ? Prix, pauses et place comparés',
+      updatedAt: '2026-12-31',
       excerpt:
-        '« DJ ou groupe live » est la mauvaise alternative — entre les deux extrêmes se trouve une combinaison de set DJ et de musique live ciblée, qui allie souplesse musicale et son live authentique. Ce guide montre quand chaque option convient vraiment.',
+        'Un DJ joue sans pause et coûte le plus souvent moins cher. Un groupe crée les moments où tout le monde regarde. Avec les prix du marché allemand, la place nécessaire et un plan pour réunir les deux.',
       body: djLiveBandFr,
       seo: {
-        metaTitle: 'DJ, groupe live ou les deux ? Guide | DJ Veys',
+        metaTitle: 'DJ ou groupe live au mariage ? Comparatif | DJ Veys',
         metaDescription:
-          'DJ ou groupe live pour votre mariage — ou les deux ? Tableau comparatif, la formule « DJ & Orkestra » et quand chaque solution convient.',
+          'DJ ou groupe live pour le mariage ? Prix du marché en Allemagne, pauses, place et courant comparés, et la formule DJ avec musique en direct.',
       },
+      sources: [
+        { label: 'party-music.info : combien coûte un groupe de mariage, 12 octobre 2026 (en allemand)', url: 'https://party-music.info/magazin/was-kostet-eine-hochzeitsband', checkedAt: '2026-12-31' },
+        { label: 'Conseils de l’agence dpa pour préparer son mariage (en allemand)', url: 'https://www.rheinpfalz.de/startseite_artikel,-so-plant-ihr-die-perfekte-hochzeit-_arid,5754815.html', checkedAt: '2026-12-31' },
+        { label: 'Herzblatt Journal : prix d’un DJ de mariage, analyse de 15 tarifs (en allemand)', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'dj-grupo-en-directo-o-ambos',
-      title: '¿DJ, grupo en directo o ambos? Una guía para decidir',
+      title: '¿DJ o grupo en directo para la boda? Precios, pausas y espacio',
+      updatedAt: '2026-12-31',
       excerpt:
-        '«DJ o grupo en directo» es la disyuntiva equivocada: entre ambos extremos está la combinación de sesión de DJ y música en directo selectiva, que une flexibilidad musical y sonido en vivo real. Esta guía muestra cuándo encaja de verdad cada opción.',
+        'Un DJ pone música sin pausas y suele costar menos. Un grupo en directo crea los momentos en los que todos miran, y también se pueden combinar en una misma noche.',
       body: djLiveBandEs,
       seo: {
-        metaTitle: '¿DJ, grupo en directo o ambos? Guía | DJ Veys',
+        metaTitle: '¿DJ o grupo en directo para la boda? Precios | DJ Veys',
         metaDescription:
-          '¿DJ o grupo en directo para vuestra boda, o ambos? Tabla comparativa, la combinación «DJ & Orkestra» y cuándo encaja cada solución.',
+          'DJ o grupo en directo para la boda: precios de mercado en Alemania, pausas, espacio y electricidad, y cómo juntar DJ y música en vivo.',
       },
+      sources: [
+        { label: 'party-music.info: cuánto cuesta una banda de bodas, 12 de octubre de 2026 (en alemán)', url: 'https://party-music.info/magazin/was-kostet-eine-hochzeitsband', checkedAt: '2026-12-31' },
+        { label: 'Guía de la agencia dpa para planear la boda (en alemán)', url: 'https://www.rheinpfalz.de/startseite_artikel,-so-plant-ihr-die-perfekte-hochzeit-_arid,5754815.html', checkedAt: '2026-12-31' },
+        { label: 'Herzblatt Journal: precios de DJ de bodas según 15 listas de tarifas (en alemán)', url: 'https://herzblatt-journal.com/blog/dj-hochzeit-kosten/', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

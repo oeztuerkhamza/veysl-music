@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { PageHero } from '@/components/pages/page-hero';
@@ -14,14 +15,16 @@ import { formatDate } from '@/lib/utils';
 import { absoluteUrl, type StaticPathname } from '@/lib/seo';
 import { isIslamicLocale } from '@/content/islamic';
 import { isTurkishDjLocale } from '@/content/turkish-dj';
+import { isWeddingCultureLocale, weddingCultures } from '@/content/wedding-cultures';
 import { breadcrumbSchema, faqPageSchema, localBusinessSchema, websiteSchema } from '@/lib/schema';
 import {
   ANSWER_CATEGORIES,
+  getHubAnswers,
   getVisibleAnswers,
   latestAnswerUpdate,
   resolveAnswerText,
 } from '@/content/answers';
-import { buildFragenMetadata, fragenUrl } from './metadata';
+import { buildFragenMetadata, fragenReadyLocales, fragenUrl } from './metadata';
 import { ROUTE_LABEL_KEY } from './route-labels';
 
 interface FragenPageProps {
@@ -65,10 +68,12 @@ export default async function FragenPage({ params }: FragenPageProps) {
     '/tuerkischer-dj-baden-wuerttemberg',
     '/tuerkischer-dj-deutschland',
   ];
+  const CULTURE_ROUTES: readonly StaticPathname[] = weddingCultures.map((culture) => culture.pathname);
   const reachableLinks = (links: readonly StaticPathname[] | undefined): StaticPathname[] =>
     (links ?? []).filter((href) => {
       if (href === '/islamische-hochzeit') return isIslamicLocale(locale);
       if (TURKISH_DJ_ROUTES.includes(href)) return isTurkishDjLocale(locale);
+      if (CULTURE_ROUTES.includes(href)) return isWeddingCultureLocale(locale);
       return true;
     });
 
@@ -88,6 +93,7 @@ export default async function FragenPage({ params }: FragenPageProps) {
    * category drops out on its own, because the filter below removes any
    * category left with no items.
    */
+  const hubAnswers = getHubAnswers(locale);
   const visibleAnswers = getVisibleAnswers(locale);
   const categoriesWithItems = ANSWER_CATEGORIES.map((category) => ({
     category,
@@ -110,7 +116,7 @@ export default async function FragenPage({ params }: FragenPageProps) {
       { name: t('hero.title'), url: fragenUrl(locale) },
     ]),
     faqPageSchema(
-      visibleAnswers.map((answer) => ({
+      hubAnswers.map((answer) => ({
         q: resolveAnswerText(answer.q, locale),
         a: resolveAnswerText(answer.a, locale),
       })),
@@ -126,7 +132,7 @@ export default async function FragenPage({ params }: FragenPageProps) {
       <PageHero
         eyebrow={t('hero.eyebrow')}
         title={t('hero.title')}
-        subtitle={t('hero.subtitle', { count: visibleAnswers.length })}
+        subtitle={t('hero.subtitle', { count: hubAnswers.length })}
       />
 
       <Section>
@@ -164,36 +170,52 @@ export default async function FragenPage({ params }: FragenPageProps) {
         <Section key={category} id={category} className="scroll-mt-24">
           <Container size="narrow">
             <h2 className="font-display text-2xl text-ink sm:text-3xl">{t(`categories.${category}`)}</h2>
-            <div className="mt-2">
-              {items.map((item) => (
-                <AnswerBlock
-                  key={item.id}
-                  id={item.id}
-                  question={resolveAnswerText(item.q, locale)}
-                  answer={resolveAnswerText(item.a, locale)}
-                  facts={item.facts}
-                  links={
-                    reachableLinks(item.links).length > 0 ? (
-                      <>
-                        {reachableLinks(item.links).map((href) => {
-                          const labelKey = ROUTE_LABEL_KEY[href];
-                          if (!labelKey) return null;
-                          return (
-                            <Link
-                              key={href}
-                              href={href}
-                              className="text-gold underline underline-offset-4 hover:text-gold-soft"
-                            >
-                              {tRoot(labelKey)}
-                            </Link>
-                          );
-                        })}
-                      </>
-                    ) : undefined
-                  }
-                />
-              ))}
-            </div>
+            {category === 'islamisch' ? (
+              /* Ausformuliert auf der eigenen Seite, siehe getHubAnswers() */
+              <ul className="mt-6 space-y-3">
+                {items.map((item) => (
+                  <li key={item.id} id={item.id} className="scroll-mt-28">
+                    <Link
+                      href={{ pathname: '/islamische-hochzeit', hash: item.id }}
+                      className="text-ink underline decoration-gold/60 underline-offset-4 transition-colors hover:text-gold"
+                    >
+                      {resolveAnswerText(item.q, locale)}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <div className="mt-2">
+                {items.map((item) => (
+                  <AnswerBlock
+                    key={item.id}
+                    id={item.id}
+                    question={resolveAnswerText(item.q, locale)}
+                    answer={resolveAnswerText(item.a, locale)}
+                    facts={locale === 'de' ? item.facts : undefined}
+                    links={
+                      reachableLinks(item.links).length > 0 ? (
+                        <>
+                          {reachableLinks(item.links).map((href) => {
+                            const labelKey = ROUTE_LABEL_KEY[href];
+                            if (!labelKey) return null;
+                            return (
+                              <Link
+                                key={href}
+                                href={href}
+                                className="text-gold underline underline-offset-4 hover:text-gold-soft"
+                              >
+                                {tRoot(labelKey)}
+                              </Link>
+                            );
+                          })}
+                        </>
+                      ) : undefined
+                    }
+                  />
+                ))}
+              </div>
+            )}
           </Container>
         </Section>
       ))}
@@ -216,6 +238,7 @@ export default async function FragenPage({ params }: FragenPageProps) {
           </a>
         </p>
       </Container>
+      <PageLanguages locale={locale} pathname="/fragen" availableLocales={fragenReadyLocales()} />
     </>
   );
 }

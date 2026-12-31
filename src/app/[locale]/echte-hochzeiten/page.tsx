@@ -7,6 +7,7 @@ import { getPublishedWeddings } from '@/lib/weddings';
 import { Link } from '@/i18n/navigation';
 import { getPublishedVenues, venueForWedding } from '@/lib/venues';
 import { isVenueLocale } from '@/content/venues';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
@@ -14,6 +15,7 @@ import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
 import { EmptyState } from '@/components/pages/empty-state';
 import { WeddingEntry } from '@/components/pages/wedding-entry';
+import { ProseSections } from '@/components/pages/prose-sections';
 import { FinalCta } from '@/components/pages/final-cta';
 import { WeddingEditorLayer } from '@/components/cms/wedding-editor-layer';
 import { buildSimplePageJsonLd } from '@/components/pages/page-json-ld';
@@ -44,6 +46,15 @@ export default async function EchteHochzeitenPage({ params }: PageProps) {
   // Locations aus dem CMS (Collection `venues`, nur mit Einverständnis).
   const venues = await getPublishedVenues(locale);
   const venuePagesExist = isVenueLocale(locale);
+
+  // Der Textteil nennt die kleinste und die größte gezeigte Hochzeit. Beide
+  // Werte kommen aus dem CMS und wachsen mit; ohne zwei Hochzeiten mit
+  // unterschiedlicher Gästezahl gäbe es nichts zu vergleichen.
+  const sized = weddings
+    .filter((wedding) => wedding.guestCount !== undefined && wedding.city)
+    .sort((a, b) => (a.guestCount ?? 0) - (b.guestCount ?? 0));
+  const smallest = sized.at(0);
+  const largest = sized.at(-1);
 
   const entryLabels = {
     guests: t('guests'),
@@ -123,6 +134,19 @@ export default async function EchteHochzeitenPage({ params }: PageProps) {
         </Section>
       ) : null}
 
+      {smallest?.guestCount && largest?.guestCount && smallest.guestCount < largest.guestCount ? (
+        <ProseSections
+          namespace="weddings"
+          locale={locale}
+          values={{
+            minGuests: smallest.guestCount,
+            minCity: smallest.city ?? '',
+            maxGuests: largest.guestCount,
+            maxCity: largest.city ?? '',
+          }}
+        />
+      ) : null}
+
       <FinalCta />
 
       {/*
@@ -132,6 +156,7 @@ export default async function EchteHochzeitenPage({ params }: PageProps) {
         angefordert (siehe wedding-editor-layer.tsx).
       */}
       <WeddingEditorLayer locale={locale} />
+      <PageLanguages locale={locale} pathname="/echte-hochzeiten" />
     </>
   );
 }

@@ -2,584 +2,639 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "gelin alma ablauf" / "brautabholung türkische hochzeit". */
 export const gelinAlmaDe = `
-## Gelin alma: der Moment, in dem die Hochzeit auf die Straße geht
+Gelin Alma heißt „die Braut holen“. Die Familie des Bräutigams kommt am Hochzeitstag mit Musik zum
+Elternhaus, die Braut verabschiedet sich und fährt mit. An der Haustür reichen meist 20 bis 30
+Minuten. Für die Fahrt danach gilt die Straßenverkehrs-Ordnung wie an jedem anderen Tag.
 
-Bei vielen türkischen Hochzeiten beginnt der Hochzeitstag nicht im Saal, sondern vor der
-Haustür der Braut. Die Familie des Bräutigams holt sie ab: **gelin alma** (die Braut
-abholen) oder, aus Sicht ihrer Familie, **gelin çıkarma** (die Braut aus dem Haus
-führen). Der Moment ist kurz, aber dicht — ein Abschied von Eltern und Geschwistern,
-Musik auf der Straße, Fotos, oft Tränen und Lachen zugleich. In Deutschland wird er je
-nach Familie ganz gefeiert, verkürzt oder bewusst weggelassen. Wer ihn plant, sollte
-wissen, was daran Brauch ist, was Organisation braucht und wo die Musik hineingehört.
+## Wie läuft die Gelin Alma ab?
 
-## Was bei der Brautabholung häufig geschieht
+1. **Anruf.** Die Familie des Bräutigams meldet sich, sobald sie losfährt.
+2. **Ankunft.** Davul und Zurna spielen, oder Musik kommt aus einem Lautsprecher. Vor dem Haus gibt
+   es einen kurzen Halay.
+3. **Die Tür.** In manchen Familien versperren die Geschwister den Weg, bis der Bräutigam etwas
+   bezahlt.
+4. **Der rote Gürtel.** Der Vater, ein Bruder oder ein Onkel bindet ihn der Braut um die Taille. Er
+   heißt Kırmızı Kuşak.
+5. **Segen und Abschied.** Die Älteren beten, die Braut umarmt Eltern und Geschwister.
+6. **Abfahrt.** Die Musik setzt wieder ein, alle steigen ein.
 
-Einen festen Ablauf gibt es nicht, Region und Familie bestimmen viel. Häufig begegnen
-diese Elemente:
+Gelin Çıkarma nennt man denselben Moment aus Sicht der Brautfamilie: Sie führt die Braut aus dem
+Haus. Welche Schritte Sie übernehmen, besprechen beide Familien am besten einige Wochen vorher.
 
-- **Der Konvoi.** Die Familie des Bräutigams kommt in einer Autokolonne, oft mit
-  geschmückten Fahrzeugen.
-- **Die Musik zur Ankunft.** Je nach Familie spielen Davul und Zurna, ein Bando oder
-  Musik aus einer mobilen Anlage — sie kündigt die Ankunft an.
-- **Die Tür.** In manchen Familien wird der Weg zur Braut scherzhaft versperrt, bis die
-  Gäste der anderen Seite eine Kleinigkeit zugesteckt haben.
-- **Das rote Band.** Häufig bindet der Vater oder ein Bruder der Braut ein rotes Band um
-  ihre Taille, als Zeichen von Schutz und Segen.
-- **Der Abschied.** Die Braut verlässt mit ihrer Familie das Haus; viele Familien haben
-  dafür ein bestimmtes, oft sehr emotionales Lied.
-- **Die Fahrt zum nächsten Ort,** zur standesamtlichen Trauung, zum Fotoshooting oder zum
-  Saal.
+## Welche Musik passt zu welchem Moment?
 
-Nicht überall gehört alles dazu — und es ist völlig in Ordnung, nur einzelne Elemente zu
-übernehmen.
+| Moment | Musik | Wer gibt das Zeichen? |
+|---|---|---|
+| Ankunft | Davul und Zurna oder eine schnelle Oyun Havası | ein Verwandter des Bräutigams |
+| Warten vor der Tür | kurzer Halay, nicht zu laut | eine Person, die mit den Musikern spricht |
+| Roter Gürtel | Stille oder eine leise Melodie | Schwester oder Bruder der Braut |
+| Die Braut kommt heraus | ein langsames Lied, das ihre Familie aussucht | dieselbe Person, sobald die Kamera bereit ist |
+| Einsteigen | wieder schnell | jemand aus der Familie des Bräutigams |
 
-## Musik und Technik auf der Straße
+Fließen beim Abschied Tränen, soll die Davul kurz schweigen. Sagen Sie das den Musikern vorher.
 
-Draußen gelten andere Regeln als im Saal. Davul und Zurna tragen über den ganzen Straßenzug
-und sind ohne Verstärkung laut genug. Eine mobile Anlage dagegen braucht Strom (Akku
-oder Steckdose in der Nähe), Platz für den Aufbau und Windschutz für die Mikrofone. Fragen
-Sie vorab, ob die Musik live, vom DJ oder gemischt kommen soll, und wer im entscheidenden
-Moment, dem Abschied der Braut, den Einsatz gibt. Wird das nicht abgesprochen, läuft
-mitten im Abschied das falsche Lied oder gar keines.
+## Was brauchen Musiker oder DJ vor dem Haus?
 
-## Nachbarschaft, Lärm und Verkehr
+- einen Parkplatz nah am Eingang, ohne Einfahrten zuzustellen
+- Strom, aber nur für Lautsprecher
+- eine Person, die Anfang und Ende ansagt
+- Nachbarn, die Bescheid wissen: ein Zettel im Hausflur, einige Tage vorher
 
-Eine Abholung mit Musik und Konvoi findet im öffentlichen Raum statt. Das ist unproblematisch,
-solange sie kurz bleibt und die Nachbarschaft vorab Bescheid weiß. Drei Punkte vermeiden
-den häufigsten Ärger:
+Für Trommeln im Freien hat jede Stadt eigene Regeln. Stuttgart lässt sie bei Straßenmusik nicht zu.
+Ob das auch für eine kurze Gelin Alma vor der eigenen Haustür gilt, steht dort nicht. Fragen Sie
+deshalb vorher beim Ordnungsamt.
 
-- **Vorwarnung.** Ein kurzer Zettel oder ein Gespräch mit den Nachbarn vorher kostet
-  nichts und erspart späteren Streit.
-- **Zeit.** Sonntags und in der Mittagsruhe sind Musik auf der Straße und Hupen deutlich
-  heikler als am Samstagnachmittag.
-- **Verkehr.** Konvois und Hupen unterliegen der Straßenverkehrsordnung. Wer die Straße
-  blockieren oder einen Umzug anmelden will, klärt das vorher mit der zuständigen
-  Behörde — Regeln und Zuständigkeiten unterscheiden sich von Stadt zu Stadt.
+## Autokorso bei der Hochzeit: Was ist erlaubt?
 
-Zu Lärm- und Sperrzeiten bei der Feier selbst gibt der Guide zu Baden-Württemberg
-einen Überblick.
+In den Paragrafen, die wir gelesen haben, steht keine Ausnahme für Hochzeiten. Ampeln, Abstand und
+Parkverbote gelten also wie immer. Dazu kommt:
 
-## Checkliste für die Brautabholung
+| Was viele machen | Was die StVO sagt | Betrag laut Bußgeldkatalog |
+|---|---|---|
+| Hupen zum Feiern | nur bei Gefahr oder beim Überholen außerorts (§ 16) | 10 Euro, wenn andere belästigt werden |
+| Warnblinker im Korso | nur, um vor einer Gefahr zu warnen (§ 16) | 5 Euro |
+| Motor aufheulen lassen | unnötiger Lärm ist verboten (§ 30) | 80 Euro |
+| Im Ort hin- und herfahren | verboten, wenn es andere belästigt (§ 30) | 100 Euro |
+| Schmuck vor der Scheibe | die Sicht muss frei sein (§ 23) | 10 Euro |
 
-| Punkt | Frage, die geklärt sein sollte |
-|---|---|
-| Uhrzeit und Dauer | Wann beginnt es, wie lange darf es dauern, was kommt danach? |
-| Musik | Live, DJ oder beides — und wer gibt den Einsatz für den Abschied? |
-| Lied für den Abschied | Welches Stück, welche Version, wie lang? |
-| Strom und Platz | Wo steht die Anlage, gibt es eine Steckdose, ist genug Fläche da? |
-| Konvoi | Wie viele Fahrzeuge, wohin geht die Fahrt, wer fährt vorneweg? |
-| Nachbarn | Wissen sie Bescheid, gibt es Ruhezeiten zu beachten? |
-| Foto und Video | Wo stehen die Fotografen, ohne dass sie im Weg sind? |
-| Übergabe | Wer sagt der Gruppe, wann es zum nächsten Programmpunkt geht? |
+Das Kennzeichen muss lesbar bleiben. Auf der Autobahn ist Halten auch auf dem Seitenstreifen
+verboten. Alle Angaben haben wir am 31. Dezember 2026 nachgelesen. Sie ersetzen keine
+Rechtsberatung.
 
-## Häufige Stolperfallen
+## Braucht ein Hochzeitskorso eine Genehmigung?
 
-- **Der Abschied hat keine Regie.** Ohne klaren Einsatz läuft der emotionalste Moment
-  des Tages ohne Musik oder mit dem falschen Lied.
-- **Zu lange Pause bis zur Weiterfahrt.** Wenn nach dem Abschied niemand weiß, was
-  folgt, lösen sich Gruppen auf und der Zeitplan verschiebt sich um eine halbe Stunde.
-- **Zu viel Technik für zu wenig Platz.** Eine Anlage, die den Gehweg blockiert, wird
-  schnell zum Problem.
-- **Unabgestimmte Musik.** Live-Musiker und DJ spielen gegeneinander, wenn niemand
-  vorher klärt, wer wann dran ist.
-- **Keine Absprache mit dem Rest des Tages.** Die Abholung beeinflusst Trauung, Fotos und
-  Saaleinlass — ein Puffer von mindestens einer halben Stunde ist selten verschwendet.
+Nach § 29 brauchen Veranstaltungen eine Erlaubnis, wenn sie die Straße mehr als üblich beanspruchen.
+Autos in geschlossenem Verband tun das immer. Als geschlossen gilt ein Verband nach § 27, wenn
+andere ihn deutlich als solchen erkennen. Eine Mindestzahl an Autos steht dort nicht.
 
-## Wie viel Zeit einplanen?
+Die Polizei in Nordrhein-Westfalen schrieb nach Vorfällen im Jahr 2019, dass Hochzeitskonvois in der
+Regel eine Genehmigung der Straßenverkehrsbehörde brauchen. Sie nennt Bußgelder bis tausend Euro.
 
-Als grober Richtwert, der je nach Familie deutlich abweicht: 30 bis 60 Minuten für Ankunft,
-Ritual und Abschied, dazu die Fahrzeit zum nächsten Ort. Wichtig ist weniger die exakte
-Zahl als ein Puffer, der verhindert, dass sich Verzögerungen auf Trauung, Fotos und
-Saaleinlass übertragen.
+Die einfache Lösung: Alle fahren normal zur selben Adresse, ohne Kolonne und ohne Hupen. Möchten Sie
+einen echten Korso, fragen Sie einige Wochen vorher bei der Straßenverkehrsbehörde.
 
-## Fazit
+## Wer gibt wem Bescheid?
 
-Die Brautabholung ist kein Nebenschauplatz, sondern der erste große Moment des Tages —
-und der, bei dem Musik und Organisation am sichtbarsten zusammenarbeiten müssen. Wer
-Einsatz, Strom, Nachbarschaft und Zeitpuffer vorab klärt, bekommt einen Auftakt, an den
-sich alle erinnern. DJ Veys stimmt sich bei Einzug und Zeremonien mit Live-Musikern und
-Davul-Zurna ab und moderiert auf Deutsch, Türkisch und Englisch. Für die Abstimmung mit dem Rest Ihres Tages lohnt sich eine unverbindliche Anfrage für Ihr
-Datum.
+- Die Familie des Bräutigams ruft bei der Abfahrt an.
+- Jemand bei der Braut meldet sich, falls sie noch nicht fertig ist.
+- Die Fotografin kennt Adresse, Uhrzeit und den Moment mit dem roten Gürtel.
+- Saal und DJ bekommen eine Nachricht, wenn die Braut losfährt.
+
+Bei DJ Veys kommt Davul-Zurna auf Wunsch dazu. Die Uhrzeit der Abholung legen Sie im
+Planungsgespräch gemeinsam fest.
+
+## Häufige Fragen
+
+### Darf man bei einer Hochzeit hupen?
+
+Nein. Die StVO erlaubt Hupen nur bei Gefahr und beim Überholen außerhalb von Ortschaften.
+
+### Wie viel Zeit planen wir ein?
+
+Für die Haustür 20 bis 30 Minuten, dazu Fahrt und Fotos. Ein Puffer von einer halben Stunde vor dem
+nächsten Termin hilft.
+
+### Muss der rote Gürtel sein?
+
+Nein. Manche Bräute verzichten darauf. Fragen Sie die Braut, bevor ihn jemand besorgt.
+
+### Geht eine Gelin Alma auch am Hotel?
+
+Ja. Fragen Sie an der Rezeption, wo Musik erlaubt ist und wo die Autos kurz stehen dürfen.
 `.trim();
 
 export const gelinAlmaTr = `
-## Gelin alma: düğünün sokağa taştığı an
+Çoğu ailede sıra şöyledir: damat tarafı davul zurna ya da müzikle gelir, evde kırmızı kuşak
+bağlanır, büyükler dua eder, gelin vedalaşıp çıkar. Kapıda yaklaşık 20–30 dakika ayırın. İşareti
+kimin vereceğini önceden belirleyin.
 
-Pek çok Türk düğününde düğün günü salonda değil, gelinin evinin kapısında başlar. Damadın
-ailesi gelini alır: **gelin alma** ya da gelinin ailesi açısından **gelin çıkarma**. An
-kısadır ama yoğundur: anne babadan ve kardeşlerden ayrılış, sokakta müzik, fotoğraflar,
-çoğu zaman aynı anda gözyaşı ve kahkaha. Almanya'da aileye göre tam olarak yapılır,
-kısaltılır ya da bilerek yapılmaz. Planlayan kişi, bunun hangi kısmının gelenek, hangisinin
-organizasyon gerektirdiğini ve müziğin nereye girdiğini bilmelidir.
+## Gelin alma nasıl yapılır? Kapıda sıra
 
-## Gelin alırken sık görülenler
+Yöreye göre değişir, ama birçok ailede akış buna benzer:
 
-Sabit bir akış yoktur; bölge ve aile çok şey belirler. Şu unsurlara sık rastlanır:
+1. **Haber verme.** Damat tarafı yola çıkarken kız evine telefon eder.
+2. **Varış.** Araçlar gelir, davul zurna ya da müzik başlar, kapının önünde kısa bir halay çekilir.
+3. **Kapı.** Bazı ailelerde kardeşler kapıyı tutar ve damattan bahşiş ister.
+4. **Kuşak.** Gelinin babası ya da erkek kardeşi beline kırmızı kuşak bağlar.
+5. **Dua ve vedalaşma.** Büyükler hayır dua eder, gelin annesiyle ve kardeşleriyle helalleşir.
+6. **Çıkış.** Gelin evden çıkar. Bazı ailelerde başından bozuk para ya da şeker serpilir.
+7. **Ayrılış.** Müzik eşliğinde arabalara binilir.
 
-- **Konvoy.** Damadın ailesi, çoğu zaman süslenmiş araçlardan oluşan bir kafileyle gelir.
-- **Gelişteki müzik.** Aileye göre davul ve zurna, bando ya da taşınabilir bir sistemden
-  müzik çalar; varışı duyurur.
-- **Kapı.** Bazı ailelerde, karşı tarafın misafirleri küçük bir şey verene kadar gelinin
-  yolu şakayla kesilir.
-- **Kırmızı kurdele.** Gelinin babası ya da kardeşi sıklıkla beline kırmızı bir kurdele
-  bağlar; koruma ve dua işaretidir.
-- **Ayrılış.** Gelin ailesiyle birlikte evden çıkar; pek çok ailenin bunun için belirli,
-  çoğunlukla çok duygusal bir şarkısı vardır.
-- **Bir sonraki yere yolculuk:** nikâh, fotoğraf çekimi ya da salon.
+Gelin çıkarma, aynı anın kız evinden bakınca söylenen adıdır. Hangi adımların yapılacağını iki aile
+birlikte kararlaştırsın.
 
-Her şey her yerde yapılmaz; yalnızca bazı unsurları almak da gayet normaldir.
+## Hangi anda hangi müzik çalınır?
 
-## Sokakta müzik ve teknik
+| An | Müzik | İşareti kim verir? |
+|---|---|---|
+| Damat tarafının gelişi | Davul zurna ya da hareketli oyun havası | Damadın bir yakını |
+| Kapıda bekleme | Kısa halay, sesi orta | Davul ekibiyle konuşan tek kişi |
+| Kuşak bağlama | Sessizlik ya da çok hafif, yavaş ezgi | Gelinin kardeşi |
+| Gelinin çıkışı | Gelin çıkarma havası ya da ailenin seçtiği parça | Fotoğrafçı hazır olunca kardeş |
+| Arabaya binip ayrılış | Yeniden hareketli müzik | Damat tarafından bir büyük |
 
-Dışarıda salondakinden farklı kurallar geçerlidir. Davul ve zurna bütün sokağa yayılır ve
-amfi olmadan da yeterince yüksektir. Taşınabilir bir sistem ise elektriğe (akü ya da yakında
-bir priz), kurulum için yere ve mikrofonlar için rüzgâr korumasına ihtiyaç duyar. Müziğin
-canlı mı, DJ'den mi, yoksa karışık mı geleceğini ve belirleyici anda, yani gelinin
-ayrılışında, girişi kimin vereceğini önceden sorun. Bu konuşulmazsa, tam ayrılış sırasında
-yanlış şarkı çalar ya da hiçbiri çalmaz.
+Vedalaşmada gözyaşı varsa davulu hemen susturmak çoğu zaman yeterlidir. Parça seçmek isterseniz
+düğün şarkıları rehberimizde anlara göre örnekler var.
 
-## Komşuluk, gürültü ve trafik
+## Davul zurna ya da DJ için ne hazırlanmalı?
 
-Müzikli ve konvoylu bir gelin alma, kamusal alanda gerçekleşir. Kısa kaldığı ve komşular
-önceden haberdar olduğu sürece sorun olmaz. Üç nokta en sık yaşanan sorunu önler:
+- **Park yeri.** Ekip kapıya yakın durabilmeli. Komşunun garaj girişini boş bırakın.
+- **Elektrik.** Davul zurnaya gerekmez. Hoparlör kurulacaksa pil mi, priz mi, önceden sorun.
+- **Saat.** Sabah erken ve öğle dinlenme saati komşuların en hassas olduğu zamanlardır.
+- **Başlama ve bitiş.** Tek bir kişi ekibe “başlayın” ve “bitirin” desin.
+- **Komşular.** Birkaç gün önce saati yazan kısa bir not asın.
 
-- **Önceden haber.** Komşulara bir not ya da kısa bir konuşma hiçbir şeye mal olmaz ve
-  sonradan çıkacak tartışmayı önler.
-- **Zaman.** Pazar günleri ve öğle dinlenme saatinde sokakta müzik ve korna, cumartesi
-  öğleden sonrasına göre çok daha hassastır.
-- **Trafik.** Konvoylar ve kornalar trafik kurallarına tabidir. Yolu kapatmak ya da bir yürüyüş
-  bildirmek isteyen, bunu önceden yetkili makamla görüşmelidir; kurallar ve yetkiler şehirden
-  şehre farklıdır.
+Davul için ayrıca şehrinizin kuralına bakın. Örneğin Stuttgart, sokak müzisyenlerine yönelik
+kurallarında davul gibi çok gürültülü çalgılara izin vermiyor (stuttgart.de, 31 Aralık 2026’da
+okundu). Bu kuralın kapı önünde kısa bir gelin almaya da uygulanıp uygulanmadığı orada yazmıyor. Bu
+yüzden Ordnungsamt’a, yani kamu düzeni dairesine önceden sorun. Daha fazlası davul zurna
+rehberimizde.
 
-Kutlamanın kendisindeki gürültü ve kapanış saatleri için Baden-Württemberg rehberi bir genel
-bakış sunuyor.
+DJ Veys davul zurnayı istek üzerine programa dahil eder; gelin alma saatini ön görüşmede birlikte
+netleştirebilirsiniz.
 
-## Gelin alma için kontrol listesi
+## Almanya’da düğün konvoyu: ne serbest, neye ceza var?
 
-| Konu | Netleşmesi gereken soru |
+Baktığımız maddelerde düğün için bir istisna yok. Kırmızı ışık, mesafe ve park kuralları aynen
+geçerlidir. Trafik yönetmeliğine (StVO) göre:
+
+- **Korna** yalnızca tehlike anında ya da yerleşim yeri dışında sollarken çalınabilir (§ 16).
+- **Dörtlü flaşör** tehlike uyarısı içindir, kutlama için değildir (§ 16).
+- **Gereksiz gürültü** ve yerleşim yerinde başkalarını rahatsız eden boş yere gidip gelme yasaktır
+  (§ 30).
+- **Görüş ve plaka:** süsler sürücünün görüşünü kapatmamalı, plaka okunmalıdır (§ 23).
+- **Otoyolda durmak** emniyet şeridinde de yasaktır (§ 18).
+
+Resmî ceza cetvelindeki (BKatV) tutarlar, 31 Aralık 2026’da okuduğumuz hâliyle:
+
+| İhlal | Tutar |
 |---|---|
-| Saat ve süre | Ne zaman başlar, ne kadar sürebilir, sonra ne gelir? |
-| Müzik | Canlı, DJ ya da ikisi birden; ayrılış için girişi kim verir? |
-| Ayrılış şarkısı | Hangi parça, hangi versiyon, ne kadar sürer? |
-| Elektrik ve yer | Sistem nereye kurulacak, priz var mı, yeterli alan var mı? |
-| Konvoy | Kaç araç, yolculuk nereye, önde kim gidecek? |
-| Komşular | Haberdarlar mı, dikkat edilmesi gereken sessizlik saatleri var mı? |
-| Fotoğraf ve video | Fotoğrafçılar yolu kapatmadan nerede duracak? |
-| Devir | Grubun bir sonraki programa ne zaman geçeceğini kim söyleyecek? |
+| Korna ya da selektörü kötüye kullanıp başkasını rahatsız etmek | 10 Euro |
+| Dörtlüleri gereksiz yakmak | 5 Euro |
+| Araçla gereksiz gürültü çıkarmak | 80 Euro |
+| Yerleşim yerinde boş yere gidip gelip rahatsız etmek | 100 Euro |
+| Sürücünün görüşünün kapanması | 10 Euro |
 
-## Sık yapılan hatalar
+Yolu kapatmak, başkalarını durdurmak ya da havaya ateş etmek çok daha ağır sonuç doğurur ve ceza
+davasına kadar gidebilir.
 
-- **Ayrılışın yönetmeni yok.** Net bir giriş olmadan günün en duygusal anı müziksiz ya da
-  yanlış şarkıyla geçer.
-- **Yola devam etmeden önce çok uzun bekleme.** Ayrılıştan sonra ne olacağını kimse
-  bilmiyorsa gruplar dağılır ve program yarım saat kayar.
-- **Az yere çok teknik.** Kaldırımı kapatan bir sistem çabuk sorun olur.
-- **Uyumsuz müzik.** Canlı müzisyenler ve DJ, kimin ne zaman çalacağı önceden netleşmezse
-  birbirine karşı çalar.
-- **Günün geri kalanıyla uyum yok.** Gelin alma nikâhı, fotoğrafları ve salona girişi
-  etkiler; en az yarım saatlik bir pay nadiren boşa gider.
+## Konvoy için izin gerekir mi?
 
-## Ne kadar zaman ayırmalı?
+StVO § 29’a göre yolu olağandan fazla kullanan etkinlikler izne bağlıdır; kapalı konvoy hâlinde
+giden araçlar da buna girer. Kuzey Ren-Vestfalya polisi 2019’daki olaylardan sonra bir açıklama
+yayımladı. Buna göre düğün konvoyları kural olarak trafik dairesinden izin ister ve izinsiz konvoya
+para cezası vardır. Açıklamada bin Euro’ya varan cezalardan söz ediliyor (polizei.nrw, 31 Aralık
+2026’da okundu).
 
-Aileye göre belirgin biçimde değişen kaba bir yönlendirme: varış, ritüel ve ayrılış için 30
-ile 60 dakika, buna bir sonraki yere gitme süresi eklenir. Asıl önemli olan kesin rakamdan
-çok, gecikmelerin nikâha, fotoğraflara ve salona girişe yansımasını önleyen bir paydır.
+Birkaç aracın trafik kurallarına uyarak aynı adrese gitmesinin hangi noktada konvoy sayılacağı,
+baktığımız maddelerde araç sayısıyla belirtilmiyor. Büyük bir konvoy düşünüyorsanız
+Straßenverkehrsbehörde’ye, yani trafik dairesine önceden sorun. Yolda ne yapılacağına polis o anda
+karar verir.
 
-## Sonuç
+## Kim kime ne zaman haber versin?
 
-Gelin alma yan bir sahne değil, günün ilk büyük anıdır; müziğin ve organizasyonun en görünür
-şekilde birlikte çalışması gereken andır. Girişi, elektriği, komşuluğu ve zaman payını
-önceden netleştiren, herkesin hatırlayacağı bir açılış elde eder. DJ Veys giriş ve törenlerde canlı müzisyenler
-ve davul-zurna ekibiyle koordinasyon sağlar; Almanca, Türkçe ve İngilizce sunum yapar. Günün
-geri kalanıyla uyumlanması için tarihiniz hakkında
-bağlayıcı olmayan bir talep göndermeniz yeterli.
+- Damat tarafı yola çıkınca kız evine.
+- Kız evinden biri, gelin hazır değilse damat tarafına.
+- Fotoğrafçıya adres, saat ve kuşak anı.
+- Salona ve DJ’e, evden ayrılırken tahmini varış saati.
+
+## Sık sorulanlar
+
+### Gelin alma ne kadar sürer?
+
+Kapıda 20–30 dakika birçok aileye yeter. Yolu ve fotoğrafları buna ayrıca ekleyin.
+
+### Kırmızı kuşağı kim bağlar?
+
+Çoğu ailede baba ya da erkek kardeş. Bu görevi kimin alacağına aile karar verir.
+
+### Konvoyda korna çalmak yasak mı?
+
+Evet, kutlama kornası StVO’da izin verilen durumlar arasında değildir.
 `.trim();
 
 export const gelinAlmaEn = `
-## Gelin alma: when the wedding goes out onto the street
+Gelin alma means fetching the bride. On the wedding day the groom’s family arrives at her parents’
+home with music, she says goodbye and leaves with them. The part at the front door usually takes 20
+to 30 minutes. For the drive afterwards, German road rules apply as on any other day.
 
-At many Turkish weddings the wedding day does not begin in the hall but at the bride's
-front door. The groom's family comes to fetch her: **gelin alma** (collecting the bride)
-or, from her family's side, **gelin çıkarma** (leading the bride out of the house). The
-moment is short but dense — a farewell to parents and siblings, music in the street,
-photos, often tears and laughter at the same time. In Germany it is celebrated in full,
-shortened or deliberately left out, depending on the family. Anyone planning it should
-know which parts are custom, which need organisation, and where the music belongs.
+## How does gelin alma work?
 
-## What often happens at the bride's collection
+1. **The call.** The groom’s family rings as they set off.
+2. **Arrival.** A davul (big drum) and zurna (reed pipe) play, or music comes from a speaker. A
+   short halay, the line dance, starts outside.
+3. **The door.** In some families her brothers and sisters block the way until the groom pays
+   something.
+4. **The red sash.** Her father, a brother or an uncle ties it round her waist. It is called kırmızı
+   kuşak.
+5. **Blessing and farewell.** The elders pray, and the bride hugs her parents and siblings.
+6. **Departure.** The music starts again and everyone gets in.
 
-There is no fixed running order; region and family decide a lot. These elements are
-common:
+Gelin çıkarma is the same moment seen from the bride’s side: her family brings her out of the house.
+Both families should agree a few weeks ahead which steps they will keep.
 
-- **The convoy.** The groom's family arrives in a column of cars, often decorated.
-- **The music on arrival.** Depending on the family, davul and zurna, a marching band or
-  music from a mobile system announce the arrival.
-- **The door.** In some families the way to the bride is playfully blocked until the
-  other side's guests slip something over.
-- **The red ribbon.** The bride's father or a brother often ties a red ribbon around her
-  waist, as a sign of protection and blessing.
-- **The farewell.** The bride leaves the house with her family; many families have a
-  particular, often very emotional song for it.
-- **The journey to the next place:** the civil ceremony, the photo shoot or the hall.
+## Which music suits which moment?
 
-Not everything belongs everywhere — and it is perfectly fine to adopt only some elements.
+| Moment | Music | Who gives the signal? |
+|---|---|---|
+| Arrival | davul and zurna, or a fast oyun havası (folk dance tune) | a relative of the groom |
+| Waiting at the door | a short halay, not too loud | one person who talks to the musicians |
+| Red sash | silence or a soft melody | the bride’s sister or brother |
+| The bride comes out | a slow song chosen by her family | the same person, once the camera is ready |
+| Getting into the cars | fast again | someone from the groom’s family |
 
-## Music and technology on the street
+If there are tears at the farewell, the drum should pause. Tell the musicians beforehand.
 
-Outside, different rules apply from the hall. Davul and zurna carry across the whole
-street and are loud enough without amplification. A mobile system, by contrast, needs
-power (battery or a socket nearby), room to set up and wind protection for the
-microphones. Ask in advance whether the music should be live, from the DJ or mixed, and
-who gives the cue at the decisive moment, the bride's farewell. If that is not agreed,
-the wrong song plays in the middle of the farewell — or none at all.
+## What do musicians or a DJ need at the house?
 
-## Neighbours, noise and traffic
+- A parking space near the entrance that blocks nobody’s drive
+- Power, for speakers only
+- One person who calls the start and the end
+- Neighbours who know, for example from a note in the stairwell a few days before
 
-A collection with music and a convoy takes place in public space. That is unproblematic as
-long as it stays short and the neighbours know beforehand. Three points avoid the most
-common trouble:
+Each German city has its own rules on drums outdoors. Stuttgart does not allow them for street
+music. The city’s page does not say whether that applies to a short gelin alma at your own front
+door. Ask the Ordnungsamt, the public order office, beforehand.
 
-- **Advance notice.** A short note or a word with the neighbours beforehand costs nothing
-  and saves an argument later.
-- **Time.** On Sundays and during the midday quiet period, music in the street and
-  honking are much more sensitive than on a Saturday afternoon.
-- **Traffic.** Convoys and honking are subject to road traffic rules. Anyone who wants to
-  block a street or register a procession should clear it with the competent authority
-  beforehand — rules and responsibilities differ from city to city.
+## Wedding car convoy in Germany: what is allowed?
 
-For noise and curfews at the celebration itself, the Baden-Württemberg guide gives an
-overview.
+The sections we read contain no exception for weddings. Traffic lights, safe distances and parking
+bans apply as usual. In addition:
 
-## Checklist for the bride's collection
+| What people often do | What the road law says | Fine in the official schedule |
+|---|---|---|
+| Honking to celebrate | only for danger or when overtaking outside built-up areas (section 16) | 10 euros if others are disturbed |
+| Hazard lights in the convoy | only to warn of a danger (section 16) | 5 euros |
+| Revving the engine | unnecessary noise is banned (section 30) | 80 euros |
+| Driving up and down in town | banned if it disturbs others (section 30) | 100 euros |
+| Decoration in front of the windscreen | the view must be clear (section 23) | 10 euros |
 
-| Item | Question to settle |
-|---|---|
-| Time and duration | When does it start, how long may it last, what follows? |
-| Music | Live, DJ or both — and who gives the cue for the farewell? |
-| Farewell song | Which piece, which version, how long? |
-| Power and space | Where does the system stand, is there a socket, is there enough room? |
-| Convoy | How many vehicles, where does the journey go, who leads? |
-| Neighbours | Do they know, are there quiet hours to observe? |
-| Photo and video | Where do the photographers stand without being in the way? |
-| Handover | Who tells the group when it is time for the next item? |
+The number plate must stay readable. Stopping on the motorway is banned, including on the hard
+shoulder. We checked all this on 31 December 2026. It is not legal advice.
 
-## Common pitfalls
+## Does a wedding convoy need a permit?
 
-- **The farewell has no director.** Without a clear cue, the most emotional moment of the
-  day passes without music or with the wrong song.
-- **Too long a pause before moving on.** If nobody knows what follows after the farewell,
-  groups drift apart and the schedule slips by half an hour.
-- **Too much equipment for too little space.** A system that blocks the pavement quickly
-  becomes a problem.
-- **Uncoordinated music.** Live musicians and the DJ play against each other if nobody
-  clarifies beforehand who plays when.
-- **No coordination with the rest of the day.** The collection affects the ceremony, the
-  photos and admission to the hall — a buffer of at least half an hour is rarely wasted.
+Under section 29, events need permission if they use the road more than usual. Cars in a closed
+convoy always do. Section 27 treats a convoy as closed when others can clearly recognise it as one.
+It gives no minimum number of cars.
 
-## How much time to allow
+After incidents in 2019, police in North Rhine-Westphalia wrote that wedding convoys usually need
+approval from the road traffic authority. They name fines of up to a thousand euros.
 
-As a rough guide that varies noticeably between families: 30 to 60 minutes for arrival,
-ritual and farewell, plus travel time to the next place. What matters is less the exact
-figure than a buffer that stops delays from carrying over into the ceremony, the photos
-and admission to the hall.
+The simple solution is for everyone to drive normally to the same address, without forming a column
+and without honking. If you want a real convoy, ask the road traffic authority some weeks ahead.
 
-## Conclusion
+## Who tells whom?
 
-The bride's collection is not a side show but the first big moment of the day — and the one
-where music and organisation have to work together most visibly. Anyone who settles the
-cue, power, neighbours and time buffer in advance gets an opening everyone remembers. DJ
-Veys coordinates with live musicians and davul-zurna players for entrances and ceremonies
-and hosts in German, Turkish and English. For coordinating with the rest of your day, a free enquiry for your date is a good next step.
+- The groom’s family rings when they leave.
+- Someone with the bride calls if she is not ready yet.
+- The photographer knows the address, the time and the moment with the red sash.
+- Hall and DJ get a message when the bride sets off.
+
+With DJ Veys, davul and zurna can be added on request. You set the collection time together in the
+planning call.
+
+## Frequently asked questions
+
+### Can you honk your horn for a wedding in Germany?
+
+No. The road rules allow it only for danger and when overtaking outside built-up areas.
+
+### How much time should we allow?
+
+20 to 30 minutes at the door, plus the drive and photos. Leave half an hour spare before the next
+appointment.
+
+### Is the red sash a must?
+
+No. Some brides leave it out. Ask her before someone buys one.
+
+### Can gelin alma take place at a hotel?
+
+Yes. Ask at reception where music is allowed and where the cars may wait briefly.
 `.trim();
 
 export const gelinAlmaEs = `
-## Gelin alma: cuando la boda sale a la calle
+Gelin alma quiere decir «recoger a la novia». El día de la boda, la familia del novio llega con
+música a casa de los padres de ella, la novia se despide y se va con ellos. En la puerta suelen
+bastar
+de 20 a 30 minutos. Para el trayecto en coche, en Alemania rige el reglamento de tráfico como
+cualquier otro día.
 
-En muchas bodas turcas, el día de la boda no empieza en el salón, sino en la puerta de casa de
-la novia. La familia del novio acude a buscarla: **gelin alma** (recoger a la novia) o, desde
-el lado de su familia, **gelin çıkarma** (sacar a la novia de la casa). El momento es breve
-pero intenso: una despedida de padres y hermanos, música en la calle, fotos, a menudo
-lágrimas y risas a la vez. En Alemania se celebra completo, abreviado o se omite
-deliberadamente, según la familia. Quien lo planifique debería saber qué partes son
-costumbre, cuáles requieren organización y dónde encaja la música.
+## ¿Cómo es el gelin alma paso a paso?
 
-## Qué suele ocurrir en la recogida de la novia
+1. **Llamada.** La familia del novio avisa cuando sale.
+2. **Llegada.** Suenan davul y zurna (tambor y oboe tradicionales) o música por un altavoz. Ante la
+   casa se baila un halay corto, el baile en fila.
+3. **La puerta.** En algunas familias, los hermanos cierran el paso hasta que el novio paga algo.
+4. **El cinturón rojo.** El padre, un hermano o un tío se lo ata a la novia en la cintura. Se
+   llama kırmızı kuşak.
+5. **Bendición y despedida.** Los mayores rezan y la novia abraza a sus padres y hermanos.
+6. **Salida.** Vuelve la música y todos suben a los coches.
 
-No existe un programa fijo; la región y la familia deciden mucho. Estos elementos son
-habituales:
+Gelin çıkarma es el nombre del mismo momento visto desde la familia de la novia, que la acompaña
+fuera
+de casa. Conviene que las dos familias acuerden unas semanas antes qué pasos van a seguir.
 
-- **El cortejo de coches.** La familia del novio llega en una caravana de coches, a menudo
-  decorados.
-- **La música a la llegada.** Según la familia, davul y zurna, una banda de música o música de
-  un sistema móvil anuncian la llegada.
-- **La puerta.** En algunas familias se bloquea el paso hacia la novia de forma lúdica hasta
-  que los invitados del otro lado entregan algo.
-- **La cinta roja.** El padre de la novia o un hermano suele atarle una cinta roja a la
-  cintura, como señal de protección y bendición.
-- **La despedida.** La novia sale de la casa con su familia; muchas familias tienen para ello
-  una canción concreta, a menudo muy emotiva.
-- **El trayecto hasta el siguiente lugar:** la ceremonia civil, la sesión de fotos o el salón.
+## ¿Qué música acompaña cada momento?
 
-No todo encaja en todas partes, y está perfectamente bien adoptar solo algunos elementos.
+| Momento | Música | ¿Quién da la señal? |
+|---|---|---|
+| Llegada | davul y zurna o una oyun havası (música de baile) rápida | un pariente del novio |
+| Espera en la puerta | halay corto, no muy alto | alguien que hable con los músicos |
+| Cinturón rojo | silencio o una melodía suave | la hermana o el hermano de la novia |
+| Sale la novia | una canción lenta elegida por su familia | la misma persona, cuando la cámara esté lista |
+| Subida a los coches | otra vez rápida | alguien de la familia del novio |
 
-## Música y técnica en la calle
+Si hay lágrimas en la despedida, el davul debe callar un momento. Díganselo antes a los músicos.
 
-En el exterior rigen reglas distintas a las del salón. El davul y la zurna se oyen por toda la
-calle y suenan lo bastante fuerte sin amplificación. Un sistema móvil, en cambio, necesita
-corriente (batería o una toma cercana), espacio para instalarse y protección contra el viento
-para los micrófonos. Pregunte de antemano si la música debe ser en directo, del DJ o mixta, y
-quién da la señal en el momento decisivo, la despedida de la novia. Si eso no se acuerda,
-suena la canción equivocada en plena despedida, o ninguna.
+## ¿Qué necesitan los músicos o el DJ ante la casa?
 
-## Vecinos, ruido y tráfico
+- aparcamiento cerca del portal, sin tapar accesos de vehículos
+- electricidad, solo si se usan altavoces
+- una persona que indique el principio y el final
+- vecinos avisados: una nota en el portal unos días antes
 
-Una recogida con música y caravana tiene lugar en el espacio público. No es problemático
-mientras sea breve y los vecinos lo sepan de antemano. Tres puntos evitan los problemas más
-frecuentes:
+Cada ciudad alemana tiene sus normas sobre tambores en la calle. Stuttgart no los admite como música
+callejera. La ciudad no indica si eso vale también para un gelin alma breve ante la propia puerta.
+Pregunten
+antes en el Ordnungsamt, la oficina municipal de orden público.
 
-- **Aviso previo.** Una breve nota o unas palabras con los vecinos de antemano no cuestan nada
-  y ahorran una discusión después.
-- **Hora.** Los domingos y durante el descanso de mediodía, la música en la calle y los
-  bocinazos son mucho más sensibles que un sábado por la tarde.
-- **Tráfico.** Las caravanas y los bocinazos están sujetos a las normas de circulación. Quien
-  quiera cortar una calle o notificar una procesión debería acordarlo antes con la autoridad
-  competente; las normas y las competencias varían de una ciudad a otra.
+## Caravana de boda en Alemania: ¿qué está permitido?
 
-Para el ruido y los horarios de silencio de la propia celebración, la guía sobre
-Baden-Württemberg ofrece una visión general.
+En los artículos del reglamento alemán (StVO) que hemos leído no hay ninguna excepción para bodas.
+Semáforos, distancia de seguridad y prohibiciones de aparcar valen como siempre. Además:
 
-## Lista de comprobación para la recogida de la novia
+| Lo que muchos hacen | Qué dice la StVO | Multa según el catálogo alemán |
+|---|---|---|
+| Tocar el claxon para celebrar | solo ante un peligro o al adelantar fuera de poblado (§ 16) | 10 euros si se molesta a otros |
+| Llevar los intermitentes de emergencia | solo para advertir de un peligro (§ 16) | 5 euros |
+| Dar acelerones | el ruido innecesario está prohibido (§ 30) | 80 euros |
+| Dar vueltas por el pueblo o la ciudad | prohibido si molesta a otros (§ 30) | 100 euros |
+| Adornos ante el parabrisas | la visibilidad debe quedar libre (§ 23) | 10 euros |
 
-| Punto | Cuestión que aclarar |
-|---|---|
-| Hora y duración | ¿Cuándo empieza, cuánto puede durar, qué viene después? |
-| Música | En directo, DJ o ambos, y ¿quién da la señal para la despedida? |
-| Canción de despedida | ¿Qué pieza, qué versión, cuánta duración? |
-| Electricidad y espacio | ¿Dónde se instala el sistema, hay toma de corriente, hay espacio suficiente? |
-| Caravana | ¿Cuántos vehículos, adónde va el trayecto, quién abre la marcha? |
-| Vecinos | ¿Lo saben, hay horas de descanso que respetar? |
-| Foto y vídeo | ¿Dónde se sitúan los fotógrafos sin estorbar? |
-| Relevo | ¿Quién avisa al grupo de que toca el siguiente punto? |
+La matrícula tiene que poder leerse. En la autopista tampoco se puede parar en el arcén. Consultamos
+todos estos datos el 31 de diciembre de 2026. No sustituyen al asesoramiento jurídico.
 
-## Escollos frecuentes
+## ¿Hace falta un permiso para la caravana?
 
-- **La despedida no tiene director.** Sin una señal clara, el momento más emotivo del día
-  pasa sin música o con la canción equivocada.
-- **Una pausa demasiado larga antes de continuar.** Si nadie sabe qué viene después de la
-  despedida, los grupos se dispersan y el programa se retrasa media hora.
-- **Demasiado equipo para tan poco espacio.** Un sistema que bloquea la acera se convierte
-  enseguida en un problema.
-- **Música sin coordinar.** Los músicos en directo y el DJ tocan unos contra otros si nadie
-  aclara de antemano quién toca cuándo.
-- **Ninguna coordinación con el resto del día.** La recogida afecta a la ceremonia, a las fotos
-  y a la entrada al salón; un margen de al menos media hora rara vez sobra.
+Según el § 29, se necesita autorización para los actos que ocupan la vía más de lo normal. Los
+coches
+en convoy cerrado lo hacen siempre. Según el § 27, un convoy es cerrado cuando los demás lo
+reconocen
+claramente como tal. El texto no fija un número mínimo de coches.
 
-## Cuánto tiempo prever
+La policía de Renania del Norte-Westfalia escribió, tras incidentes en 2019, que las caravanas de
+boda
+suelen requerir permiso de la autoridad de tráfico. Menciona multas de hasta mil euros.
 
-Como orientación, que varía notablemente de una familia a otra: de 30 a 60 minutos para la
-llegada, el ritual y la despedida, más el tiempo de traslado hasta el siguiente lugar. Lo que
-importa es menos la cifra exacta que un margen que impida que los retrasos se trasladen a la
-ceremonia, a las fotos y a la entrada al salón.
+La solución sencilla es que cada coche circule con normalidad hasta la misma dirección, sin formar
+columna ni pitar. Si quieren una caravana de verdad, consulten unas semanas antes a la autoridad de
+tráfico (Straßenverkehrsbehörde).
 
-## Conclusión
+## ¿Quién avisa a quién?
 
-La recogida de la novia no es un espectáculo secundario, sino el primer gran momento del día,
-y aquel en el que la música y la organización tienen que trabajar juntas de la forma más
-visible. Quien acuerda de antemano la señal, la electricidad, los vecinos y el margen de
-tiempo consigue una apertura que todos recuerdan. DJ Veys se coordina con músicos en directo
-y con intérpretes de davul-zurna para entradas y ceremonias, y presenta en alemán, turco e
-inglés. Para coordinarlo con el resto de su día, una consulta gratuita para su fecha es un buen
-siguiente paso.
+- La familia del novio llama al salir.
+- Alguien en casa de la novia avisa si ella aún no está lista.
+- La fotógrafa sabe la dirección, la hora y cuándo se atará el cinturón rojo.
+- El salón y el DJ reciben un mensaje cuando la novia sale.
+
+Con DJ Veys, el davul y la zurna se añaden si lo piden. La hora de la recogida se fija entre todos
+en
+la conversación de planificación.
+
+## Preguntas frecuentes
+
+### ¿Se puede tocar el claxon en una boda en Alemania?
+
+No. La StVO solo lo permite ante un peligro y al adelantar fuera de poblado.
+
+### ¿Cuánto tiempo hay que prever?
+
+De 20 a 30 minutos en la puerta, más el trayecto y las fotos. Ayuda dejar media hora de margen antes
+de la siguiente cita.
+
+### ¿Es obligatorio el cinturón rojo?
+
+No. Algunas novias prescinden de él. Pregúntenle a la novia antes de que alguien lo compre.
+
+### ¿Se puede hacer el gelin alma en un hotel?
+
+Sí. Pregunten en recepción dónde se permite la música y dónde pueden parar un momento los coches.
 `.trim();
 
 export const gelinAlmaFr = `
-## Gelin alma : quand le mariage descend dans la rue
+Gelin alma veut dire « aller chercher la mariée ». Le jour du mariage, la famille du marié arrive en
+musique chez les parents de la mariée, qui fait ses adieux et part avec elle. À la porte, 20 à 30
+minutes suffisent en général. En Allemagne, le trajet qui suit obéit au code de la route (StVO)
+comme n’importe quel jour.
 
-Dans de nombreux mariages turcs, la journée ne commence pas dans la salle, mais devant la porte de
-la mariée. La famille du marié vient la chercher : c'est le **gelin alma** (aller chercher la mariée)
-ou, du point de vue de sa famille, le **gelin çıkarma** (faire sortir la mariée de la maison). Le
-moment est court mais intense : des adieux aux parents et aux frères et sœurs, de la musique dans la
-rue, des photos, souvent des larmes et des rires en même temps. En Allemagne, il est célébré en
-entier, raccourci ou volontairement omis, selon la famille. Pour le planifier, il faut savoir
-quelles parties relèvent de la coutume, lesquelles demandent de l'organisation et où se place la
-musique.
+## Comment se déroule la gelin alma ?
 
-## Ce qui se passe souvent lors du gelin alma
+1. **L’appel.** La famille du marié prévient dès qu’elle prend la route.
+2. **L’arrivée.** Le davul (tambour) et la zurna (hautbois) jouent, ou la musique sort d’une
+   enceinte. Un court halay, la danse en ligne, se forme devant la maison.
+3. **La porte.** Dans certaines familles, les frères et sœurs barrent le passage jusqu’à ce que le
+   marié paie quelque chose.
+4. **La ceinture rouge.** Le père, un frère ou un oncle la noue à la taille de la mariée. Elle
+   s’appelle kırmızı kuşak.
+5. **Bénédiction et adieux.** Les aînés prient, la mariée embrasse ses parents, ses frères et ses
+   sœurs.
+6. **Le départ.** La musique reprend et chacun monte en voiture.
 
-Il n'existe pas de déroulé fixe ; la région et la famille décident de beaucoup de choses. Ces
-éléments sont courants :
+On parle de gelin çıkarma pour ce même moment vu par la famille de la mariée : elle la fait sortir
+de la maison. Les deux familles ont intérêt à se répartir les étapes quelques semaines avant.
 
-- **Le cortège.** La famille du marié arrive en colonne de voitures, souvent décorées.
-- **La musique à l'arrivée.** Selon la famille, davul et zurna, une fanfare ou la musique d'un
-  système mobile annoncent l'arrivée.
-- **La porte.** Dans certaines familles, le chemin vers la mariée est bloqué de façon ludique
-  jusqu'à ce que les invités de l'autre côté glissent quelque chose.
-- **Le ruban rouge.** Le père de la mariée ou un frère lui noue souvent un ruban rouge autour de la
-  taille, en signe de protection et de bénédiction.
-- **Les adieux.** La mariée quitte la maison avec sa famille ; beaucoup de familles ont pour cela
-  une chanson particulière, souvent très émouvante.
-- **Le trajet vers le lieu suivant :** la mairie, la séance photo ou la salle.
+## Quelle musique à chaque moment ?
 
-Tout n'a pas sa place partout, et il est tout à fait possible de ne reprendre que certains éléments.
+| Moment | Musique | Qui donne le signal ? |
+|---|---|---|
+| Arrivée | davul et zurna ou un air à danser rapide | un proche du marié |
+| Attente devant la porte | halay court, pas trop fort | une personne en lien avec les musiciens |
+| Ceinture rouge | silence ou mélodie discrète | la sœur ou le frère de la mariée |
+| Sortie de la mariée | une chanson lente choisie par sa famille | la même personne, quand la caméra est prête |
+| Montée en voiture | de nouveau rapide | quelqu’un de la famille du marié |
 
-## Musique et technique dans la rue
+Si les larmes coulent au moment des adieux, le davul doit se taire un instant. Dites-le aux
+musiciens à l’avance.
 
-À l'extérieur, d'autres règles s'appliquent que dans la salle. Le davul et la zurna portent dans
-toute la rue et sont assez forts sans amplification. Un système mobile, en revanche, a besoin de
-courant (batterie ou prise à proximité), de place pour être installé et d'une protection contre le
-vent pour les micros. Demandez à l'avance si la musique doit être live, assurée par le DJ ou mixte,
-et qui donne le signal au moment décisif, les adieux de la mariée. Si ce n'est pas convenu, c'est la
-mauvaise chanson qui passe en plein milieu des adieux, ou aucune.
+## De quoi les musiciens ou le DJ ont-ils besoin devant la maison ?
 
-## Voisins, bruit et circulation
+- une place de stationnement près de l’entrée, sans bloquer les accès aux garages
+- du courant, seulement pour les enceintes
+- une personne qui annonce le début et la fin
+- des voisins prévenus : un mot dans la cage d’escalier quelques jours avant
 
-Un gelin alma avec musique et cortège a lieu dans l'espace public. Ce n'est pas un problème tant
-qu'il reste bref et que les voisins sont prévenus. Trois points évitent les ennuis les plus courants :
+Pour les tambours en plein air, chaque ville allemande a ses règles. Stuttgart ne les admet pas pour
+la musique de rue. La page de la ville ne dit pas si cela vaut aussi pour une courte gelin alma
+devant sa propre porte. Demandez donc avant à l’Ordnungsamt, le service municipal de l’ordre public.
 
-- **Prévenir.** Un petit mot ou quelques paroles échangées avec les voisins à l'avance ne coûtent
-  rien et évitent une dispute plus tard.
-- **L'horaire.** Le dimanche et pendant la pause de midi, la musique dans la rue et les coups de
-  klaxon sont bien plus sensibles qu'un samedi après-midi.
-- **La circulation.** Les cortèges et les coups de klaxon sont soumis au code de la route. Pour
-  bloquer une rue ou déclarer un cortège, il faut s'adresser au préalable à l'autorité compétente ;
-  les règles et les compétences varient d'une ville à l'autre.
+## Cortège de mariage en Allemagne : qu’est-ce qui est permis ?
 
-Pour le bruit et les horaires de fermeture lors de la fête elle-même, le guide sur le
-Bade-Wurtemberg donne une vue d'ensemble.
+Les articles que nous avons lus ne prévoient aucune exception pour les mariages. Feux, distances de
+sécurité et interdictions de stationner s’appliquent donc comme d’habitude. S’ajoutent les points
+suivants :
 
-## Check-list pour le gelin alma
+| Ce que beaucoup font | Ce que dit la StVO | Montant selon le barème allemand |
+|---|---|---|
+| Klaxonner pour fêter | seulement en cas de danger ou pour dépasser hors agglomération (§ 16) | 10 euros si d’autres sont gênés |
+| Rouler avec les warnings | seulement pour avertir d’un danger (§ 16) | 5 euros |
+| Faire rugir le moteur | le bruit inutile est interdit (§ 30) | 80 euros |
+| Faire des allers-retours en ville | interdit si cela gêne les autres (§ 30) | 100 euros |
+| Décoration devant le pare-brise | la visibilité doit rester libre (§ 23) | 10 euros |
 
-| Élément | Question à régler |
-|---|---|
-| Horaire et durée | Quand cela commence-t-il, combien de temps cela peut-il durer, que se passe-t-il ensuite ? |
-| Musique | Live, DJ ou les deux, et qui donne le signal pour les adieux ? |
-| Chanson des adieux | Quel morceau, quelle version, quelle durée ? |
-| Électricité et espace | Où se place le système, y a-t-il une prise, assez de place ? |
-| Cortège | Combien de véhicules, quel trajet, qui ouvre la marche ? |
-| Voisins | Sont-ils prévenus, y a-t-il des heures de repos à respecter ? |
-| Photo et vidéo | Où se placent les photographes sans gêner ? |
-| Passage de relais | Qui annonce au groupe qu'il est temps de passer au point suivant ? |
+La plaque d’immatriculation doit rester lisible. Sur l’autoroute allemande, l’arrêt est interdit,
+même sur la bande d’arrêt d’urgence. Nous avons vérifié ces indications le 31 décembre 2026. Elles
+ne remplacent pas un conseil juridique. En France, en Belgique ou en Suisse, renseignez-vous sur les
+règles locales.
 
-## Pièges fréquents
+## Faut-il une autorisation pour un cortège ?
 
-- **Les adieux n'ont pas de chef d'orchestre.** Sans signal clair, le moment le plus émouvant de la
-  journée passe sans musique ou avec la mauvaise chanson.
-- **Une pause trop longue avant de repartir.** Si personne ne sait ce qui suit les adieux, les
-  groupes se dispersent et le programme prend une demi-heure de retard.
-- **Trop de matériel pour trop peu d'espace.** Un système qui bloque le trottoir devient vite un
-  problème.
-- **Une musique non coordonnée.** Les musiciens live et le DJ jouent les uns contre les autres si
-  personne ne précise à l'avance qui joue quand.
-- **Aucune coordination avec le reste de la journée.** Le gelin alma influe sur la cérémonie, les
-  photos et l'entrée dans la salle ; une marge d'au moins une demi-heure est rarement de trop.
+Selon le § 29, une manifestation qui utilise la route plus que d’ordinaire demande une autorisation.
+Des voitures en convoi fermé le font toujours. D’après le § 27, un convoi est fermé quand les autres
+le reconnaissent clairement comme tel. Aucun nombre minimal de voitures n’y figure.
 
-## Combien de temps prévoir
+Après des incidents survenus en 2019, la police de Rhénanie-du-Nord-Westphalie a écrit qu’un convoi
+de mariage demande en règle générale une autorisation du service de la circulation. Elle cite des
+amendes allant jusqu’à mille euros.
 
-À titre indicatif, et avec des écarts sensibles d'une famille à l'autre : de 30 à 60 minutes pour
-l'arrivée, le rituel et les adieux, plus le temps de trajet jusqu'au lieu suivant. L'important est
-moins le chiffre exact qu'une marge qui empêche les retards de se reporter sur la cérémonie, les
-photos et l'entrée dans la salle.
+La solution simple : chacun roule normalement vers la même adresse, sans file et sans klaxon. Pour
+un vrai cortège, interrogez le service de la circulation quelques semaines à l’avance.
 
-## Conclusion
+## Qui prévient qui ?
 
-Le gelin alma n'est pas un à-côté, mais le premier grand moment de la journée, et celui où la musique
-et l'organisation doivent fonctionner ensemble de la façon la plus visible. En réglant à l'avance le
-signal, l'électricité, les voisins et la marge de temps, on obtient une ouverture dont tout le monde
-se souvient. DJ Veys se coordonne avec les musiciens live et les joueurs de davul-zurna pour les
-entrées et les cérémonies, et anime en allemand, en turc et en anglais. Pour la coordination avec le
-reste de votre journée, une demande gratuite pour votre date est une bonne prochaine étape.
+- La famille du marié appelle au départ.
+- Quelqu’un chez la mariée donne des nouvelles si elle n’est pas prête.
+- La photographe connaît l’adresse, l’heure et le moment de la ceinture rouge.
+- La salle et le DJ reçoivent un message quand la mariée part.
+
+Avec DJ Veys, un duo davul et zurna s’ajoute sur demande. Vous fixez ensemble l’heure du départ lors
+de l’entretien de préparation.
+
+## Questions fréquentes
+
+### A-t-on le droit de klaxonner pour un mariage en Allemagne ?
+
+Non. La StVO n’autorise le klaxon qu’en cas de danger et pour dépasser hors agglomération.
+
+### Combien de temps prévoir ?
+
+20 à 30 minutes à la porte, plus le trajet et les photos. Une demi-heure de marge avant le
+rendez-vous suivant aide beaucoup.
+
+### La ceinture rouge est-elle obligatoire ?
+
+Non. Certaines mariées s’en passent. Demandez à la mariée avant que quelqu’un l’achète.
+
+### Peut-on faire la gelin alma à l’hôtel ?
+
+Oui. Demandez à la réception où la musique est autorisée et où les voitures peuvent s’arrêter un
+moment.
 `.trim();
 
 export const gelinAlmaNl = `
-## Gelin alma: wanneer de bruiloft de straat op gaat
+Gelin alma betekent ‘de bruid halen’. Op de trouwdag komt de familie van de bruidegom met muziek
+naar haar ouderlijk huis, de bruid neemt afscheid en rijdt mee. Voor het moment aan de voordeur
+volstaan meestal 20 tot 30 minuten. Voor de rit daarna geldt in Duitsland het verkeersreglement, de
+StVO, zoals op elke andere dag.
 
-Bij veel Turkse bruiloften begint de trouwdag niet in de zaal, maar bij de voordeur van de bruid. De
-familie van de bruidegom komt haar ophalen: **gelin alma** (de bruid ophalen) of, vanuit haar familie
-gezien, **gelin çıkarma** (de bruid uit het huis leiden). Het moment is kort maar intens: afscheid van
-ouders en broers en zussen, muziek op straat, foto's, vaak tranen en gelach tegelijk. In Duitsland
-wordt het volledig gevierd, ingekort of bewust weggelaten, afhankelijk van de familie. Wie het plant,
-moet weten welke onderdelen gebruik zijn, welke organisatie vragen en waar de muziek thuishoort.
+## Hoe verloopt de gelin alma?
 
-## Wat er vaak gebeurt bij het ophalen van de bruid
+1. **Telefoontje.** De familie van de bruidegom belt zodra ze vertrekt.
+2. **Aankomst.** De davul, een grote trom, en de zurna, een schelle blaasfluit, spelen. Of er klinkt
+   muziek uit een speaker. Voor het huis volgt een korte halay, de dans in een rij.
+3. **De deur.** In sommige families versperren de broers en zussen de weg tot de bruidegom iets
+   betaalt.
+4. **De rode sjerp.** De vader, een broer of een oom bindt die om het middel van de bruid. Die heet
+   kırmızı kuşak.
+5. **Zegen en afscheid.** De ouderen bidden, de bruid omhelst haar ouders, broers en zussen.
+6. **Vertrek.** De muziek begint weer en iedereen stapt in.
 
-Er is geen vast draaiboek; regio en familie bepalen veel. Deze elementen komen vaak voor:
+Gelin çıkarma is hetzelfde moment, gezien vanuit de familie van de bruid: zij brengt haar dochter
+het huis uit. De twee families bespreken het best een paar weken vooraf welke stappen ze volgen.
 
-- **De stoet.** De familie van de bruidegom arriveert in een colonne auto's, vaak versierd.
-- **De muziek bij aankomst.** Afhankelijk van de familie kondigen davul en zurna, een fanfare of muziek
-  uit een mobiele installatie de aankomst aan.
-- **De deur.** In sommige families wordt de weg naar de bruid speels geblokkeerd tot de gasten van de
-  andere kant iets toestoppen.
-- **Het rode lint.** De vader van de bruid of een broer bindt haar vaak een rood lint om de taille, als
-  teken van bescherming en zegen.
-- **Het afscheid.** De bruid verlaat het huis met haar familie; veel families hebben daarvoor een
-  bijzonder, vaak zeer emotioneel nummer.
-- **De rit naar de volgende plek:** het burgerlijk huwelijk, de fotoshoot of de zaal.
+## Welke muziek past bij welk moment?
 
-Niet alles hoort overal bij, en het is prima om slechts enkele elementen over te nemen.
+| Moment | Muziek | Wie geeft het teken? |
+|---|---|---|
+| Aankomst | davul en zurna of een snel dansnummer (oyun havası) | een familielid van de bruidegom |
+| Wachten voor de deur | korte halay, niet te luid | iemand die met de muzikanten overlegt |
+| Rode sjerp | stilte of een zachte melodie | zus of broer van de bruid |
+| De bruid komt naar buiten | een langzaam lied, gekozen door haar familie | dezelfde persoon, zodra de camera klaar is |
+| Instappen | weer snel | iemand van de familie van de bruidegom |
 
-## Muziek en techniek op straat
+Vloeien er tranen bij het afscheid, laat de davul dan even zwijgen. Zeg dat vooraf tegen de
+muzikanten.
 
-Buiten gelden andere regels dan in de zaal. Davul en zurna zijn in de hele straat te horen en zijn zonder
-versterking luid genoeg. Een mobiele installatie heeft daarentegen stroom nodig (accu of een
-stopcontact in de buurt), ruimte om op te stellen en windbescherming voor de microfoons. Vraag vooraf of
-de muziek live, van de dj of gemengd moet zijn, en wie op het beslissende moment, het afscheid van de
-bruid, het startsein geeft. Als dat niet is afgesproken, klinkt midden in het afscheid het verkeerde
-nummer, of helemaal geen.
+## Wat hebben muzikanten of dj voor het huis nodig?
 
-## Buren, geluid en verkeer
+- een parkeerplaats bij de ingang, zonder inritten te blokkeren
+- stroom, alleen voor de speakers
+- één persoon die begin en einde aangeeft
+- buren die op de hoogte zijn: een briefje in het portaal, enkele dagen vooraf
 
-Het ophalen met muziek en een stoet vindt plaats in de openbare ruimte. Dat is geen probleem zolang het
-kort blijft en de buren het vooraf weten. Drie punten voorkomen de meeste problemen:
+Voor trommels in de buitenlucht heeft elke Duitse stad eigen regels. Stuttgart laat ze niet toe als
+straatmuziek. Of dat ook geldt voor een korte gelin alma voor uw eigen voordeur, vermeldt de stad
+niet. Vraag het daarom vooraf bij het Ordnungsamt, de gemeentelijke dienst voor openbare orde.
 
-- **Vooraf melden.** Een kort briefje of een praatje met de buren vooraf kost niets en voorkomt later
-  ruzie.
-- **Tijdstip.** Op zondag en tijdens de middagrust zijn muziek op straat en getoeter veel gevoeliger dan
-  op een zaterdagmiddag.
-- **Verkeer.** Stoeten en getoeter vallen onder de verkeersregels. Wie een straat wil afsluiten of een
-  optocht wil aanmelden, moet dat vooraf met de bevoegde instantie afstemmen; regels en bevoegdheden
-  verschillen per stad.
+## Trouwstoet in Duitsland: wat mag?
 
-Voor geluid en sluitingstijden bij het feest zelf geeft de gids over Baden-Württemberg een overzicht.
+In de paragrafen van de StVO die wij gelezen hebben, staat geen uitzondering voor bruiloften.
+Verkeerslichten, afstand houden en parkeerverboden gelden dus gewoon. Daarnaast geldt:
 
-## Checklist voor het ophalen van de bruid
+| Wat veel mensen doen | Wat de StVO zegt | Bedrag volgens de boetecatalogus |
+|---|---|---|
+| Toeteren om te vieren | alleen bij gevaar of bij inhalen buiten de bebouwde kom (§ 16) | 10 euro als anderen er last van hebben |
+| Alarmlichten in de stoet | alleen om voor gevaar te waarschuwen (§ 16) | 5 euro |
+| Motor laten brullen | onnodig lawaai is verboden (§ 30) | 80 euro |
+| Heen en weer rijden in de bebouwde kom | verboden als anderen er last van hebben (§ 30) | 100 euro |
+| Versiering voor de voorruit | het zicht moet vrij zijn (§ 23) | 10 euro |
 
-| Onderdeel | Vraag om te regelen |
-|---|---|
-| Tijd en duur | Wanneer begint het, hoe lang mag het duren, wat volgt erna? |
-| Muziek | Live, dj of beide, en wie geeft het startsein voor het afscheid? |
-| Afscheidsnummer | Welk stuk, welke versie, hoe lang? |
-| Stroom en ruimte | Waar komt de installatie te staan, is er een stopcontact, is er genoeg ruimte? |
-| Stoet | Hoeveel voertuigen, waarheen gaat de rit, wie rijdt voorop? |
-| Buren | Weten ze het, zijn er rusttijden om rekening mee te houden? |
-| Foto en video | Waar staan de fotografen zonder in de weg te lopen? |
-| Overdracht | Wie meldt de groep wanneer het tijd is voor het volgende onderdeel? |
+Het kenteken moet leesbaar blijven. Op de Duitse autosnelweg is stoppen ook op de vluchtstrook
+verboden. Wij hebben alle gegevens op 31 december 2026 nagelezen. Dit vervangt geen juridisch
+advies, en voor Nederland of België zeggen deze bedragen niets.
 
-## Veelvoorkomende valkuilen
+## Is voor een trouwstoet in Duitsland een vergunning nodig?
 
-- **Het afscheid heeft geen regisseur.** Zonder duidelijk startsein gaat het meest emotionele moment van
-  de dag voorbij zonder muziek of met het verkeerde nummer.
-- **Een te lange pauze voordat het verdergaat.** Als niemand weet wat er na het afscheid volgt, vallen
-  groepen uiteen en loopt het schema een halfuur uit.
-- **Te veel apparatuur voor te weinig ruimte.** Een installatie die de stoep blokkeert, wordt snel een
-  probleem.
-- **Ongecoördineerde muziek.** Livemuzikanten en de dj spelen tegen elkaar in als niemand vooraf
-  afspreekt wie wanneer speelt.
-- **Geen afstemming met de rest van de dag.** Het ophalen beïnvloedt de ceremonie, de foto's en de
-  binnenkomst in de zaal; een buffer van minstens een halfuur is zelden overbodig.
+Volgens § 29 is toestemming nodig voor evenementen die de weg meer dan gewoonlijk gebruiken. Auto’s
+in een gesloten colonne doen dat altijd. Volgens § 27 is een colonne gesloten als anderen haar
+duidelijk als zodanig herkennen. Een minimumaantal auto’s noemt de wet niet.
 
-## Hoeveel tijd u moet reserveren
+De politie van Noordrijn-Westfalen schreef na incidenten in 2019 dat trouwkonvooien in de regel een
+vergunning van de verkeersautoriteit nodig hebben. Zij noemt boetes tot duizend euro.
 
-Als globale richtlijn, die per familie merkbaar verschilt: 30 tot 60 minuten voor aankomst, ritueel en
-afscheid, plus de reistijd naar de volgende plek. Belangrijker dan het exacte getal is een buffer die
-voorkomt dat vertragingen doorwerken in de ceremonie, de foto's en de binnenkomst in de zaal.
+De eenvoudige oplossing: iedereen rijdt normaal naar hetzelfde adres, zonder colonne en zonder
+toeteren. Wilt u een echte stoet, vraag dan enkele weken vooraf na bij de Straßenverkehrsbehörde, de
+Duitse verkeersautoriteit.
 
-## Conclusie
+## Wie brengt wie op de hoogte?
 
-Het ophalen van de bruid is geen bijzaak, maar het eerste grote moment van de dag, en het moment waarop
-muziek en organisatie het meest zichtbaar moeten samenwerken. Wie startsein, stroom, buren en tijdsbuffer
-vooraf regelt, krijgt een opening die iedereen bijblijft. DJ Veys stemt af met livemuzikanten en
-davul-zurnaspelers voor binnenkomsten en ceremonies en presenteert in het Duits, Turks en Engels. Voor
-de afstemming met de rest van uw dag is een vrijblijvende aanvraag voor uw datum een goede volgende stap.
+- De familie van de bruidegom belt bij vertrek.
+- Iemand bij de bruid meldt het als zij nog niet klaar is.
+- De fotograaf kent het adres, de tijd en het moment van de rode sjerp.
+- Zaal en dj krijgen een bericht zodra de bruid vertrekt.
+
+Bij DJ Veys zijn davul en zurna op verzoek mogelijk. De tijd van het ophalen legt u samen vast in
+het planningsgesprek.
+
+## Veelgestelde vragen
+
+### Mag u in Duitsland toeteren bij een bruiloft?
+
+Nee. De StVO staat toeteren alleen toe bij gevaar en bij inhalen buiten de bebouwde kom.
+
+### Hoeveel tijd plant u in?
+
+Voor de voordeur 20 tot 30 minuten, daarbij komen de rit en de foto’s. Een half uur speling voor de
+volgende afspraak helpt.
+
+### Is de rode sjerp verplicht?
+
+Nee. Sommige bruiden slaan die over. Vraag het de bruid voordat iemand er een koopt.
+
+### Kan een gelin alma ook bij een hotel?
+
+Ja. Vraag bij de receptie waar muziek mag en waar de auto’s even kunnen staan.
 `.trim();
 
 export const gelinAlmaPost: BlogPost = {
@@ -591,8 +646,8 @@ export const gelinAlmaPost: BlogPost = {
   publishedAt: '2026-10-15',
   updatedAt: '2026-10-15',
   tags: ['tuerkische-hochzeit', 'gelin-alma', 'brautabholung', 'davul-zurna'],
-  readingTimeMinutes: 5,
-  links: ['/tuerkischer-dj-stuttgart', '/hochzeit-events', '/anfrage'],
+  readingTimeMinutes: 4,
+  links: ['/tuerkische-hochzeit', '/tuerkischer-dj-stuttgart', '/hochzeit-events', '/anfrage'],
   relatedAnswers: ['davul-zurna', 'outdoor-weather', 'power-requirements', 'wireless-mic'],
   relatedPosts: [
     'davul-zurna-halay-roman-havasi',
@@ -601,75 +656,144 @@ export const gelinAlmaPost: BlogPost = {
   ],
   translations: {
     de: {
-      title: 'Gelin alma: Brautabholung bei der türkischen Hochzeit und die Musik dazu',
+      title: 'Gelin Alma: Ablauf, Musik und was im Autokorso erlaubt ist',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Die Brautabholung ist der erste große Moment des Hochzeitstags: Konvoi, Musik, rotes Band, Abschied. Dieser Guide zeigt, was häufig dazugehört, worauf bei Technik, Nachbarschaft und Verkehr zu achten ist und wo die Planung kippt.',
+        'Bei der Gelin Alma holt die Familie des Bräutigams die Braut mit Musik zu Hause ab. Danach gelten im Autokorso die normalen Verkehrsregeln: Hupen zum Feiern ist nicht erlaubt.',
       body: gelinAlmaDe,
       seo: {
-        metaTitle: 'Gelin alma: Brautabholung & Musik planen | DJ Veys',
+        metaTitle: 'Gelin Alma und Autokorso: Ablauf, Regeln | DJ Veys',
         metaDescription:
-          'Gelin alma bei der türkischen Hochzeit: typische Elemente der Brautabholung, Musik und Technik auf der Straße, Nachbarschaft, Checkliste und Stolperfallen.',
+          'Gelin Alma: So läuft die Abholung der Braut ab, welche Musik passt und was beim Hochzeitskorso mit Hupe und Warnblinker laut StVO gilt.',
       },
+      sources: [
+        { label: 'StVO § 16 (Warnzeichen)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__16.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 23 (Sonstige Pflichten beim Fahren)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__23.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 27 (Verbände)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__27.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 29 (Übermäßige Straßenbenutzung)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__29.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 30 (Umweltschutz)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__30.html', checkedAt: '2026-12-31' },
+        { label: 'Bußgeldkatalog-Verordnung, Anlage', url: 'https://www.gesetze-im-internet.de/bkatv_2013/anlage.html', checkedAt: '2026-12-31' },
+        { label: 'Polizei NRW: Exzesse bei Hochzeiten', url: 'https://polizei.nrw/artikel/nrw-polizei-geht-konsequent-gegen-exzesse-bei-hochzeiten-vor', checkedAt: '2026-12-31' },
+        { label: 'Stadt Stuttgart: Straßenmusikanten', url: 'https://www.stuttgart.de/organigramm/leistungen/strassenmusikanten', checkedAt: '2026-12-31' },
+        { label: 'Kulturdirektion Manisa: Bräuche und Traditionen (türkisch)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'gelin-alma-gelin-cikarma-muzik',
-      title: 'Gelin alma ve gelin çıkarma: akış, müzik ve organizasyon',
+      title: 'Gelin alma nasıl yapılır? Sıra, müzik ve düğün konvoyu kuralları',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Gelin alma, düğün gününün ilk büyük anıdır: konvoy, müzik, kırmızı kurdele, ayrılış. Bu rehber sık görülen unsurları, teknik, komşuluk ve trafikte nelere dikkat edileceğini ve planın nerede aksadığını gösteriyor.',
+        'Damat tarafı müzikle gelir, kuşak bağlanır, dua edilir ve gelin vedalaşıp çıkar. Konvoyda ise normal trafik kuralları geçerlidir: kutlama için korna ve dörtlü flaşör serbest değildir.',
       body: gelinAlmaTr,
       seo: {
-        metaTitle: 'Gelin Alma ve Gelin Çıkarma: Müzik, Akış | DJ Veys',
+        metaTitle: 'Gelin Alma: Sıra, Müzik, Konvoy Cezaları | DJ Veys',
         metaDescription:
-          'Türk düğününde gelin alma: sık görülen unsurlar, sokakta müzik ve teknik, komşuluk, kontrol listesi ve planlamada en sık yapılan hatalar.',
+          'Gelin alma nasıl yapılır? Kapıdaki sıra, hangi anda hangi müzik, davul zurna hazırlığı ve Almanya’da düğün konvoyunda korna ve ceza kuralları.',
       },
+      sources: [
+        { label: 'StVO § 16 (Warnzeichen)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__16.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 29 (Übermäßige Straßenbenutzung)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__29.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 30 (Umweltschutz)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__30.html', checkedAt: '2026-12-31' },
+        { label: 'Bußgeldkatalog-Verordnung, Anlage', url: 'https://www.gesetze-im-internet.de/bkatv_2013/anlage.html', checkedAt: '2026-12-31' },
+        { label: 'Polizei NRW: Hochzeitskonvois', url: 'https://polizei.nrw/artikel/nrw-polizei-geht-konsequent-gegen-exzesse-bei-hochzeiten-vor', checkedAt: '2026-12-31' },
+        { label: 'Stadt Stuttgart: Straßenmusikanten', url: 'https://www.stuttgart.de/organigramm/leistungen/strassenmusikanten', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'gelin-alma-brides-collection-guide',
-      title: "Gelin alma: the bride's collection at a Turkish wedding, and its music",
+      title: 'Gelin alma: collecting the bride, the music and the car convoy',
+      updatedAt: '2026-12-31',
       excerpt:
-        'The bride\'s collection is the first big moment of the wedding day: convoy, music, red ribbon, farewell. This guide shows what commonly belongs to it, what to watch for with equipment, neighbours and traffic, and where planning goes wrong.',
+        'At gelin alma the groom’s family collects the bride from home with music. Afterwards normal traffic rules apply to the convoy, and honking to celebrate is not allowed.',
       body: gelinAlmaEn,
       seo: {
-        metaTitle: "Gelin Alma: Bride's Collection & Music | DJ Veys",
+        metaTitle: 'Gelin Alma: Collecting the Bride, Music | DJ Veys',
         metaDescription:
-          "Gelin alma at a Turkish wedding: typical elements of the bride's collection, music and equipment on the street, neighbours, a checklist and common pitfalls.",
+          'Gelin alma explained: how the bride is collected, which music fits and what German road law says about horns and hazard lights in a wedding convoy.',
       },
+      sources: [
+        { label: 'German Road Traffic Regulations (StVO), section 16: warning signals', url: 'https://www.gesetze-im-internet.de/stvo_2013/__16.html', checkedAt: '2026-12-31' },
+        { label: 'StVO section 23: other duties of drivers', url: 'https://www.gesetze-im-internet.de/stvo_2013/__23.html', checkedAt: '2026-12-31' },
+        { label: 'StVO section 27: convoys', url: 'https://www.gesetze-im-internet.de/stvo_2013/__27.html', checkedAt: '2026-12-31' },
+        { label: 'StVO section 29: excessive use of the road', url: 'https://www.gesetze-im-internet.de/stvo_2013/__29.html', checkedAt: '2026-12-31' },
+        { label: 'StVO section 30: protection of the environment', url: 'https://www.gesetze-im-internet.de/stvo_2013/__30.html', checkedAt: '2026-12-31' },
+        { label: 'German schedule of traffic fines (BKatV, annex)', url: 'https://www.gesetze-im-internet.de/bkatv_2013/anlage.html', checkedAt: '2026-12-31' },
+        { label: 'North Rhine-Westphalia police: excesses at weddings (German)', url: 'https://polizei.nrw/artikel/nrw-polizei-geht-konsequent-gegen-exzesse-bei-hochzeiten-vor', checkedAt: '2026-12-31' },
+        { label: 'City of Stuttgart: street musicians (German)', url: 'https://www.stuttgart.de/organigramm/leistungen/strassenmusikanten', checkedAt: '2026-12-31' },
+        { label: 'Manisa Directorate of Culture: customs and traditions (Turkish)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'gelin-alma-recogida-de-la-novia',
-      title: 'Gelin alma: la recogida de la novia en una boda turca y su música',
+      title: 'Gelin alma: recogida de la novia, música y caravana de coches',
+      updatedAt: '2026-12-31',
       excerpt:
-        'La recogida de la novia es el primer gran momento del día de la boda: caravana, música, cinta roja y despedida. Esta guía muestra qué suele formar parte de ella, a qué prestar atención con el equipo, los vecinos y el tráfico, y dónde falla la planificación.',
+        'En el gelin alma, la familia del novio recoge a la novia en su casa con música. Después, en la caravana de coches rigen en Alemania las normas de tráfico de siempre: no está permitido tocar el claxon para celebrar.',
       body: gelinAlmaEs,
       seo: {
-        metaTitle: 'Gelin alma: la recogida de la novia y su música | DJ Veys',
+        metaTitle: 'Gelin alma: recogida de la novia y caravana | DJ Veys',
         metaDescription:
-          'Gelin alma: qué ocurre en la recogida de la novia y cómo organizar música, equipo, vecinos y tráfico, con lista de comprobación.',
+          'Gelin alma paso a paso, con la música de cada momento y lo que permite el reglamento de tráfico alemán en la caravana: claxon, intermitentes y multas.',
       },
+      sources: [
+        { label: 'Reglamento de circulación alemán (StVO), § 16: señales de advertencia', url: 'https://www.gesetze-im-internet.de/stvo_2013/__16.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 23: otras obligaciones al conducir', url: 'https://www.gesetze-im-internet.de/stvo_2013/__23.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 27: convoyes', url: 'https://www.gesetze-im-internet.de/stvo_2013/__27.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 29: uso excepcional de la vía', url: 'https://www.gesetze-im-internet.de/stvo_2013/__29.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 30: protección del medio ambiente', url: 'https://www.gesetze-im-internet.de/stvo_2013/__30.html', checkedAt: '2026-12-31' },
+        { label: 'Catálogo alemán de multas de tráfico (BKatV), anexo', url: 'https://www.gesetze-im-internet.de/bkatv_2013/anlage.html', checkedAt: '2026-12-31' },
+        { label: 'Policía de Renania del Norte-Westfalia: excesos en bodas (en alemán)', url: 'https://polizei.nrw/artikel/nrw-polizei-geht-konsequent-gegen-exzesse-bei-hochzeiten-vor', checkedAt: '2026-12-31' },
+        { label: 'Ciudad de Stuttgart: músicos callejeros (en alemán)', url: 'https://www.stuttgart.de/organigramm/leistungen/strassenmusikanten', checkedAt: '2026-12-31' },
+        { label: 'Dirección de Cultura de Manisa: costumbres y tradiciones (en turco)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'gelin-alma-aller-chercher-la-mariee',
-      title: 'Gelin alma : aller chercher la mariée lors d\'un mariage turc, et sa musique',
+      title: 'Gelin alma : déroulé, musique et règles du cortège en Allemagne',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Aller chercher la mariée est le premier grand moment de la journée du mariage : cortège, musique, ruban rouge, adieux. Ce guide montre ce qui en fait souvent partie, à quoi faire attention pour le matériel, les voisins et la circulation, et où la préparation échoue.',
+        'Lors de la gelin alma, la famille du marié vient chercher la mariée chez elle en musique. En Allemagne, le cortège qui suit respecte le code de la route : klaxonner pour fêter n’est pas permis.',
       body: gelinAlmaFr,
       seo: {
-        metaTitle: 'Gelin alma : aller chercher la mariée | DJ Veys',
+        metaTitle: 'Gelin alma et cortège de mariage : les règles | DJ Veys',
         metaDescription:
-          'Gelin alma : ce qui se passe quand on va chercher la mariée et comment organiser musique, matériel, voisins et circulation, avec check-list.',
+          'Gelin alma : comment on va chercher la mariée, quelle musique choisir et ce que le code de la route allemand dit du klaxon et des warnings.',
       },
+      sources: [
+        { label: 'Code de la route allemand (StVO), § 16 : signaux d’avertissement (en allemand)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__16.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 23 : autres obligations du conducteur (en allemand)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__23.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 27 : convois (en allemand)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__27.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 29 : usage excessif de la voie publique (en allemand)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__29.html', checkedAt: '2026-12-31' },
+        { label: 'StVO, § 30 : protection de l’environnement (en allemand)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__30.html', checkedAt: '2026-12-31' },
+        { label: 'Barème allemand des amendes routières, annexe (en allemand)', url: 'https://www.gesetze-im-internet.de/bkatv_2013/anlage.html', checkedAt: '2026-12-31' },
+        { label: 'Police de Rhénanie-du-Nord-Westphalie : excès lors de mariages (en allemand)', url: 'https://polizei.nrw/artikel/nrw-polizei-geht-konsequent-gegen-exzesse-bei-hochzeiten-vor', checkedAt: '2026-12-31' },
+        { label: 'Ville de Stuttgart : musiciens de rue (en allemand)', url: 'https://www.stuttgart.de/organigramm/leistungen/strassenmusikanten', checkedAt: '2026-12-31' },
+        { label: 'Direction de la culture de Manisa : coutumes et traditions (en turc)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'gelin-alma-de-bruid-ophalen',
-      title: 'Gelin alma: het ophalen van de bruid op een Turkse bruiloft, en de muziek erbij',
+      title: 'Gelin alma: de bruid ophalen, muziek en regels voor de trouwstoet',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Het ophalen van de bruid is het eerste grote moment van de trouwdag: stoet, muziek, rood lint, afscheid. Deze gids laat zien wat er vaak bij hoort, waar u op moet letten bij apparatuur, buren en verkeer, en waar de planning misgaat.',
+        'Bij de gelin alma haalt de familie van de bruidegom de bruid met muziek thuis op. Rijdt u daarna in Duitsland in stoet, dan gelden de gewone verkeersregels: toeteren uit feestvreugde mag niet.',
       body: gelinAlmaNl,
       seo: {
-        metaTitle: 'Gelin alma: de bruid ophalen en de muziek | DJ Veys',
+        metaTitle: 'Gelin alma en trouwstoet: verloop en regels | DJ Veys',
         metaDescription:
-          'Gelin alma: wat er gebeurt bij het ophalen van de bruid en hoe u muziek, apparatuur, buren en verkeer regelt, met checklist.',
+          'Gelin alma: zo verloopt het ophalen van de bruid, welke muziek past en wat in Duitsland voor de trouwstoet geldt bij claxon en alarmlichten.',
       },
+      sources: [
+        { label: 'Duits verkeersreglement StVO § 16 (waarschuwingssignalen)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__16.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 23 (overige plichten bij het rijden)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__23.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 27 (colonnes)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__27.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 29 (bovenmatig weggebruik)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__29.html', checkedAt: '2026-12-31' },
+        { label: 'StVO § 30 (milieubescherming)', url: 'https://www.gesetze-im-internet.de/stvo_2013/__30.html', checkedAt: '2026-12-31' },
+        { label: 'Duitse boetecatalogus (BKatV), bijlage', url: 'https://www.gesetze-im-internet.de/bkatv_2013/anlage.html', checkedAt: '2026-12-31' },
+        { label: 'Politie Noordrijn-Westfalen: uitwassen bij bruiloften', url: 'https://polizei.nrw/artikel/nrw-polizei-geht-konsequent-gegen-exzesse-bei-hochzeiten-vor', checkedAt: '2026-12-31' },
+        { label: 'Stad Stuttgart: straatmuzikanten', url: 'https://www.stuttgart.de/organigramm/leistungen/strassenmusikanten', checkedAt: '2026-12-31' },
+        { label: 'Cultuurdirectie Manisa: gebruiken en tradities (Turks)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

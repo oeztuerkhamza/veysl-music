@@ -19,16 +19,19 @@ import {
 import { site } from '@/content/site';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
+import { ProseSections } from '@/components/pages/prose-sections';
+import { HeroProof } from '@/components/cro/hero-proof';
 import { AnswerBlock } from '@/components/geo/answer-block';
 import { GuideLinks, GUIDE_LINKS_BY_PAGE } from '@/components/blog/guide-links';
 import { DestinationCityLinks } from '@/components/destination/destination-city-links';
-import { getDestinationCitiesByCountry } from '@/content/destination-cities';
+import { getDestinationCitiesByCountry, localizedCityName } from '@/content/destination-cities';
 
 interface PageProps {
   params: Promise<{ locale: Locale }>;
@@ -131,8 +134,14 @@ export default async function TurkishDjGermanyPage({ params }: PageProps) {
     <>
       <JsonLd data={jsonLd} />
 
-      <PageHero eyebrow={t('hero.eyebrow')} title={t('hero.title')} subtitle={t('hero.subtitle', statValues)}>
-        <p className="mt-4 text-sm text-ink-faint">{site.germanyCities.join(' · ')}</p>
+      <PageHero
+        eyebrow={t('hero.eyebrow')}
+        title={t('hero.title')}
+        subtitle={t('hero.subtitle', statValues)}
+        imageSlot="home.intro.portrait"
+      >
+        <p className="mt-4 text-sm text-ink-faint">{site.germanyCities.map((city) => localizedCityName(city, locale)).join(' · ')}</p>
+        <HeroProof locale={locale} />
       </PageHero>
 
       <Section>
@@ -165,6 +174,13 @@ export default async function TurkishDjGermanyPage({ params }: PageProps) {
           </ul>
         </Container>
       </Section>
+
+      <ProseSections
+        namespace="turkishDjDe"
+        locale={locale}
+        values={statValues}
+        images={{ 2: 'packages.essential.image' }}
+      />
 
       {/* Ballungsraum-Überblick als Text. Die Stadtseiten dazu
           (`/tuerkischer-dj/[stadt]`, Betreiber-Entscheidung 2026-10-16, siehe
@@ -246,6 +262,11 @@ export default async function TurkishDjGermanyPage({ params }: PageProps) {
           </Reveal>
         </Container>
       </Section>
+      <PageLanguages
+        locale={locale}
+        pathname="/tuerkischer-dj-deutschland"
+        availableLocales={TURKISH_DJ_SUPPORTED_LOCALES}
+      />
     </>
   );
 }

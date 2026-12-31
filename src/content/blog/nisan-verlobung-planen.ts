@@ -2,623 +2,625 @@ import type { BlogPost } from './types';
 
 /** Primary keyword (DE): "nişan ablauf" / "türkische verlobung feiern". */
 export const nisanDe = `
-## Der Nişan: wenn sich zwei Familien offiziell begegnen
+Ein Nişan ist die türkische Verlobungsfeier. Das Wort heißt übersetzt Zeichen: Zwei Menschen
+versprechen, einander zu heiraten, und beide Familien machen das mit einem Fest sichtbar.
 
-Der Nişan — die Verlobungsfeier — ist in türkischen und deutsch-türkischen Familien ein
-eigenes Fest und kein bloßer Vorspann zur Hochzeit. Er ist der Moment, in dem das Paar
-und beide Familien sich öffentlich zueinander bekennen. In Deutschland findet er je nach
-Familie Wochen oder Monate vor der Hochzeit statt, mal im kleinen Kreis zu Hause, mal im
-gemieteten Saal mit mehreren hundert Gästen. Wer ihn wie eine kleine Hochzeit plant,
-übersieht, was ihn ausmacht: Er ist ruhiger, persönlicher und stärker auf die Familien
-ausgerichtet.
+## Was bedeutet Nişan?
 
-## Was dem Nişan oft vorausgeht
+Das Wörterbuch des türkischen Sprachinstituts führt nişan auf ein persisches Wort zurück. Als erste
+Bedeutungen nennt es Spur und Anzeichen. Auch ein Orden und das Ziel beim Schießen heißen so. Im
+Alltag denken die meisten an die Verlobung, und wer verlobt ist, heißt nişanlı. Ohne das Häkchen
+unter dem s ist Nisan übrigens der Monat April.
 
-Viele Familien kennen vor dem Fest zwei Schritte, die je nach Region und Familie
-unterschiedlich ausfallen:
+## Was unterscheidet Söz, Nişan und Kına?
 
-- **Kız isteme** (um die Hand der Braut bitten): Die Familie des Bräutigams besucht die
-  Familie der Braut und bittet formell um ihre Hand. Bekannt ist der Brauch, dass der
-  Bräutigam dabei einen Kaffee serviert bekommt — gern mit Salz statt Zucker, als
-  freundlicher Test.
-- **Söz** (das Versprechen): Beide Familien einigen sich auf die Verbindung, manchmal in
-  einem eigenen kleinen Treffen, manchmal erst am Tag des Nişan.
+| Anlass | Wer kommt | Was passiert |
+|---|---|---|
+| Kız isteme | die engste Familie | Die Familie des Mannes hält um die Hand der Frau an, dazu gibt es Kaffee |
+| Söz | die Familie | Beide Seiten geben ihr Wort, manchmal schon mit einem schlichten Ring |
+| Nişan | Verwandte und Freunde | Ringe, rotes Band, Glückwünsche, Tanz |
+| Kına | oft vor allem Frauen | Henna am Abend vor der Hochzeit |
+| Düğün | alle | die Hochzeit im Saal |
 
-Nicht jede Familie hält sich an diese Schritte, und manche verbinden alles an einem
-einzigen Abend. Für die Planung heißt das: Früh klären, welche Teile in Ihrer Familie
-dazugehören und ob sie am selben Abend stattfinden sollen.
+Viele Familien legen zwei Schritte zusammen. In Deutschland sind Kız isteme und Söz oft ein einziger
+Abend.
 
-## Der typische Ablauf eines Nişan
+## Wie läuft die Ringzeremonie ab?
 
-Einen verbindlichen Plan gibt es nicht. Ein häufiges Gerüst sieht so aus:
+1. Das Paar steht vorn, die Eltern stellen sich daneben.
+2. Auf einem geschmückten Tablett liegen zwei Ringe, verbunden durch ein rotes Band, und eine
+   Schere.
+3. Ein älteres Familienmitglied steckt beiden die Ringe an und sagt ein paar persönliche Sätze.
+4. Das Band wird durchgeschnitten, alle klatschen.
+5. Das Paar küsst den Älteren die Hand, danach gratulieren die Gäste.
 
-1. **Empfang und Ankommen** — die Gäste werden begrüßt, im Hintergrund läuft ruhige Musik.
-2. **Einzug des Paares** — oft mit einem ausgewählten Lied und Klatschen im Takt.
-3. **Ansprache und Gebet** — ein älteres Familienmitglied spricht einige Worte, in manchen
-   Familien folgt ein kurzes Gebet.
-4. **Ringzeremonie** — die Ringe werden angesteckt, häufig von einem älteren
-   Familienmitglied. Oft verbindet ein rotes Band die beiden Ringe oder das Paar.
-5. **Glückwünsche und Takı** — die Gäste gratulieren und stecken dem Paar Geld oder
-   Goldschmuck an. Das dauert bei vielen Gästen länger als gedacht.
-6. **Essen, Torte, Fotos.**
-7. **Tanz** — vom ersten Tanz des Paares bis zum Halay in der Gruppe.
+So beschreibt es auch die Kulturdirektion der Provinz Manisa. In manchen Familien gehört ein kleiner
+Spaß dazu: Die Schere ist angeblich stumpf, bis der Bräutigam einen Schein drauflegt.
 
-Ringzeremonie und Takı sind die Momente, in denen Musik nicht im Vordergrund steht,
-sondern trägt. Genau dort entscheidet saubere Technik darüber, ob alle Anwesenden die
-Worte verstehen.
+Bis zur Hochzeit trägt man den Ring rechts, danach links. In Deutschland ist es meist umgekehrt.
 
-## Die Musik: ruhiger als bei der Hochzeit, aber nicht beiläufig
+## Beispiel: Nişan im Saal mit Uhrzeiten
 
-Der Nişan hat zwei Tempi: den getragenen Teil (Einzug, Ringe, Takı) und den feiernden.
-Für den ersten reichen gut gewählte, nicht zu laute Stücke. Wichtig ist, dass Ansprachen
-und Ringzeremonie verständlich bleiben: ein Funkmikrofon für alle, die sprechen, und
-eine Anlage, die den Raum nicht übersteuert. Für den zweiten Teil gilt dasselbe wie bei
-der Hochzeit: Wer tanzen soll, braucht ein vorbereitetes Repertoire aus türkischen und
-deutschen Stücken, abgestimmt auf die anwesenden Altersgruppen.
+| Uhrzeit | Programm | Musik |
+|---|---|---|
+| 17:00 | Gäste kommen an | leise, wenig Gesang |
+| 18:00 | Einzug des Paares | ein Lied, das beide aussuchen |
+| 18:10 | Begrüßung, Ringe, rotes Band | Stille, dann ein fröhliches Stück |
+| 18:25 | Glückwünsche und Takı | ruhig, ohne Gesang |
+| 19:15 | Essen | im Hintergrund |
+| 20:30 | Torte und Tanz zu zweit | nach Wunsch |
+| 20:45 | Halay und Tanz für alle | türkisch, kurdisch, deutsch |
+| 23:30 | letztes Lied | etwas, das alle kennen |
 
-## Checkliste für den Nişan
+Zu Hause mit 30 Gästen entfällt der Einzug oft. Dann reichen vier Stunden für alles.
 
-| Punkt | Frage, die geklärt sein sollte |
-|---|---|
-| Einzugslied | Welches Stück, wann genau, wie lange? |
-| Ringzeremonie | Wer spricht, wer steckt die Ringe an, kommt ein Gebet vor? |
-| Mikrofon | Wer braucht ein Funkmikrofon, und wer macht die Ansagen — auf Deutsch, Türkisch oder beidem? |
-| Takı-Moment | Wie viele Gäste, wie lange, welche ruhige Musik läuft dazu? |
-| Essen und Torte | Wann wird serviert, damit die Musik nicht gegen das Geschirr spielt? |
-| Tanzbeginn | Wer eröffnet, und ist ein Moment für Halay vorgesehen? |
-| Lautstärke und Zeit | Gilt im Saal oder in der Wohngegend eine Sperrzeit? |
-| Foto und Video | Gibt es Momente, in denen es bewusst still sein soll? |
+## Was zieht man an, was bringt man mit?
 
-## Häufige Stolperfallen
+Festlich, aber eine Stufe schlichter als zur Hochzeit. Weiß lassen Sie besser im Schrank, auch wenn
+die Braut am Nişan oft Farbe trägt.
 
-- **Ringzeremonie ohne Mikrofon.** In einem vollen Saal hört die hintere Hälfte der
-  Gäste nichts, und der wichtigste Moment des Abends geht an ihnen vorbei.
-- **Zu viele Programmpunkte.** Wer jeden Brauch einbaut, hat am Ende einen Abend ohne
-  Luft. Lieber drei Momente richtig als sieben im Vorbeigehen.
-- **Unklare Verantwortung für die Ansagen.** Wenn niemand zuständig ist, entsteht vor
-  jedem Programmpunkt eine Pause, in der alle zueinander schauen.
-- **Eine Sprache für ein gemischtes Publikum.** Bei deutsch-türkischen Gästelisten
-  verstehen nicht alle beide Sprachen gleich gut — zweisprachige Ansagen lösen das.
-- **Technik und Platz nicht vorab geprüft.** Strom, Aufbaufläche und Nachbarn sind im
-  Wohnzimmer und im Gemeindesaal oft die eigentlichen Engpässe.
+Eine Goldmünze oder ein Umschlag passen, wenn Takı geplant ist. Bei einer Feier in der Wohnung freut
+sich die Familie auch über Blumen, Pralinen oder Baklava. Unsicher? Die Geschwister des Paares
+wissen, was üblich ist.
 
-## Nişan und Hochzeit zusammen denken
+## Wer richtet den Nişan aus?
 
-Der Nişan muss nicht die kleine Version der Hochzeit sein, aber beide Abende dürfen
-einander kennen. Ein Lied, das beim Nişan zum ersten Mal gespielt wird, kann bei der
-Hochzeit wiederkehren. Und wer Kına Gecesi, Nişan und Hochzeit getrennt plant, sollte
-darauf achten, dass die Playlists nicht dreimal dasselbe erzählen. Einen Überblick über
-den Gesamtablauf gibt der Guide zur türkischen Hochzeit in Deutschland.
+Traditionell die Familie der Frau, so ist es für Manisa und Sinop beschrieben. Heute teilen viele
+die Kosten, oder das Paar zahlt selbst. Klären Sie das vor der Gästeliste, sonst plant jede Seite
+für sich.
 
-## Wie viel Zeit einplanen?
+## Braucht ein Nişan einen DJ?
 
-Als grobe Orientierung, die je nach Familie stark abweicht: Empfang und Ankommen eine
-knappe Stunde, Einzug und Ringzeremonie zwischen 20 und 40 Minuten, Glückwünsche und
-Takı je nach Gästezahl noch einmal so lange, danach Essen und der Tanzteil. Planen Sie
-Puffer ein — Rituale mit vielen Beteiligten laufen fast immer länger als geplant.
+In der Wohnung genügt eine vorbereitete Playlist. In einem gemieteten Raum lohnt sich Technik: Ohne
+Funkmikrofon hört der hintere Tisch nicht, was beim Anstecken gesagt wird. Halay braucht außerdem
+jemanden, der ein Stück verlängert, solange die Reihe wächst.
 
-## Fazit
+DJ Veys spielt auch auf Verlobungen und sagt auf Türkisch, Deutsch und Englisch an.
 
-Ein guter Nişan lebt von wenigen Momenten, die gut vorbereitet sind: ein Einzug, der
-trägt, eine Ringzeremonie, die alle verstehen, und ein Übergang in den Tanz, der nicht
-im Nichts beginnt. Wer diese drei Punkte vorab mit DJ oder Moderation abspricht, hat den
-größten Teil der Planung erledigt. DJ Veys begleitet auch Verlobungen und
-Henna-Abende und moderiert auf Deutsch, Türkisch und Englisch. Für die Abstimmung
-von Musik und Ablauf lohnt sich eine unverbindliche Anfrage für Ihr Datum.
+## Checkliste für die Planung
+
+- Wer steckt die Ringe an, wer spricht, wie lange?
+- Tablett, Band und Schere liegen bereit
+- Funkmikrofon ist getestet
+- Einzugslied ist als Link verschickt
+- Takı: Werden Namen angesagt?
+- Ansagen in einer oder zwei Sprachen
+- Ende der Musik steht im Mietvertrag
+- Wer fotografiert, kennt die Uhrzeit der Ringe
+
+## Häufige Fragen
+
+### Wie lange vor der Hochzeit feiert man Nişan?
+
+Meist einige Monate, manchmal ein Jahr. Eine Regel gibt es nicht. Wer im Sommer heiraten will, sucht
+den Saal am besten gleich nach der Verlobung.
+
+### Ist ein Nişan religiös?
+
+Er ist vor allem ein Familienbrauch. Manche sprechen beim Anstecken ein kurzes Gebet. Die religiöse
+Trauung ist etwas Eigenes, auch wenn einige Familien beides auf einen Tag legen.
+
+### Kann man Nişan und Kına zusammen feiern?
+
+Ja, das kommt vor, wenn Verwandte weit anreisen. Zuerst die Ringe, dann ein Kleiderwechsel, dann das
+Henna. Planen Sie dafür eine Stunde mehr ein.
 `.trim();
 
 export const nisanTr = `
-## Nişan: iki ailenin resmen bir araya geldiği gün
+Nişanın kalbi birkaç dakikalık bir andır: Aileden bir büyük yüzükleri takar, bir iki söz söyler ve
+aradaki kırmızı kurdeleyi keser. Gerisi, yani yer, yemek, müzik ve misafir sayısı size kalmıştır.
 
-Nişan, Türk ve Alman-Türk ailelerinde düğünün basit bir öncesi değil, kendi başına bir
-kutlamadır. Çiftin ve iki ailenin birbirine açıkça bağlandığı andır. Almanya'da aileye
-göre düğünden haftalar ya da aylar önce yapılır; bazen evde dar bir çevreyle, bazen
-kiralanan bir salonda yüzlerce misafirle. Nişanı küçük bir düğün gibi planlayan, onu asıl
-özel kılan şeyi gözden kaçırır: Nişan daha sakin, daha kişisel ve ailelere daha fazla
-odaklıdır.
+## İsteme, söz ve nişan arasında ne fark var?
 
-## Nişandan önce çoğu zaman ne olur?
+| Adım | Kimler olur | Ne yapılır |
+|---|---|---|
+| İsteme | iki tarafın yakın ailesi | Damat tarafı kızı ister, kahve içilir |
+| Söz | aile arasında | Karar kesinleşir, bazen ilk yüzük burada takılır |
+| Nişan | akrabalar ve arkadaşlar | Yüzükler takılır, kurdele kesilir, takı ve eğlence olur |
 
-Pek çok ailede kutlamadan önce, bölgeye ve aileye göre değişen iki adım vardır:
+Almanya’daki birçok aile söz ile istemeyi aynı akşam yapar, bazıları üçünü birden birleştirir. Hangi
+adımların ayrı olacağını önce iki aile konuşsun. Davetli listesi ve yer ona göre çıkar.
 
-- **Kız isteme:** Damadın ailesi kızın ailesini ziyaret eder ve resmen kızı ister. Bu
-  sırada damada, şakayla şeker yerine tuzlu kahve ikram edilmesi sık bilinen bir
-  gelenektir.
-- **Söz:** İki aile birleşme konusunda anlaşır; bazen ayrı küçük bir görüşmede, bazen
-  doğrudan nişan gününde.
+## Nişan akışı: evde ve salonda
 
-Her aile bu adımlara uymaz, bazıları hepsini tek bir akşamda birleştirir. Planlama için
-anlamı şu: Kendi ailenizde hangi adımların yer aldığını ve hepsinin aynı akşam yapılıp
-yapılmayacağını erkenden netleştirin.
+Saatler örnektir.
 
-## Tipik nişan akışı
+| Evde, 30 kişi | Salonda, 150 kişi | Ne olur |
+|---|---|---|
+| 16:00 | 17:00 | Misafirler gelir, ikram |
+| 17:00 | 18:00 | Çift girer, hoş geldiniz sözü |
+| 17:10 | 18:10 | Yüzükler takılır, kurdele kesilir |
+| 17:20 | 18:20 | Tebrikler ve takı |
+| 18:00 | 19:15 | Yemek ya da ikram |
+| 19:00 | 20:30 | Pasta |
+| 19:15 | 20:45 | Dans ve halay |
+| 21:30 | 23:30 | Kapanış |
 
-Bağlayıcı bir plan yoktur. Sık görülen bir iskelet şöyledir:
+Takı salonda daha uzun sürer. Misafir sayısı iki katına çıkarsa bu bölüme de iki kat süre yazın.
 
-1. **Karşılama** — misafirler karşılanır, arkada sakin bir müzik çalar.
-2. **Çiftin girişi** — çoğu zaman seçilmiş bir şarkıyla ve alkışla.
-3. **Konuşma ve dua** — aileden büyük biri birkaç söz söyler, bazı ailelerde kısa bir dua
-   edilir.
-4. **Yüzük töreni** — yüzükler takılır, çoğu zaman aileden büyük biri takar. Sıklıkla
-   yüzükleri ya da çifti kırmızı bir kurdele birbirine bağlar.
-5. **Tebrikler ve takı** — misafirler tebrik eder, çifte para ya da altın takar. Çok
-   misafir varsa düşünülenden uzun sürer.
-6. **Yemek, pasta, fotoğraflar.**
-7. **Dans** — çiftin ilk dansından grup halayına kadar.
+## Yüzükleri kim takar, ne söylenir?
 
-Yüzük töreni ve takı, müziğin ön planda olmadığı, ama taşıyıcı olduğu anlardır. İşte
-burada temiz bir ses sistemi, herkesin sözleri duyup duymayacağını belirler.
+Manisa’nın gelenek sayfasında tarif edildiği gibi, yüzükleri çoğu yerde bir büyük takar ve kurdeleyi
+keser. Dede, dayı, amca ya da ailenin saydığı biri olabilir. İki üç dakikalık bir konuşma yeter:
+kısa bir teşekkür, hayır dua, sonra yüzükler.
 
-## Müzik: düğünden daha sakin, ama gelişigüzel değil
+Bazı ailelerde makas bir türlü “kesmez” ve damat tarafından bahşiş istenir. Bunu yapacaksanız makası
+tutacak kişiye önceden söyleyin.
 
-Nişanın iki temposu vardır: ağırbaşlı kısım (giriş, yüzükler, takı) ve kutlama kısmı.
-Birincisi için iyi seçilmiş, çok yüksek olmayan parçalar yeterlidir. Önemli olan,
-konuşmaların ve yüzük töreninin anlaşılır kalmasıdır: konuşanların hepsi için telsiz
-mikrofon ve salonu bozmayan bir ses sistemi. İkinci kısımda düğündeki kural geçerlidir:
-Dans etmesi istenen misafirlerin, katılan yaş gruplarına göre hazırlanmış Türkçe ve
-Almanca bir repertuvara ihtiyacı vardır.
+Tepside şunlar hazır olsun: iki yüzük, bağlı kurdele, makas ve kurdele kopyası. Yüzükler Türk
+geleneğinde nişanda sağ ele takılır, nikâhtan sonra sola geçer. Almanlarda çoğu zaman tersidir.
+Karma ailelerde bu soru mutlaka gelir.
 
-## Nişan için kontrol listesi
+## Nişanda müzik nasıl olmalı?
 
-| Konu | Netleşmesi gereken soru |
-|---|---|
-| Giriş şarkısı | Hangi parça, tam olarak ne zaman, ne kadar sürecek? |
-| Yüzük töreni | Kim konuşacak, yüzükleri kim takacak, dua olacak mı? |
-| Mikrofon | Kimin telsiz mikrofona ihtiyacı var, anonsları kim yapacak: Almanca, Türkçe ya da ikisi birden? |
-| Takı anı | Kaç misafir, ne kadar sürer, arkada hangi sakin müzik çalar? |
-| Yemek ve pasta | Müzik tabak sesine karşı çalmasın diye servis ne zaman yapılır? |
-| Dansın başlaması | Kim açar, halay için bir an öngörülmüş mü? |
-| Ses düzeyi ve saat | Salonda ya da konut bölgesinde kapanış saati kuralı var mı? |
-| Fotoğraf ve video | Bilinçli olarak sessiz kalınması gereken anlar var mı? |
+- **Karşılamada** alçak sesli türkü ya da akustik parçalar.
+- **Girişte** çiftin seçtiği bir şarkı, bir iki dakika.
+- **Konuşma ve yüzükte** müzik susar. Kurdele kesilince alkışla birlikte neşeli bir parça girer.
+- **Takıda** sözsüz ve sakin parçalar, çünkü isimler okunur.
+- **Yemekten sonra** ilk dans, ardından halay ve pop.
 
-## Sık yapılan hatalar
+30 kişilik bir ev nişanında iyi hazırlanmış bir çalma listesi iş görür. Salonda konuşma yapılacaksa
+telsiz mikrofon gerekir. Arka masalar yüzük anını duymazsa gecenin en önemli bölümünü kaçırmış olur.
 
-- **Mikrofonsuz yüzük töreni.** Dolu bir salonda arka sıradaki misafirler hiçbir şey
-  duymaz; akşamın en önemli anı onlar için kaybolur.
-- **Çok fazla program maddesi.** Her geleneği eklemek, nefes alınmayan bir akşam demektir.
-  Yedisini aceleyle değil, üçünü doğru yapmak daha iyidir.
-- **Anonslardan kimin sorumlu olduğu belli değil.** Kimse sorumlu değilse, her program
-  maddesinden önce herkesin birbirine baktığı bir boşluk oluşur.
-- **Karışık misafir listesine tek dil.** Alman-Türk misafir listelerinde herkes iki dili
-  aynı derecede anlamaz; iki dilli anonslar bunu çözer.
-- **Teknik ve mekân önceden kontrol edilmedi.** Elektrik, kurulum alanı ve komşular
-  evde de, dernek salonunda da çoğu zaman asıl darboğazdır.
+## Evde nişan yapıyorsanız
 
-## Nişan ve düğünü birlikte düşünmek
+- Komşulara birkaç gün önce haber verin ve bitiş saatini yazın.
+- Saat 22’den sonra müziği oda sesine indirin. Almanya’da gece sessizliği çoğu şehirde bu saatte
+  başlar.
+- Halay için bir oda ya da avluda yer açın.
+- Park yerini önceden düşünün, arabalar aynı anda gelir.
 
-Nişan, düğünün küçük bir kopyası olmak zorunda değil, ama iki akşam birbirini tanıyabilir.
-Nişanda ilk kez çalan bir şarkı düğünde yeniden gelebilir. Kına gecesi, nişan ve düğünü
-ayrı planlayanların, çalma listelerinin üç kez aynı şeyi anlatmamasına dikkat etmesi
-gerekir. Genel akış için Almanya'daki Türk düğünü rehberine göz atabilirsiniz.
+## Salonda nişan için kontrol listesi
 
-## Ne kadar zaman ayırmalı?
+- Yüzükleri takacak ve konuşacak kişi belli
+- Telsiz mikrofon denendi
+- Giriş şarkısının bağlantısı DJ’e gitti
+- Anons dili kararlaştırıldı: Türkçe, Almanca ya da ikisi
+- Takılanlar okunacak mı, iki aile de biliyor
+- Pasta saatini mutfak biliyor
+- Salonun müzik bitiş saati sözleşmede yazıyor
+- Fotoğrafçı yüzük anının saatini biliyor
 
-Aileden aileye çok değişen kaba bir yönlendirme: karşılama bir saate yakın, giriş ve yüzük
-töreni 20 ile 40 dakika, tebrikler ve takı misafir sayısına göre bir o kadar daha, ardından
-yemek ve dans kısmı. Pay bırakın: Çok kişinin katıldığı ritüeller neredeyse her zaman
-planlanandan uzun sürer.
+DJ Veys nişanlarda da çalıyor ve anonsları Türkçe, Almanca ya da İngilizce yapıyor.
 
-## Sonuç
+## Sık sorulanlar
 
-İyi bir nişan, iyi hazırlanmış birkaç ana dayanır: taşıyıcı bir giriş, herkesin anladığı
-bir yüzük töreni ve boşluktan başlamayan bir dansa geçiş. Bu üç noktayı DJ ya da sunucuyla
-önceden konuşan, planlamanın büyük kısmını bitirmiştir. DJ Veys nişan ve kına gecelerine de
-eşlik eder, Almanca, Türkçe ve İngilizce sunum yapar. Müzik ve akışın uyumlanması için
-tarihiniz hakkında bağlayıcı olmayan bir talep göndermeniz yeterli.
+### Nişanı kız tarafı mı yapar?
+
+Geleneksel olarak nişan kız evinde olur, Manisa ve Sinop’un sayfalarında da böyle anlatılır. Bugün
+birçok aile masrafı paylaşıyor. Bunu istemeden hemen sonra açıkça konuşmak iki tarafı da rahatlatır.
+
+### Nişan ile düğün arasında ne kadar zaman olmalı?
+
+Kural yok. Yaz cumartesileri için salon ve DJ 12 ile 18 ay önceden sorulduğundan, tarihi nişandan
+hemen sonra aramaya başlamak iyi olur.
+
+### Nişanda gelin ne giyer?
+
+Çoğu zaman renkli, düğünden daha sade bir abiye. Beyazı düğüne saklayanlar çoktur, ama bağlayıcı bir
+kural değildir.
 `.trim();
 
 export const nisanEn = `
-## The nişan: when two families meet officially
+A nişan is the Turkish engagement party. The word means sign: two people promise to marry, and both
+families make that promise visible with a celebration.
 
-The nişan — the engagement celebration — is a celebration in its own right in Turkish and
-German-Turkish families, not just a prelude to the wedding. It is the moment the couple
-and both families publicly commit to one another. In Germany it takes place weeks or
-months before the wedding depending on the family, sometimes at home with a small circle,
-sometimes in a hired hall with several hundred guests. Planning it like a small wedding
-misses what defines it: it is calmer, more personal and more focused on the families.
+## What does nişan mean?
 
-## What often comes before the nişan
+The dictionary of the Turkish Language Association traces nişan back to Persian. Its first meanings
+are trace and sign. A medal and the target you aim at share the name. In everyday life most people
+think of the engagement, and someone who is engaged is nişanlı.
 
-Many families know two steps ahead of the celebration, which vary by region and family:
+Mind the little hook under the s. Without it, nisan is the Turkish word for April.
 
-- **Kız isteme** (asking for the bride's hand): the groom's family visits the bride's
-  family and formally asks for her hand. A well-known custom is serving the groom coffee
-  with salt instead of sugar, as a friendly test.
-- **Söz** (the promise): the two families agree on the union, sometimes in a small
-  meeting of its own, sometimes only on the day of the nişan.
+## Söz, nişan, kına and wedding: what is the difference?
 
-Not every family follows these steps, and some combine everything into one evening. For
-planning, that means: clarify early which parts belong in your family and whether they
-should happen on the same evening.
+| Occasion | Who comes | What happens |
+|---|---|---|
+| Kız isteme | closest family | His family asks for her hand over coffee |
+| Söz | family | Both sides give their word, sometimes with a plain ring |
+| Nişan | relatives and friends | Rings, red ribbon, congratulations, dancing |
+| Kına | often mostly women | Henna on the evening before the wedding |
+| Düğün | everyone | The wedding in the hall |
 
-## The typical running order of a nişan
+Not every family keeps the steps apart. Kız isteme and söz often happen on the same evening.
 
-There is no binding plan. A common outline looks like this:
+## How does the ring ceremony work?
 
-1. **Welcome and arrival** — guests are greeted, quiet music plays in the background.
-2. **The couple's entrance** — often with a chosen song and clapping in time.
-3. **Speech and prayer** — an older family member says a few words, and in some families
-   a short prayer follows.
-4. **Ring ceremony** — the rings are put on, often by an older family member. A red
-   ribbon frequently links the two rings or the couple.
-5. **Congratulations and takı** — guests congratulate the couple and pin money or gold
-   jewellery on them. With many guests this takes longer than expected.
-6. **Food, cake, photos.**
-7. **Dancing** — from the couple's first dance to group halay.
+1. The couple stand at the front with their parents beside them.
+2. A decorated tray holds two rings tied together with a red ribbon, and a pair of scissors.
+3. An older relative puts the rings on and says a few personal words.
+4. The ribbon is cut and everyone claps.
+5. The couple kiss the elders’ hands, then the guests congratulate them.
 
-The ring ceremony and takı are the moments where music is not in the foreground but
-carries the room. That is exactly where clean sound decides whether everyone present can
-hear the words.
+The cultural directorate in Manisa describes the custom in the same way. Some families add a joke:
+the scissors refuse to cut until the groom adds a banknote.
 
-## The music: calmer than at the wedding, but not incidental
+The ring stays on the right hand until the wedding and then moves to the left.
 
-The nişan has two tempos: the dignified part (entrance, rings, takı) and the celebrating
-part. For the first, well-chosen pieces that are not too loud are enough. What matters is
-that speeches and the ring ceremony stay audible: a wireless microphone for everyone who
-speaks and a system that does not overdrive the room. For the second part the same applies
-as at the wedding: people who are meant to dance need a prepared repertoire of Turkish and
-German pieces, matched to the age groups present.
+## A sample nişan timeline
 
-## Checklist for the nişan
+This example is for a hall. At home there is often no formal entrance, and four hours are plenty.
 
-| Item | Question to settle |
-|---|---|
-| Entrance song | Which piece, exactly when, how long? |
-| Ring ceremony | Who speaks, who puts the rings on, is there a prayer? |
-| Microphone | Who needs a wireless microphone, and who makes the announcements — in German, Turkish or both? |
-| Takı moment | How many guests, how long, what quiet music plays during it? |
-| Food and cake | When is it served so the music does not compete with the plates? |
-| Start of dancing | Who opens, and is a halay moment planned? |
-| Volume and time | Is there a curfew in the hall or the residential area? |
-| Photo and video | Are there moments that should deliberately be quiet? |
+| Time | Programme | Music |
+|---|---|---|
+| 17:00 | Guests arrive | quiet, few vocals |
+| 18:00 | The couple walk in | a song they choose |
+| 18:10 | Welcome, rings, red ribbon | silence, then something cheerful |
+| 18:25 | Congratulations and takı | calm and instrumental |
+| 19:15 | Dinner | in the background |
+| 20:30 | Cake and the couple’s dance | their choice |
+| 20:45 | Halay and dancing for all | Turkish, Kurdish, international |
+| 23:30 | Last song | one that everybody knows |
 
-## Common pitfalls
+Takı is the moment when guests give gold or money. Halay is the line dance with linked hands or
+little fingers.
 
-- **A ring ceremony without a microphone.** In a full hall the back half of the guests
-  hears nothing, and the most important moment of the evening passes them by.
-- **Too many items.** Including every custom leaves an evening with no room to breathe.
-  Three moments done properly beat seven rushed ones.
-- **Unclear responsibility for announcements.** If nobody is in charge, a pause appears
-  before every item in which everyone looks at everyone else.
-- **One language for a mixed audience.** On German-Turkish guest lists not everyone
-  understands both languages equally well — bilingual announcements solve that.
-- **Technology and space not checked in advance.** Power, setup space and neighbours are
-  often the real bottlenecks, in a living room and in a community hall alike.
+## What should guests wear and bring?
 
-## Thinking nişan and wedding together
+Dress up, but one step below a wedding. Leave white at home, even though the bride often wears
+colour at her nişan.
 
-The nişan does not have to be the small version of the wedding, but the two evenings can
-know each other. A song heard for the first time at the nişan can return at the wedding.
-And anyone planning kına gecesi, nişan and wedding separately should make sure the
-playlists do not tell the same story three times. The guide to the Turkish wedding in
-Germany gives an overview of the whole sequence.
+A gold coin or an envelope is right if there is a takı. For a party at home, flowers, chocolates or
+baklava are welcome too. If you are unsure, ask a brother or sister of the couple.
 
-## How much time to allow
+## Who hosts and who pays?
 
-As a rough guide that varies a lot between families: welcome and arrival just under an
-hour, entrance and ring ceremony 20 to 40 minutes, congratulations and takı about as long
-again depending on the number of guests, then the meal and the dancing. Build in a buffer —
-rituals with many participants almost always run longer than planned.
+By tradition, her family. The pages from Manisa and Sinop both say so. Today many families share the
+cost, or the couple pay for it themselves. Talk about it before anyone writes a guest list.
 
-## Conclusion
+## Playlist or DJ?
 
-A good nişan lives on a few well-prepared moments: an entrance that carries, a ring
-ceremony everyone can follow, and a transition into dancing that does not start from
-nothing. Anyone who agrees these three points with the DJ or host in advance has done most
-of the planning. DJ Veys also accompanies engagements and henna nights and hosts in German,
-Turkish and English. For coordinating music and running order, a free enquiry for your date
-is a good next step.
+At home, a good playlist will do. In a hired room you need a wireless microphone, or the back table
+will miss the best moment. Halay also needs somebody who keeps a track going while the line is still
+growing.
+
+DJ Veys is based in Stuttgart and plays at engagement parties as well as weddings. He hosts in
+Turkish, German and English.
+
+## Checklist
+
+- Who puts the rings on, and who speaks?
+- Tray, ribbon and scissors are ready
+- Wireless microphone tested
+- Entrance song sent to the DJ
+- Takı: will names be read out?
+- Language of the announcements
+- What time does the music have to stop?
+
+## Frequently asked questions
+
+### How long before the wedding is the nişan?
+
+Usually a few months, sometimes a year. There is no fixed rule.
+
+### Is a nişan religious?
+
+It is mainly a family custom. Some families say a short prayer as the rings go on. The religious
+marriage is a separate step.
+
+### Do non-Turkish guests need to know the dances?
+
+No. Join the end of the halay line, copy the person next to you and enjoy it. Nobody counts your
+steps.
 `.trim();
 
 export const nisanEs = `
-## El nişan: cuando dos familias se encuentran oficialmente
+El nişan es la fiesta de compromiso turca. La palabra quiere decir señal: dos personas se prometen
+matrimonio y sus familias lo hacen visible con una celebración.
 
-El nişan, la celebración del compromiso, es en las familias turcas y germano-turcas una
-celebración propia y no solo un preludio de la boda. Es el momento en que la pareja y ambas
-familias se comprometen públicamente. En Alemania se celebra semanas o meses antes de la boda,
-según la familia, unas veces en casa con un círculo reducido y otras en un salón alquilado con
-varios cientos de invitados. Planificarlo como una boda pequeña pasa por alto lo que lo define:
-es más tranquilo, más personal y está más centrado en las familias.
+## ¿Qué significa nişan?
 
-## Lo que suele preceder al nişan
+Según el diccionario de la Asociación de la Lengua Turca, nişan viene del persa. Sus primeros
+significados son huella e indicio. También se llama así a una condecoración y al blanco al que se
+dispara. En la vida diaria casi todos piensan en el compromiso, y quien está prometido es nişanlı.
 
-Muchas familias conocen dos pasos previos a la celebración, que varían según la región y la
-familia:
+Fíjense en la cedilla de la s. Sin ella, nisan es el mes de abril en turco.
 
-- **Kız isteme** (pedir la mano de la novia): la familia del novio visita a la familia de la novia
-  y pide formalmente su mano. Una costumbre conocida es servir al novio un café con sal en lugar
-  de azúcar, como prueba amistosa.
-- **Söz** (la promesa): las dos familias acuerdan la unión, a veces en un pequeño encuentro propio
-  y a veces solo el mismo día del nişan.
+## Söz, nişan, kına y boda: diferencias
 
-No todas las familias siguen estos pasos, y algunas lo reúnen todo en una sola velada. Para la
-planificación significa: aclarar pronto qué partes forman parte de su familia y si deben
-celebrarse la misma noche.
+| Momento | Quién asiste | Qué ocurre |
+|---|---|---|
+| Kız isteme | la familia más cercana | La familia de él pide la mano de ella mientras se toma café |
+| Söz | la familia | Las dos partes dan su palabra, a veces con un anillo sencillo |
+| Nişan | familiares y amigos | Anillos, cinta roja, felicitaciones y baile |
+| Kına | a menudo sobre todo mujeres | Henna la noche antes de la boda |
+| Düğün | todos | La boda en el salón |
 
-## El programa típico de un nişan
+No todas las familias celebran cada paso por separado. Es frecuente unir la petición de mano y el
+söz en una misma tarde.
 
-No existe un plan obligatorio. Un esquema habitual es el siguiente:
+## ¿Cómo es la ceremonia de los anillos?
 
-1. **Recibimiento y llegada**: se saluda a los invitados y suena música tranquila de fondo.
-2. **La entrada de la pareja**: a menudo con una canción elegida y palmas al compás.
-3. **Discurso y oración**: un familiar de mayor edad dice unas palabras y, en algunas familias,
-   sigue una breve oración.
-4. **Ceremonia de los anillos**: se colocan los anillos, a menudo a cargo de un familiar de mayor
-   edad. Con frecuencia, una cinta roja une los dos anillos o a la pareja.
-5. **Felicitaciones y takı**: los invitados felicitan a la pareja y les prenden dinero o joyas de
-   oro. Con muchos invitados, esto dura más de lo esperado.
-6. **Comida, tarta y fotos.**
-7. **Baile**: desde el primer baile de la pareja hasta el halay en grupo.
+1. La pareja se coloca delante, con los padres al lado.
+2. En una bandeja decorada hay dos anillos unidos por una cinta roja y unas tijeras.
+3. Una persona mayor de la familia pone los anillos y dice unas palabras.
+4. Se corta la cinta y todos aplauden.
+5. La pareja besa la mano a los mayores y los invitados felicitan.
 
-La ceremonia de los anillos y el takı son los momentos en los que la música no está en primer
-plano, pero sostiene la sala. Justo ahí, un sonido limpio decide si todos los presentes pueden
-oír las palabras.
+La dirección de cultura de Manisa describe la costumbre de la misma forma. En algunas casas hay una
+broma: las tijeras no cortan hasta que el novio añade un billete.
 
-## La música: más tranquila que en la boda, pero no accesoria
+El anillo se lleva en la mano derecha hasta la boda y después pasa a la izquierda.
 
-El nişan tiene dos tempos: la parte solemne (entrada, anillos, takı) y la parte festiva. Para la
-primera bastan piezas bien elegidas y no demasiado fuertes. Lo importante es que los discursos y
-la ceremonia de los anillos sigan siendo audibles: un micrófono inalámbrico para todos los que
-hablan y un sistema que no sature la sala. Para la segunda parte vale lo mismo que en la boda:
-quien deba bailar necesita un repertorio preparado de piezas turcas y alemanas, adaptado a los
-grupos de edad presentes.
+## Programa de un nişan con horas
 
-## Lista de comprobación para el nişan
+Es un ejemplo para un salón. En casa suele faltar la entrada y bastan cuatro horas.
 
-| Punto | Cuestión que aclarar |
-|---|---|
-| Canción de entrada | ¿Qué pieza, en qué momento exacto, cuánta duración? |
-| Ceremonia de los anillos | ¿Quién habla, quién coloca los anillos, hay oración? |
-| Micrófono | ¿Quién necesita un micrófono inalámbrico y quién hace los avisos: en alemán, en turco o en ambos? |
-| Momento del takı | ¿Cuántos invitados, cuánto tiempo, qué música tranquila suena mientras tanto? |
-| Comida y tarta | ¿Cuándo se sirve, para que la música no compita con los platos? |
-| Inicio del baile | ¿Quién abre y está previsto un momento de halay? |
-| Volumen y horario | ¿Hay horario de silencio en el salón o en la zona residencial? |
-| Foto y vídeo | ¿Hay momentos que deban ser deliberadamente silenciosos? |
+| Hora | Programa | Música |
+|---|---|---|
+| 17:00 | Llegan los invitados | suave, con poca voz |
+| 18:00 | Entrada de la pareja | una canción elegida por ellos |
+| 18:10 | Bienvenida, anillos y cinta roja | silencio y luego algo alegre |
+| 18:25 | Felicitaciones y takı | tranquila, instrumental |
+| 19:15 | Cena | de fondo |
+| 20:30 | Tarta y baile de la pareja | a su gusto |
+| 20:45 | Halay y baile para todos | turca, kurda e internacional |
+| 23:30 | Última canción | una que todos conozcan |
 
-## Escollos frecuentes
+El takı es el momento en que los invitados entregan oro o dinero. El halay es el baile en fila, con
+las manos unidas.
 
-- **Una ceremonia de los anillos sin micrófono.** En un salón lleno, la mitad trasera de los
-  invitados no oye nada, y el momento más importante de la noche pasa de largo para ellos.
-- **Demasiados puntos.** Incluir todas las costumbres deja una noche sin respiro. Tres momentos
-  bien hechos valen más que siete apresurados.
-- **Responsabilidad poco clara de los avisos.** Si nadie se encarga, aparece antes de cada punto
-  una pausa en la que todos se miran entre sí.
-- **Un solo idioma para un público mixto.** En listas de invitados germano-turcas, no todos
-  entienden igual de bien ambos idiomas; los avisos bilingües lo resuelven.
-- **Técnica y espacio sin comprobar de antemano.** La electricidad, el espacio de montaje y los
-  vecinos suelen ser los verdaderos cuellos de botella, tanto en un salón de casa como en un
-  salón municipal.
+## ¿Qué ponerse y qué llevar?
 
-## Pensar el nişan y la boda juntos
+Ropa de fiesta, un poco más sencilla que para una boda. Eviten el blanco, aunque la novia suele
+vestir de color en su nişan.
 
-El nişan no tiene por qué ser la versión pequeña de la boda, pero las dos noches pueden
-conocerse. Una canción que se oye por primera vez en el nişan puede volver en la boda. Y quien
-planifica por separado la kına gecesi, el nişan y la boda debería asegurarse de que las listas no
-cuenten tres veces la misma historia. La guía sobre la boda turca en Alemania ofrece una visión
-general de toda la secuencia.
+Si hay takı, lo habitual es una moneda de oro o un sobre. Si la fiesta es en casa, también gustan
+las flores, los bombones o el baklava. En caso de duda, pregunten a un hermano o a una hermana de la
+pareja.
 
-## Cuánto tiempo prever
+## ¿Quién lo organiza y quién lo paga?
 
-Como orientación, que varía mucho de una familia a otra: el recibimiento y la llegada, algo
-menos de una hora; la entrada y la ceremonia de los anillos, de 20 a 40 minutos; las
-felicitaciones y el takı, aproximadamente otro tanto según el número de invitados; y después la
-comida y el baile. Prevea un margen: los rituales con muchos participantes casi siempre duran
-más de lo previsto.
+Tradicionalmente, la familia de ella. Así consta en las páginas de Manisa y Sinop. Hoy muchas
+familias comparten los gastos o paga la propia pareja. Conviene hablarlo antes de hacer la lista de
+invitados.
 
-## Conclusión
+## ¿Lista de canciones o DJ?
 
-Un buen nişan vive de unos pocos momentos bien preparados: una entrada que funciona, una
-ceremonia de los anillos que todos pueden seguir y una transición al baile que no empieza de
-cero. Quien acuerda de antemano estos tres puntos con el DJ o el presentador ya tiene hecha la
-mayor parte de la planificación. DJ Veys también acompaña compromisos y noches de la henna, y
-presenta en alemán, turco e inglés. Para coordinar la música y el programa, una consulta gratuita
-para su fecha es un buen siguiente paso.
+En casa basta una buena lista. En un salón alquilado hace falta un micrófono inalámbrico; si no, la
+última mesa se pierde el mejor momento. Y en el halay alguien debe alargar la canción mientras la
+fila crece.
+
+DJ Veys trabaja desde Stuttgart y también pone música en fiestas de compromiso. Presenta en turco,
+alemán e inglés.
+
+## Lista de comprobación
+
+- ¿Quién pone los anillos y quién habla?
+- Bandeja, cinta y tijeras preparadas
+- Micrófono inalámbrico probado
+- Canción de entrada enviada al DJ
+- Takı: ¿se dicen los nombres?
+- Idioma de los anuncios
+- Hora a la que debe parar la música
+
+## Preguntas frecuentes
+
+### ¿Cuánto tiempo pasa entre el nişan y la boda?
+
+Lo más común son unos meses, a veces un año. No hay una regla fija.
+
+### ¿Es una ceremonia religiosa?
+
+Es sobre todo una costumbre familiar. Algunas familias dicen una oración breve al poner los anillos.
+El matrimonio religioso es otra cosa.
+
+### ¿Se puede celebrar en un restaurante?
+
+Sí, y con treinta o cuarenta invitados resulta cómodo. Pregunten antes si se puede bailar y poner
+música.
 `.trim();
 
 export const nisanFr = `
-## Le nişan : quand deux familles se rencontrent officiellement
+Le nişan est la fête de fiançailles turque. Le mot veut dire signe : deux personnes se promettent le
+mariage et leurs familles rendent cette promesse visible.
 
-Le nişan, la fête des fiançailles, est dans les familles turques et germano-turques une fête à part
-entière, pas seulement un prélude au mariage. C'est le moment où le couple et les deux familles
-s'engagent publiquement l'un envers l'autre. En Allemagne, il a lieu des semaines ou des mois avant le
-mariage selon la famille, parfois à la maison en petit comité, parfois dans une salle louée avec
-plusieurs centaines d'invités. Le planifier comme un petit mariage passe à côté de ce qui le définit :
-il est plus calme, plus personnel et davantage centré sur les familles.
+## Que signifie nişan ?
 
-## Ce qui précède souvent le nişan
+D’après le dictionnaire de l’institut de la langue turque, le mot vient du persan. Ses premiers sens
+sont trace et indice. Une décoration et la cible que l’on vise portent aussi ce nom. Au quotidien,
+on pense d’abord aux fiançailles, et une personne fiancée est nişanlı.
 
-De nombreuses familles connaissent deux étapes avant la fête, qui varient selon la région et la
-famille :
+Attention à la cédille sous le s. Sans elle, nisan désigne le mois d’avril en turc.
 
-- **Kız isteme** (la demande en mariage) : la famille du futur marié rend visite à la famille de la
-  future mariée et demande officiellement sa main. Une coutume connue consiste à servir au futur
-  marié un café salé au lieu de sucré, en guise de test amical.
-- **Söz** (la promesse) : les deux familles conviennent de l'union, parfois lors d'une petite
-  rencontre à part, parfois seulement le jour du nişan.
+## Söz, nişan, kına et mariage : quelle différence ?
 
-Toutes les familles ne suivent pas ces étapes, et certaines réunissent tout en une seule soirée. Pour
-la préparation, cela signifie : clarifier tôt quelles étapes font partie de votre famille et si elles
-doivent avoir lieu le même soir.
+| Étape | Qui vient | Ce qui se passe |
+|---|---|---|
+| Kız isteme | la famille proche | La famille du futur époux demande la main de la jeune femme autour d’un café |
+| Söz | la famille | Les deux côtés donnent leur parole, parfois avec une bague simple |
+| Nişan | parents et amis | Bagues, ruban rouge, félicitations, danse |
+| Kına | souvent surtout des femmes | Le henné, la veille du mariage |
+| Düğün | tout le monde | Le mariage dans la salle |
 
-## Le déroulé typique d'un nişan
+Toutes les familles ne séparent pas ces étapes. La demande en mariage et le söz ont souvent lieu le
+même soir.
 
-Il n'existe pas de plan obligatoire. Un schéma courant se présente ainsi :
+## Comment se passe la cérémonie des bagues ?
 
-1. **Accueil et arrivée** : les invités sont accueillis, une musique calme passe en fond.
-2. **L'entrée du couple** : souvent sur une chanson choisie et avec des applaudissements en rythme.
-3. **Discours et prière** : un membre âgé de la famille prononce quelques mots, et dans certaines
-   familles une courte prière suit.
-4. **Cérémonie des bagues** : les bagues sont passées au doigt, souvent par un membre âgé de la
-   famille. Un ruban rouge relie fréquemment les deux bagues ou le couple.
-5. **Félicitations et takı** : les invités félicitent le couple et lui épinglent de l'argent ou des
-   bijoux en or. Avec beaucoup d'invités, cela prend plus de temps que prévu.
-6. **Repas, gâteau, photos.**
-7. **Danse** : de la première danse du couple au halay en groupe.
+1. Le couple se place devant, les parents à côté.
+2. Sur un plateau décoré se trouvent deux bagues reliées par un ruban rouge et une paire de ciseaux.
+3. Un aîné de la famille passe les bagues et dit quelques mots.
+4. Le ruban est coupé, tout le monde applaudit.
+5. Le couple embrasse la main des aînés, puis les invités félicitent.
 
-La cérémonie des bagues et le takı sont les moments où la musique n'est pas au premier plan, mais
-porte la salle. C'est précisément là qu'un son propre décide si tous les présents entendent les
-paroles.
+La direction de la culture de Manisa décrit la coutume de la même façon. Certaines familles ajoutent
+une plaisanterie : les ciseaux ne coupent pas tant que le fiancé n’a pas posé un billet.
 
-## La musique : plus calme qu'au mariage, mais pas accessoire
+La bague se porte à droite jusqu’au mariage, puis elle passe à la main gauche.
 
-Le nişan a deux tempos : la partie solennelle (entrée, bagues, takı) et la partie festive. Pour la
-première, des morceaux bien choisis et pas trop forts suffisent. L'essentiel est que les discours et
-la cérémonie des bagues restent audibles : un micro sans fil pour chaque personne qui parle et une
-sonorisation qui ne sature pas la salle. Pour la seconde partie, il en va comme au mariage : pour
-faire danser, il faut un répertoire préparé de morceaux turcs et allemands, adapté aux tranches d'âge
-présentes.
+## Exemple de programme avec horaires
 
-## Check-list pour le nişan
+Cet exemple vaut pour une salle. À la maison, l’entrée du couple disparaît souvent et quatre heures
+suffisent.
 
-| Élément | Question à régler |
-|---|---|
-| Chanson d'entrée | Quel morceau, à quel moment exactement, quelle durée ? |
-| Cérémonie des bagues | Qui parle, qui passe les bagues, y a-t-il une prière ? |
-| Micro | Qui a besoin d'un micro sans fil, et qui fait les annonces : en allemand, en turc ou les deux ? |
-| Moment du takı | Combien d'invités, combien de temps, quelle musique calme pendant ce moment ? |
-| Repas et gâteau | Quand sont-ils servis, pour que la musique ne rivalise pas avec les assiettes ? |
-| Début de la danse | Qui ouvre, et un moment de halay est-il prévu ? |
-| Volume et horaire | Y a-t-il une heure de fermeture dans la salle ou le quartier résidentiel ? |
-| Photo et vidéo | Y a-t-il des moments qui doivent volontairement rester silencieux ? |
+| Heure | Programme | Musique |
+|---|---|---|
+| 17 h 00 | Arrivée des invités | douce, peu de chant |
+| 18 h 00 | Entrée du couple | un titre choisi par le couple |
+| 18 h 10 | Accueil, bagues, ruban rouge | silence, puis un air joyeux |
+| 18 h 25 | Félicitations et takı | calme, sans paroles |
+| 19 h 15 | Repas | en fond |
+| 20 h 30 | Gâteau et danse du couple | selon vos goûts |
+| 20 h 45 | Halay et danse pour tous | turque, kurde, internationale |
+| 23 h 30 | Dernier titre | un air que tous connaissent |
 
-## Pièges fréquents
+Le takı est le moment où les invités offrent de l’or ou de l’argent. Le halay est la danse en ligne,
+main dans la main.
 
-- **Une cérémonie des bagues sans micro.** Dans une salle pleine, la moitié arrière des invités
-  n'entend rien, et le moment le plus important de la soirée leur échappe.
-- **Trop de points au programme.** Vouloir intégrer chaque coutume donne une soirée sans respiration.
-  Trois moments bien faits valent mieux que sept précipités.
-- **Une responsabilité floue pour les annonces.** Si personne n'en est chargé, une pause s'installe
-  avant chaque point, pendant laquelle tout le monde se regarde.
-- **Une seule langue pour un public mixte.** Avec des listes d'invités germano-turques, tout le monde
-  ne comprend pas aussi bien les deux langues ; des annonces bilingues règlent la question.
-- **Technique et espace non vérifiés à l'avance.** L'électricité, l'espace de montage et les voisins
-  sont souvent les vrais goulots d'étranglement, dans un salon comme dans une salle communale.
+## Que porter et qu’offrir quand on est invité ?
 
-## Penser le nişan et le mariage ensemble
+Une tenue de fête, un peu plus simple que pour un mariage. Évitez le blanc, même si la fiancée porte
+souvent de la couleur ce jour-là.
 
-Le nişan n'a pas à être la version miniature du mariage, mais les deux soirées peuvent se répondre.
-Une chanson entendue pour la première fois au nişan peut revenir au mariage. Et si l'on planifie
-séparément la kına gecesi, le nişan et le mariage, il faut veiller à ce que les playlists ne racontent
-pas trois fois la même histoire. Le guide du mariage turc en Allemagne donne une vue d'ensemble de
-toute la séquence.
+Une pièce d’or ou une enveloppe convient s’il y a un takı. À la maison, des fleurs, des chocolats ou
+des baklavas font aussi plaisir. En cas de doute, demandez à un frère ou à une sœur du couple.
 
-## Combien de temps prévoir
+## Qui organise et qui paie ?
 
-À titre indicatif, et avec de fortes variations d'une famille à l'autre : accueil et arrivée un peu
-moins d'une heure, entrée et cérémonie des bagues de 20 à 40 minutes, félicitations et takı à peu près
-autant selon le nombre d'invités, puis le repas et la danse. Prévoyez une marge : les rituels avec
-beaucoup de participants durent presque toujours plus longtemps que prévu.
+Par tradition, la famille de la fiancée. Les pages de Manisa et de Sinop le disent toutes les deux.
+Aujourd’hui, beaucoup de familles partagent les frais, ou le couple paie lui-même. Parlez-en avant
+d’établir la liste des invités.
 
-## Conclusion
+## Playlist ou DJ ?
 
-Un bon nişan repose sur quelques moments bien préparés : une entrée qui porte, une cérémonie des
-bagues que tout le monde peut suivre et un passage à la danse qui ne part pas de rien. Convenir de ces
-trois points à l'avance avec le DJ ou l'animateur, c'est déjà avoir fait l'essentiel de la
-préparation. DJ Veys accompagne aussi les fiançailles et les soirées du henné, et anime en allemand,
-en turc et en anglais. Pour coordonner la musique et le déroulé, une demande gratuite pour votre date
-est une bonne prochaine étape.
+À la maison, une bonne playlist suffit. Dans une salle louée, il faut un micro sans fil, sinon la
+table du fond manque le plus beau moment. Pour le halay, quelqu’un doit aussi prolonger le morceau
+tant que la ligne s’allonge.
+
+DJ Veys est installé à Stuttgart et joue aussi pour des fiançailles. Il anime en turc, en allemand
+et en anglais.
+
+## Liste de contrôle
+
+- Qui passe les bagues, qui prend la parole ?
+- Plateau, ruban et ciseaux sont prêts
+- Le micro sans fil est testé
+- Le titre d’entrée est envoyé au DJ
+- Takı : les noms sont-ils annoncés ?
+- Langue des annonces
+- Heure à laquelle la musique doit s’arrêter
+
+## Questions fréquentes
+
+### Combien de temps avant le mariage fête-t-on le nişan ?
+
+Quelques mois le plus souvent, parfois un an. Il n’y a pas de règle.
+
+### Le nişan est-il religieux ?
+
+C’est d’abord une coutume familiale. Certaines familles disent une courte prière au moment des
+bagues. Le mariage religieux est une étape à part.
+
+### Peut-on réunir le nişan et la soirée du henné ?
+
+Oui, cela arrive quand la famille vient de loin. Commencez par les bagues, prévoyez un changement de
+tenue, puis le henné.
 `.trim();
 
 export const nisanNl = `
-## De nişan: wanneer twee families elkaar officieel ontmoeten
+Een nişan is de Turkse verloving. Het woord betekent teken: twee mensen beloven elkaar te trouwen en
+beide families maken dat met een feest zichtbaar.
 
-De nişan, het verlovingsfeest, is in Turkse en Duits-Turkse families een feest op zich en niet alleen een
-voorspel van de bruiloft. Het is het moment waarop het paar en beide families zich publiekelijk aan
-elkaar verbinden. In Duitsland vindt het, afhankelijk van de familie, weken of maanden vóór de bruiloft
-plaats, soms thuis in kleine kring, soms in een gehuurde zaal met enkele honderden gasten. Wie het plant
-als een kleine bruiloft, mist wat het kenmerkt: het is rustiger, persoonlijker en meer op de families
-gericht.
+## Wat betekent nişan?
 
-## Wat er vaak aan de nişan voorafgaat
+Volgens het woordenboek van het Turkse taalinstituut komt nişan uit het Perzisch. De eerste
+betekenissen zijn spoor en teken. Ook een onderscheiding en het doel bij het schieten heten zo. In
+het dagelijks leven denkt bijna iedereen aan de verloving. Wie verloofd is, is nişanlı.
 
-Veel families kennen twee stappen vóór het feest, die per regio en familie verschillen:
+Let op het haakje onder de s. Nisan zonder haakje is in het Turks de maand april.
 
-- **Kız isteme** (om de hand van de bruid vragen): de familie van de bruidegom bezoekt de familie van de
-  bruid en vraagt formeel om haar hand. Een bekend gebruik is de bruidegom koffie met zout in plaats van
-  suiker te serveren, als vriendelijke test.
-- **Söz** (de belofte): de twee families stemmen in met de verbintenis, soms tijdens een eigen kleine
-  bijeenkomst, soms pas op de dag van de nişan.
+## Söz, nişan, kına en bruiloft: wat is het verschil?
 
-Niet elke familie volgt deze stappen, en sommige combineren alles op één avond. Voor de planning
-betekent dat: verduidelijk vroeg welke onderdelen bij uw familie horen en of ze op dezelfde avond moeten
-plaatsvinden.
+| Moment | Wie komt er | Wat gebeurt er |
+|---|---|---|
+| Kız isteme | naaste familie | De familie van de man vraagt om de hand van de vrouw, met koffie erbij |
+| Söz | familie | Beide kanten geven hun woord, soms al met een eenvoudige ring |
+| Nişan | familie en vrienden | Ringen, rood lint, felicitaties, dans |
+| Kına | vaak vooral vrouwen | Henna op de avond voor de bruiloft |
+| Düğün | iedereen | De bruiloft in de zaal |
 
-## Het typische verloop van een nişan
+Niet elke familie viert alle stappen apart. Söz en kız isteme vallen vaak op één avond.
 
-Er is geen bindend plan. Een veelvoorkomende opzet ziet er zo uit:
+## Hoe gaat de ringceremonie?
 
-1. **Welkom en aankomst**: de gasten worden begroet, op de achtergrond speelt rustige muziek.
-2. **De binnenkomst van het paar**: vaak op een gekozen nummer en met klappen op de maat.
-3. **Toespraak en gebed**: een ouder familielid zegt een paar woorden, en in sommige families volgt een
-   kort gebed.
-4. **Ringceremonie**: de ringen worden omgedaan, vaak door een ouder familielid. Een rood lint verbindt
-   vaak de twee ringen of het paar.
-5. **Felicitaties en takı**: de gasten feliciteren het paar en spelden geld of gouden sieraden op. Met veel
-   gasten duurt dit langer dan verwacht.
-6. **Eten, taart, foto's.**
-7. **Dansen**: van de eerste dans van het paar tot halay in groepsverband.
+1. Het paar staat vooraan, de ouders komen ernaast staan.
+2. Op een versierd dienblad liegen twee ringen, verbonden met een rood lint, en een schaar.
+3. Een ouder familielid schuift beiden de ring om en zegt een paar persoonlijke woorden.
+4. Het lint wordt doorgeknipt en iedereen klapt.
+5. Het paar kust de ouderen de hand, daarna feliciteren de gasten.
 
-De ringceremonie en de takı zijn de momenten waarop de muziek niet op de voorgrond staat, maar de zaal
-draagt. Juist daar bepaalt helder geluid of alle aanwezigen de woorden kunnen verstaan.
+Zo beschrijft ook de cultuurdirectie van Manisa het gebruik. In sommige families hoort er een grapje
+bij: de schaar is zogenaamd bot, tot de bruidegom er een briefje bij legt.
 
-## De muziek: rustiger dan op de bruiloft, maar niet bijkomstig
+De ring zit tot de bruiloft rechts en verhuist daarna naar links.
 
-De nişan heeft twee tempo's: het plechtige deel (binnenkomst, ringen, takı) en het feestelijke deel.
-Voor het eerste volstaan goed gekozen stukken die niet te luid zijn. Belangrijk is dat toespraken en de
-ringceremonie verstaanbaar blijven: een draadloze microfoon voor iedereen die spreekt en een installatie
-die de ruimte niet overstuurt. Voor het tweede deel geldt hetzelfde als op de bruiloft: wie mensen wil
-laten dansen, heeft een voorbereid repertoire van Turkse en Duitse stukken nodig, afgestemd op de
-aanwezige leeftijdsgroepen.
+## Programma van een nişan met tijden
 
-## Checklist voor de nişan
+Dit is een voorbeeld voor een zaal. Thuis valt de intrede vaak weg en is vier uur genoeg.
 
-| Onderdeel | Vraag om te regelen |
-|---|---|
-| Binnenkomstnummer | Welk stuk, wanneer precies, hoe lang? |
-| Ringceremonie | Wie spreekt, wie doet de ringen om, is er een gebed? |
-| Microfoon | Wie heeft een draadloze microfoon nodig, en wie doet de aankondigingen: in het Duits, Turks of beide? |
-| Takı-moment | Hoeveel gasten, hoe lang, welke rustige muziek speelt er tijdens? |
-| Eten en taart | Wanneer wordt er geserveerd, zodat de muziek niet met de borden concurreert? |
-| Begin van het dansen | Wie opent, en is er een halaymoment gepland? |
-| Volume en tijd | Is er een sluitingstijd in de zaal of de woonwijk? |
-| Foto en video | Zijn er momenten die bewust stil moeten zijn? |
+| Tijd | Programma | Muziek |
+|---|---|---|
+| 17:00 | Gasten komen binnen | zacht, weinig zang |
+| 18:00 | Intrede van het paar | een nummer dat zij kiezen |
+| 18:10 | Welkom, ringen, rood lint | stilte, dan iets vrolijks |
+| 18:25 | Felicitaties en takı | rustig en instrumentaal |
+| 19:15 | Eten | op de achtergrond |
+| 20:30 | Taart en dans van het paar | naar wens |
+| 20:45 | Halay en dansen met iedereen | Turks, Koerdisch, internationaal |
+| 23:30 | Laatste nummer | iets wat iedereen kent |
 
-## Veelvoorkomende valkuilen
+Takı is het moment waarop gasten goud of geld geven. Op een nişan gebeurt dat meestal korter dan op
+de bruiloft.
 
-- **Een ringceremonie zonder microfoon.** In een volle zaal hoort de achterste helft van de gasten niets,
-  en gaat het belangrijkste moment van de avond aan hen voorbij.
-- **Te veel onderdelen.** Wie elk gebruik wil opnemen, krijgt een avond zonder adempauze. Drie momenten
-  goed gedaan zijn beter dan zeven gehaaste.
-- **Onduidelijke verantwoordelijkheid voor de aankondigingen.** Als niemand de leiding heeft, ontstaat er
-  vóór elk onderdeel een pauze waarin iedereen naar iedereen kijkt.
-- **Eén taal voor een gemengd publiek.** Bij Duits-Turkse gastenlijsten begrijpt niet iedereen beide talen
-  even goed; tweetalige aankondigingen lossen dat op.
-- **Techniek en ruimte niet vooraf gecontroleerd.** Stroom, opstelruimte en buren zijn vaak de echte
-  knelpunten, in een woonkamer net zo goed als in een buurthuis.
+## Wat trekt u aan en wat neemt u mee als gast?
 
-## Nişan en bruiloft samen denken
+Feestelijk, maar iets eenvoudiger dan voor een bruiloft. Wit laat u beter thuis, ook al draagt de
+bruid op haar nişan vaak kleur.
 
-De nişan hoeft niet de kleine versie van de bruiloft te zijn, maar de twee avonden kunnen elkaar kennen.
-Een nummer dat voor het eerst op de nişan klinkt, kan op de bruiloft terugkomen. En wie kına gecesi,
-nişan en bruiloft apart plant, moet ervoor zorgen dat de playlists niet drie keer hetzelfde verhaal
-vertellen. De gids over de Turkse bruiloft in Duitsland geeft een overzicht van de hele reeks.
+Een gouden munt of een envelop past als er takı is. Viert de familie thuis, dan zijn bloemen,
+bonbons of baklava ook goed. Twijfelt u, vraag het dan aan een broer of zus van het paar.
 
-## Hoeveel tijd u moet inplannen
+## Wie organiseert en betaalt de nişan?
 
-Als globale richtlijn, die per familie sterk verschilt: welkom en aankomst iets minder dan een uur,
-binnenkomst en ringceremonie 20 tot 40 minuten, felicitaties en takı ongeveer even lang afhankelijk van
-het aantal gasten, daarna het eten en het dansen. Plan een buffer in: rituelen met veel deelnemers duren
-bijna altijd langer dan gepland.
+Van oudsher de familie van de vrouw. Zo staat het ook beschreven voor Manisa en Sinop. Tegenwoordig
+delen veel families de kosten of betaalt het paar zelf. Bespreek dat voordat u de gastenlijst maakt.
 
-## Conclusie
+## Afspeellijst of dj?
 
-Een goede nişan leeft van een paar goed voorbereide momenten: een binnenkomst die draagt, een
-ringceremonie die iedereen kan volgen en een overgang naar het dansen die niet uit het niets begint. Wie
-deze drie punten vooraf met de dj of presentator afspreekt, heeft het grootste deel van de planning al
-gedaan. DJ Veys begeleidt ook verlovingen en hennaavonden en presenteert in het Duits, Turks en Engels.
-Voor de afstemming van muziek en verloop is een vrijblijvende aanvraag voor uw datum een goede volgende
-stap.
+Thuis is een goede afspeellijst genoeg. In een gehuurde zaal hebt u een draadloze microfoon nodig,
+anders hoort de achterste tafel niets van het mooiste moment. En voor halay is iemand nodig die een
+nummer verlengt zolang de rij groeit.
+
+DJ Veys komt uit Stuttgart en draait ook op verlovingen. Hij praat de avond aan elkaar in het Turks,
+Duits en Engels.
+
+## Checklist
+
+- Wie schuift de ringen om en wie spreekt?
+- Dienblad, lint en schaar liggen klaar
+- Draadloze microfoon is getest
+- Nummer voor de intrede is doorgestuurd
+- Takı: worden er namen genoemd?
+- In welke taal zijn de aankondigingen?
+- Hoe laat moet de muziek uit volgens het huurcontract?
+
+## Veelgestelde vragen
+
+### Hoe lang voor de bruiloft is de nişan?
+
+Meestal een paar maanden, soms een jaar. Een vaste regel is er niet.
+
+### Is een nişan religieus?
+
+Het is vooral een familiegebruik. Sommige families spreken bij de ringen een kort gebed uit. Het
+religieuze huwelijk is iets anders.
+
+### Komt de verloving ook in een zaal met honderden gasten voor?
+
+Ja. Sommige families huren een zaal zoals voor een bruiloft, andere vieren het thuis met dertig
+mensen. Beide zijn gewoon.
 `.trim();
 
 export const nisanPost: BlogPost = {
@@ -630,8 +632,8 @@ export const nisanPost: BlogPost = {
   publishedAt: '2026-10-15',
   updatedAt: '2026-10-15',
   tags: ['tuerkische-hochzeit', 'nisan', 'verlobung', 'planung'],
-  readingTimeMinutes: 5,
-  links: ['/tuerkischer-dj-stuttgart', '/hochzeit-events', '/anfrage'],
+  readingTimeMinutes: 4,
+  links: ['/tuerkische-hochzeit', '/tuerkischer-dj-stuttgart', '/hochzeit-events', '/anfrage'],
   relatedAnswers: ['kina-gecesi', 'run-of-show', 'wireless-mic', 'bilingual-hosting'],
   relatedPosts: [
     'tuerkische-hochzeit-ablauf-musik-timing',
@@ -640,78 +642,113 @@ export const nisanPost: BlogPost = {
   ],
   translations: {
     de: {
-      title: 'Nişan (Verlobung) planen: Ablauf, Ringzeremonie und Musik',
+      title: 'Nişan: Bedeutung, Ablauf und Ringzeremonie der türkischen Verlobung',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Der Nişan ist ein eigenes Fest, ruhiger und familiärer als die Hochzeit. Dieser Guide zeigt den typischen Ablauf von Kız isteme bis Takı, eine Checkliste für Musik und Mikrofon und die häufigsten Stolperfallen.',
+        'Nişan ist die türkische Verlobung: Zwei Familien kommen zusammen, jemand Älteres steckt dem Paar die Ringe an und schneidet das rote Band durch. Danach wird gratuliert, gegessen und getanzt.',
       body: nisanDe,
       seo: {
-        metaTitle: 'Nişan planen: Ablauf, Ringzeremonie, Musik | DJ Veys',
+        metaTitle: 'Nişan: Bedeutung und Ablauf der Verlobung | DJ Veys',
         metaDescription:
-          'Wie läuft ein Nişan (türkische Verlobung) ab? Typischer Ablauf von Söz bis Takı, Checkliste für Musik und Mikrofon und die häufigsten Planungsfehler.',
+          'Was ist ein Nişan? Bedeutung des Wortes, Unterschied zu Söz und Kına, Ringe mit rotem Band, Ablauf mit Uhrzeiten und Tipps für Gäste.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, Stichwort „nişan“ (Türkisch)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Kulturdirektion der Provinz Manisa: Bräuche (Türkisch)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Kulturdirektion der Provinz Sinop: Heirat (Türkisch)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'nisan-toreni-planlama',
-      title: 'Nişan planlamak: akış, yüzük töreni ve müzik',
+      title: 'Nişan nasıl yapılır? İstemeden yüzüğe, takıdan halaya',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Nişan, düğünden daha sakin ve daha ailevi, kendi başına bir kutlamadır. Bu rehber kız istemeden takıya tipik akışı, müzik ve mikrofon için bir kontrol listesini ve en sık yapılan hataları gösteriyor.',
+        'Nişanda iki aile bir araya gelir, bir büyük yüzükleri takar ve kırmızı kurdeleyi keser. Ardından tebrikler, takı, ikram ve dans gelir. Ev ve salon için saatli iki örnek aşağıda.',
       body: nisanTr,
       seo: {
-        metaTitle: 'Nişan Planlama: Akış, Yüzük Töreni, Müzik | DJ Veys',
+        metaTitle: 'Nişan Nasıl Yapılır? Akış ve Kontrol Listesi | DJ Veys',
         metaDescription:
-          'Nişan nasıl yapılır? Sözden takıya tipik akış, müzik ve mikrofon için kontrol listesi ve en sık yapılan planlama hataları.',
+          'Evde ya da salonda nişan akışı: isteme, söz, yüzük takma, kurdele kesme, takı ve dans. Konuşma sırası, müzik ve kontrol listesiyle.',
       },
+      sources: [
+        { label: 'Manisa İl Kültür ve Turizm Müdürlüğü: Gelenek ve görenekler', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Sinop İl Kültür ve Turizm Müdürlüğü: Evlenme', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'turkish-engagement-nisan-guide',
-      title: 'Planning a nişan (Turkish engagement): order, ring ceremony and music',
+      title: 'Nişan: what the Turkish engagement means and how it works',
+      updatedAt: '2026-12-31',
       excerpt:
-        'The nişan is a celebration in its own right, calmer and more family-focused than the wedding. This guide covers the typical sequence from kız isteme to takı, a checklist for music and microphones, and the most common pitfalls.',
+        'A nişan is the Turkish engagement party. An older relative puts the rings on the couple and cuts the red ribbon between them. Then come congratulations, food and dancing. The word itself means sign.',
       body: nisanEn,
       seo: {
-        metaTitle: 'Planning a Nişan: Order, Rings, Music | DJ Veys',
+        metaTitle: 'Nişan: the Turkish Engagement Explained | DJ Veys',
         metaDescription:
-          'How does a nişan (Turkish engagement) run? The typical sequence from söz to takı, a checklist for music and microphones, and the most common planning mistakes.',
+          'What does nişan mean? The Turkish engagement explained: how it differs from söz and kına, the red ribbon on the rings, timings and guest tips.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, entry nişan (Turkish)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Manisa Provincial Directorate of Culture: customs (Turkish)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Sinop Provincial Directorate of Culture: marriage (Turkish)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'nisan-compromiso-turco-guia',
-      title: 'Planificar un nişan (compromiso turco): programa, ceremonia de los anillos y música',
+      title: 'Nişan: qué significa y cómo se celebra el compromiso turco',
+      updatedAt: '2026-12-31',
       excerpt:
-        'El nişan es una celebración propia, más tranquila y más centrada en la familia que la boda. Esta guía repasa el orden típico desde el kız isteme hasta el takı, una lista de comprobación para la música y los micrófonos, y los escollos más frecuentes.',
+        'El nişan es el compromiso turco. Una persona mayor de la familia pone los anillos a la pareja y corta la cinta roja que los une. Después llegan las felicitaciones, la comida y el baile.',
       body: nisanEs,
       seo: {
-        metaTitle: 'Nişan: guía del compromiso turco | DJ Veys',
+        metaTitle: 'Nişan: qué es el compromiso turco | DJ Veys',
         metaDescription:
-          'Cómo planificar un nişan: kız isteme, ceremonia de los anillos, takı, música y micrófonos, con lista de comprobación.',
+          'Qué significa nişan, en qué se diferencia del söz y de la kına, cómo es la ceremonia de los anillos con cinta roja y qué lleva un invitado.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, entrada nişan (en turco)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Dirección de Cultura de la provincia de Manisa: costumbres (en turco)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Dirección de Cultura de la provincia de Sinop: el matrimonio (en turco)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'nisan-fiancailles-turques-guide',
-      title: 'Préparer un nişan (fiançailles turques) : déroulé, cérémonie des bagues et musique',
+      title: 'Nişan : signification et déroulé des fiançailles turques',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Le nişan est une fête à part entière, plus calme et plus familiale que le mariage. Ce guide présente le déroulé typique du kız isteme au takı, une check-list pour la musique et les micros, et les pièges les plus fréquents.',
+        'Le nişan est la fête de fiançailles turque. Un aîné de la famille passe les bagues au couple et coupe le ruban rouge qui les relie. Viennent ensuite les félicitations, le repas et la danse.',
       body: nisanFr,
       seo: {
-        metaTitle: 'Nişan : guide des fiançailles turques | DJ Veys',
+        metaTitle: 'Nişan : les fiançailles turques expliquées | DJ Veys',
         metaDescription:
-          'Préparer un nişan : kız isteme, cérémonie des bagues, takı, musique et micros, avec check-list et pièges fréquents des fiançailles turques.',
+          'Que veut dire nişan ? Les fiançailles turques expliquées : différence avec söz et kına, ruban rouge des bagues, horaires et conseils aux invités.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu : Güncel Türkçe Sözlük, entrée nişan (en turc)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Direction de la culture de la province de Manisa : coutumes (en turc)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Direction de la culture de la province de Sinop : le mariage (en turc)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'nisan-turkse-verloving-gids',
-      title: 'Een nişan (Turkse verloving) plannen: verloop, ringceremonie en muziek',
+      title: 'Nişan: betekenis en verloop van de Turkse verloving',
+      updatedAt: '2026-12-31',
       excerpt:
-        'De nişan is een feest op zich, rustiger en meer op de familie gericht dan de bruiloft. Deze gids behandelt het typische verloop van kız isteme tot takı, een checklist voor muziek en microfoons en de meest voorkomende valkuilen.',
+        'Nişan is de Turkse verloving. Een ouder familielid schuift het paar de ringen om en knipt het rode lint door. Daarna volgen felicitaties, eten en dans. Het woord zelf betekent teken.',
       body: nisanNl,
       seo: {
         // GSC Aug–Nov 2026: „nisan turks“, „nisan“, „nisan betekenis turks“,
         // „turkse verloving“ — Ø-Position 9, 0 Klicks. Gesucht wird zuerst die
-        // Bedeutung; der Snippet beantwortet jetzt „wat is een nişan“.
-        metaTitle: 'Nişan: de Turkse verloving uitgelegd | DJ Veys',
+        // Bedeutung; Titel, Snippet und erster Absatz beantworten sie jetzt.
+        metaTitle: 'Nişan: betekenis van de Turkse verloving | DJ Veys',
         metaDescription:
-          'Wat is een nişan? De Turkse verloving uitgelegd: kız isteme, ringceremonie, takı en muziek, met checklist en de meest voorkomende valkuilen.',
+          'Wat betekent nişan? De Turkse verloving uitgelegd: verschil met söz en kına, ringen met rood lint, programma met tijden en tips voor gasten.',
       },
+      sources: [
+        { label: 'Türk Dil Kurumu: Güncel Türkçe Sözlük, trefwoord nişan (Turks)', url: 'https://sozluk.gov.tr/', checkedAt: '2026-12-31' },
+        { label: 'Cultuurdirectie van de provincie Manisa: gebruiken (Turks)', url: 'https://manisa.ktb.gov.tr/TR-72971/gelenek-ve-gorenekler.html', checkedAt: '2026-12-31' },
+        { label: 'Cultuurdirectie van de provincie Sinop: trouwen (Turks)', url: 'https://sinop.ktb.gov.tr/TR-74848/evlenme.html', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

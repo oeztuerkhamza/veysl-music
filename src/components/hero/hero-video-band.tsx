@@ -20,11 +20,14 @@ import { ScrollCue } from './scroll-cue';
  *   thirds of the picture and upscale 720 px to the full width — visibly soft.
  *   The empty sides get the clip's first frame, blurred: a static image, so
  *   the browser decodes one video, not two.
+ *
+ * Files under `/video` are cached by browsers for 30 days (next.config.ts):
+ * a new clip or poster needs a new file name.
  */
 export async function HeroVideoBand() {
   const t = await getTranslations('music.player');
   const tCommon = await getTranslations('common');
-  const poster = '/video/hero-hochzeit-9x16-poster.jpg';
+  const poster = '/video/hero-hochzeit-9x16-poster.webp';
 
   return (
     <div className="mt-20 flex h-[calc(100svh-5rem)] flex-col">

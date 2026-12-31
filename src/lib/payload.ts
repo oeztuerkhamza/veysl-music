@@ -1,5 +1,6 @@
 import 'server-only';
 
+import { PHASE_PRODUCTION_BUILD } from 'next/constants';
 import { getPayload, type Payload } from 'payload';
 import config from '@payload-config';
 
@@ -31,6 +32,12 @@ const CMS_READ_TIMEOUT_MS = 5_000;
  * kein catch. Beim Production-Build hat genau das ~190 prerenderte Seiten in
  * Nextjs' 60-Sekunden-Timeout laufen lassen und den Build abgebrochen.
  *
+ * Der Fallback gilt beim Build und in der Entwicklung. Im laufenden Betrieb
+ * wirft die Funktion stattdessen: Schlägt die Neuerzeugung einer Seite fehl,
+ * liefert Next die zuletzt erfolgreich erzeugte weiter aus und versucht es beim
+ * nächsten Aufruf erneut. Mit dem Fallback hätte ein einziger Aussetzer die
+ * gute Seite durch eine ohne CMS-Bilder und Hochzeiten ersetzt.
+ *
  * Regel: **jeder CMS-Zugriff, der während des Renderings passiert, läuft
  * durch diese Funktion.** Admin-Panel und API-Routen dürfen weiterhin direkt
  * `getPayloadClient()` benutzen — dort ist Warten korrekt und ein Fallback
@@ -46,6 +53,7 @@ export async function readFromCms<T>(read: (payload: Payload) => Promise<T>, fal
       }),
     ]);
   } catch (err) {
+    if (process.env.NODE_ENV === 'production' && process.env.NEXT_PHASE !== PHASE_PRODUCTION_BUILD) throw err;
     console.warn(`[cms] ${label} unavailable — using fallback:`, err instanceof Error ? err.message : err);
     return fallback;
   } finally {

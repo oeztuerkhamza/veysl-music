@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { preload } from 'react-dom';
 import { Pause, Play } from 'lucide-react';
 
 interface HeroVideoProps {
@@ -21,28 +22,27 @@ interface HeroVideoProps {
  *   starts paused and shows the poster.
  * - The poster is the clip's own first frame, so there is no visible jump when
  *   playback begins. The parent gives the box its size: CLS 0.
+ * - The poster is the largest thing on the first screen, so it is what LCP
+ *   measures: it is preloaded at high priority. The clip itself (~9.7 MB) must
+ *   not compete with it. Hence no `autoPlay` and `preload="none"`: the effect
+ *   below starts playback after hydration, and under
+ *   `prefers-reduced-motion` the file is never requested unless asked for.
  */
 export function HeroVideo({ src, poster, playLabel, pauseLabel, videoClassName = 'object-cover' }: HeroVideoProps) {
+  preload(poster, { as: 'image', fetchPriority: 'high' });
+
   const ref = useRef<HTMLVideoElement>(null);
-  // Starts false: `onPlay` flips it once autoplay actually starts, so a blocked
+  // Starts false: `onPlay` flips it once playback actually starts, so a blocked
   // autoplay leaves a Play button rather than a lying Pause button.
   const [playing, setPlaying] = useState(false);
 
   useEffect(() => {
     const video = ref.current;
     if (!video) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      // `onPause` below brings the button state along.
-      video.pause();
-      return;
-    }
-    // Autoplay usually starts before hydration, so React never saw the `play`
-    // event. `play()` on a playing video resolves at once — that syncs the
-    // button; if autoplay was blocked it starts it or rejects harmlessly.
-    video
-      .play()
-      .then(() => setPlaying(true))
-      .catch(() => {});
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Rejects harmlessly where the browser blocks autoplay (e.g. iOS low-power
+    // mode): the poster stays and the button offers Play.
+    video.play().catch(() => {});
   }, []);
 
   const toggle = () => {
@@ -58,11 +58,10 @@ export function HeroVideo({ src, poster, playLabel, pauseLabel, videoClassName =
         ref={ref}
         className={`absolute inset-0 h-full w-full ${videoClassName}`}
         poster={poster}
-        autoPlay
         muted
         loop
         playsInline
-        preload="auto"
+        preload="none"
         aria-hidden="true"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}

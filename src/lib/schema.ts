@@ -398,47 +398,6 @@ function contactPointSchema(): ContactPointSchema {
   };
 }
 
-export interface AggregateRatingSchema {
-  '@type': 'AggregateRating';
-  ratingValue: number;
-  reviewCount: number;
-}
-
-/**
- * Builds an `AggregateRating` from FIRST-PARTY ratings only — the caller must
- * pass them in, and this function deliberately cannot reach `site.reviews`.
- *
- * `site.reviews` holds the Google profile's aggregate (5.0 from 31 reviews).
- * That is real, and it may be shown on the page with attribution and a link —
- * but it must never be emitted as this site's `aggregateRating`. Google's
- * review-snippet guidelines require a marked-up rating to come from the site's
- * own users and explicitly forbid carrying over another platform's
- * aggregation; replaying Google's own average back at Google is a documented
- * route to a manual action, which for this business would put the 5.0 and the
- * whole review history at risk. docs/GOOGLE-BUSINESS-PROFILE.md §12 spells the
- * split out, and this function reading `site.reviews.isPublishable` was
- * exactly how that line got crossed once already.
- *
- * Taking the numbers as an argument is the guard: there is no longer any path
- * from the Google profile into this object, and a caller has to go and fetch
- * published testimonials to produce one. `firstPartyAggregate()` in
- * `@/lib/testimonials` is that source, and it returns `null` until at least
- * three testimonials carry a rating.
- */
-export function aggregateRatingSchema(firstParty: { rating: number; count: number } | null): AggregateRatingSchema | null {
-  if (!firstParty || firstParty.count <= 0 || firstParty.rating <= 0) return null;
-  // Kein `itemReviewed`: Das Objekt wird ausschließlich GESCHACHTELT in
-  // `LocalBusiness.aggregateRating` ausgespielt — dort IST das Elternobjekt
-  // das bewertete Ding, und ein zusätzliches selbstreferenzielles
-  // `itemReviewed` produziert im Rich-Results-Test genau die Warnung, die es
-  // vermeiden wollte, sobald die ersten Erstpartei-Bewertungen es aktivieren.
-  return {
-    '@type': 'AggregateRating',
-    ratingValue: firstParty.rating,
-    reviewCount: firstParty.count,
-  };
-}
-
 export interface LocalBusinessSchema {
   '@context': 'https://schema.org';
   '@type': ['LocalBusiness', 'MusicGroup'];
@@ -463,8 +422,7 @@ export interface LocalBusinessSchema {
   /** Absolute URL of a representative image — required for Google's LocalBusiness rich result. */
   image: string;
   sameAs?: string[];
-  founder: { '@id': string };
-  aggregateRating?: AggregateRatingSchema;
+  founder: { '@type': 'Person'; '@id': string; name: string };
 }
 
 /**
@@ -475,18 +433,8 @@ export interface LocalBusinessSchema {
  * package pricing is public yet, and an invented range would be worse than no
  * range at all.
  */
-export function localBusinessSchema(
-  locale: Locale = defaultLocale,
-  /**
-   * First-party rating aggregate, if the caller has one. Optional on purpose:
-   * most pages have no reason to load testimonials, and a page that omits it
-   * simply carries no `aggregateRating` — which is the correct, safe default.
-   * Only the home page passes it today (see `firstPartyAggregate()`).
-   */
-  firstPartyRating: { rating: number; count: number } | null = null,
-): LocalBusinessSchema {
+export function localBusinessSchema(locale: Locale = defaultLocale): LocalBusinessSchema {
   const sameAs = businessSameAs();
-  const rating = aggregateRatingSchema(firstPartyRating);
   return {
     '@context': 'https://schema.org',
     '@type': ['LocalBusiness', 'MusicGroup'],
@@ -533,8 +481,11 @@ export function localBusinessSchema(
     // photo of a full dance floor belongs here instead.
     image: absoluteAssetUrl('/og-image.png'),
     ...(sameAs.length > 0 && { sameAs }),
-    founder: { '@id': entityId(PERSON_ID_FRAGMENT) },
-    ...(rating && { aggregateRating: rating }),
+    founder: { '@type': 'Person', '@id': entityId(PERSON_ID_FRAGMENT), name: site.owner },
+    // Kein `aggregateRating`, auch nicht aus eigenen Kundenstimmen: Google
+    // zeigt für Bewertungen, die ein Unternehmen auf der eigenen Seite über
+    // sich selbst auszeichnet, keine Sterne, und die Google-Rezensionen
+    // dürfen gar nicht ausgezeichnet werden (siehe `site.reviews`).
   };
 }
 
@@ -597,7 +548,10 @@ export interface PersonSchema {
   name: string;
   alternateName: string[];
   jobTitle: string;
+  description: string;
+  image: string;
   url: string;
+  mainEntityOfPage: string;
   knowsLanguage: string[];
   sameAs?: string[];
   worksFor: { '@id': string };
@@ -607,9 +561,14 @@ export interface PersonSchema {
  * Veysel Durmuş — the confirmed real person behind the DJ Veys brand. Use on
  * /epk (about/press-kit) where the human story (IT specialist by day,
  * musician since childhood, endurance athlete) is the differentiator.
+ *
+ * `description` is the translated `epk.bio.short` the page itself shows.
  */
-export function personSchema(locale: Locale = defaultLocale): PersonSchema {
+export function personSchema(locale: Locale, description: string): PersonSchema {
   const sameAs = personSameAs();
+  // Ein `@id`, ein `url` wie bei `localBusinessSchema()`: Die kanonische Seite
+  // über die Person ist /epk in der Standardsprache, nicht die Startseite.
+  const profileUrl = absoluteUrl('/epk', defaultLocale);
   return {
     '@context': 'https://schema.org',
     '@type': 'Person',
@@ -617,8 +576,10 @@ export function personSchema(locale: Locale = defaultLocale): PersonSchema {
     name: site.owner,
     alternateName: [...site.previousNames],
     jobTitle: localizedTagline(locale),
-    // Kanonische Startseite — gleiche Begründung wie bei `localBusinessSchema()`.
-    url: absoluteUrl('/', defaultLocale),
+    description,
+    image: absoluteAssetUrl('/images/veys/portrait-warm-4x5.jpg'),
+    url: profileUrl,
+    mainEntityOfPage: profileUrl,
     knowsLanguage: [...site.stats.hostingLanguages],
     ...(sameAs.length > 0 && { sameAs }),
     worksFor: { '@id': entityId(BUSINESS_ID_FRAGMENT) },

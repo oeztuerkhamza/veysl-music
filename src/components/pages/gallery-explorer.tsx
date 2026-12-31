@@ -35,28 +35,34 @@ export function GalleryExplorer({ items, labels }: GalleryExplorerProps) {
     [items, filter]
   );
 
+  // Die Filterleiste lohnt sich erst mit beiden Arten: Ein Knopf „Videos" ohne
+  // ein einziges Video führt ins Leere.
+  const hasBothTypes = (['photo', 'video'] as const).every((type) => items.some((item) => item.type === type));
+
   if (items.length === 0) {
     return <EmptyState message={labels.empty} icon={Images} ctaLabel={labels.ctaLabel} ctaHref="/anfrage" />;
   }
 
   return (
     <div className="flex flex-col gap-8">
-      <div className="flex flex-wrap gap-2">
-        {(['all', 'photo', 'video'] as const).map((key) => (
-          <button
-            key={key}
-            type="button"
-            onClick={() => setFilter(key)}
-            aria-pressed={filter === key}
-            className={cn(
-              'rounded-full border px-4 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold',
-              filter === key ? 'border-gold bg-gold text-bg' : 'border-line text-ink-muted hover:border-gold hover:text-gold'
-            )}
-          >
-            {key === 'all' ? labels.all : key === 'photo' ? labels.photo : labels.video}
-          </button>
-        ))}
-      </div>
+      {hasBothTypes ? (
+        <div className="flex flex-wrap gap-2">
+          {(['all', 'photo', 'video'] as const).map((key) => (
+            <button
+              key={key}
+              type="button"
+              onClick={() => setFilter(key)}
+              aria-pressed={filter === key}
+              className={cn(
+                'rounded-full border px-4 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold',
+                filter === key ? 'border-gold bg-gold text-bg' : 'border-line text-ink-muted hover:border-gold hover:text-gold'
+              )}
+            >
+              {key === 'all' ? labels.all : key === 'photo' ? labels.photo : labels.video}
+            </button>
+          ))}
+        </div>
+      ) : null}
       <GalleryGrid items={filtered} playLabel={labels.playLabel} />
     </div>
   );

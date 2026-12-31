@@ -562,5 +562,25 @@ export const routing = defineRouting({
    * Sprachversion für wen gilt.
    */
   localeDetection: false,
+  /**
+   * Kein hreflang im HTTP-Header `Link`.
+   *
+   * next-intl schickt diesen Header standardmäßig mit und baut ihn aus dem
+   * Routen-Template: alle acht Sprachen, der Slug der aktuellen Seite
+   * unverändert übernommen. Beides stimmt hier nicht. Stadt-, Landes- und
+   * Kulturseiten gibt es nur auf de/tr/en, und Ratgeber-Slugs sind je Sprache
+   * verschieden. `/tuerkischer-dj/aarhus` meldete damit `/fr/dj-turc/aarhus`
+   * (404), `/nl/gids/nisan-turkse-verloving-gids` meldete
+   * `/ratgeber/nisan-turkse-verloving-gids` (308 oder 404).
+   *
+   * Google ist dem gefolgt: Im Dezember 2026 standen 520 Adressen als 404 in
+   * der Search Console, fast alle in Sprachen, in denen es die Seite nie gab,
+   * während `/tuerkische-hochzeit` noch nie gecrawlt worden war.
+   *
+   * hreflang kommt ausschließlich aus `buildMetadata()` und der Sitemap; beide
+   * kennen die vorhandenen Sprachfassungen. `scripts/seo-check.mjs` schlägt
+   * an, falls der Header zurückkehrt.
+   */
+  alternateLinks: false,
   pathnames,
 });

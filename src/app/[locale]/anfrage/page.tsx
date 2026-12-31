@@ -4,12 +4,16 @@ import { MessageCircle, Phone, Mail } from 'lucide-react';
 import { routing, type Locale } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/seo';
 import { getSite } from '@/content/get-site';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Section } from '@/components/ui/section';
 import { Container } from '@/components/ui/container';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Card } from '@/components/ui/card';
 import { Reveal } from '@/components/motion/reveal';
 import { EnquiryForm } from '@/components/booking/enquiry-form';
+import { ProseSections } from '@/components/pages/prose-sections';
+import { HeroProof } from '@/components/cro/hero-proof';
+import { Button } from '@/components/ui/button';
 import { buildSimplePageJsonLd } from '@/components/pages/page-json-ld';
 import { JsonLd } from '@/lib/json-ld';
 
@@ -60,6 +64,18 @@ export default async function BookingPage({ params }: BookingPageProps) {
           <div className="flex flex-col gap-10">
             <Reveal>
               <SectionHeading as="h1" eyebrow={t('hero.eyebrow')} title={t('hero.title')} lead={t('hero.subtitle')} />
+              {/* Nur ab `lg:` — darunter steht WhatsApp schon in der festen
+                  Leiste am unteren Rand (`sticky-cta-bar.tsx`). */}
+              <Button
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="secondary"
+                className="mt-8 hidden lg:inline-flex"
+              >
+                <MessageCircle className="size-4 shrink-0" aria-hidden="true" />
+                {tCta('whatsappFab')}
+              </Button>
             </Reveal>
 
             <EnquiryForm />
@@ -94,11 +110,14 @@ export default async function BookingPage({ params }: BookingPageProps) {
               </div>
 
               <p className="text-xs text-ink-faint">{t('aside.responseTime')}</p>
+              <HeroProof locale={locale} />
             </Card>
           </Reveal>
         </div>
       </Container>
     </Section>
+    <ProseSections namespace="booking" locale={locale} />
+      <PageLanguages locale={locale} pathname="/anfrage" />
     </>
   );
 }

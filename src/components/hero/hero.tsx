@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { Button } from '@/components/ui/button';
 import { Container } from '@/components/ui/container';
 import { Reveal } from '@/components/motion/reveal';
+import { getSite } from '@/content/get-site';
 import { site } from '@/content/site';
 import { HeroAftermovie } from './hero-aftermovie';
 import { HeroBackdrop } from './hero-backdrop';
@@ -26,6 +27,7 @@ export async function Hero() {
   const t = await getTranslations('home.hero');
   const tStats = await getTranslations('home.stats');
   const tCta = await getTranslations('cta');
+  const { season } = await getSite();
 
   const facts = [
     { value: `${site.stats.yearsExperience}+`, label: tStats('years') },
@@ -103,7 +105,7 @@ export async function Hero() {
             <Reveal delay={0.32} y={16}>
               <p className="mt-8 flex items-center gap-3 text-sm text-ink-faint">
                 <span aria-hidden="true" className="h-px w-8 bg-clay/50" />
-                {t('availability', { year: site.season.year })}
+                {t('availability', { year: season.year })}
               </p>
             </Reveal>
           </div>

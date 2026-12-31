@@ -8,565 +8,625 @@ import type { BlogPost } from './types';
  * generalized advice with DJ Veys's own verified facts used only as worked examples.
  */
 export const hochzeitsDjChecklisteDe = `
-## Warum die DJ-Auswahl mehr Zeit verdient, als sie meist bekommt
+Einen guten Hochzeits-DJ erkennen Sie an drei Dingen: Er fragt nach Ihrem Ablauf, er zeigt Aufnahmen
+von echten Feiern, und er schreibt alles in einen Vertrag. Ob Sie sich verstehen, merken Sie in
+einem kurzen Gespräch. Die Fragen dafür können Sie hier kopieren.
 
-Die meisten Brautpaare investieren Wochen in die Auswahl der Location und Monate in die
-Gästeliste, entscheiden sich aber innerhalb weniger Tage für einen DJ — oft nach einem
-einzigen Instagram-Reel oder einer Preisliste per E-Mail. Dabei ist der DJ die Person,
-die den gesamten Abend zusammenhält: vom Einzug über die Reden bis zur letzten Stunde
-auf der Tanzfläche. Eine Fehlentscheidung lässt sich am Hochzeitstag selbst nicht mehr
-korrigieren.
+## Welche Fragen sollte man einem Hochzeits-DJ stellen?
 
-Diese Checkliste ersetzt kein persönliches Gespräch, gibt aber eine Struktur vor, mit
-der sich unterschiedliche Anbieter tatsächlich vergleichen lassen — statt nur Bauchgefühl
-gegen Bauchgefühl zu stellen.
-
-## Die Checkliste im Überblick
-
-| Kriterium | Worauf achten | Warum es wichtig ist |
+| Frage | Gute Antwort | Haken Sie nach, wenn |
 |---|---|---|
-| Erfahrung | Konkrete Zahl an Jahren und begleiteten Feiern, nicht nur "seit vielen Jahren" | Erfahrung zeigt sich in Ruhe bei Programmänderungen, nicht nur im Musikgeschmack |
-| Vorgespräch | Video- oder Vor-Ort-Termin vor der Buchung, nicht nur ein Fragebogen per Mail | Zeigt, ob die Chemie stimmt und der DJ wirklich zuhört |
-| Technik | Eigene, professionelle Anlage statt kurzfristig zusammengeliehener Geräte | Eigene Technik bedeutet eingespieltes Equipment statt Blackbox am Hochzeitstag |
-| Wunsch- & No-Go-Liste | Wird beides schriftlich festgehalten und wirklich eingehalten? | Verhindert den klassischen Streitpunkt "Der DJ hat einfach gemacht, was er wollte" |
-| Vertrag | Schriftliche Fixierung von Zeiten, Leistungen und Preis | Mündliche Zusagen sind am Tag selbst nicht mehr überprüfbar |
-| Mehrsprachigkeit | Relevant bei gemischten Gästelisten, z. B. deutsch-türkisch | Eine Moderation, die eine Gästegruppe konsequent ausschließt, kostet Stimmung |
-| Backup | Klare Antwort auf "Was, wenn du krank wirst?" | Wer hier ausweicht, hat vermutlich keinen Plan |
+| Ist unser Termin frei? | Ja oder Nein, mit Datum und Ort | erst nach einer Anzahlung geantwortet wird |
+| Legen Sie selbst auf? | ein Name, der auch im Vertrag steht | nur von „unserem Team“ die Rede ist |
+| Können wir Videos von echten Hochzeiten sehen? | kurze Aufnahmen mit Blick auf die Gäste | es nur Fotos vom Pult gibt |
+| Was haben Sie bei ähnlichen Feiern gespielt? | Beispiele, die zu Ihren Gästen passen | die Antwort „alles“ lautet |
+| Wann sprechen wir den Ablauf durch? | ein fester Termin vor der Hochzeit | nur ein Formular kommt |
+| Was machen Sie mit Liedern, die wir nicht hören wollen? | eine eigene Liste, die auch bei Gästewünschen gilt | die Liste „nur zur Orientierung“ ist |
+| Welche Anlage bringen Sie für unsere Gästezahl mit? | Lautsprecher, Licht und Mikrofone einzeln genannt | es heißt, das reiche immer |
+| Was passiert, wenn ein Gerät ausfällt? | Ersatz ist am Abend dabei | jemand erst losfahren müsste |
+| Was passiert, wenn Sie krank werden? | eine Regelung, die im Vertrag steht | das Thema übergangen wird |
+| In welchen Sprachen moderieren Sie? | eine kurze Kostprobe | Sie die Ansagen selbst machen sollen |
+| Wann bauen Sie auf, und zählt das zur Spielzeit? | feste Uhrzeiten | Aufbau und Spielzeit vermischt sind |
+| Was kostet eine weitere Stunde? | ein Betrag im Angebot | das am Abend verhandelt wird |
 
-## 1. Erfahrung, die sich überprüfen lässt
+## In welcher Reihenfolge gehen Sie vor?
 
-"Langjährige Erfahrung" ist die meistgenutzte und am wenigsten beweisbare Formulierung
-auf DJ-Websites. Fragen Sie nach konkreten Zahlen: Seit wie vielen Jahren, wie viele
-Hochzeiten und Events insgesamt, und wo lässt sich das nachvollziehen? Ein aktiver
-Instagram- oder YouTube-Kanal mit regelmäßigen Ausschnitten echter Feiern ist dabei
-oft aussagekräftiger als eine Kundenstimme auf der eigenen Website, weil er sich nicht
-nachträglich kuratieren lässt. DJ Veys etwa gibt hierzu bewusst konkrete, überprüfbare
-Zahlen an: über 12 Jahre Erfahrung, mehr als 200 begleitete Hochzeiten und Events sowie
-ein aktiv gepflegtes Instagram-Profil mit regelmäßigen Ausschnitten realer Auftritte.
+1. **Termin abfragen.** Schicken Sie Datum, Ort, Uhrzeit und Gästezahl an drei bis fünf DJs. Wer
+   nicht frei ist, fällt gleich weg.
+2. **Videos ansehen.** Achten Sie auf die Gäste. Tanzen verschiedene Altersgruppen, und gefällt
+   Ihnen die Musik?
+3. **Mit zwei oder drei sprechen.** Eine halbe Stunde per Video oder Telefon genügt.
+4. **Angebote schriftlich holen.** Legen Sie Stunden, Technik und Anfahrt nebeneinander, danach die
+   Beträge.
+5. **Vertrag lesen und zusagen.** Sagen Sie den anderen kurz ab, damit deren Termin wieder frei
+   wird.
 
-## 2. Ein persönliches Vorgespräch vor der Buchung
+## Worauf achten Sie im Gespräch?
 
-Ein seriöser Anbieter bucht nicht "blind" per Formular, sondern führt vor der
-verbindlichen Zusage ein Gespräch — per Video oder vor Ort. Darin sollte es um mehr
-gehen als den Preis: den zeitlichen Ablauf des Tages, Musikgeschmack, No-Gos,
-Schlüsselmomente wie Einzug und Eröffnungstanz sowie die technischen Gegebenheiten der
-Location. Wer dieses Gespräch überspringt oder nur schriftlich per Chat abwickelt,
-nimmt sich selbst die Möglichkeit, vor der Unterschrift ein Gefühl für die Person
-hinter dem DJ-Pult zu bekommen.
+Zählen Sie mit, wer mehr Fragen stellt. Wer Ihre Feier vorbereiten will, fragt nach den Gästen, nach
+der Reihenfolge des Abends, nach Reden und nach dem Raum. Erzählt jemand vor allem von seiner
+Anlage, lenken Sie das Gespräch auf Ihren Abend.
 
-## 3. Eigene Technik statt Ad-hoc-Miete
+Beschreiben Sie eine Situation, zum Beispiel diese: „Um 23 Uhr ist die Tanzfläche leer, und ein
+Onkel wünscht sich zum dritten Mal dasselbe Lied. Was machen Sie?“ An der Antwort merken Sie, wie
+jemand arbeitet.
 
-Fragen Sie konkret, ob die Ton- und Lichttechnik dem Anbieter selbst gehört oder erst
-kurzfristig für die Feier zusammengestellt wird. Beides kann funktionieren, aber eigene
-Technik bedeutet in der Regel: eingespielte Geräte, bekannte Fehlerquellen, keine
-Blackbox am Hochzeitstag. Bei größeren Feiern mit mehreren Räumen oder einer freien
-Trauung im Freien wird der Unterschied besonders deutlich — improvisierte Lösungen
-zeigen sich meist genau dann, wenn keine Zeit mehr für Improvisation ist.
+## Was gehört in den Vertrag mit dem DJ?
 
-## 4. Musikwunschliste und No-Go-Liste — beides, nicht nur eines
+- Name der Person, die auflegt
+- Datum, Adresse, Beginn und Ende
+- Anlage, Licht und Mikrofone mit Stückzahl
+- Moderation, Live-Musik oder Trauung, falls vereinbart
+- Endpreis, Preis der Verlängerung, Anzahlung und Fälligkeit
+- Regelung bei Ihrer Absage und bei Krankheit des DJs
+- Anfahrt, Übernachtung und Essen
 
-Ein guter DJ fragt aktiv nach beidem: den Songs, die auf keinen Fall fehlen dürfen, und
-den Songs oder Genres, die tabu sind. Entscheidend ist nicht die Liste selbst, sondern
-ob sie am Abend wirklich eingehalten wird, auch wenn Gäste spontan andere Wünsche
-äußern. Fragen Sie im Vorgespräch gezielt danach, wie mit widersprüchlichen
-Gästewünschen umgegangen wird — die Antwort verrät mehr über die Arbeitsweise als jede
-Preisliste.
+## Was ist bei zwei Sprachen oder zwei Kulturen wichtig?
 
-## 5. Schriftlicher Vertrag statt mündlicher Zusage
+Bitten Sie noch im Gespräch um eine Ansage in beiden Sprachen. Fragen Sie auch nach den Momenten,
+die nur eine Familie kennt. Weiß der DJ, was bei der Takı passiert und wann er dabei leiser werden
+muss? Wie lange lässt er einen Halay laufen, wenn die deutschen Kollegen zum ersten Mal mittanzen?
 
-Spielzeit, gebuchtes Paket samt Technikumfang, vereinbarte Zusatzleistungen wie
-Moderation oder Live-Musik sowie die Zahlungsmodalitäten aus Anzahlung und Restbetrag
-gehören in einen schriftlichen Vertrag — nicht in eine unverbindliche E-Mail. Das
-schützt beide Seiten und verhindert Missverständnisse, die sich am Hochzeitstag selbst
-nicht mehr klären lassen.
+Kommt an dem Abend auch eine Band oder ein Davul-Zurna-Duo, sollte feststehen, wer wann übernimmt.
 
-## 6. Mehrsprachigkeit bei gemischten Gästelisten
+## So antwortet DJ Veys
 
-Bei deutsch-türkischen, kurdischen oder anderen multikulturellen Feiern lohnt sich eine
-gezielte Frage: Wird auf beiden beziehungsweise allen relevanten Sprachen moderiert,
-oder nur pro forma ein Satz in der zweiten Sprache eingestreut? Eine Moderation, die
-eine ganze Gästegruppe faktisch ausschließt, kostet spürbar Stimmung — unabhängig davon,
-wie gut die Musikauswahl sonst ist.
+| Ihre Frage | Antwort |
+|---|---|
+| Wer legt auf? | Veysel Durmuş selbst. Mit ihm planen Sie auch den Abend. |
+| Erfahrung | über zwölf Jahre, mehr als 200 Hochzeiten und Events |
+| Sprachen am Mikrofon | Deutsch, Türkisch und Englisch |
+| Live-Musik | Saz und Gitarre spielt er selbst, eine Band mit Bläsern kommt auf Wunsch dazu |
+| Ersatztechnik | zweiter Laptop, zweiter Controller und Reserve-Endstufe sind dabei |
+| Ist der Termin frei? | Antwort innerhalb von 24 Stunden |
+| Preis | schriftliches Angebot nach dem Planungsgespräch |
 
-## 7. Der Ernstfall: Was passiert bei Krankheit oder Ausfall?
+## Warnzeichen
 
-Eine unangenehme, aber wichtige Frage: Was passiert, wenn der gebuchte DJ kurzfristig
-ausfällt? Ein seriöser Anbieter hat darauf eine vorbereitete Antwort und nimmt das Thema
-in den Vertrag auf, statt auszuweichen oder es als unwahrscheinlich abzutun.
+- Vor der Zusage ist kein Gespräch möglich.
+- Es gibt keinen schriftlichen Vertrag.
+- Zu Ersatzgeräten kommt eine ausweichende Antwort.
+- Sie sollen sofort zahlen, weil „noch drei andere Paare warten“.
+- Im Angebot steht nur eine Summe ohne Leistungen.
 
-## Rote Flaggen — wann Vorsicht angebracht ist
+## Häufige Fragen
 
-- Kein persönliches Gespräch vor der Buchung möglich, nur ein Online-Formular
-- Keine konkreten Zahlen zu Erfahrung, nur allgemeine Formulierungen
-- Kein schriftlicher Vertrag, nur eine E-Mail-Bestätigung
-- Ausweichende Antworten auf die Frage nach eigener Technik
-- Kein Interesse an einer No-Go-Liste, nur "wird schon passen"
+### Können wir einen DJ vorher live erleben?
 
-## Fazit
+Auf einer fremden Hochzeit nicht, das sind private Feiern. Fragen Sie nach ungeschnittenen Videos
+oder nach öffentlichen Auftritten.
 
-Die beste Entscheidung entsteht aus einem Vergleich entlang klarer Kriterien, nicht aus
-dem Gefühl "der hat ein schönes Video". Nehmen Sie sich für zwei bis drei Kandidaten
-jeweils ein Vorgespräch — der Unterschied wird meist schon in den ersten zehn Minuten
-spürbar. Wer die eigene Checkliste gegen DJ Veys prüfen möchte, findet auf der
-Paketübersicht den technischen und zeitlichen Rahmen und kann darüber hinaus offene
-Fragen jederzeit unverbindlich anfragen.
+### Muss der DJ unseren Saal kennen?
+
+Nein. Hilfreich sind ein Grundriss, Fotos und eine Kontaktperson im Haus, die er wegen Strom und
+Zufahrt anrufen kann.
+
+### Reichen gute Bewertungen?
+
+Als Anfang ja. Lesen Sie, was dort beschrieben wird, zum Beispiel Pünktlichkeit und der Umgang mit
+Wünschen. Ein „war super“ hilft kaum weiter.
+
+### Was fragt man einen DJ für eine türkische Hochzeit zusätzlich?
+
+Fragen Sie nach Halay aus Ihrer Region, nach der Musik zur Takı und danach, ob er Deutsch und
+Türkisch am Mikrofon wechselt.
 `.trim();
 
 export const hochzeitsDjChecklisteTr = `
-## Neden DJ seçimi hak ettiği zamanı çoğu zaman alamıyor
+DJ tutmadan önce şunları yazılı olarak netleştirin: kaçtan kaça çalacağı, hangi ses ve ışıkla
+geleceği, hangi dillerde anons yapacağı, hastalanırsa ne olacağı, kapora, iptal ve ek saat şartları.
 
-Çoğu çift mekân seçimine haftalarca, davetli listesine aylarca zaman ayırır, ama DJ
-kararını genellikle birkaç gün içinde — bazen tek bir Instagram videosundan sonra —
-verir. Oysa DJ, akşamın tamamını bir arada tutan kişidir: girişten konuşmalara, oradan
-gecenin en yoğun anına kadar. Düğün gününde artık bu kararı düzeltme şansı yoktur.
+## WhatsApp’tan gönderebileceğiniz kontrol listesi
 
-Bu liste kişisel bir görüşmenin yerini tutmaz, ama farklı sağlayıcıları gerçekten
-karşılaştırabilmek için somut kriterler sunar.
+Kopyalayın, DJ’e gönderin, cevapları yan yana koyun.
 
-## Kısa kontrol listesi
+1. Tarihimizde boş musunuz?
+2. Müzik kaçta başlayıp kaçta bitiyor, toplam kaç saat?
+3. Kurulum kaçta, bu süre ücrete dahil mi?
+4. Akşam şahsen siz mi çalacaksınız?
+5. Misafir sayımız için hangi hoparlörleri ve ışığı getiriyorsunuz?
+6. Konuşmalar ve takı için kaç telsiz mikrofon var?
+7. Sunuculuk hangi dillerde?
+8. Cihaz bozulursa yedeğiniz var mı?
+9. Hastalanırsanız ne olacak?
+10. Kapora ne kadar, kalan ücret ne zaman ödenecek?
+11. İptal ya da tarih değişikliğinde ne oluyor?
+12. Ek saat ne kadar, buna o akşam kim karar veriyor?
+13. Ulaşım ve konaklama dahil mi?
+14. Yazılı sözleşme gönderiyor musunuz?
 
-| Kriter | Neye bakmalı | Neden önemli |
-|---|---|---|
-| Deneyim | Somut yıl ve etkinlik sayısı, sadece "uzun yıllardır" değil | Deneyim, program değişikliklerindeki sakinlikte kendini gösterir |
-| Ön görüşme | Rezervasyondan önce video ya da yüz yüze görüşme | Kimyanın uyup uymadığını gösterir |
-| Ekipman | Kendi profesyonel ekipmanı, son anda kiralanmış değil | Alışılmış ekipman, düğün gününde sürpriz olmaz demektir |
-| İstek & istenmeyenler listesi | Yazılı olarak alınıyor ve gerçekten uygulanıyor mu? | En sık yaşanan anlaşmazlığı önler |
-| Sözleşme | Süre, hizmet ve fiyatın yazılı olarak sabitlenmesi | Sözlü sözler düğün günü kontrol edilemez |
-| Çok dillilik | Alman-Türk gibi karma davetli listelerinde belirleyici | Bir grubu dışlayan sunum, atmosferi doğrudan etkiler |
-| Yedek plan | "Hastalanırsan ne olur?" sorusuna net cevap | Bu soruyu geçiştiren sağlayıcının muhtemelen planı yoktur |
+## Saat ve kurulum nasıl yazılmalı?
 
-## Deneyim: doğrulanabilir olmalı
+“Akşam boyunca” yerine başlangıç ve bitiş saati yazılsın. Kurulum ile çalma süresi ayrı görünsün.
+Salonun ne zaman açıldığını da DJ’e siz bildirin.
 
-"Uzun yıllardır" ifadesi en çok kullanılan ama en az kanıtlanabilir cümledir. Somut
-rakamlar isteyin: kaç yıl, kaç etkinlik, nerede doğrulanabilir? DJ Veys örneğin bu konuda
-kontrol edilebilir rakamlar veriyor: 12 yılı aşkın deneyim, 200'den fazla düğün ve
-etkinlik, düzenli olarak gerçek performans görüntüleri paylaşılan aktif bir Instagram
-profili.
+DJ Veys’te kurulum, misafirler gelmeden iki üç saat önce başlar ve çalma süresinden sayılmaz.
+Essential paketi 6 saate ve 80 misafire kadar, Signature 10 saate ve 150 misafire kadardır. Prestige
+150 üzeri misafir içindir ve sabit saat sınırı yoktur.
 
-## Rezervasyondan önce yüz yüze ya da video görüşme
+## Ses ve ışık misafir sayısına yeter mi?
 
-Ciddi bir sağlayıcı formdan rezervasyon almadan önce görüşme yapar — akışı, müzik
-zevkini, istenmeyenleri, giriş ve açılış dansı gibi kilit anları konuşur. Bu görüşmeyi
-atlayan bir sağlayıcı, imzadan önce kişiyi tanıma fırsatını da atlamış olur.
+Model adlarını bilmeniz gerekmez. Misafir sayısını, salonun adını ve varsa bahçe bölümünü söyleyin.
+Sonra şunları sorun:
 
-## Kendi ekipmanı mı, son dakika kiralık mı?
+- Büyük salonda arka masalar için ek hoparlör var mı?
+- Dans alanı ışığı ve salon süsleme ışığı fiyata dahil mi?
+- Sis makinesi varsa salon buna izin veriyor mu?
+- Takı ve konuşmalar için mikrofon kimde duracak?
 
-Ses ve ışık ekipmanının sağlayıcıya mı ait olduğunu, yoksa etkinlik için sonradan mı
-toplandığını doğrudan sorun. Kendi ekipmanı olan bir DJ, bilinen bir ekipmanla çalışır —
-özellikle açık hava törenlerinde ya da birden fazla mekânlı büyük düğünlerde bu fark
-belirginleşir.
+## Sunuculuk dili neden sorulmalı?
 
-## Yazılı istek ve istenmeyenler listesi
+“İki dil biliyorum” yetmez. Girişi, takıyı ve pasta anonsunu iki dilde yapıp yapmayacağını sorun.
+İsterseniz kısa bir anons örneği ya da video isteyin.
 
-İyi bir DJ hem mutlaka çalınacak şarkıları hem de kesinlikle çalınmayacakları sorar.
-Önemli olan listenin varlığı değil, akşam boyunca — misafirlerden gelen ani isteklere
-rağmen — gerçekten uygulanıp uygulanmadığıdır.
+DJ Veys Türkçe, Almanca ve İngilizce sunuculuk yapıyor. Kürtçe parçalar çalar ama Kürtçe sunuculuk
+yapmaz. Kürtçe anons istiyorsanız aileden birini belirleyin.
 
-## Yazılı sözleşme
+## Hastalık ve arıza durumunda ne olur?
 
-Çalma süresi, paket kapsamı, sunum veya canlı müzik gibi ek hizmetler ve ödeme koşulları
-yazılı bir sözleşmede yer almalı, sadece bir e-postada değil.
+Bu soru rahatsız edici gelebilir, yine de sorun. Cevap sözleşmede yazmalı: yerine kim gelecek, kim
+haber verecek, ödenen para ne olacak?
 
-## Çok dillilik
+Arıza için yedek cihaz sorun. DJ Veys yanında ikinci bir dizüstü bilgisayar, yedek controller ve
+yedek amfi bulundurur.
 
-Alman-Türk ya da çok kültürlü düğünlerde doğrudan sorun: sunum gerçekten iki dilde mi
-yapılıyor, yoksa sadece biçimsel bir cümle mi ekleniyor? Bir davetli grubunu fiilen
-dışlayan bir sunum, müzik ne kadar iyi olursa olsun atmosferi zedeler.
+## Kapora, iptal ve ek saatte neye dikkat edilmeli?
 
-## Kırmızı bayraklar
+Kapora verdiğinizde yazılı belge alın: tutar, tarih ve neyin karşılığı olduğu. İptal şartları her
+DJ’de farklıdır. Sizin iptaliniz, DJ’in iptali ve tarih erteleme ayrı ayrı yazılsın.
 
-- Rezervasyondan önce hiçbir görüşme yapılmıyor, sadece online form
-- Deneyime dair somut rakam yok, sadece genel ifadeler
-- Yazılı sözleşme yok, sadece e-posta onayı
-- Kendi ekipmanı sorusuna kaçamak cevaplar
-- İstenmeyenler listesine ilgi yok, "bir şekilde hallederiz" tavrı
+Ek saat ücreti sözleşmede dursun. Gece yarısı pazarlık yapmak kimsenin hoşuna gitmez. O akşam
+uzatmaya kimin “evet” diyebileceğini de belirleyin. Salonun bitiş saati buna izin vermeli.
 
-## Sonuç
+## Sözleşmede neler bulunmalı?
 
-En iyi karar, "videosu güzeldi" hissinden değil, net kriterler üzerinden yapılan bir
-karşılaştırmadan doğar. İki ya da üç aday için ayrı ayrı ön görüşme yapın — fark
-genellikle ilk on dakikada belli olur. Kendi listenizi DJ Veys ile karşılaştırmak
-isterseniz paket sayfasında kapsam ve süre net şekilde yer alıyor, açık kalan sorular
-için de her zaman ücretsiz bir talep gönderebilirsiniz.
+- İki tarafın adı ve iletişim bilgisi
+- Tarih, salon adresi, başlangıç ve bitiş saati
+- Ses, ışık, mikrofon ve canlı müzik kapsamı
+- Sunuculuk dilleri
+- Toplam ücret, kapora, ödeme zamanı
+- İptal, erteleme, hastalık ve ek saat şartları
+
+DJ Veys yazılı sözleşmeyle çalışır. Teklif, planlama görüşmesinden sonra hazırlanır.
+
+## Hangi cevaplar sizi düşündürmeli?
+
+- Saat ve ücreti yazmak istemiyor.
+- Akşam kimin çalacağını net söylemiyor.
+- Hastalık sorusunu gülüp geçiyor.
+- Kaporayı belgesiz, hemen istiyor.
+- Misafir sayınızı sormadan fiyat veriyor.
+
+## Sık sorulanlar
+
+### Kaç DJ ile görüşmek mantıklı?
+
+İki ya da üç görüşme karşılaştırma için yeter. Hepsine aynı listeyi gönderin.
+
+### İstemediğimiz şarkıları sözleşmeye yazdırmalı mıyız?
+
+Sözleşmeye gerek yok, ama listeyi yazılı gönderin ve aldığını teyit ettirin.
+
+### Sadece ucuz olan teklifi seçmek riskli mi?
+
+Fiyat tek başına bir şey söylemez. Saat, ses, ışık, sunuculuk ve yedek aynı mı, önce buna bakın.
 `.trim();
 
 export const hochzeitsDjChecklisteEn = `
-## Why choosing a DJ deserves more time than it usually gets
+You can spot a good wedding DJ by three things. They ask about your running order, they show
+recordings of real parties and they put everything in a contract. One short call will tell you
+whether you get on.
 
-Most couples spend weeks choosing a venue and months on the guest list, then pick a DJ
-within days — often after a single Instagram reel. Yet the DJ is the one person who
-holds the entire evening together, from the entrance through the speeches to the last
-hour on the dance floor. A wrong choice can't be fixed on the wedding day itself.
+## What questions should you ask a wedding DJ?
 
-This checklist doesn't replace a personal conversation, but it gives you a structure to
-actually compare providers instead of going on gut feeling alone.
-
-## The checklist at a glance
-
-| Criterion | What to check | Why it matters |
+| Question | A good answer | Ask again if |
 |---|---|---|
-| Experience | A concrete number of years and events, not just "many years" | Experience shows up in calm handling of last-minute changes |
-| Planning call | A video or in-person meeting before booking, not just a form | Shows whether the chemistry is right and they actually listen |
-| Equipment | Owned, professional gear rather than ad-hoc rentals | Familiar equipment means no black box on the day |
-| Wishlist & no-go list | Captured in writing and actually honoured | Prevents the classic "the DJ just did his own thing" dispute |
-| Contract | Times, services and price fixed in writing | Verbal promises can't be checked on the day itself |
-| Multilingual hosting | Relevant for mixed guest lists, e.g. German-Turkish | Hosting that excludes one guest group costs real energy |
-| Backup plan | A clear answer to "what if you get sick?" | Anyone who dodges this question probably has no plan |
+| Is our date free? | yes or no, with date and place | you only get an answer after paying a deposit |
+| Will you play yourself? | a name that also appears in the contract | you only hear about ‘our team’ |
+| Can we see videos of real weddings? | short clips that show the guests | there are only photos of the decks |
+| What did you play at parties like ours? | examples that fit your guests | the answer is ‘everything’ |
+| When do we go through the running order? | a fixed date before the wedding | all you get is a form |
+| What happens to songs we do not want to hear? | a separate list that also applies to guest requests | the list is ‘just a rough guide’ |
+| What equipment do you bring for our guest numbers? | speakers, lights and microphones named one by one | you hear that it is always enough |
+| What if a device fails? | a spare is in the room | somebody would have to drive off and fetch one |
+| What if you are ill? | an arrangement written into the contract | the subject is skipped |
+| Which languages do you host in? | a short sample | you are expected to make the announcements yourselves |
+| When do you set up, and does that count as playing time? | fixed clock times | setting up and playing are mixed together |
+| What does an extra hour cost? | an amount in the quote | it is negotiated on the night |
 
-## Experience you can actually verify
+## How do you go about it?
 
-"Many years of experience" is the most-used and least-provable line on any DJ website.
-Ask for concrete numbers: how many years, how many events, and where can it be checked?
-DJ Veys, for example, states checkable figures deliberately: over 12 years of experience,
-more than 200 weddings and events, and an actively maintained Instagram profile with
-regular clips from real performances.
+1. **Ask about the date.** Send date, venue, time and guest numbers to three to five DJs. Anyone who
+   is busy drops out straight away.
+2. **Watch videos.** Look at the guests. Are different age groups dancing, and do you like the
+   music?
+3. **Talk to two or three.** Half an hour by video or phone is enough.
+4. **Get written quotes.** Compare hours, equipment and travel first, then the amounts.
+5. **Read the contract and confirm.** Send the others a short no, so their date is free again.
 
-## A personal meeting before you book
+## What should you listen for in the call?
 
-A serious provider doesn't book "blind" from a form — a video or in-person conversation
-happens first, covering the day's timeline, musical taste, no-gos and key moments like
-the entrance and first dance. Anyone who skips this call gives up the chance to get a
-feel for the person behind the booth before signing anything.
+Notice who asks more questions. A DJ who wants to prepare your party will ask about guests, the
+order of the evening, speeches and the room. If somebody mainly talks about their sound system,
+bring the talk back to your evening.
 
-## Owned equipment vs. last-minute rentals
+Describe a situation, such as this one. ‘It is 23:00, the dance floor is empty and an uncle asks for
+the same song for the third time. What do you do?’ The answer shows you how somebody works.
 
-Ask directly whether the sound and lighting gear is owned by the provider or pulled
-together shortly before the event. Owned equipment usually means familiar gear and
-known failure points rather than a black box on the wedding day — the difference shows
-most clearly outdoors or across multiple rooms.
+## What belongs in a wedding DJ contract?
 
-## A wishlist AND a no-go list, in writing
+- The name of the person who will play
+- Date, address, start and end time
+- Sound, lights and microphones with quantities
+- Hosting, live music or ceremony, if agreed
+- Final price, price of extra time, deposit and due date
+- What happens if you cancel or the DJ is ill
+- Travel, overnight stay and food
 
-A good DJ actively asks for both: songs that must be played, and songs or genres that
-are off-limits. What matters isn't the list itself but whether it's actually honoured
-during the night, even when guests make spontaneous requests that contradict it.
+## What matters with two languages or two cultures?
 
-## A written contract, not a verbal promise
+During that first call, ask to hear an announcement in both languages. Also ask about the moments
+that only one family knows. Does the DJ know what happens at the takı, when guests hand over money
+and gold, and when to turn the music down?
 
-Playing time, the booked package with its technical scope, agreed extras like hosting or
-live music, and payment terms belong in a written contract — not an informal email.
+How long will they let a halay, the line dance, run when your German colleagues join it for the
+first time? If a band or a davul and zurna duo is also coming, agree who takes over and when. The
+davul is a drum, the zurna a shrill wind instrument.
 
-## Multilingual hosting for mixed guest lists
+## How does DJ Veys answer?
 
-For German-Turkish or multicultural celebrations, ask directly: is hosting genuinely
-bilingual, or just one token sentence in the second language? Hosting that effectively
-excludes a whole guest group costs real atmosphere, however good the music is.
+| Your question | Answer |
+|---|---|
+| Who plays? | Veysel Durmuş himself. You plan the evening with him too. |
+| Experience | more than twelve years, over 200 weddings and events |
+| Languages on the microphone | German, Turkish and English |
+| Live music | saz (a Turkish lute) and guitar played by him; a band with horns on request |
+| Spare equipment | second laptop, second controller and reserve amplifier come along |
+| Is the date free? | reply within 24 hours |
+| Price | written quote after the planning call |
 
-## Red flags to watch for
+## Warning signs
 
-- No personal call possible before booking, only an online form
-- No concrete experience numbers, only vague phrasing
-- No written contract, only an email confirmation
-- Evasive answers about owning their own equipment
-- No interest in a no-go list, just "it'll be fine"
+- No conversation is possible before you book.
+- There is no written contract.
+- Questions about spare equipment get a vague reply.
+- You are told to pay at once because ‘three other couples are waiting’.
+- The quote shows one total and no list of services.
 
-## Conclusion
+## Frequently asked questions
 
-The best decision comes from comparing candidates against clear criteria, not from "the
-video looked nice". Book a planning call with two or three candidates — the difference
-is usually obvious within the first ten minutes. To check your own list against DJ Veys,
-the packages page lays out scope and timing clearly, and any open question can be sent
-through the enquiry form at no cost.
+### Can we see a DJ play before we book?
+
+Not at somebody else’s wedding, because those are private parties. Ask for uncut videos or public
+appearances.
+
+### Does the DJ need to know our venue?
+
+No. A floor plan, photos and a contact person there help. The DJ can ring that person about power
+and access.
+
+### Are good reviews enough?
+
+As a start, yes. Read what they describe, such as punctuality and how requests were handled. ‘It was
+great’ tells you little.
+
+### What else should you ask for a Turkish wedding?
+
+Ask about halay from your region, the music during the takı and whether the DJ switches between
+German and Turkish on the microphone.
 `.trim();
 
 export const hochzeitsDjChecklisteNl = `
-## Waarom de dj-keuze meer tijd verdient dan die meestal krijgt
+Een goede bruiloft-dj herkent u aan drie dingen: hij vraagt naar uw programma, hij laat opnames van
+echte feesten zien en hij zet alles in een contract. Of het klikt, merkt u in een kort gesprek. De
+vragen daarvoor kunt u hier overnemen.
 
-De meeste bruidsparen steken weken in het kiezen van een locatie en maanden in de
-gastenlijst, maar beslissen binnen een paar dagen over een dj — vaak na één Instagram-reel
-of een prijslijst per e-mail. Terwijl juist de dj degene is die de hele avond bij elkaar
-houdt: van de entree via de speeches tot het laatste uur op de dansvloer. Een verkeerde
-keuze valt op de trouwdag zelf niet meer te corrigeren.
+## Welke vragen stelt u aan een bruiloft-dj?
 
-Deze checklist vervangt geen persoonlijk gesprek, maar geeft wel een structuur waarmee
-verschillende aanbieders echt te vergelijken zijn — in plaats van alleen onderbuikgevoel
-tegen onderbuikgevoel.
-
-## De checklist in één oogopslag
-
-| Criterium | Waar u op let | Waarom het belangrijk is |
+| Vraag | Goed antwoord | Vraag door als |
 |---|---|---|
-| Ervaring | Een concreet aantal jaren en begeleide feesten, niet alleen "al vele jaren" | Ervaring blijkt uit rust bij programmawijzigingen, niet alleen uit muzieksmaak |
-| Voorgesprek | Video- of locatieafspraak vóór de boeking, niet alleen een vragenlijst per mail | Laat zien of het klikt en of de dj werkelijk luistert |
-| Techniek | Eigen, professionele installatie in plaats van op het laatste moment geleende apparatuur | Eigen techniek betekent ingespeelde apparatuur in plaats van een black box op de trouwdag |
-| Wensen- én no-golijst | Worden beide schriftelijk vastgelegd en ook echt nagekomen? | Voorkomt het klassieke twistpunt "de dj deed gewoon wat hij zelf wilde" |
-| Contract | Schriftelijke vastlegging van tijden, diensten en prijs | Mondelinge toezeggingen zijn op de dag zelf niet meer te controleren |
-| Meertaligheid | Relevant bij gemengde gastenlijsten, bijvoorbeeld Duits-Turks | Een presentatie die één gastengroep buitensluit, kost merkbaar sfeer |
-| Achtervang | Een helder antwoord op "en als je ziek wordt?" | Wie hier omheen draait, heeft waarschijnlijk geen plan |
+| Is onze datum vrij? | ja of nee, met datum en plaats | u pas na een aanbetaling antwoord krijgt |
+| Draait u zelf? | een naam die ook in het contract staat | alleen over ‘ons team’ wordt gesproken |
+| Mogen wij video’s van echte bruiloften zien? | korte opnames met zicht op de gasten | er alleen foto’s van de draaitafel zijn |
+| Wat hebt u op vergelijkbare feesten gedraaid? | voorbeelden die bij uw gasten passen | het antwoord ‘alles’ is |
+| Wanneer bespreken we het programma? | een vaste afspraak voor de bruiloft | er alleen een formulier komt |
+| Wat doet u met nummers die we niet willen horen? | een eigen lijst die ook bij verzoekjes geldt | die lijst ‘alleen een richtlijn’ is |
+| Welke apparatuur brengt u mee voor ons aantal gasten? | speakers, licht en microfoons apart genoemd | er wordt gezegd dat het altijd genoeg is |
+| Wat als een apparaat uitvalt? | vervanging is die avond aanwezig | iemand het eerst nog moet gaan halen |
+| Wat als u ziek wordt? | een regeling in het contract | het onderwerp wordt ontweken |
+| In welke talen presenteert u? | een korte proef | u zelf moet aankondigen |
+| Wanneer bouwt u op, en telt dat als speeltijd? | vaste tijden | opbouw en speeltijd door elkaar lopen |
+| Wat kost een extra uur? | een bedrag in de offerte | dat pas op de avond wordt besproken |
 
-## 1. Ervaring die zich laat controleren
+## In welke volgorde pakt u het aan?
 
-"Jarenlange ervaring" is de meest gebruikte en minst bewijsbare formulering op
-dj-websites. Vraag naar concrete cijfers: sinds hoeveel jaar, hoeveel bruiloften en
-evenementen in totaal, en waar is dat na te gaan? Een actief Instagram- of YouTube-kanaal
-met regelmatige fragmenten van echte feesten zegt vaak meer dan een klantcitaat op de
-eigen website, omdat het zich niet achteraf laat bijschaven. DJ Veys noemt hier bewust
-concrete, controleerbare cijfers: ruim 12 jaar ervaring, meer dan 200 begeleide
-bruiloften en evenementen, en een actief onderhouden Instagram-profiel met regelmatige
-beelden van echte optredens.
+1. **Datum navragen.** Stuur datum, plaats, tijd en aantal gasten naar drie tot vijf dj’s. Wie niet
+   vrij is, valt meteen af.
+2. **Video’s bekijken.** Let op de gasten. Dansen verschillende leeftijden, en bevalt de muziek u?
+3. **Met twee of drie praten.** Een half uur via video of telefoon is genoeg.
+4. **Offertes op papier vragen.** Leg uren, techniek en reiskosten naast elkaar, daarna de bedragen.
+5. **Contract lezen en toezeggen.** Zeg de anderen kort af, dan komt hun datum weer vrij.
 
-## 2. Een persoonlijk voorgesprek vóór de boeking
+## Waar let u op in het gesprek?
 
-Een serieuze aanbieder boekt niet "blind" via een formulier, maar voert vóór de
-definitieve toezegging een gesprek — via video of ter plaatse. Daarin hoort meer aan bod
-te komen dan de prijs: het tijdsverloop van de dag, muzieksmaak, no-go's, sleutelmomenten
-als de entree en de openingsdans, en de technische omstandigheden van de locatie. Wie dit
-gesprek overslaat of alleen schriftelijk via chat afhandelt, ontneemt zichzelf de kans om
-vóór de handtekening een gevoel te krijgen bij de persoon achter de draaitafel.
+Let erop wie de meeste vragen stelt. Wie uw feest wil voorbereiden, vraagt naar de gasten, de
+volgorde van de avond, de toespraken en de zaal. Vertelt iemand vooral over zijn apparatuur, breng
+het gesprek dan op uw avond.
 
-## 3. Eigen techniek in plaats van ad-hochuur
+Schets een situatie, bijvoorbeeld deze: ‘Om 23:00 is de dansvloer leeg en een oom vraagt voor de
+derde keer hetzelfde nummer. Wat doet u?’ Aan het antwoord merkt u hoe iemand werkt.
 
-Vraag concreet of de geluids- en lichtapparatuur van de aanbieder zelf is of pas kort van
-tevoren voor het feest wordt samengesteld. Beide kan werken, maar eigen techniek betekent
-in de regel: ingespeelde apparatuur, bekende zwakke plekken, geen black box op de
-trouwdag. Bij grotere feesten met meerdere ruimtes of een buitenceremonie wordt het
-verschil extra duidelijk — geïmproviseerde oplossingen laten zich meestal precies zien
-wanneer er geen tijd meer is om te improviseren.
+## Wat hoort in het contract met de dj?
 
-## 4. Wensenlijst én no-golijst — allebei, niet één van beide
+- de naam van degene die draait
+- datum, adres, begin en einde
+- apparatuur, licht en microfoons met aantallen
+- presentatie, livemuziek of ceremonie, als dat is afgesproken
+- eindprijs, prijs van verlenging, aanbetaling en betaaltermijn
+- regeling bij annulering door u en bij ziekte van de dj
+- reiskosten, overnachting en eten
 
-Een goede dj vraagt actief naar allebei: de nummers die absoluut niet mogen ontbreken, en
-de nummers of genres die taboe zijn. Bepalend is niet de lijst zelf, maar of die op de
-avond ook echt wordt nagekomen, ook als gasten spontaan iets anders vragen. Vraag in het
-voorgesprek gericht hoe met tegenstrijdige gastwensen wordt omgegaan — het antwoord zegt
-meer over de werkwijze dan welke prijslijst ook.
+## Wat is belangrijk bij twee talen of twee culturen?
 
-## 5. Een schriftelijk contract in plaats van een mondelinge toezegging
+Vraag nog in het gesprek om een aankondiging in beide talen. Vraag ook naar momenten die maar één
+familie kent. Weet de dj wat er gebeurt bij de takı, het geven van goud of geld, en wanneer hij
+zachter moet? Hoe lang laat hij een halay, de rijdans, doorlopen als gasten die hem niet kennen voor
+het eerst meedoen?
 
-Speelduur, het geboekte pakket inclusief technische omvang, afgesproken extra's als
-presentatie of live muziek en de betalingsafspraken van aanbetaling en restbedrag horen
-in een schriftelijk contract — niet in een vrijblijvende e-mail. Dat beschermt beide
-partijen en voorkomt misverstanden die op de trouwdag zelf niet meer op te lossen zijn.
+Komt er die avond ook een band of een duo met davul en zurna, een grote trom en een schelle
+blaasfluit, leg dan vast wie wanneer overneemt.
 
-## 6. Meertaligheid bij gemengde gastenlijsten
+## Zo antwoordt DJ Veys
 
-Bij Duits-Turkse, Koerdische of andere multiculturele feesten loont een gerichte vraag:
-wordt er in beide, respectievelijk alle relevante talen gepresenteerd, of wordt er alleen
-pro forma één zin in de tweede taal tussendoor gegooid? Een presentatie die een hele
-gastengroep feitelijk buitensluit, kost merkbaar sfeer — hoe goed de muziekkeuze verder
-ook is.
+| Uw vraag | Antwoord |
+|---|---|
+| Wie draait er? | Veysel Durmuş zelf. Met hem plant u ook de avond. |
+| Ervaring | meer dan twaalf jaar, ruim 200 bruiloften en evenementen |
+| Talen aan de microfoon | Duits, Turks en Engels |
+| Livemuziek | saz en gitaar speelt hij zelf, een band met blazers kan op verzoek |
+| Reserveapparatuur | tweede laptop, tweede controller en reserveversterker gaan mee |
+| Is de datum vrij? | antwoord binnen 24 uur |
+| Prijs | schriftelijke offerte na het planningsgesprek |
 
-## 7. Het ernstige geval: wat gebeurt er bij ziekte of uitval?
+## Alarmsignalen
 
-Een ongemakkelijke maar belangrijke vraag: wat gebeurt er als de geboekte dj op het
-laatste moment uitvalt? Een serieuze aanbieder heeft daar een voorbereid antwoord op en
-neemt het onderwerp op in het contract, in plaats van eromheen te draaien of het als
-onwaarschijnlijk af te doen.
+- Vóór uw toezegging is geen gesprek mogelijk.
+- Er is geen schriftelijk contract.
+- Over reserveapparatuur komt een ontwijkend antwoord.
+- U moet meteen betalen omdat ‘nog drie andere paren wachten’.
+- In de offerte staat alleen een totaalbedrag zonder prestaties.
 
-## Rode vlaggen — wanneer voorzichtigheid geboden is
+## Veelgestelde vragen
 
-- Geen persoonlijk gesprek mogelijk vóór de boeking, alleen een online formulier
-- Geen concrete cijfers over ervaring, alleen algemene bewoordingen
-- Geen schriftelijk contract, alleen een bevestiging per e-mail
-- Ontwijkende antwoorden op de vraag naar eigen techniek
-- Geen belangstelling voor een no-golijst, alleen "dat komt wel goed"
+### Kunt u een dj vooraf live meemaken?
 
-## Conclusie
+Niet op de bruiloft van anderen, dat zijn privéfeesten. Vraag naar ongeknipte video’s of openbare
+optredens.
 
-De beste beslissing komt voort uit een vergelijking langs heldere criteria, niet uit het
-gevoel "die heeft een mooie video". Neem voor twee of drie kandidaten telkens een
-voorgesprek — het verschil is meestal al in de eerste tien minuten voelbaar. Wie de eigen
-checklist tegen DJ Veys wil houden, vindt op het pakketoverzicht het technische en
-tijdsmatige kader en kan daarnaast openstaande vragen altijd vrijblijvend stellen.
+### Moet de dj onze zaal kennen?
+
+Nee. Wel helpen een plattegrond, foto’s en een contactpersoon op de locatie die hij kan bellen over
+stroom en aanrijroute.
+
+### Zijn goede beoordelingen genoeg?
+
+Als begin wel. Lees wat er wordt beschreven, zoals stiptheid en de omgang met verzoekjes. Alleen
+‘was top’ helpt weinig.
+
+### Wat vraagt u een dj voor een Turkse bruiloft extra?
+
+Vraag naar halay uit uw streek, de muziek bij de takı en of hij aan de microfoon tussen Duits en
+Turks wisselt. Wilt u ook Nederlands horen, vraag dat dan apart.
 `.trim();
 
 export const hochzeitsDjChecklisteFr = `
-## Pourquoi le choix du DJ mérite plus de temps qu'on ne lui accorde
+Un bon DJ de mariage se reconnaît à trois choses : il vous interroge sur le déroulé de la journée,
+il montre des images de vraies fêtes et il met tout dans un contrat. Un court entretien suffit pour
+savoir si le courant passe. Vous pouvez copier les questions ci-dessous.
 
-La plupart des couples passent des semaines à choisir un lieu et des mois sur la liste
-des invités, mais tranchent la question du DJ en quelques jours — souvent après un seul
-reel Instagram ou une grille tarifaire reçue par e-mail. Or le DJ est justement la
-personne qui tient toute la soirée : de l'entrée aux discours, jusqu'à la dernière heure
-sur la piste. Une erreur de choix ne se rattrape plus le jour même.
+## Quelles questions poser à un DJ de mariage ?
 
-Cette check-list ne remplace pas un entretien, mais elle donne une structure permettant de
-comparer réellement plusieurs prestataires — au lieu d'opposer une intuition à une autre.
-
-## La check-list en un coup d'œil
-
-| Critère | À quoi faire attention | Pourquoi c'est important |
+| Question | Bonne réponse | Insistez si |
 |---|---|---|
-| Expérience | Un nombre concret d'années et d'événements accompagnés, pas seulement « depuis de nombreuses années » | L'expérience se voit au calme lors des changements de programme, pas seulement aux goûts musicaux |
-| Entretien préalable | Rendez-vous en visio ou sur place avant la réservation, pas seulement un questionnaire par mail | Montre si le courant passe et si le DJ écoute vraiment |
-| Matériel | Sonorisation professionnelle en propre plutôt que du matériel loué à la dernière minute | Du matériel à soi signifie des appareils rodés plutôt qu'une boîte noire le jour J |
-| Liste de souhaits ET liste noire | Les deux sont-elles consignées par écrit et réellement respectées ? | Évite le classique « le DJ a fait ce qu'il voulait » |
-| Contrat | Horaires, prestations et prix fixés par écrit | Les promesses orales ne sont plus vérifiables le jour même |
-| Multilinguisme | Déterminant avec une liste d'invités mixte, par exemple germano-turque | Une animation qui exclut un groupe d'invités coûte visiblement en ambiance |
-| Solution de repli | Une réponse claire à « et si tu tombes malade ? » | Qui élude n'a probablement pas de plan |
+| Notre date est-elle libre ? | oui ou non, avec date et lieu | la réponse n’arrive qu’après un acompte |
+| Mixez-vous vous-même ? | un nom, repris dans le contrat | il n’est question que de « notre équipe » |
+| Peut-on voir des vidéos de vrais mariages ? | de courts extraits où l’on voit les invités | il n’y a que des photos des platines |
+| Qu’avez-vous joué dans des fêtes semblables ? | des exemples adaptés à vos invités | la réponse est « de tout » |
+| Quand parlons-nous du déroulé ? | un rendez-vous fixé avant le mariage | on vous envoie seulement un formulaire |
+| Que faites-vous des titres que nous refusons ? | une liste à part, valable aussi pour les demandes des invités | la liste sert « à titre indicatif » |
+| Quel matériel pour notre nombre d’invités ? | enceintes, lumières et micros cités un par un | on vous dit que cela suffit toujours |
+| Que se passe-t-il si un appareil tombe en panne ? | le matériel de secours est sur place | il faudrait aller le chercher |
+| Et si vous tombez malade ? | une règle écrite dans le contrat | le sujet est esquivé |
+| Dans quelles langues animez-vous ? | un court exemple en direct | on vous demande de faire les annonces vous-mêmes |
+| Quand installez-vous, et cela compte-t-il dans le temps de jeu ? | des heures précises | installation et jeu sont confondus |
+| Combien coûte une heure de plus ? | un montant dans le devis | cela se négocie le soir même |
 
-## 1. Une expérience vérifiable
+## Dans quel ordre chercher son DJ ?
 
-« Longue expérience » est la formule la plus employée et la moins démontrable sur les
-sites de DJ. Demandez des chiffres concrets : depuis combien d'années, combien de mariages
-et d'événements au total, et où cela se vérifie-t-il ? Une chaîne Instagram ou YouTube
-active, avec des extraits réguliers de vraies fêtes, est souvent plus parlante qu'un
-témoignage publié sur le site du prestataire, parce qu'elle ne se retouche pas après coup.
-DJ Veys donne ici volontairement des chiffres concrets et vérifiables : plus de 12 ans
-d'expérience, plus de 200 mariages et événements accompagnés, et un profil Instagram
-entretenu avec des extraits réguliers de prestations réelles.
+1. **Vérifier la date.** Contactez trois à cinq DJ en indiquant date, lieu, horaire et nombre
+   d’invités. Ceux qui sont pris sortent de la liste.
+2. **Regarder les vidéos.** Observez les invités. Plusieurs générations dansent-elles, et la musique
+   vous plaît-elle ?
+3. **Parler avec deux ou trois.** Une demi-heure en visio ou au téléphone suffit.
+4. **Demander des devis écrits.** Comparez les heures, le matériel et le déplacement, puis les
+   montants.
+5. **Lire le contrat et confirmer.** Prévenez brièvement les autres pour qu’ils récupèrent leur
+   date.
 
-## 2. Un entretien personnel avant la réservation
+## À quoi faire attention pendant l’entretien ?
 
-Un prestataire sérieux ne réserve pas « à l'aveugle » via un formulaire : il mène un
-entretien avant l'engagement ferme, en visio ou sur place. On doit y parler d'autre chose
-que du prix : le déroulé de la journée, les goûts musicaux, les interdits, les moments
-clés comme l'entrée et l'ouverture de bal, ainsi que les contraintes techniques du lieu.
-Qui saute cet entretien ou le traite uniquement par écrit se prive de la possibilité de
-sentir, avant de signer, la personne derrière les platines.
+Observez qui pose le plus de questions. Celui qui veut préparer votre fête s’intéresse aux invités,
+à l’ordre de la soirée, aux discours et à la salle. S’il parle surtout de son matériel, ramenez la
+conversation vers votre soirée.
 
-## 3. Du matériel en propre plutôt qu'une location de dernière minute
+Décrivez une situation, par exemple celle-ci : « À 23 h, la piste est vide et un oncle réclame la
+même chanson pour la troisième fois. Que faites-vous ? » La réponse montre sa façon de travailler.
 
-Demandez précisément si la sonorisation et les lumières appartiennent au prestataire ou
-sont assemblées peu avant la fête. Les deux peuvent fonctionner, mais du matériel en
-propre signifie en général : des appareils rodés, des faiblesses connues, pas de boîte
-noire le jour J. Sur les grandes fêtes à plusieurs salles ou avec une cérémonie en
-extérieur, la différence saute aux yeux — les solutions improvisées se révèlent
-généralement au moment précis où il n'y a plus le temps d'improviser.
+## Que doit contenir le contrat avec le DJ ?
 
-## 4. Liste de souhaits et liste noire — les deux, pas l'une ou l'autre
+- le nom de la personne qui mixe
+- la date, l’adresse, le début et la fin
+- la sono, les lumières et les micros avec leur nombre
+- l’animation, la musique en direct ou la cérémonie, si elles sont prévues
+- le prix final, le prix d’une prolongation, l’acompte et son échéance
+- ce qui s’applique si vous annulez ou si le DJ est malade
+- le déplacement, la nuitée et le repas
 
-Un bon DJ demande activement les deux : les titres qui ne doivent absolument pas manquer,
-et ceux ou les genres qui sont proscrits. L'essentiel n'est pas la liste elle-même, mais
-si elle est réellement tenue le soir venu, même quand des invités demandent spontanément
-autre chose. Demandez explicitement, lors de l'entretien, comment sont gérées les demandes
-contradictoires — la réponse en dit plus sur la méthode que n'importe quelle grille
-tarifaire.
+## Deux langues ou deux cultures : que vérifier ?
 
-## 5. Un contrat écrit plutôt qu'une promesse orale
+Pendant l’entretien, faites-lui dire une annonce dans les deux langues. Interrogez-le sur les
+moments qu’une seule famille connaît. Sait-il ce qui se passe pendant la takı, la remise des
+cadeaux, et quand baisser le son ? Combien de temps laisse-t-il tourner un halay, la danse en ligne,
+quand des collègues allemands l’essaient pour la première fois ?
 
-La durée de prestation, la formule réservée avec son étendue technique, les prestations
-annexes convenues comme l'animation ou la musique live, ainsi que les modalités de
-paiement entre acompte et solde ont leur place dans un contrat écrit — pas dans un e-mail
-sans valeur. Cela protège les deux parties et évite des malentendus qu'on ne peut plus
-clarifier le jour du mariage.
+Si un groupe ou un duo davul et zurna (tambour et hautbois) vient aussi, il faut savoir qui prend le
+relais et quand.
 
-## 6. Le multilinguisme avec une liste d'invités mixte
+## Comment DJ Veys répond-il ?
 
-Pour les fêtes germano-turques, kurdes ou plus largement multiculturelles, une question
-ciblée s'impose : l'animation se fait-elle dans les deux — ou dans toutes les — langues
-concernées, ou se contente-t-on d'une phrase pour la forme dans la seconde langue ? Une
-animation qui exclut de fait tout un groupe d'invités coûte sensiblement en ambiance,
-quelle que soit la qualité du reste de la programmation.
+| Votre question | Réponse |
+|---|---|
+| Qui mixe ? | Veysel Durmuş lui-même. C’est aussi avec lui que vous préparez la soirée. |
+| Expérience | plus de douze ans, plus de 200 mariages et événements |
+| Langues au micro | allemand, turc et anglais |
+| Musique en direct | il joue lui-même du saz (luth turc) et de la guitare, un groupe avec cuivres s’ajoute sur demande |
+| Matériel de secours | second ordinateur, second contrôleur et amplificateur de réserve sont là |
+| La date est-elle libre ? | réponse sous 24 heures |
+| Prix | devis écrit après l’entretien de préparation |
 
-## 7. Le cas critique : que se passe-t-il en cas de maladie ou de défaillance ?
+## Quels sont les signaux d’alerte ?
 
-Une question désagréable mais importante : que se passe-t-il si le DJ réservé se
-désiste au dernier moment ? Un prestataire sérieux a une réponse préparée et inscrit le
-sujet au contrat, au lieu d'esquiver ou de balayer l'hypothèse comme improbable.
+- Aucun entretien n’est possible avant votre engagement.
+- Il n’y a pas de contrat écrit.
+- La réponse sur le matériel de secours reste floue.
+- On vous demande de payer tout de suite car « trois autres couples attendent ».
+- Le devis indique une somme sans liste de prestations.
 
-## Signaux d'alerte — quand se méfier
+## Questions fréquentes
 
-- Aucun entretien personnel possible avant la réservation, seulement un formulaire en ligne
-- Aucun chiffre concret sur l'expérience, seulement des formules générales
-- Aucun contrat écrit, seulement une confirmation par e-mail
-- Des réponses évasives à la question du matériel en propre
-- Aucun intérêt pour une liste noire, seulement « ça ira bien »
+### Peut-on voir un DJ en action avant de réserver ?
 
-## Conclusion
+Pas au mariage d’autres personnes, ce sont des fêtes privées. Demandez des vidéos non coupées ou
+renseignez-vous sur ses prestations publiques.
 
-La meilleure décision naît d'une comparaison selon des critères clairs, pas du sentiment
-« celui-là a une belle vidéo ». Prenez un entretien préalable avec deux ou trois
-candidats — la différence se ressent généralement dès les dix premières minutes. Qui
-souhaite confronter sa propre check-list à DJ Veys trouvera sur la page des formules le
-cadre technique et horaire, et pourra poser ses questions restantes sans engagement.
+### Le DJ doit-il connaître notre salle ?
+
+Non. Un plan, des photos et un contact sur place aident, pour les questions de courant et d’accès.
+
+### De bons avis suffisent-ils ?
+
+Pour commencer, oui. Lisez ce qu’ils décrivent, par exemple la ponctualité et la gestion des
+demandes. Un « c’était super » n’apprend presque rien.
+
+### Que demander en plus pour un mariage turc ?
+
+Interrogez-le sur les halays de votre région et la musique pendant la takı, et demandez-lui s’il
+passe de l’allemand au turc au micro.
 `.trim();
 
 export const hochzeitsDjChecklisteEs = `
-## Por qué elegir DJ merece más tiempo del que suele recibir
+A un buen DJ de bodas se le reconoce por tres cosas: pregunta por su programa, enseña grabaciones de
+fiestas reales y lo pone todo en un contrato. Si hay buena sintonía, se nota en una conversación
+corta. Aquí tienen las preguntas, listas para copiar.
 
-La mayoría de las parejas dedica semanas a elegir el lugar y meses a la lista de
-invitados, pero decide sobre el DJ en pocos días, a menudo tras un solo reel de Instagram
-o una lista de precios por correo. Y sin embargo el DJ es quien sostiene toda la velada:
-desde la entrada y los discursos hasta la última hora en la pista. Una mala elección ya no
-se corrige el día de la boda.
+## ¿Qué preguntar a un DJ de bodas?
 
-Esta lista no sustituye una conversación personal, pero da una estructura con la que
-comparar de verdad a distintos proveedores, en lugar de enfrentar una intuición con otra.
-
-## La lista de un vistazo
-
-| Criterio | En qué fijarse | Por qué importa |
+| Pregunta | Buena respuesta | Insistan si |
 |---|---|---|
-| Experiencia | Un número concreto de años y de eventos acompañados, no solo «desde hace muchos años» | La experiencia se nota en la calma ante cambios de programa, no solo en el gusto musical |
-| Reunión previa | Cita por vídeo o presencial antes de reservar, no solo un cuestionario por correo | Muestra si hay química y si el DJ escucha de verdad |
-| Equipo | Equipo profesional propio en lugar de material alquilado a última hora | Equipo propio significa aparatos rodados, no una caja negra el día de la boda |
-| Lista de deseos Y lista de vetos | ¿Se recogen ambas por escrito y se cumplen realmente? | Evita el clásico «el DJ hizo lo que le dio la gana» |
-| Contrato | Horarios, servicios y precio fijados por escrito | Las promesas verbales ya no son comprobables el día mismo |
-| Multilingüismo | Clave con listas de invitados mixtas, por ejemplo germano-turcas | Una presentación que excluye a un grupo de invitados cuesta ambiente de forma perceptible |
-| Plan B | Una respuesta clara a «¿y si te pones enfermo?» | Quien esquiva la pregunta probablemente no tiene plan |
+| ¿Está libre nuestra fecha? | sí o no, con fecha y lugar | solo contesta tras recibir un anticipo |
+| ¿Pinchará usted en persona? | un nombre que también figura en el contrato | solo habla de «nuestro equipo» |
+| ¿Podemos ver vídeos de bodas reales? | grabaciones cortas donde se ve a los invitados | solo hay fotos de la cabina |
+| ¿Qué ha puesto en fiestas parecidas? | ejemplos que encajan con sus invitados | responde «de todo» |
+| ¿Cuándo repasamos el programa? | una cita fija antes de la boda | solo llega un formulario |
+| ¿Qué hace con las canciones que no queremos? | una lista aparte, válida también ante peticiones | la lista es «solo orientativa» |
+| ¿Qué equipo trae para nuestro número de invitados? | altavoces, luces y micrófonos detallados | dice que siempre es suficiente |
+| ¿Qué pasa si falla un aparato? | hay repuesto allí mismo | alguien tendría que ir a buscarlo |
+| ¿Qué pasa si usted enferma? | una solución escrita en el contrato | esquiva el tema |
+| ¿En qué idiomas presenta? | una pequeña muestra | ustedes deben hacer los anuncios |
+| ¿Cuándo monta, y cuenta eso como tiempo de música? | horas concretas | mezcla montaje y tiempo de música |
+| ¿Cuánto cuesta una hora más? | una cifra en el presupuesto | se negocia esa misma noche |
 
-## 1. Experiencia que se puede comprobar
+## ¿En qué orden avanzar?
 
-«Amplia experiencia» es la fórmula más usada y menos demostrable en las webs de DJ. Pida
-cifras concretas: desde hace cuántos años, cuántas bodas y eventos en total y dónde puede
-comprobarse. Un canal activo de Instagram o YouTube con fragmentos habituales de fiestas
-reales suele decir más que un testimonio publicado en la propia web, porque no se puede
-maquillar a posteriori. DJ Veys da aquí, de forma deliberada, cifras concretas y
-verificables: más de 12 años de experiencia, más de 200 bodas y eventos acompañados y un
-perfil de Instagram activo con imágenes periódicas de actuaciones reales.
+1. **Consultar la fecha.** Envíen día, lugar, horario y número de invitados a entre tres y cinco DJ.
+   Quien no esté libre queda descartado.
+2. **Ver vídeos.** Fíjense en los invitados. ¿Bailan distintas edades y les gusta la música?
+3. **Hablar con dos o tres.** Basta media hora por videollamada o teléfono.
+4. **Pedir presupuestos por escrito.** Comparen horas, equipo y desplazamiento, y después las
+   cifras.
+5. **Leer el contrato y confirmar.** Avisen brevemente a los demás para que puedan liberar la fecha.
 
-## 2. Una reunión personal antes de reservar
+## ¿En qué fijarse durante la conversación?
 
-Un proveedor serio no reserva «a ciegas» mediante un formulario, sino que mantiene una
-conversación antes del compromiso firme, por vídeo o presencial. Ahí debe hablarse de algo
-más que del precio: el desarrollo horario del día, el gusto musical, los vetos, los
-momentos clave como la entrada y el primer baile, y las condiciones técnicas del lugar.
-Quien se salta esa conversación o la resuelve solo por chat se priva de percibir, antes de
-firmar, a la persona que estará tras la cabina.
+Observen quién hace más preguntas. Quien quiere preparar su fiesta pregunta por los invitados, el
+orden de la noche, los discursos y la sala. Si alguien habla sobre todo de su equipo, lleven la
+conversación hacia su boda.
 
-## 3. Equipo propio en lugar de alquiler improvisado
+Describan una situación, por ejemplo: «A las 23:00 la pista está vacía y un tío pide por tercera vez
+la misma canción. ¿Qué hace?». La respuesta muestra cómo trabaja esa persona.
 
-Pregunte con claridad si el equipo de sonido e iluminación es propiedad del proveedor o se
-reúne poco antes de la fiesta. Ambas cosas pueden funcionar, pero el equipo propio suele
-significar: aparatos rodados, puntos débiles conocidos, ninguna caja negra el día de la
-boda. En celebraciones grandes con varias salas o con una ceremonia al aire libre la
-diferencia se ve especialmente bien: las soluciones improvisadas aparecen justo cuando ya
-no queda tiempo para improvisar.
+## ¿Qué debe figurar en el contrato con el DJ?
 
-## 4. Lista de deseos y lista de vetos: las dos, no una
+- Nombre de la persona que pinchará
+- Fecha, dirección, comienzo y final
+- Equipo de sonido, luces y micrófonos, con cantidades
+- Presentación, música en vivo o ceremonia, si se acuerdan
+- Precio final, precio de la prolongación, anticipo y plazos de pago
+- Qué ocurre si ustedes cancelan o si el DJ enferma
+- Desplazamiento, alojamiento y comida
 
-Un buen DJ pregunta activamente por ambas: las canciones que no pueden faltar y las
-canciones o géneros que están prohibidos. Lo decisivo no es la lista en sí, sino si de
-verdad se respeta esa noche, incluso cuando los invitados piden otra cosa sobre la marcha.
-Pregunte expresamente en la reunión previa cómo se gestionan las peticiones
-contradictorias: la respuesta dice más sobre la forma de trabajar que cualquier tarifa.
+## ¿Qué es importante con dos idiomas o dos culturas?
 
-## 5. Contrato escrito en lugar de promesa verbal
+Pidan en la conversación un anuncio en los dos idiomas. Pregunten también por los momentos que solo
+una familia conoce. ¿Sabe el DJ qué pasa en el takı, la entrega de regalos, y cuándo debe bajar el
+volumen? ¿Cuánto alargará un halay, el baile en fila, si los compañeros alemanes bailan por primera
+vez?
 
-La duración, el paquete reservado con su alcance técnico, los servicios adicionales
-acordados como presentación o música en directo y las condiciones de pago entre señal y
-resto pertenecen a un contrato escrito, no a un correo sin valor. Eso protege a ambas
-partes y evita malentendidos que ya no pueden aclararse el día de la boda.
+Si esa noche actúa además un grupo o un dúo de davul y zurna (tambor y oboe tradicionales), dejen
+claro quién toma el relevo y cuándo.
 
-## 6. Multilingüismo con listas de invitados mixtas
+## Así responde DJ Veys
 
-En celebraciones germano-turcas, kurdas u otras multiculturales conviene una pregunta
-concreta: ¿se presenta en ambos —o en todos— los idiomas relevantes, o solo se intercala
-una frase de cortesía en el segundo idioma? Una presentación que en la práctica excluye a
-todo un grupo de invitados cuesta ambiente de forma perceptible, por buena que sea la
-selección musical.
+| Su pregunta | Respuesta |
+|---|---|
+| ¿Quién pincha? | El propio Veysel Durmuş. Con él planifican también la noche. |
+| Experiencia | más de doce años, más de 200 bodas y eventos |
+| Idiomas al micrófono | alemán, turco e inglés |
+| Música en vivo | él mismo toca saz (laúd turco) y guitarra; un grupo con vientos se añade si lo piden |
+| Equipo de repuesto | lleva segundo portátil, segunda controladora y amplificador de reserva |
+| ¿Está libre la fecha? | respuesta en 24 horas |
+| Precio | presupuesto por escrito tras la conversación de planificación |
 
-## 7. El caso serio: ¿qué pasa si hay enfermedad o ausencia?
+## Señales de alarma
 
-Una pregunta incómoda pero importante: ¿qué ocurre si el DJ contratado falla a última
-hora? Un proveedor serio tiene una respuesta preparada e incorpora el asunto al contrato,
-en lugar de esquivarlo o descartarlo como improbable.
+- No es posible hablar antes de confirmar.
+- No hay contrato escrito.
+- La respuesta sobre los equipos de repuesto es evasiva.
+- Les piden pagar enseguida porque «otras tres parejas están esperando».
+- El presupuesto solo muestra una cifra, sin servicios.
 
-## Señales de alarma: cuándo conviene desconfiar
+## Preguntas frecuentes
 
-- No es posible una conversación personal antes de reservar, solo un formulario en línea
-- No hay cifras concretas sobre la experiencia, solo formulaciones generales
-- No hay contrato escrito, solo una confirmación por correo
-- Respuestas evasivas a la pregunta sobre el equipo propio
-- Ningún interés por una lista de vetos, solo «ya saldrá bien»
+### ¿Podemos ver antes al DJ en directo?
 
-## Conclusión
+En una boda ajena no, porque son fiestas privadas. Pidan vídeos sin cortes o pregunten por
+actuaciones públicas.
 
-La mejor decisión nace de una comparación con criterios claros, no de la sensación de «este
-tiene un vídeo bonito». Concierte una reunión previa con dos o tres candidatos: la
-diferencia suele notarse ya en los primeros diez minutos. Quien quiera contrastar su
-propia lista con DJ Veys encontrará en la página de paquetes el marco técnico y horario, y
-podrá plantear el resto de dudas sin compromiso.
+### ¿El DJ tiene que conocer nuestro salón?
+
+No. Ayudan un plano, fotos y una persona de contacto del local a quien llamar por la electricidad y
+el acceso.
+
+### ¿Bastan las buenas reseñas?
+
+Para empezar, sí. Lean lo que describen, como la puntualidad y el trato a las peticiones. Un
+«genial»
+apenas aporta.
+
+### ¿Qué más preguntar para una boda turca?
+
+Pregunten por el halay de su región, por la música del takı y si alterna alemán y turco al
+micrófono.
 `.trim();
 
 export const hochzeitsDjChecklistePost: BlogPost = {
@@ -578,81 +638,87 @@ export const hochzeitsDjChecklistePost: BlogPost = {
   publishedAt: '2026-08-04',
   updatedAt: '2026-07-25',
   tags: ['planung', 'checkliste', 'dj-auswahl', 'vergleich'],
-  readingTimeMinutes: 6,
+  readingTimeMinutes: 4,
   links: ['/pakete', '/fragen', '/anfrage'],
   relatedAnswers: ['who-is-veysl', 'trust-proof', 'personal-meeting', 'contract-content'],
   relatedCities: ['esslingen', 'boeblingen', 'karlsruhe'],
   relatedPosts: ['was-kostet-ein-hochzeits-dj', 'dj-live-band-oder-beides'],
   translations: {
     de: {
-      title: 'Wie finde ich den richtigen Hochzeits-DJ? Die Checkliste',
+      title: 'Hochzeits-DJ finden: zwölf Fragen für das erste Gespräch',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Ein guter Hochzeits-DJ lässt sich an nachprüfbaren Kriterien erkennen, nicht am schönsten Instagram-Reel: belegbare Erfahrung, ein persönliches Vorgespräch, eigene Technik, ein schriftlicher Vertrag und eine ernst gemeinte No-Go-Liste. Diese Checkliste macht die Auswahl vergleichbar, statt sie zur Wette zu machen.',
+        'Klären Sie zuerst, ob der Termin frei ist, wer am Abend auflegt und was im Vertrag steht. Mit zwölf Fragen zum Kopieren und Beispielen, woran Sie eine gute Antwort erkennen.',
       body: hochzeitsDjChecklisteDe,
       seo: {
-        metaTitle: 'Hochzeits-DJ finden: die Checkliste | DJ Veys',
+        metaTitle: 'Hochzeits-DJ finden: Checkliste mit Fragen | DJ Veys',
         metaDescription:
-          'Woran erkennt man einen guten Hochzeits-DJ? 7 Kriterien, eine Vergleichstabelle und rote Flaggen für die Auswahl — plus, wie DJ Veys selbst abschneidet.',
+          'Welche Fragen stellt man einem Hochzeits-DJ? Zwölf Fragen zum Kopieren, Beispiele für gute Antworten, Vertragspunkte und Warnzeichen.',
       },
     },
     tr: {
       slug: 'dugun-dj-kontrol-listesi',
-      title: 'Doğru düğün DJ\'ini nasıl bulurum? Kontrol listesi',
+      title: 'Düğün DJ’i kontrol listesi: anlaşmadan önce sorulacaklar',
+      updatedAt: '2026-12-31',
       excerpt:
-        'İyi bir düğün DJ\'i, en güzel Instagram videosundan değil, doğrulanabilir kriterlerden anlaşılır: kanıtlanabilir deneyim, kişisel bir ön görüşme, kendi ekipmanı, yazılı sözleşme ve gerçekten uygulanan bir istenmeyenler listesi. Bu liste seçimi karşılaştırılabilir hale getiriyor.',
+        'Anlaşmadan önce saatleri, ses ve ışık kapsamını, sunuculuk dilini, hastalık durumunu, kapora ve iptal şartlarını ve ek saat ücretini yazılı alın. Aşağıdaki listeyi kopyalayıp gönderebilirsiniz.',
       body: hochzeitsDjChecklisteTr,
       seo: {
-        metaTitle: 'Düğün DJ\'i Bulma Rehberi: Kontrol Listesi | DJ Veys',
+        metaTitle: 'Düğün DJ’i Tutmadan Önce Kontrol Listesi | DJ Veys',
         metaDescription:
-          'İyi bir düğün DJ\'i neye bakılarak seçilir? 7 kriter, karşılaştırma tablosu ve dikkat edilmesi gereken uyarı işaretleri — DJ Veys örneğiyle.',
+          'DJ ile anlaşmadan önce sorulacaklar: saat, kurulum, ses ve ışık, sunuculuk dili, hastalık, kapora, iptal, ek saat ve yazılı sözleşme.',
       },
     },
     en: {
       slug: 'wedding-dj-checklist',
-      title: 'How to find the right wedding DJ: the checklist',
+      title: 'How to find a wedding DJ: twelve questions for the first call',
+      updatedAt: '2026-12-31',
       excerpt:
-        'A good wedding DJ can be recognised by checkable criteria, not the nicest Instagram reel: verifiable experience, a personal planning call, owned equipment, a written contract and a no-go list that actually gets honoured. This checklist makes candidates comparable.',
+        'First find out whether your date is free, who will play on the night and what the contract says. Here are twelve questions to copy, with examples of a good answer.',
       body: hochzeitsDjChecklisteEn,
       seo: {
         metaTitle: 'How to Find a Wedding DJ: The Checklist | DJ Veys',
         metaDescription:
-          'What separates a good wedding DJ from a risky one? 7 criteria, a comparison table and red flags to watch for — with DJ Veys as a worked example.',
+          'What should you ask a wedding DJ? Twelve questions to copy, examples of good answers, what goes into the contract and the warning signs.',
       },
     },
     nl: {
       slug: 'bruiloft-dj-checklist',
-      title: 'De juiste bruiloft-dj vinden: de checklist',
+      title: 'Bruiloft-dj vinden: twaalf vragen voor het eerste gesprek',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Een goede bruiloft-dj herkent u aan controleerbare criteria, niet aan de mooiste Instagram-reel: aantoonbare ervaring, een persoonlijk voorgesprek, eigen apparatuur, een schriftelijk contract en een no-golijst die ook echt wordt nagekomen. Deze checklist maakt kandidaten vergelijkbaar.',
+        'Vraag eerst of de datum vrij is, wie er die avond draait en wat er in het contract staat. Met twaalf vragen om over te nemen en voorbeelden waaraan u een goed antwoord herkent.',
       body: hochzeitsDjChecklisteNl,
       seo: {
-        metaTitle: 'Bruiloft-dj vinden: de complete checklist | DJ Veys',
+        metaTitle: 'Bruiloft-dj vinden: checklist met vragen | DJ Veys',
         metaDescription:
-          'Wat onderscheidt een goede bruiloft-dj van een risico? 7 criteria, een vergelijkingstabel en rode vlaggen om op te letten.',
+          'Welke vragen stelt u aan een bruiloft-dj? Twaalf vragen om over te nemen, voorbeelden van goede antwoorden, contractpunten en alarmsignalen.',
       },
     },
     fr: {
       slug: 'checklist-dj-de-mariage',
-      title: 'Trouver le bon DJ de mariage : la check-list',
+      title: 'DJ de mariage : douze questions à poser au premier entretien',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Un bon DJ de mariage se reconnaît à des critères vérifiables, pas au plus beau reel Instagram : une expérience démontrable, un entretien préalable, du matériel en propre, un contrat écrit et une liste noire réellement respectée. Cette check-list rend les candidats comparables.',
+        'Vérifiez d’abord que la date est libre, qui mixe le soir et ce que dit le contrat. Avec douze questions à copier et des exemples pour reconnaître une bonne réponse.',
       body: hochzeitsDjChecklisteFr,
       seo: {
-        metaTitle: 'Choisir son DJ de mariage : la check-list | DJ Veys',
+        metaTitle: 'Choisir son DJ de mariage : les questions | DJ Veys',
         metaDescription:
-          'Qu\'est-ce qui distingue un bon DJ de mariage d\'un pari risqué ? 7 critères, un tableau comparatif et les signaux d\'alerte à repérer.',
+          'Quelles questions poser à un DJ de mariage ? Douze questions à copier, des exemples de bonnes réponses, le contrat et les signaux d’alerte.',
       },
     },
     es: {
       slug: 'checklist-dj-de-bodas',
-      title: 'Encontrar el DJ de bodas adecuado: la lista de comprobación',
+      title: 'DJ de bodas: doce preguntas para la primera conversación',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Un buen DJ de bodas se reconoce por criterios comprobables, no por el mejor reel de Instagram: experiencia demostrable, una reunión previa, equipo propio, contrato escrito y una lista de vetos que se respeta de verdad. Esta lista hace comparables a los candidatos.',
+        'Aclaren primero si la fecha está libre, quién pinchará esa noche y qué dice el contrato. Con doce preguntas para copiar y ejemplos para reconocer una buena respuesta.',
       body: hochzeitsDjChecklisteEs,
       seo: {
-        metaTitle: 'Elegir DJ de bodas: la lista completa | DJ Veys',
+        metaTitle: 'DJ de bodas: lista de preguntas | DJ Veys',
         metaDescription:
-          '¿Qué distingue a un buen DJ de bodas de una apuesta arriesgada? 7 criterios, una tabla comparativa y señales de alarma en las que fijarse.',
+          'Qué preguntar a un DJ de bodas: doce preguntas para copiar, cómo reconocer una buena respuesta, puntos del contrato y señales de alarma.',
       },
     },
   },

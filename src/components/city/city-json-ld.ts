@@ -9,6 +9,8 @@ interface BuildCityJsonLdArgs {
   pageUrl: string;
   /** Absolute URL of the localized homepage — first breadcrumb item. */
   homeUrl: string;
+  /** Parent of all city pages: label and absolute URL of `/hochzeits-dj-baden-wuerttemberg`. */
+  region: { name: string; url: string };
 }
 
 /**
@@ -26,7 +28,7 @@ interface BuildCityJsonLdArgs {
  * (handles the `<script>` tag + `<` escaping) — not a raw
  * `dangerouslySetInnerHTML` here.
  */
-export function buildCityJsonLd({ city, locale, pageUrl, homeUrl }: BuildCityJsonLdArgs) {
+export function buildCityJsonLd({ city, locale, pageUrl, homeUrl, region }: BuildCityJsonLdArgs) {
   const business = localBusinessSchema(locale);
 
   const cityService = {
@@ -42,6 +44,7 @@ export function buildCityJsonLd({ city, locale, pageUrl, homeUrl }: BuildCityJso
 
   const breadcrumb = breadcrumbSchema([
     { name: business.name, url: homeUrl },
+    region,
     { name: city.name, url: pageUrl },
   ]);
 

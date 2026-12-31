@@ -6,12 +6,14 @@ import { absoluteUrl, buildMetadata } from '@/lib/seo';
 import { JsonLd } from '@/lib/json-ld';
 import { site } from '@/content/site';
 import { services } from '@/content/services';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
 import { ServiceBlock } from '@/components/pages/service-block';
 import { CapabilityStrip } from '@/components/pages/capability-strip';
+import { ProseSections } from '@/components/pages/prose-sections';
 import { FinalCta } from '@/components/pages/final-cta';
 import { buildServicesJsonLd } from '@/components/pages/page-json-ld';
 import { GuideLinks, GUIDE_LINKS_BY_PAGE } from '@/components/blog/guide-links';
@@ -76,6 +78,8 @@ export default async function HochzeitEventsPage({ params }: PageProps) {
 
       <CapabilityStrip />
 
+      <ProseSections namespace="services" locale={locale} images={{ 0: 'musik.hero.performance', 4: 'epk.setupDetail' }} />
+
       <Section>
         <Container>
           <Reveal>
@@ -97,6 +101,7 @@ export default async function HochzeitEventsPage({ params }: PageProps) {
 
       <GuideLinks ids={GUIDE_LINKS_BY_PAGE.services} locale={locale} />
       <FinalCta />
+      <PageLanguages locale={locale} pathname="/hochzeit-events" />
     </>
   );
 }

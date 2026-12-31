@@ -42,7 +42,10 @@ export function PageHero({ eyebrow, title, subtitle, children, imageSlot }: Page
             </div>
             {imageSlot ? (
               <div className="hidden lg:block">
-                <SiteImage slot={imageSlot} sizes="(min-width: 1024px) 33vw, 100vw" priority />
+                {/* `1px` unter `lg:` — dort ist das Foto unsichtbar, `priority`
+                    lädt es aber trotzdem vor. So holt ein Handy höchstens die
+                    kleinste Variante statt einer bildschirmbreiten. */}
+                <SiteImage slot={imageSlot} sizes="(min-width: 1024px) 33vw, 1px" priority />
               </div>
             ) : null}
           </div>

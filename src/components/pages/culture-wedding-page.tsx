@@ -3,21 +3,39 @@ import { Music, Users, Mic, type LucideIcon } from 'lucide-react';
 import { absoluteUrl } from '@/lib/seo';
 import { JsonLd } from '@/lib/json-ld';
 import { breadcrumbSchema, faqPageSchema, localBusinessSchema, serviceSchema } from '@/lib/schema';
-import { weddingCultures, type WeddingCultureId, type WeddingCulturePathname } from '@/content/wedding-cultures';
+import {
+  WEDDING_CULTURE_SUPPORTED_LOCALES,
+  weddingCultures,
+  type WeddingCultureId,
+  type WeddingCulturePathname,
+} from '@/content/wedding-cultures';
 import { site } from '@/content/site';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
+import { PageLanguages } from '@/components/layout/page-languages';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { PageHero } from '@/components/pages/page-hero';
+import { ProseSections } from '@/components/pages/prose-sections';
+import { RecentWeddings } from '@/components/pages/recent-weddings';
+import { HeroProof } from '@/components/cro/hero-proof';
+import { GoogleReviews } from '@/components/home/google-reviews';
+import type { SiteImageSlotKey } from '@/components/media';
 import { AnswerBlock } from '@/components/geo/answer-block';
 import { GuideLinks, GUIDE_LINKS_BY_PAGE } from '@/components/blog/guide-links';
 
 /** Drei neutrale Symbole in Reihenfolge der Säulen: Musik, Menschen/Tradition, Moderation. */
 const PILLAR_ICONS: LucideIcon[] = [Music, Users, Mic];
+
+/** Fotos je Seite: neben der H1 und unter einzelnen Überschriften des Textteils. */
+const PHOTOS: Record<WeddingCultureId, { hero: SiteImageSlotKey; sections: Record<number, SiteImageSlotKey> }> = {
+  turkish: { hero: 'musik.hero.performance', sections: { 0: 'epk.pressPhoto.hosting', 3: 'epk.pressPhoto.performance' } },
+  germanTurkish: { hero: 'epk.pressPhoto.hosting', sections: { 0: 'packages.signature.image' } },
+  kurdish: { hero: 'epk.pressPhoto.performance', sections: { 0: 'musik.hero.performance' } },
+};
 
 interface TitledItem {
   title: string;
@@ -88,7 +106,14 @@ export async function CultureWeddingPage({ locale, cultureId, pathname }: Cultur
     <>
       <JsonLd data={jsonLd} />
 
-      <PageHero eyebrow={t('hero.eyebrow')} title={t('hero.title')} subtitle={t('hero.subtitle', statValues)} />
+      <PageHero
+        eyebrow={t('hero.eyebrow')}
+        title={t('hero.title')}
+        subtitle={t('hero.subtitle', statValues)}
+        imageSlot={PHOTOS[cultureId].hero}
+      >
+        <HeroProof locale={locale} />
+      </PageHero>
 
       <Section>
         <Container size="narrow">
@@ -142,6 +167,16 @@ export async function CultureWeddingPage({ locale, cultureId, pathname }: Cultur
           </ol>
         </Container>
       </Section>
+
+      <ProseSections
+        namespace={`weddingCulture.${cultureId}`}
+        locale={locale}
+        values={statValues}
+        images={PHOTOS[cultureId].sections}
+      />
+
+      {cultureId === 'kurdish' ? null : <RecentWeddings locale={locale} />}
+      <GoogleReviews locale={locale} />
 
       <Section>
         <Container size="narrow">
@@ -200,6 +235,11 @@ export async function CultureWeddingPage({ locale, cultureId, pathname }: Cultur
           </Reveal>
         </Container>
       </Section>
+      <PageLanguages
+        locale={locale}
+        pathname={pathname}
+        availableLocales={WEDDING_CULTURE_SUPPORTED_LOCALES}
+      />
     </>
   );
 }

@@ -5,7 +5,7 @@ import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Reveal } from '@/components/motion/reveal';
 import { Link } from '@/i18n/navigation';
-import { resolveLocalized, getAllRegions } from '@/content/regions';
+import { countryValues, resolveLocalized, getAllRegions } from '@/content/regions';
 import type { Locale } from '@/i18n/routing';
 
 /**
@@ -47,11 +47,11 @@ export function RegionGrid({ locale }: { locale: Locale }) {
                   <p className="text-xs uppercase tracking-[0.15em] text-gold">
                     {region.verified
                       ? tAvailability('verifiedTitle')
-                      : tAvailability('availableTitle', { country: name })}
+                      : tAvailability('availableTitle', countryValues(region, locale))}
                   </p>
                   <p className="line-clamp-3 text-sm leading-relaxed text-ink-muted">{intro}</p>
                   <p className="mt-auto text-xs text-ink-faint">
-                    {t('distance.label', { km: region.distanceKm, city: region.referenceCity })}
+                    {t('distance.label', { km: region.distanceKm, city: resolveLocalized(region.referenceCity, locale) ?? region.referenceCity.de })}
                   </p>
                 </Link>
               </Reveal>

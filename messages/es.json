@@ -11,12 +11,13 @@
     "guide": "Guía",
     "europe": "DJ en Europa",
     "gallery": "Galería",
-    "epk": "EPK",
+    "epk": "Sobre Veysel",
     "contact": "Contacto",
     "booking": "Consultar fecha",
     "menu": "Menú",
     "close": "Cerrar",
-    "language": "Idioma"
+    "language": "Idioma",
+    "alsoIn": "Esta página en otros idiomas"
   },
   "cta": {
     "primary": "Consultar fecha y pedir presupuesto",
@@ -51,15 +52,15 @@
     },
     "services": {
       "title": "DJ para bodas y eventos — Servicios | DJ Veys",
-      "description": "DJ para bodas, pedidas de mano, noche de henna, after-party y eventos de empresa. Qué incluye exactamente cada servicio, sin letra pequeña."
+      "description": "DJ para fiestas de empresa, galas y after-parties en Stuttgart, con saz, guitarra u orquesta en directo. Presentación en tres idiomas."
     },
     "packages": {
       "title": "Paquetes y precios de DJ para bodas | DJ Veys",
-      "description": "Tres paquetes claros para boda y evento: horas, sonido, luces y extras de un vistazo. Presupuesto personalizado en 24 horas."
+      "description": "Paquetes de DJ para bodas en Stuttgart: tres opciones según horas, invitados y técnica. El presupuesto llega tras la reunión de planificación."
     },
     "weddings": {
       "title": "Bodas reales — Referencias y fincas | DJ Veys",
-      "description": "Bodas reales, pistas llenas de verdad: clips de referencia, opiniones de parejas y wedding planners, y nuestras fincas colaboradoras."
+      "description": "Bodas reales de DJ Veys con fecha, salón, número de invitados, vídeos y fotos. Celebraciones de 40 a 350 invitados."
     },
     "music": {
       "title": "Música y sets — Mixes de DJ de bodas | DJ Veys",
@@ -71,19 +72,19 @@
     },
     "booking": {
       "title": "Consultar fecha y pedir presupuesto | DJ Veys",
-      "description": "Indiquen su fecha, comprueben la disponibilidad y reciban un presupuesto sin compromiso: respuesta en 24 horas."
+      "description": "Reservar DJ para su boda: elijan la fecha y consulten. En 24 horas saben si está libre. Sin compromiso."
     },
     "gallery": {
-      "title": "Galería y vídeos — DJ para bodas | DJ Veys",
-      "description": "Fotos, aftermovies y reels de bodas y eventos con DJ Veys: sets de DJ, música en directo con saz y guitarra y presentación en acción."
+      "title": "Galería: fotos del DJ de bodas | DJ Veys",
+      "description": "Fotos de bodas y eventos con DJ Veys de Stuttgart: cabina de DJ en el salón, músicos en directo, saz, presentación y equipo técnico."
     },
     "epk": {
-      "title": "EPK y colaboradores — Press kit | DJ Veys",
-      "description": "Biografía, fotos de prensa, rider técnico y fincas colaboradoras para descargar."
+      "title": "Veysel Durmuş – DJ y músico de Stuttgart | DJ Veys",
+      "description": "Quién está detrás de DJ Veys: Veysel Durmuş, de Stuttgart, DJ, músico en directo de saz y guitarra, y presentador en alemán, turco e inglés."
     },
     "contact": {
       "title": "Contacto — DJ de bodas Stuttgart | DJ Veys",
-      "description": "Contacta directamente con tu DJ de bodas en Stuttgart por WhatsApp, teléfono o correo electrónico. Respondemos en menos de 24 horas sobre tu fecha."
+      "description": "Contacten con su DJ de bodas en Stuttgart por WhatsApp, teléfono o correo. En 24 horas saben si su fecha está libre."
     },
     "imprint": {
       "title": "Impressum | DJ Veys",
@@ -95,25 +96,25 @@
     }
   },
   "home": {
-    "newYearGreeting": "¡DJ Veys os desea un feliz año nuevo 2027, lleno de música y celebraciones!",
+    "newYearGreeting": "¡DJ Veys les desea un feliz año nuevo 2027, lleno de música y celebraciones!",
     "hero": {
       "eyebrow": "DJ de bodas · Música en directo · Presentación",
       "title": "DJ de bodas Stuttgart —",
       "titleAccent": "el sonido que todos recordarán.",
-      "subtitle": "Desde la primera canción del cóctel de bienvenida hasta la última a las cuatro de la mañana: una noche con dramaturgia y una pista que no se vacía.",
-      "availability": "Las fechas de {year} vuelan: consulten la disponibilidad ahora."
+      "subtitle": "Música, saz en directo y presentación en alemán, turco e inglés: para bodas alemanas, turcas y germano-turcas, desde el cóctel hasta la última canción.",
+      "availability": "Consulten ya su fecha de {year}: respuesta sobre la disponibilidad en 24 horas."
     },
-    "intro": "{name} lleva más de {years} años como DJ de bodas, músico de saz y guitarra y maestro de ceremonias en {city}. Acompaña bodas y eventos por todo Baden-Württemberg, en toda Alemania y en Europa, presenta en directo en alemán, turco e inglés y está especializado en bodas germano-turcas, biculturales y multiculturales.",
+    "intro": "<person>{name}</person> lleva más de {years} años como DJ de bodas, músico de saz y guitarra y maestro de ceremonias en {city}. Acompaña bodas y eventos por todo Baden-Württemberg, en toda Alemania y en Europa, presenta en directo en alemán, turco e inglés y está especializado en bodas germano-turcas y multiculturales.",
     "trust": {
-      "title": "En qué podéis confiar el día de la boda",
+      "title": "En qué pueden confiar el día de la boda",
       "items": {
         "planning": {
           "title": "Reunión de planificación",
-          "text": "Antes de cada boda, una conversación a fondo sobre el guion del día, gustos musicales, vetos y tiempos."
+          "text": "Antes de cada boda, una conversación a fondo: guion del día, gustos musicales, canciones que no quieren y horarios."
         },
         "tech": {
           "title": "Sonido e iluminación propios",
-          "text": "Equipo profesional, cableado limpio y montaje discreto, con material de repuesto siempre en la sala."
+          "text": "Equipo profesional, cableado ordenado y montaje discreto. Hay un aparato de repuesto en la sala."
         },
         "contract": {
           "title": "Contrato por escrito",
@@ -152,7 +153,8 @@
       "eyebrow": "Paquetes",
       "title": "Precios transparentes",
       "subtitle": "Tres paquetes claros como punto de partida; el alcance final siempre se acuerda a medida.",
-      "cta": "Detalles y precios"
+      "cta": "Detalles y precios",
+      "details": "Ver el paquete {name}"
     },
     "music": {
       "eyebrow": "Música",
@@ -190,7 +192,7 @@
     "serviceAreas": {
       "eyebrow": "Zona de trabajo",
       "title": "DJ de bodas para Stuttgart y alrededores",
-      "subtitle": "Contratado con regularidad en estas ciudades alrededor de Stuttgart, y allí donde haya celebración.",
+      "subtitle": "DJ Veys se desplaza a estas ciudades de los alrededores de Stuttgart. Si celebran en otro lugar, también va allí.",
       "coreTitle": "Región principal — Stuttgart y Baden-Wurtemberg",
       "germanyTitle": "Disponible en toda Alemania",
       "europeTitle": "Disponible en toda Europa",
@@ -199,7 +201,7 @@
     "finalCta": {
       "eyebrow": "Siguiente paso",
       "title": "¿Su fecha sigue libre?",
-      "subtitle": "Comprueben la disponibilidad en menos de dos minutos y reciban un presupuesto sin compromiso: respuesta en 24 horas.",
+      "subtitle": "Indicar fecha y lugar lleva menos de dos minutos. En 24 horas saben si la fecha está libre. El presupuesto llega tras la reunión de planificación.",
       "reassurance": "Sin compromiso · Sin costes ocultos · Respuesta en 24 h"
     }
   },
@@ -207,24 +209,24 @@
     "hero": {
       "eyebrow": "Bodas y eventos",
       "title": "Un DJ, cuatro ocasiones, un mismo nivel",
-      "subtitle": "Ya sea una ceremonia simbólica en una bodega o una gala de empresa en un salón de celebraciones: la preparación es siempre la misma, minuciosa."
+      "subtitle": "DJ de Stuttgart para bodas, fiestas de compromiso, after-parties y eventos de empresa."
     },
     "items": {
       "wedding": {
         "title": "Boda",
         "tagline": "Todo el día en las mismas manos",
-        "text": "Ceremonia simbólica, cóctel de bienvenida, música de fondo en el banquete, primer baile y fiesta: un arco pensado para la jornada entera y acordado con ustedes y su wedding planner.",
+        "text": "Ceremonia simbólica, cóctel, banquete, primer baile y fiesta: la música de cada parte se acuerda de antemano, si quieren con su wedding planner.",
         "features": [
           "Sonido para la ceremonia, con micrófono inalámbrico",
           "Música de fondo en el cóctel y el banquete",
-          "Acompañamiento del primer baile y su coreografía",
+          "Preparación musical del primer baile",
           "Coordinación con fotógrafo, catering y finca"
         ]
       },
       "engagement": {
         "title": "Pedida de mano y henna",
         "tagline": "Dos culturas, una misma noche",
-        "text": "Nişan, Kına Gecesi y pedidas de mano con el instinto justo para la tradición y los tiempos: repertorios turco, kurdo, árabe e internacional combinados con seguridad.",
+        "text": "Nişan, Kına Gecesi y fiestas de compromiso con música turca, kurda e internacional. Las entradas y las ceremonias se acuerdan antes.",
         "features": [
           "Halay, Roman Havası y sets internacionales",
           "Presentación en directo en alemán y turco",
@@ -235,9 +237,9 @@
       "afterparty": {
         "title": "After-party",
         "tagline": "Cuando empieza la noche de verdad",
-        "text": "Después del banquete la noche cambia de carácter. Por eso tiene su propio concepto: ambiente de luz, volumen y curva de energía en las últimas horas.",
+        "text": "Después de la cena se baila. Cambian la luz y el volumen, y la música sube de ritmo poco a poco.",
         "features": [
-          "Set de peaktime con dramaturgia propia",
+          "Set propio para el momento cumbre de la noche",
           "Diseño de luz para el cambio de pista",
           "Horas extra contratables sobre la marcha",
           "Adaptado a las limitaciones de ruido de la finca"
@@ -246,11 +248,11 @@
       "corporate": {
         "title": "Evento de empresa",
         "tagline": "Profesional, discreto, puntual",
-        "text": "Fiesta de verano, cena de Navidad, gala o presentación de producto: acuerdos claros, técnica impecable, horarios fiables y una música que encaja con la marca, no con el azar.",
+        "text": "Fiesta de verano, cena de Navidad, gala o presentación de producto: los horarios y la técnica se fijan antes. La música se ajusta a su empresa.",
         "features": [
           "Sonido para discursos, premios y mesas redondas",
           "Montaje discreto en espacios representativos",
-          "Factura con el IVA desglosado",
+          "Factura en regla para su contabilidad",
           "Un único interlocutor hasta el final del evento"
         ]
       }
@@ -260,7 +262,7 @@
       "items": [
         "Primera consulta sin compromiso",
         "Reunión de planificación personal antes del evento",
-        "Lista de canciones a medida, con lista de vetos",
+        "Lista propia de deseos, con las canciones que no quieren",
         "Montaje y desmontaje fuera de las horas contratadas",
         "Equipo de repuesto en la sala",
         "Seguro de responsabilidad civil y contrato por escrito"
@@ -269,7 +271,7 @@
     "capabilitiesStrip": {
       "eyebrow": "Más allá del DJ",
       "title": "Un solo interlocutor para música, presentación y técnica",
-      "subtitle": "DJ, músico y maestro de ceremonias en la misma persona: todo coordinado, nada subcontratado.",
+      "subtitle": "DJ, músico y presentador en una sola persona. Todo se acuerda con él.",
       "items": {
         "wedding-dj": {
           "label": "DJ de bodas",
@@ -289,24 +291,62 @@
         },
         "orchestra": {
           "label": "DJ y orquesta",
-          "text": "Banda en directo con sección de viento para las grandes entradas: todo de un mismo proveedor."
+          "text": "Si lo desean, una orquesta en directo con vientos acompaña al set de DJ."
         },
         "traditional-turkish": {
           "label": "Tradiciones turcas",
-          "text": "Gelin Çıkarma, bando y davul-zurna: los momentos tradicionales de una boda turca, acompañados en el momento justo."
+          "text": "Gelin Çıkarma (salida de la novia), bando (banda de viento) y, si lo desean, davul y zurna, según el horario de su día."
         },
         "av-rental": {
           "label": "Sonido, luz y técnica de eventos",
           "text": "Equipo propio, montado con criterio profesional y también disponible en alquiler."
         }
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "Música turca en directo y orquesta para bodas",
+        "paragraphs": [
+          "DJ Veys toca él mismo el saz, un laúd turco, y la guitarra. Con el saz también puede interpretar en directo música clásica turca, por ejemplo durante la cena.",
+          "Si lo desean, se suma una orquesta en directo con vientos. La formación se habla para cada celebración, porque no hay un paquete fijo.",
+          "La guía <guideBand>DJ, grupo en directo o ambos</guideBand> les ayuda a elegir. Las celebraciones religiosas tienen su propio <islamicWedding>programa con recitación del Corán, dua e ilahi</islamicWedding>."
+        ]
+      },
+      {
+        "title": "DJ para kına, nişan y fiestas de compromiso",
+        "paragraphs": [
+          "La pedida (nişan) suele empezar con la entrada, los anillos y el takı, la entrega de oro y regalos. Después se baila. La noche de henna (kına) tiene canciones tranquilas para el ritual y a menudo fiesta después.",
+          "Los anuncios y la música se acuerdan antes, en alemán y turco si lo desean. Tienen guías sobre la <guideKina>noche de henna</guideKina> y la <guideNisan>fiesta de compromiso</guideNisan>. La música kurda forma parte del repertorio. No se presenta en kurdo ni en español."
+        ]
+      },
+      {
+        "title": "DJ para cumpleaños, aniversarios y fiestas privadas",
+        "paragraphs": [
+          "Un cumpleaños redondo o un aniversario también necesitan música para varias generaciones. Ustedes dicen antes qué debe sonar y qué no. También se acuerda el idioma de los anuncios.",
+          "La técnica depende del espacio y del número de invitados. Indiquen ambos en su <booking>solicitud</booking>, con fecha, lugar y hora de final. En la <gallery>galería</gallery> ven a DJ Veys en la cabina y tocando el saz."
+        ]
+      },
+      {
+        "title": "DJ para su fiesta de empresa",
+        "paragraphs": [
+          "En una fiesta de empresa, los discursos y los reconocimientos deben oírse bien. Para eso hay micrófono inalámbrico y equipo de sonido. La presentación puede hacerse en alemán, turco e inglés.",
+          "Pregunten pronto al local por el volumen y la hora de final. La guía sobre <guideNoise>ruido y horarios de cierre</guideNoise> explica la situación en Baden-Württemberg. Indiquen fecha y programa en la <booking>solicitud</booking>. Digan si los invitados van a bailar después de la parte oficial."
+        ]
+      },
+      {
+        "title": "Alquiler de sonido e iluminación en Stuttgart",
+        "paragraphs": [
+          "DJ Veys alquila equipos de sonido, luz y eventos también sin contratar DJ. Es su propio equipo y se instala de forma profesional.",
+          "Indiquen fecha, lugar, número de invitados y tipo de espacio. Digan si necesitan micrófonos para discursos o luces para la pista. El alcance y las condiciones se acuerdan a través de la <booking>solicitud</booking>. Las dudas sobre averías se responden en las <questions>preguntas frecuentes</questions>."
+        ]
+      }
+    ]
   },
   "packages": {
     "hero": {
       "eyebrow": "Paquetes y precios",
       "title": "Alcance claro, precio claro",
-      "subtitle": "Estos tres paquetes cubren la mayoría de las bodas. Todo lo que va más allá se calcula a medida, sin recargo por el asesoramiento."
+      "subtitle": "Tres paquetes: hasta 6 horas y 80 invitados, hasta 10 horas y 150 invitados, o sin límite fijo. El desplazamiento está incluido hasta 50 km de Stuttgart."
     },
     "hours": "Horas de música",
     "hoursValue": "{hours} h",
@@ -317,9 +357,9 @@
     "includes": "Incluye",
     "cta": "Solicitar este paquete",
     "customTitle": "¿Nada encaja del todo?",
-    "customText": "Destination wedding, celebración de varios días, una segunda pista o músicos en directo: cuéntennos cómo es su día y lo calculamos a medida.",
+    "customText": "Boda en el extranjero, celebración de varios días, segunda pista de baile o músicos en directo: descríbannos su fiesta y reciben un presupuesto propio.",
     "customCta": "Pedir un presupuesto a medida",
-    "note": "Todos los precios incluyen el desplazamiento dentro de un radio de 50 km. Las condiciones definitivas se fijan en el presupuesto por escrito.",
+    "note": "El desplazamiento está incluido hasta 50 km de Stuttgart. Las condiciones vinculantes figuran en el presupuesto por escrito.",
     "items": {
       "essential": {
         "name": "Essential",
@@ -341,7 +381,7 @@
           "Hasta 10 horas de música",
           "Música para la ceremonia simbólica y el cóctel",
           "Sonido para hasta 150 invitados",
-          "Iluminación ampliada, con uplights",
+          "Iluminación ampliada con focos de suelo",
           "Segundo juego de altavoces para otra sala",
           "Acompañamiento del primer baile",
           "Dos reuniones de planificación"
@@ -349,19 +389,76 @@
       },
       "prestige": {
         "name": "Prestige",
-        "tagline": "Sin concesiones",
-        "description": "Para grandes celebraciones, fincas singulares y noches que nadie debería olvidar.",
+        "tagline": "Para grandes celebraciones",
+        "description": "Para celebraciones a partir de 150 invitados, salones con varias zonas y noches largas.",
         "features": [
           "Horas de música sin límite fijo",
           "Sonido para más de 150 invitados en varias zonas",
-          "Cabezas móviles, haze y concepto de luz a medida",
+          "Focos móviles, humo escénico y plan de iluminación propio",
           "Técnico en la sala durante toda la celebración",
-          "Entrada y diseño sonoro a medida para los momentos clave",
+          "Música y sonidos elegidos para la entrada y los momentos especiales",
           "Visita previa a la finca",
           "Reuniones de planificación ilimitadas"
         ]
       }
-    }
+    },
+    "sections": [
+      {
+        "title": "¿Qué paquete encaja con su boda?",
+        "paragraphs": [
+          "Lo deciden el número de invitados, las horas de música y la cantidad de salas. Las tres celebraciones de abajo son ejemplos orientativos.",
+          "Cuenten las horas desde la primera música hasta la última canción. Ayuda un <guideTimeline>ejemplo de horario por horas</guideTimeline>. En las <guideSchedule>bodas turcas</guideSchedule> también cuentan la entrada de los novios y la ceremonia takı, la entrega de oro y regalos."
+        ],
+        "points": [
+          "Fiesta de noche con 70 invitados, cena y baile: Essential",
+          "Ceremonia simbólica, cóctel y fiesta con 130 invitados: Signature",
+          "250 invitados, varias zonas y una gran entrada: Prestige"
+        ]
+      },
+      {
+        "title": "¿Qué incluye cada paquete?",
+        "paragraphs": [
+          "Los paquetes se diferencian sobre todo en horas, invitados e iluminación. Antes de la fiesta hablan con DJ Veys del guion y la música por videollamada o teléfono. La preparación se explica en <process>cuatro pasos</process>. Hay más respuestas en las <questions>preguntas frecuentes</questions>."
+        ],
+        "points": [
+          "Reunión de planificación antes de la fecha",
+          "Lista de deseos y lista de canciones que no quieren",
+          "Micrófono inalámbrico para los discursos",
+          "Montaje y desmontaje fuera de las horas de música",
+          "Equipo de repuesto en la sala",
+          "Contrato por escrito"
+        ]
+      },
+      {
+        "title": "¿Qué se paga aparte?",
+        "paragraphs": [
+          "Algunos deseos van más allá de un paquete. Aparecen como conceptos separados en el presupuesto, y ustedes deciden antes de reservar.",
+          "Piensen pronto si quieren <guideBand>sesión de DJ, grupo en directo o ambas cosas</guideBand>. Sobre los tambores, lean la guía de <guideDavulZurna>davul, zurna y halay</guideDavulZurna>: tambor, oboe turco y baile en corro."
+        ],
+        "points": [
+          "Horas de música adicionales",
+          "Desplazamiento de más de 50 km, con alojamiento si hace falta",
+          "Orquesta en directo con vientos",
+          "Davul y zurna si lo desean",
+          "Una segunda pista de baile"
+        ]
+      },
+      {
+        "title": "Planificar kına, nişan y boda a la vez",
+        "paragraphs": [
+          "Muchas familias celebran varias noches: la de henna (kına), la pedida (nişan) y la boda. Cada una tiene sus invitados, su salón y su guion. Por eso cada noche puede necesitar un alcance distinto.",
+          "Indiquen todas las fechas en una sola <booking>solicitud</booking>. Así pueden hablar juntos de música, idioma y técnica. Para prepararse, tienen las guías de la <guideKina>noche de henna</guideKina> y del <guideNisan>compromiso</guideNisan>. Digan también en qué noche quieren davul y zurna."
+        ]
+      },
+      {
+        "title": "Precios: cómo conseguir su presupuesto",
+        "paragraphs": [
+          "El precio depende de las horas, los invitados, la técnica y el desplazamiento. Por eso aquí no aparece ninguna cifra.",
+          "Ustedes indican fecha y lugar. En 24 horas saben si la fecha está libre. En la reunión de planificación se aclaran los detalles. Después reciben el presupuesto por escrito.",
+          "Para saber qué es habitual en Alemania, lean la guía sobre <guideCost>cuánto cuesta un DJ de bodas</guideCost>. Los pasos siguientes están en la página del <process>proceso</process>."
+        ]
+      }
+    ]
   },
   "upload":   {
     "metaTitle": "Subir fotos — DJ Veys",
@@ -433,16 +530,39 @@
     "hero": {
       "eyebrow": "Referencias",
       "title": "Bodas reales",
-      "subtitle": "Sin fotos de banco de imágenes ni clips prestados: momentos de noches que ocurrieron de verdad."
+      "subtitle": "Celebraciones de DJ Veys con fecha, lugar y número de invitados, además de vídeos y fotos."
     },
-    "venuesTitle": "Fincas y colaboradores",
-    "venuesSubtitle": "Espacios que pisamos con frecuencia y cuya técnica, accesos y acústica ya conocemos.",
-    "empty": "La galería de referencias se está completando. Pregúntennos por ejemplos en su finca.",
+    "venuesTitle": "Salones en los que ha actuado DJ Veys",
+    "venuesSubtitle": "Estos establecimientos han aceptado que se les nombre.",
+    "empty": "Aquí todavía no hay bodas publicadas. Pídannos fotos y vídeos.",
     "guests": "invitados",
     "venue": "Finca",
     "story": "Sobre esta noche",
     "photos": "Fotos",
-    "videos": "Vídeos"
+    "videos": "Vídeos",
+    "sections": [
+      {
+        "title": "Bodas de {minGuests} a {maxGuests} invitados",
+        "paragraphs": [
+          "La boda más pequeña que se muestra aquí tuvo {minGuests} invitados ({minCity}); la más grande, {maxGuests} ({maxCity}).",
+          "Con más invitados crecen el espacio, el equipo de sonido y el tiempo de montaje. También cambia el guion: las felicitaciones y el takı, la entrega de oro y regalos, duran más. Prevean ese tiempo antes del primer bloque largo de baile. Los <packages>tres paquetes</packages> muestran qué equipo lleva cada uno. Para los horarios, vean el <guideSchedule>desarrollo de una boda turca</guideSchedule>."
+        ]
+      },
+      {
+        "title": "¿Qué se bailó?",
+        "paragraphs": [
+          "En las bodas publicadas aparecen halay, zeybek y çiftetelli, tres bailes tradicionales turcos. También hubo davul y zurna (tambor y oboe turco) y una after-party. En Aalen toda la familia bailó zeybek junta. El Roman Havası también forma parte del repertorio.",
+          "Cuéntennos antes de qué regiones vienen sus familias y qué bailes les importan. Lean más sobre <guideDavulZurna>davul, zurna y halay</guideDavulZurna> y sobre la <guideTwoFamilies>boda germano-turca entre dos familias</guideTwoFamilies>."
+        ]
+      },
+      {
+        "title": "¿Y cómo será su boda?",
+        "paragraphs": [
+          "Su fiesta no tiene que parecerse a ninguna de estas. Apunten canciones para la entrada y el primer baile, bailes para ambas familias y las canciones que no quieren.",
+          "La preparación consta de <process>cuatro pasos</process>. Pueden consultar su fecha con la <booking>solicitud</booking>. Indiquen allí también los idiomas de la presentación: alemán, turco o inglés."
+        ]
+      }
+    ]
   },
   "music": {
     "hero": {
@@ -496,8 +616,8 @@
   "process": {
     "hero": {
       "eyebrow": "Proceso",
-      "title": "Así trabajamos juntos",
-      "subtitle": "Transparencia desde el primer mensaje hasta el desmontaje, para que el día de su boda no tengan que pensar en nada."
+      "title": "Una boda con DJ: cómo funciona en cuatro pasos",
+      "subtitle": "Así se reserva y se prepara con DJ Veys, del primer mensaje al desmontaje. El horario del día lo encuentran abajo, en las guías."
     },
     "steps": {
       "one": {
@@ -506,15 +626,15 @@
       },
       "two": {
         "title": "Conocernos y presupuesto",
-        "text": "En una videollamada o en persona repasamos el guion del día, los gustos musicales y la técnica. Después llega el presupuesto por escrito."
+        "text": "Por videollamada o teléfono repasamos el guion del día, los gustos musicales y la técnica. Después reciben el presupuesto por escrito."
       },
       "three": {
         "title": "Reserva y planificación fina",
-        "text": "Tras la firma del contrato repasamos en detalle tiempos, lista de canciones, vetos y momentos clave, en coordinación con la finca y la wedding planner."
+        "text": "Tras el contrato repasamos horarios, lista de deseos, canciones que no quieren y momentos clave, en coordinación con el salón y la wedding planner."
       },
       "four": {
         "title": "El día en sí",
-        "text": "Montaje con antelación, prueba de sonido antes de que lleguen los invitados, presencia discreta y pista llena. Desmontaje tras la última canción."
+        "text": "El montaje y la prueba de sonido terminan antes de que lleguen los invitados. Luego vienen la música y los anuncios según su plan. Se desmonta tras la última canción."
       }
     },
     "faqTitle": "Preguntas frecuentes",
@@ -526,11 +646,11 @@
       },
       {
         "q": "¿Cuánto cuesta un DJ para bodas?",
-        "a": "El precio depende de las horas de música, el número de invitados, la técnica necesaria y el desplazamiento. Los tres paquetes de esta página muestran el rango habitual; el presupuesto en firme llega después de la reunión de planificación."
+        "a": "El precio depende de las horas, el número de invitados, la técnica y el desplazamiento. La página de paquetes muestra qué incluye cada uno de los tres. El presupuesto vinculante llega tras la reunión de planificación."
       },
       {
         "q": "¿Podemos elegir nosotros la música?",
-        "a": "Sí. Reciben una lista estructurada para las canciones imprescindibles, las deseadas y los vetos explícitos. Las peticiones de los invitados durante la noche solo se ponen si encajan con lo que ustedes han marcado."
+        "a": "Sí. Reciben una lista para las canciones obligatorias, las deseadas y las que no quieren. Las peticiones de los invitados solo se ponen si encajan con sus indicaciones."
       },
       {
         "q": "¿Se encargan también de la música de la ceremonia simbólica?",
@@ -538,11 +658,11 @@
       },
       {
         "q": "¿Pinchan también en bodas turcas?",
-        "a": "Sí. Halay, Roman Havası, arabesk y los éxitos turcos del momento forman parte del repertorio fijo, combinados con sets alemanes e internacionales. La presentación puede hacerse en alemán y en turco."
+        "a": "Sí. Halay, Roman Havası, arabesk y los éxitos turcos actuales forman parte del repertorio fijo, junto con música alemana e internacional. La presentación es en alemán, turco e inglés; en español no se presenta."
       },
       {
         "q": "¿Qué pasa si falla algún equipo?",
-        "a": "Siempre hay material de repuesto en la sala: un segundo portátil, un controlador de reserva y una etapa de potencia adicional. La avería de un aparato no interrumpe la noche."
+        "a": "Siempre hay material de repuesto en la sala: un segundo portátil, un controlador de reserva y una etapa de potencia adicional. Si falla un aparato, la noche continúa."
       },
       {
         "q": "¿Cuánto duran el montaje y el desmontaje?",
@@ -565,39 +685,39 @@
   "islamic": {
     "meta": {
       "title": "Boda islámica con DJ — dua, ilahi y fiesta | DJ Veys",
-      "description": "Recitación del Corán, dua e ilahi en directo, y después una pista llena. Un solo desarrollo, un solo equipo, un solo interlocutor. Stuttgart y toda Alemania."
+      "description": "Recitación del Corán, dua e ilahi en directo y, si queréis, música para bailar después. Un solo guion y un solo interlocutor. Stuttgart y toda Alemania."
     },
     "hero": {
       "eyebrow": "Bodas islámicas y religiosas",
-      "title": "La dua y la pista, la misma noche",
-      "subtitle": "La recitación del Corán, la dua y el ilahi forman parte aquí del desarrollo, no de una reserva aparte. Después empieza la fiesta: ambas cosas de la misma mano, con presentación en alemán, turco e inglés."
+      "title": "Boda islámica con DJ: dua y baile la misma noche",
+      "subtitle": "Veysel recita él mismo el Corán, pronuncia la dua y después, si queréis, pone la música. Presenta en alemán, turco e inglés y viene de Stuttgart."
     },
     "intro": {
       "eyebrow": "La pregunta de fondo",
-      "title": "¿De verdad encajan las dos cosas?",
-      "body": "Casi todas las parejas reciben en este punto dos presupuestos separados —uno para la parte religiosa y otro para la fiesta— y tienen que organizar ellas mismas las transiciones. Justo ahí se tuerce la noche: la música se corta a media canción, nadie sabe cuándo deben sentarse los invitados y, tras la dua, la sala se queda en blanco. Aquí ambas partes son un único desarrollo, escrito por la persona que también lo ejecuta esa noche."
+      "title": "¿Encajan las dos cosas?",
+      "body": "Sí, si la transición está planificada. Se complica cuando la música se corta a media canción, nadie sabe cuándo sentarse o la sala se queda en silencio tras la dua. Por eso recitación, dua, ilahi y fiesta van en un mismo guion. Lo escribe la persona que lo lleva a cabo esa noche."
     },
     "verse": {
       "eyebrow": "Aquello en lo que se apoya la noche",
-      "title": "Una aleya y una dua que pertenecen a esta noche",
+      "title": "Una aleya y una dua para la boda",
       "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
       "source": "Corán, sura ar-Rūm 30:21",
       "duaLead": "Y la dua que tradicionalmente se dedica a los recién casados:",
       "duaArabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
-      "duaTranslit": "Bârakallâhu leke, ve bâreke aleyke, ve cemea beynekumâ fî hayr.",
+      "duaTranslit": "Bārakallāhu laka wa bāraka ʿalayka wa ŷamaʿa baynakumā fī jayr.",
       "duaSource": "Transmitido por Abū Dāwūd y at-Tirmidhī",
       "text": "Y entre Sus signos está el haber creado para vosotros esposas de vuestra misma especie, para que encontréis sosiego en ellas, y el haber puesto entre vosotros afecto y misericordia. Ciertamente, en ello hay signos para gente que reflexiona.",
       "duaText": "Que Allah te bendiga, derrame Su bendición sobre ti y os una a ambos en el bien."
     },
     "recitation": {
       "eyebrow": "La diferencia",
-      "title": "La tilawet la recito yo mismo",
-      "body": "La recitación del Corán no procede de una grabación ni de un invitado externo que pasa entre dos compromisos: Veysel Durmuş recita él mismo. En la práctica eso significa que recitación, dua, ilahi, presentación y sesión de DJ recaen en una sola persona, de modo que el paso de la última palabra al primer anuncio deja de ser un riesgo y se convierte en parte del plan."
+      "title": "Veysel recita él mismo el Corán",
+      "body": "La recitación no sale de una grabación ni de un invitado añadido: Veysel Durmuş recita él mismo. También se encarga de la dua, el ilahi, la presentación y la sesión de DJ. Lo acordáis todo con una sola persona, y el paso al primer anuncio queda planificado."
     },
     "program": {
       "eyebrow": "Componentes",
       "title": "De qué se compone la noche",
-      "lead": "Combinables con libertad. En la reunión de planificación decidimos juntos cuáles forman parte de vuestra celebración y cuáles expresamente no.",
+      "lead": "Se pueden combinar libremente. En la reunión de planificación decidís qué forma parte de vuestra celebración y qué no.",
       "optionalLabel": "Opcional",
       "items": {
         "tilawet": {
@@ -618,7 +738,7 @@
         },
         "djset": {
           "title": "Sesión de DJ y presentación",
-          "text": "Turco, alemán e internacional entremezclados en lugar de en bloques separados. Presentación en directo en alemán, turco e inglés."
+          "text": "Halay y temas turcos, alemanes e internacionales, en bloques adaptados a vuestros invitados. La presentación es en alemán, turco e inglés, no en español."
         },
         "afterparty": {
           "title": "After-wedding party",
@@ -629,8 +749,8 @@
     "timeline": {
       "eyebrow": "Desarrollo de ejemplo",
       "title": "Cómo transcurre realmente una noche así",
-      "lead": "Un patrón extraído de la práctica. Las horas, el orden y la duración de cada bloque se mueven con vuestro lugar y vuestro número de invitados.",
-      "note": "Este desarrollo es un ejemplo, no una oferta. El vuestro nace de la reunión de planificación y queda después por escrito en el contrato.",
+      "lead": "Un ejemplo. Las horas, el orden y la duración de cada bloque dependen de vuestro salón y del número de invitados.",
+      "note": "Este guion es un ejemplo, no un presupuesto. El vuestro se prepara en la reunión de planificación.",
       "steps": {
         "welcome": {
           "title": "Recepción",
@@ -654,11 +774,11 @@
         },
         "entrance": {
           "title": "Entrada de la pareja",
-          "text": "Anuncio en alemán y turco, luz sobre la pareja, música a vuestra elección."
+          "text": "Anuncio en alemán y turco, luz sobre la pareja y la música que elijáis."
         },
         "dance": {
           "title": "Pista de baile",
-          "text": "Halay, Roman Havası, temas turcos actuales y sets internacionales, mezclados y no por bloques."
+          "text": "Halay, Roman Havası y temas turcos e internacionales actuales en bloques que se alternan. Si no queréis música de baile, esta parte se omite."
         },
         "close": {
           "title": "Cierre",
@@ -674,9 +794,43 @@
     "cta": {
       "eyebrow": "Fecha",
       "title": "¿Vuestra fecha sigue libre?",
-      "subtitle": "Enviadnos la fecha, el lugar y un número aproximado de invitados. La respuesta sobre disponibilidad suele llegar en 24 horas.",
+      "subtitle": "Enviad la fecha, el lugar, el número aproximado de invitados y si queréis música de baile. En 24 horas sabréis si hay disponibilidad.",
       "button": "Consultar fecha"
-    }
+    },
+    "sections": [
+      {
+        "title": "Guion con recitación del Corán, dua e ilahi",
+        "paragraphs": [
+          "La parte religiosa suele ir al principio de la noche, antes de la cena. Los invitados ya han llegado y están atentos, y el volumen aún es bajo. Antes, un anuncio breve en alemán y turco explica lo que sigue.",
+          "La recitación tiene su propio micrófono, sin reverberación ni efectos. La música se desvanece poco a poco, sin cortes. Después, el ilahi (canto religioso) en directo lleva a la parte festiva. La preparación se explica en la <guideIslamic>guía de la boda islámica</guideIslamic>."
+        ],
+        "points": [
+          "¿Quién recita: <about>Veysel Durmuş</about> o también alguien de vuestra familia?",
+          "¿En qué momento va la dua (súplica)?",
+          "¿Deben estar sentados los invitados?"
+        ]
+      },
+      {
+        "title": "Con baile o sin él: lo decidís vosotros",
+        "paragraphs": [
+          "Algunas parejas quieren la pista llena después de la parte religiosa. Otras prefieren una noche tranquila sin música de baile. Podéis reservar cualquiera de las dos. Decidlo ya en la solicitud para que la planificación encaje.",
+          "Sin baile, la noche se sostiene con ilahi, música clásica turca con saz y piezas instrumentales tranquilas. Con baile siguen halay, Roman Havası y temas internacionales. También es posible una after-party en círculo reducido. Hablad con las dos familias sobre lo que les parece bien."
+        ],
+        "points": [
+          "¿Música instrumental durante la cena: sí o no?",
+          "Música de baile: ¿ninguna, desde una hora concreta o toda la noche tras la dua?",
+          "¿Qué canciones y letras no deben sonar?"
+        ]
+      },
+      {
+        "title": "Nikâh y celebración el mismo día",
+        "paragraphs": [
+          "Algunas familias unen el nikâh, el matrimonio religioso, y la fiesta en un mismo día. Vuestras familias deciden quién dirige el nikâh y dónde se celebra. Para planificar cuentan la hora, la sala y el camino hasta el salón.",
+          "Si se hace en el salón, hacen falta silencio y un micrófono que todos entiendan. Si es antes en otro lugar, prevemos un margen hasta la recepción. La boda civil es un asunto aparte. Comparad horas y equipo en los <packages>paquetes</packages>. La reserva se explica en el <process>proceso</process>.",
+          "Anotad también quién invita a los presentes a volver para la cena o la fiesta después del nikâh."
+        ]
+      }
+    ]
   },
   "answers": {
     "hero": {
@@ -725,7 +879,7 @@
     "hero": {
       "eyebrow": "Solicitud de presupuesto",
       "title": "¿Su fecha sigue libre?",
-      "subtitle": "Tres pasos cortos, menos de dos minutos. Reciben una respuesta personal en 24 horas, sin compromiso."
+      "subtitle": "Tres pasos cortos, menos de dos minutos. En 24 horas saben si su fecha está libre. Sin compromiso."
     },
     "stepLabel": "Paso {current} de {total}",
     "steps": {
@@ -852,27 +1006,79 @@
       "title": "¿Prefieren hablar directamente?",
       "text": "Para fechas a corto plazo y dudas abiertas, WhatsApp es la vía más rápida.",
       "responseTime": "Respuesta habitual en menos de 24 horas."
-    }
+    },
+    "sections": [
+      {
+        "title": "Reservar un DJ para la boda: ¿qué conviene tener a mano?",
+        "paragraphs": [
+          "Cuanto más precisos sean sus datos, menos preguntas harán falta. Lo que aún no esté decidido, déjenlo abierto. Los <packages>paquetes</packages> muestran qué horas e invitados van juntos. Para la visita al salón ayuda nuestra <guideVenues>lista de 15 preguntas</guideVenues>. También pueden apuntar ya las canciones que no quieren."
+        ],
+        "points": [
+          "Fecha de la celebración",
+          "Ciudad y salón, si ya los saben",
+          "Número aproximado de invitados",
+          "Qué noches: kına (henna), nişan (pedida), boda",
+          "Idiomas de la presentación: alemán, turco o inglés"
+        ]
+      },
+      {
+        "title": "¿Qué pasa después de enviar la solicitud?",
+        "paragraphs": [
+          "Reciben una confirmación por correo. En 24 horas saben si su fecha está libre.",
+          "Después viene la reunión de planificación por videollamada o teléfono. Se habla del guion, la música y el salón. Luego llega el presupuesto por escrito. La fecha solo queda reservada con el contrato.",
+          "Los pasos hasta el día de la boda están en la página del <process>proceso</process>. Respondemos a otras dudas en las <questions>preguntas frecuentes</questions>."
+        ]
+      },
+      {
+        "title": "¿Aún sin fecha fija o con dos noches?",
+        "paragraphs": [
+          "El formulario necesita una fecha. Si la suya no está decidida, escríbannos por WhatsApp con los días posibles.",
+          "Si celebran dos noches, elijan en el formulario la primera fecha. Indiquen la segunda en el campo del mensaje, con lugar y número de invitados. Así se pueden hablar las dos a la vez. Para prepararse ayuda la guía de la <guideKina>noche de henna</guideKina>. Hay más respuestas en las <questions>preguntas frecuentes</questions>."
+        ]
+      }
+    ]
   },
   "gallery": {
     "hero": {
       "eyebrow": "Galería",
-      "title": "Imágenes y vídeo",
-      "subtitle": "Aftermovies, reels y fotos de bodas y eventos."
+      "title": "Fotos del DJ de bodas",
+      "subtitle": "Fotos de bodas y eventos: cabina de DJ en el salón, músicos en directo, saz, presentación y equipo técnico."
     },
     "filterAll": "Todo",
     "filterPhoto": "Fotos",
     "filterVideo": "Vídeos",
-    "empty": "La galería se está construyendo."
+    "empty": "La galería se está construyendo.",
+    "sections": [
+      {
+        "title": "¿Qué muestran las fotos?",
+        "paragraphs": [
+          "Las fotos muestran a DJ Veys trabajando en el salón. Así ven cómo pueden quedar la cabina, las luces y los altavoces en una celebración.",
+          "Los servicios que hay detrás se describen en <services>bodas y eventos</services>. Hay más sobre él en la <about>página sobre DJ Veys</about>."
+        ],
+        "points": [
+          "Cabina de DJ en salones de celebraciones",
+          "Saz tocado en directo",
+          "Presentación con micrófono junto a músicos en directo",
+          "Efectos de luz y humo bajo",
+          "Equipo montado antes de la fiesta"
+        ]
+      },
+      {
+        "title": "¿Hay vídeos de bodas reales?",
+        "paragraphs": [
+          "Sí. Los vídeos de bodas ya celebradas están en la página de <weddings>bodas reales</weddings>. Allí cada celebración tiene también fecha, ciudad, salón y número de invitados.",
+          "Al verlos, fíjense en los anuncios y en cómo se enlaza una canción con otra. Piensen qué partes quieren en su fiesta. Menciónenlas en su <booking>solicitud</booking> y se hablan en la reunión de planificación."
+        ]
+      }
+    ]
   },
   "epk": {
     "hero": {
-      "eyebrow": "Press kit",
-      "title": "EPK y colaboradores",
-      "subtitle": "Material para fincas, wedding planners, agencias y prensa, listo para descargar."
+      "eyebrow": "Sobre DJ Veys",
+      "title": "Veysel Durmuş: DJ, músico y maestro de ceremonias",
+      "subtitle": "Quien está a los platos la noche de su celebración, coge el saz y lleva el micrófono."
     },
-    "bioShort": "Biografía breve",
-    "bioLong": "Versión larga",
+    "bioShort": "En breve",
     "bio": {
       "short": "Veysel Durmuş lleva más de 12 años como DJ, músico y maestro de ceremonias en bodas y eventos germano-turcos, turcos y multiculturales. Ha acompañado más de 200 celebraciones, ha tocado en directo el saz y la guitarra y ha presentado en tres idiomas: alemán, turco e inglés.",
       "long": [
@@ -880,12 +1086,13 @@
         "Profesionalmente trabaja como informático, y traslada la precisión y la disciplina de planificación de ese oficio a cada evento: un guion pensado, técnica impecable, cero sorpresas.",
         "Fuera del trabajo es maratoniano y triatleta. No es raro que la mañana de una boda salga a correr 10 kilómetros para llegar a la noche con toda la energía. Terminada la temporada de bodas, recarga pilas acampando en los Alpes.",
         "Sus propias palabras lo resumen: «Mi objetivo no es solo poner música. Mi objetivo es crear emociones.» Y: «Solo quien está lleno de energía puede transmitírsela a los demás.»"
+      ],
+      "headings": [
+        "Músico desde la infancia",
+        "Informático de profesión",
+        "Diez kilómetros la mañana de la boda",
+        "Con sus propias palabras"
       ]
-    },
-    "stats": {
-      "years": "{years}+ años de experiencia como DJ y músico",
-      "events": "{events}+ bodas y eventos acompañados",
-      "languages": "Presentación en alemán, turco e inglés"
     },
     "downloads": "Descargas",
     "downloadPress": "Fotos de prensa (ZIP)",
@@ -894,7 +1101,31 @@
     "downloadPending": "En preparación",
     "partnersTitle": "Fincas y colaboradores",
     "pressTitle": "Prensa y menciones",
-    "contactTitle": "Contacto para contrataciones"
+    "contactTitle": "Contacto directo",
+    "personalStoryAlt": "Veysel Durmuş toca el bağlama en un banco al aire libre, con viñedos y un pueblo al fondo",
+    "roles": {
+      "title": "Qué hace en su celebración",
+      "items": [
+        {
+          "title": "DJ",
+          "text": "Halay, Roman havası y pop turco junto a éxitos alemanes e internacionales. Mezcla para sus invitados, no según una lista cerrada."
+        },
+        {
+          "title": "Música en directo",
+          "text": "Toca él mismo el saz y la guitarra; si lo desean, se suma la orquesta en directo con vientos."
+        },
+        {
+          "title": "Presentación",
+          "text": "En alemán, turco e inglés, para que las dos familias sigan cada momento."
+        },
+        {
+          "title": "Parte religiosa",
+          "text": "En las bodas islámicas recita él mismo el Corán y después da paso a la fiesta."
+        }
+      ]
+    },
+    "contactText": "Las preguntas de fincas, wedding planners o prensa llegan a la misma dirección que las solicitudes de boda.",
+    "setupDetailAlt": "Veysel Durmuş en su cabina de DJ iluminada, con niebla baja y luz ambiental en la sala"
   },
   "city": {
     "eyebrow": "DJ de bodas en la zona",
@@ -973,12 +1204,39 @@
     "emailText": "Para solicitudes detalladas y documentación",
     "phoneText": "L – V, de 10 a 18 h",
     "areaTitle": "Zona de trabajo",
-    "areaText": "Contratado con regularidad en {areas}, y allí donde haya celebración.",
+    "areaText": "DJ Veys va a celebraciones en {areas} y también a otros lugares. El desplazamiento está incluido hasta 50 km de Stuttgart.",
     "formCta": "Ir al formulario de solicitud",
     "formSectionEyebrow": "Escribir un mensaje",
     "socialTitle": "Seguir",
     "instagramCta": "Seguir en Instagram",
-    "youtubeCta": "Suscribirse en YouTube"
+    "youtubeCta": "Suscribirse en YouTube",
+    "sections": [
+      {
+        "title": "¿WhatsApp, teléfono o correo?",
+        "paragraphs": [
+          "Para consultar una fecha, lo más claro es el <booking>formulario de solicitud</booking>, porque ya recoge fecha, lugar e invitados. Muchas respuestas están también en las <questions>preguntas frecuentes</questions>. Conviene indicar fecha y lugar ya en el primer mensaje."
+        ],
+        "points": [
+          "WhatsApp: preguntas breves y fechas cercanas",
+          "Teléfono: de lunes a viernes, de 10 a 18 h",
+          "Correo: consultas largas y documentos como un horario o un plano del salón"
+        ]
+      },
+      {
+        "title": "De Stuttgart-Obertürkheim a su salón",
+        "paragraphs": [
+          "DJ Veys tiene su base en Stuttgart-Obertürkheim. Se puede contratar en todo Baden-Württemberg, Alemania y Europa. A más de 50 km de Stuttgart, el desplazamiento aparece aparte en el presupuesto. Por eso indiquen el lugar del salón en su solicitud.",
+          "Pueden escribir y hablar en alemán, turco o inglés, pero no en español."
+        ]
+      },
+      {
+        "title": "Salones, organizadores, prensa y alquiler de equipos",
+        "paragraphs": [
+          "¿Organizan la boda de una pareja, gestionan un salón o escriben sobre bodas? Usen el formulario de esta página y elijan el asunto adecuado. Así su pregunta llega bien clasificada.",
+          "Los datos sobre él están en la <about>página sobre DJ Veys</about>. Si solo quieren alquilar equipo, lean primero el apartado en <services>bodas y eventos</services>. Después indiquen fecha, lugar y tamaño del espacio."
+        ]
+      }
+    ]
   },
   "contactForm": {
     "title": "¿Tienen otra pregunta?",
@@ -1283,8 +1541,7 @@
     "youtubeStrip": {
       "eyebrow": "YouTube",
       "title": "Últimos vídeos",
-      "cta": "Suscribirse al canal",
-      "empty": "Pronto habrá vídeos nuevos. Suscríbanse ya."
+      "cta": "Suscribirse al canal"
     }
   },
   "regions": {
@@ -1458,7 +1715,11 @@
         "body": "Nuestras guías detalladas existen por ahora en alemán, turco e inglés. Hasta que esté lista la traducción, respondemos con mucho gusto a sus preguntas directamente.",
         "questionsCta": "Ver preguntas frecuentes",
         "requestCta": "Consultar sin compromiso"
-      }
+      },
+      "intro": [
+        "Al organizar una boda, la música suele quedar para el final. Sin embargo, ahí se juntan el orden de la fiesta, la hora de cierre del salón y los deseos de las dos familias. ¿Aún no tienen fecha? Empiecen por <guideCost>lo que cuesta un DJ de bodas en Alemania</guideCost> y por cuándo contratarlo. Si ya tienen salón, les ayuda un <guideTimeline>cronograma de ejemplo</guideTimeline>. Las bodas turcas y germano-turcas tienen guías propias: el <guideSchedule>programa de la fiesta</guideSchedule>, la <guideKina>noche de la henna</guideKina>, el <guideNisan>compromiso</guideNisan> y la <guideGelinAlma>recogida de la novia</guideGelinAlma>.",
+        "La mayoría de las guías parte de una fiesta en Alemania. Por eso hablan también del Standesamt (el registro civil), de las <guideNoise>normas de ruido y horas de cierre en Baden-Württemberg</guideNoise> y de los anuncios en dos idiomas. ¿Van como invitados? Lean <guideGuest>qué espera a los invitados en una boda turca</guideGuest>. Cuando una guía cita una ley o un precio de mercado, las fuentes están al final."
+      ]
     },
     "categories": {
       "planung": "Organización",
@@ -1489,7 +1750,9 @@
         "eyebrow": "¿Leer no basta?",
         "title": "Hablemos de su fecha",
         "subtitle": "Comprueben sin compromiso si su fecha sigue libre: respuesta en 24 horas."
-      }
+      },
+      "sourcesTitle": "Fuentes",
+      "sourceChecked": "comprobado el {date}"
     }
   }
 }

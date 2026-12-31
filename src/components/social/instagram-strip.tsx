@@ -54,7 +54,6 @@ export async function InstagramStrip() {
           <SocialPostGrid
             posts={posts}
             labels={labels}
-            locale={locale}
             columns={6}
             emptyIcon={InstagramIcon}
             emptyTitle={t('grid.empty.title')}

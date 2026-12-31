@@ -1,535 +1,587 @@
 import type { BlogPost } from './types';
 
-/** Primary keyword (DE): "wann hochzeits-dj buchen" / "wie früh hochzeits-dj buchen". */
+/**
+ * Primary keyword (DE): "wann dj für hochzeit anfragen" / "wann hochzeits-dj buchen".
+ *
+ * The German and Turkish versions carry a calendar for 2027 (school holidays, public and
+ * religious holidays). Replace it once the 2028 dates are published; every date is listed
+ * under `sources`.
+ */
 export const wannBuchenDe = `
-## Die kurze Antwort: sobald Datum und Location feststehen
+Fragen Sie den DJ an, sobald Datum und Location feststehen. Für Samstage von Mai bis September sind
+12 bis 18 Monate Vorlauf gut. Heiraten Sie 2027 und haben noch niemanden, fragen Sie trotzdem. Auch
+in der Hauptsaison werden Termine wieder frei.
 
-Einen festen Stichtag, ab dem ein Hochzeits-DJ „zu spät" gebucht wird, gibt es nicht. Eine
-brauchbare Faustregel lautet: **Fragen Sie an, sobald Datum und Location feststehen.**
-Beliebte Termine — Samstage zwischen Frühjahr und Frühherbst, Brückentage, besondere
-Kalenderdaten — sind erfahrungsgemäß früh vergeben, und ein DJ, der zu Ihrem Abend passt,
-kann nur eine Feier pro Termin spielen. Kurzfristige Anfragen sind oft noch möglich, aber
-sie sind kein Plan, auf den man sich verlassen sollte.
+## Welche Termine sind 2027 schnell weg?
 
-Als Richtwert für DJ Veys: Für Samstage in der Hauptsaison von Mai bis September ist mit
-12 bis 18 Monaten Vorlauf zu rechnen. Werktage, Termine in der Nebensaison und kurzfristige
-Absagen anderer Feiern schaffen immer wieder freie Termine. Die Verfügbarkeit für ein
-konkretes Datum wird innerhalb von 24 Stunden geprüft — auch kurzfristig.
+Beliebt sind Samstage im Sommer und lange Wochenenden. In Baden-Württemberg liegen 2027 mehrere
+davon dicht beieinander.
 
-## Warum früh anfragen sich lohnt
+| 2027 | Datum | Was das für Ihre Planung heißt |
+|---|---|---|
+| Ramadan | ab 8. Februar | viele muslimische Familien feiern in dieser Zeit keine Hochzeit |
+| Ramazan Bayramı | 9. bis 11. März, Dienstag bis Donnerstag | Familienbesuche unter der Woche |
+| Osterferien | 30. März bis 3. April | einige Gäste sind verreist |
+| Christi Himmelfahrt | Donnerstag, 6. Mai | langes Wochenende, wenn der Freitag frei ist |
+| Pfingsten und Opferfest | 15. bis 19. Mai | Pfingstsonntag, 16. Mai, ist auch der erste Tag des Kurban Bayramı |
+| Pfingstferien | 18. bis 29. Mai | Reisezeit, darin liegt Fronleichnam am 27. Mai |
+| Sommerferien | 29. Juli bis 11. September | Urlaubszeit, viele Familien sind in der Türkei |
 
-- **Mehr Auswahl.** Wer früh fragt, kann den DJ wählen, der zum Abend passt, statt den, der
-  noch frei ist.
-- **Mehr Zeit für die Abstimmung.** Eine gute Musikplanung — Eröffnungstanz, Wünsche,
-  No-Go-Liste, zwei Sprachen — braucht mehrere Gespräche. Je früher sie beginnen, desto
-  entspannter laufen sie.
-- **Klarheit beim Budget.** Wer früh ein Angebot hat, weiß früh, was Musik, Technik und
-  Moderation kosten, und plant Catering und Location realistischer dagegen.
-- **Ein Puffer für Änderungen.** Gästezahl, Ablauf und Location ändern sich oft noch
-  einmal. Mit Vorlauf lässt sich das ohne Hektik einarbeiten.
+Die Ferien stehen auf der Seite des Kultusministeriums, die religiösen Tage im Kalender der
+türkischen Religionsbehörde Diyanet. Beides haben wir am 31. Dezember 2026 nachgesehen. Kommen Ihre
+Gäste aus einem anderen Bundesland, prüfen Sie auch dessen Ferien.
 
-## Was ein früher Termin nicht bedeutet
+## Warum so früh? Ein DJ spielt pro Abend nur eine Hochzeit
 
-Eine frühe Anfrage legt Sie nicht auf jedes Detail fest. Ablauf, Wünsche und Songs werden
-im Planungsgespräch geklärt, per Video oder vor Ort. Verbindlich wird die Buchung erst
-mit dem schriftlichen Vertrag. Was darin stehen sollte, steht im Guide zur DJ-Checkliste.
+Einen Fotografen können Sie notfalls für drei Stunden buchen, einen DJ brauchen Sie für den ganzen
+Abend. Ist er vergeben, hilft auch ein höheres Budget nicht.
 
-## Was Sie für die Anfrage bereithalten sollten
+Wer früh fragt, hat außerdem Zeit für die Musik: Lieder für Einzug und ersten Tanz, die Halays
+beider Familien, Ansagen in zwei Sprachen. Das klärt man entspannter im Winter als drei Wochen vor
+der Feier.
 
-Je genauer die erste Nachricht, desto schneller und belastbarer das Angebot. Hilfreich sind:
+## In welcher Reihenfolge bucht man?
 
-| Angabe | Warum sie wichtig ist |
-|---|---|
-| Datum | Ohne Datum ist keine Verfügbarkeit prüfbar. |
-| Location und Ort | Anfahrt, Technik vor Ort und Sperrzeiten hängen davon ab. |
-| Gästezahl und Altersmix | Bestimmt Anlage, Repertoire und Tanzflächenplanung. |
-| Ablauf in groben Zügen | Trauung, Dinner, Party, After-Party — und wo Musik gebraucht wird. |
-| Sprachen | Moderation auf Deutsch, Türkisch, Englisch oder gemischt? |
-| Besondere Programmpunkte | Zum Beispiel Kına, Gelin Çıkarma, Live-Musik oder ein Gebet. |
-| Budgetrahmen | Auch ein grober Rahmen hilft, ein passendes Paket zu empfehlen. |
+1. Zwei oder drei mögliche Termine mit beiden Familien abstimmen.
+2. Location besichtigen und den Termin festmachen.
+3. In derselben Woche DJ, Fotograf und Catering anfragen.
+4. Angebote vergleichen und den Vertrag unterschreiben.
+5. Musik und Ablauf im Planungsgespräch klären.
 
-Nicht alles muss feststehen. Wer ein Datum und einen Ort nennt, kann bereits eine
-Verfügbarkeit erfragen.
+Sie warten noch auf die Zusage der Location? Dann fragen Sie den DJ schon mit zwei möglichen
+Terminen an. So sehen Sie sofort, welcher für beide passt.
 
-## Besonderheiten bei türkischen und deutsch-türkischen Hochzeiten
+## Was gehört in die erste Nachricht?
 
-Bei vielen türkischen und deutsch-türkischen Feiern kommen Termine hinzu, die andere
-Hochzeiten nicht haben: ein Kına-Abend vor der Hochzeit, ein Nişan, mehrere Feiern an
-einem Wochenende. Dabei gilt:
+Diese Liste können Sie kopieren und ausfüllen:
 
-- **Ein Wochenende, mehrere Abende.** Wenn Kına Gecesi und Hochzeit an zwei Tagen
-  stattfinden, sollte von Anfang an klar sein, ob beide Abende vom selben DJ begleitet
-  werden — das erleichtert Technik, Absprachen und Musikplanung erheblich.
-- **Religiöse Kalenderdaten.** Viele Familien feiern nicht im Ramadan oder rund um die
-  Feiertage. Die Termine verschieben sich jedes Jahr, deshalb lohnt der Blick in den
-  Kalender des jeweiligen Jahres, bevor das Datum fest wird.
-- **Familienabstimmung.** Wer das Datum erst nach Rücksprache mit beiden Familien
-  festlegt, vermeidet, dass nachträglich verschoben werden muss.
+- Datum (und ein Ausweichtermin):
+- Location und Ort:
+- Ungefähre Gästezahl:
+- Beginn und Ende der Musik:
+- Trauung mit Ton am selben Ort, ja oder nein:
+- Sprache der Ansagen:
+- Besondere Wünsche, zum Beispiel Kına-Abend, Davul und Zurna, Live-Musik:
 
-## Und wenn es schnell gehen muss?
+Sie müssen nicht jede Zeile kennen. Mit Datum und Ort lässt sich prüfen, ob der Termin frei ist. DJ
+Veys antwortet darauf innerhalb von 24 Stunden. Das Angebot folgt nach dem ersten Gespräch.
 
-Auch kurzfristig kann es klappen, wenn der Termin noch frei ist. Dann hilft eine
-vollständige erste Nachricht mit Datum, Ort und Gästezahl am meisten, damit sofort klar
-wird, ob und in welchem Rahmen ein Abend möglich ist. Planen Sie in diesem Fall weniger
-Abstimmungsrunden ein und konzentrieren Sie sich auf das Wesentliche: Eröffnung, Ablauf
-und die zwei oder drei Lieder, die auf keinen Fall fehlen dürfen.
+## Was ist bei türkischen und deutsch-türkischen Hochzeiten zu beachten?
 
-## Die Reihenfolge, die sich bewährt hat
+Oft gehören zwei Abende zusammen. Findet der Kına-Abend am Freitag statt und die Hochzeit am
+Samstag, fragen Sie beide Termine auf einmal an. Sonst ist am Ende nur einer davon frei.
 
-1. **Datum und Location festlegen.**
-2. **DJ und Moderation anfragen**, gleichzeitig mit Fotografie und Catering, nicht
-   danach.
-3. **Angebot prüfen und schriftlich bestätigen.**
-4. **Planungsgespräch** per Video oder vor Ort — Ablauf, Wünsche, No-Gos.
-5. **Letzte Abstimmung** in der Woche davor: Zeiten, Ansprechpartner am Tag selbst.
+Sprechen Sie das Datum vorher mit den Eltern ab. Manche Familien heiraten nicht im Ramadan, manche
+auch nicht zwischen den beiden Feiertagen. 2027 wäre das die Zeit von Mitte März bis Mitte Mai.
 
-## Fazit
+## Es ist schon spät: Was erhöht die Chancen?
 
-Der beste Zeitpunkt für die Anfrage ist der, an dem Datum und Location stehen — nicht der, an
-dem alles andere geklärt ist. Wer früh fragt, bekommt mehr Auswahl, mehr Zeit für die
-Musikplanung und ein Budget, mit dem sich verlässlich rechnen lässt. DJ Veys antwortet auf
-Anfragen innerhalb von 24 Stunden; im Terminformular lässt sich die Verfügbarkeit für das
-eigene Datum direkt prüfen.
+- Freitag oder Sonntag statt Samstag
+- ein Termin zwischen Oktober und April
+- zwei oder drei Daten auf einmal nennen
+- alle Angaben in der ersten Nachricht, damit keine Rückfragen nötig sind
+
+Auch wenn es eilt, sollten Uhrzeiten, Leistungen und Preis schriftlich im Vertrag stehen. Was sonst
+noch hineingehört, lesen Sie in der Checkliste mit Fragen an den Hochzeits-DJ.
+
+## Häufige Fragen
+
+### Wie viele Monate vorher bucht man den DJ?
+
+Für einen Samstag zwischen Mai und September 12 bis 18 Monate. Im Winter und unter der Woche genügt
+oft weniger.
+
+### Kann ich anfragen, bevor die Location feststeht?
+
+Ja. Nennen Sie den Ort oder die Region und reichen Sie die Location nach. Endzeit und Anfahrt wirken
+sich auf das Angebot aus.
+
+### Ist eine Anfrage schon verbindlich?
+
+Nein. Verbindlich wird es mit dem schriftlichen Vertrag.
 `.trim();
 
 export const wannBuchenTr = `
-## Kısa cevap: tarih ve mekân belli olur olmaz
+DJ’i tarih ve düğün salonu netleşir netleşmez sorun. Mayıs–Eylül cumartesileri için en rahatı 12–18
+ay önce sormaktır. 2027 için de boş gün kalmış olabilir, sormadan vazgeçmeyin.
 
-Bir düğün DJ'inin "artık çok geç" ayırtıldığı sabit bir son gün yoktur. İşe yarar bir
-pratik kural şudur: **Tarih ve mekân belli olur olmaz sorun.** Bahar ile erken sonbahar
-arasındaki cumartesiler, köprü günleri, özel takvim tarihleri gibi gözde tarihler
-deneyime göre erken dolar ve akşamınıza uygun bir DJ, aynı tarihte yalnızca bir düğüne
-çalabilir. Son dakika talepleri çoğu zaman hâlâ mümkündür, ama güvenilecek bir plan
-değildir.
+## 2027’de düğün tarihi seçerken hangi günlere bakılmalı?
 
-DJ Veys için bir yönlendirme: Mayıs-Eylül yoğun sezonundaki cumartesi günleri için genelde
-12-18 ay öncesinden rezervasyon gerekir. Hafta içi günler, sezon dışı tarihler ve başka bir
-organizasyonun son anda iptali sık sık boş tarihler doğurur. Belirli bir tarih için
-uygunluk, son dakika olsa bile 24 saat içinde kontrol edilir.
+| 2027 | Tarih | Düğün planı için anlamı |
+|---|---|---|
+| Ramazan | 8 Şubat’ta başlar | Pek çok aile bu ayda düğün yapmaz |
+| Ramazan Bayramı | 9–11 Mart (Salı–Perşembe) | Aile ziyaretleri, hafta içi |
+| Arefe | 15 Mayıs Cumartesi | Kurban Bayramı’ndan önceki gün |
+| Kurban Bayramı | 16–19 Mayıs (Pazar–Çarşamba) | Çoğu aile kendi bayramını yapar |
+| Pfingstferien (BW) | 18–29 Mayıs | Okul tatili, bazı davetliler yolda |
+| Yaz tatili (BW) | 29 Temmuz – 11 Eylül | İzin zamanı, Türkiye’ye gidenler çok |
 
-## Neden erken sormaya değer?
+Dinî günler Diyanet takvimine, okul tatilleri Baden-Württemberg Kültür Bakanlığı’nın sayfasına
+göredir. İkisi de 31 Aralık 2026’da okundu. Başka bir eyaletten misafir bekliyorsanız o eyaletin
+tatiline de bakın.
 
-- **Daha fazla seçenek.** Erken soran, hâlâ boş olan DJ yerine akşama uyan DJ'i seçebilir.
-- **Uyum için daha fazla zaman.** İyi bir müzik planlaması — açılış dansı, istekler,
-  yasaklı liste, iki dil — birkaç görüşme gerektirir. Ne kadar erken başlarsa o kadar
-  rahat ilerler.
-- **Bütçede netlik.** Erken teklif alan, müziğin, tekniğin ve sunumun maliyetini erken
-  öğrenir ve catering ile mekânı buna göre gerçekçi planlar.
-- **Değişiklikler için pay.** Misafir sayısı, akış ve mekân çoğu zaman bir kez daha
-  değişir. Zaman olunca bunlar telaşsız işlenir.
+## Ramazan ve bayram arasında düğün yapılır mı?
 
-## Erken tarih ne anlama gelmez?
+Bu aile meselesidir. Ramazan ayında çoğu aile salon düğünü yapmaz. Bazı ailelerde büyükler iki
+bayram arasında da düğün istemez. 2027’de bu aralık 12 Mart ile Mayıs ortası arasına, yani baharın
+büyük kısmına denk gelir.
 
-Erken bir talep sizi her ayrıntıya bağlamaz. Akış, istekler ve şarkılar
-planlama görüşmesinde netleşir; video ya da yüz yüze. Rezervasyon ancak yazılı
-sözleşmeyle bağlayıcı olur. Sözleşmede neler olması gerektiği DJ kontrol listesi rehberinde yer alıyor.
+Tarihi ayırtmadan önce iki ailenin büyüklerine sorun. Sonradan tarih değiştirmek salon, fotoğrafçı
+ve müzik için yeniden uğraşmak demektir.
 
-## Talep için neler hazır olmalı?
+## Yaz tatilinde düğün yapmak iyi fikir mi?
 
-İlk mesaj ne kadar net olursa, teklif o kadar hızlı ve güvenilir olur. Şunlar yardımcı olur:
+İki yönü var. Okullar kapalı olduğu için uzaktaki akrabalar daha rahat gelebilir. Öte yandan bazı
+aileler haftalarca Türkiye’de olur.
 
-| Bilgi | Neden önemli |
-|---|---|
-| Tarih | Tarih olmadan müsaitlik kontrol edilemez. |
-| Mekân ve yer | Ulaşım, mekândaki teknik ve kapanış saatleri buna bağlı. |
-| Misafir sayısı ve yaş karışımı | Sistemi, repertuvarı ve dans pisti planını belirler. |
-| Akışın kabaca hali | Tören, yemek, parti, after-party — ve müziğin nerede gerektiği. |
-| Diller | Sunum Almanca, Türkçe, İngilizce ya da karışık mı? |
-| Özel program maddeleri | Örneğin kına, gelin çıkarma, canlı müzik ya da dua. |
-| Bütçe aralığı | Kaba bir aralık bile uygun bir paket önermeye yardım eder. |
+Tarihi seçmeden önce gelmesini en çok istediğiniz on kişiyi yazın ve planlarını sorun. Haziran,
+Temmuz’un büyük kısmı ve 11 Eylül sonrası ise Baden-Württemberg okul tatiline denk gelmez.
 
-Her şeyin belli olması gerekmez. Bir tarih ve bir yer söyleyen, müsaitliği hemen sorabilir.
+## DJ hangi aşamada ayarlanmalı?
 
-## Türk ve Alman-Türk düğünlerinde farklar
+Pratikte işe yarayan sıra şöyledir:
 
-Pek çok Türk ve Alman-Türk kutlamasında, diğer düğünlerde olmayan tarihler vardır: düğünden
-önceki bir kına gecesi, bir nişan, bir hafta sonunda birden çok kutlama. Bu durumda:
+1. İki aileyle olası iki ya da üç tarih belirleyin.
+2. Düğün salonunu gezin ve tarihi ayırtın.
+3. Aynı hafta DJ, fotoğrafçı ve catering’i sorun.
+4. Yazılı sözleşmeyi imzalayın.
+5. Müzik ve akış ayrıntılarını planlama görüşmesine bırakın.
 
-- **Bir hafta sonu, birkaç akşam.** Kına gecesi ve düğün iki güne yayılıyorsa, her iki
-  akşama da aynı DJ'in eşlik edip etmeyeceği baştan netleşmelidir; bu teknik, anlaşmalar
-  ve müzik planlamasını büyük ölçüde kolaylaştırır.
-- **Dinî takvim tarihleri.** Pek çok aile Ramazan'da ya da bayram dönemlerinde kutlama
-  yapmaz. Tarihler her yıl kayar; bu yüzden tarih kesinleşmeden o yılın takvimine bakmak
-  değerlidir.
-- **Aile uyumu.** Tarihi iki aileyle konuştuktan sonra belirleyen, sonradan ertelemek
-  zorunda kalmaktan kaçınır.
+Salonu beklerken DJ’e birkaç olası tarih yazabilirsiniz. Böylece hangi günlerin ikinize de uyduğunu
+görürsünüz.
 
-## Peki acele gerekiyorsa?
+Kına gecesi de yapacaksanız iki tarihi birlikte sorun. Aynı kişiyle anlaşacaksanız her iki akşamın
+da boş olması gerekir.
 
-Kısa sürede de olabilir; tarih hâlâ boşsa. O zaman en çok tarih, yer ve misafir sayısı
-içeren eksiksiz bir ilk mesaj yardımcı olur, böylece bir akşamın mümkün olup olmadığı ve
-hangi çerçevede olacağı hemen anlaşılır. Bu durumda daha az uyum turu planlayın ve
-esas olana odaklanın: açılış, akış ve kesinlikle eksik olmaması gereken iki üç şarkı.
+## İlk mesaja ne yazmalı?
 
-## Pratikte işe yarayan sıra
+Bunu kopyalayıp doldurabilirsiniz:
 
-1. **Tarih ve mekânı belirleyin.**
-2. **DJ ve sunumu sorun**, fotoğrafçı ve cateringle aynı anda, sonra değil.
-3. **Teklifi inceleyin ve yazılı olarak onaylayın.**
-4. **Planlama görüşmesi**, video ya da yüz yüze — akış, istekler, yasaklılar.
-5. **Son uyum**, bir hafta öncesinde: saatler, günün kendisinde irtibat kişisi.
+- Tarih (varsa ikinci seçenek):
+- Salon ve şehir:
+- Tahmini misafir sayısı:
+- Kına ya da nişan da olacak mı:
+- Müziğin başlayacağı ve biteceği saat:
+- Sunuculuk dili: Türkçe, Almanca, İngilizce ya da karışık:
+- Davul zurna, orkestra ya da canlı saz isteği:
 
-## Sonuç
+Her satırı bilmeniz gerekmez. Tarih ve yer yazmanız, müsaitliği sormak için yeter. DJ Veys müsaitlik
+sorusuna 24 saat içinde yanıt verir. Fiyat teklifi planlama görüşmesinden sonra gelir.
 
-Talep için en iyi zaman, her şeyin netleştiği an değil, tarih ve mekânın belli olduğu andır.
-Erken soran, daha fazla seçenek, müzik planlaması için daha fazla zaman ve güvenle hesap
-yapılabilen bir bütçe elde eder. DJ Veys taleplere 24 saat içinde yanıt verir; randevu
-formunda kendi tarihiniz için müsaitliği doğrudan kontrol edebilirsiniz.
+## Geç kaldıysanız ne yapabilirsiniz?
+
+Düğüne birkaç ay kaldıysa da sorun. Başka bir organizasyon iptal olabilir. Şu seçenekler şansınızı
+artırır:
+
+- Cumartesi yerine Cuma ya da Pazar düşünün.
+- Mayıs–Eylül dışındaki aylara bakın.
+- Tek bir tarih yerine iki üç tarih verin.
+
+Acele ederken sözleşmeyi atlamayın. Saat, hizmet ve ücret yazılı olmalı.
+
+## Sık sorulanlar
+
+### 2027 için DJ sormak geç mi?
+
+Tarihe bağlı. Yaz cumartesileri erken dolar; hafta içi günlerde ve sezon dışında yer bulmak daha
+kolaydır. Sormak en hızlı yoldur.
+
+### Salon belli değilken DJ tarihi ayırtılabilir mi?
+
+Sorabilirsiniz. Salonun bitiş saati ve yeri teklifi etkileyeceği için bunları netleşince bildirin.
+
+### Kurban Bayramı hafta sonunda düğün olur mu?
+
+15 ve 16 Mayıs 2027 arefe ve bayramın ilk günüdür. Çoğu davetlinin kendi ailesiyle planı olacağı
+için önce yakınlarınıza sorun.
 `.trim();
 
 export const wannBuchenEn = `
-## The short answer: as soon as date and venue are set
+Contact a DJ as soon as your date and venue are fixed. For Saturdays from May to September, 12 to 18
+months ahead is good. If you are getting married in 2027 and have no DJ yet, ask anyway, because
+dates still open up in high season.
 
-There is no fixed cut-off after which a wedding DJ is booked "too late". A useful rule of
-thumb: **ask as soon as the date and venue are set.** Popular dates — Saturdays between
-spring and early autumn, bridge days, special calendar dates — tend to be taken early, and
-a DJ who suits your evening can only play one celebration per date. Short-notice enquiries
-are often still possible, but they are not a plan to rely on.
+## Which 2027 wedding dates go quickly?
 
-As a guide for DJ Veys: Saturdays in the peak season from May to September typically need
-12 to 18 months' lead time. Weekdays, off-season dates and last-minute cancellations from
-other bookings regularly open up free slots. Availability for a specific date is checked
-within 24 hours, even at short notice.
+Summer Saturdays and long weekends are popular. In Baden-Württemberg, several of them fall close
+together in 2027.
 
-## Why asking early pays off
+| 2027 | Date | What it means for your planning |
+|---|---|---|
+| Ramadan | from 8 February | many Muslim families hold no wedding during this time |
+| Ramazan Bayramı (Eid al-Fitr) | 9 to 11 March, Tuesday to Thursday | family visits fall midweek |
+| Easter school holidays | 30 March to 3 April | some guests are away |
+| Ascension Day | Thursday, 6 May | a long weekend if you take Friday off |
+| Whitsun and Eid al-Adha | 15 to 19 May | Whit Sunday, 16 May, is also the first day of Kurban Bayramı |
+| Whitsun school holidays | 18 to 29 May | travel season, including Corpus Christi on 27 May |
+| Summer school holidays | 29 July to 11 September | many families are in Turkey |
 
-- **More choice.** Anyone who asks early can choose the DJ who fits the evening, rather than
-  the one who is still free.
-- **More time to coordinate.** Good music planning — first dance, requests, no-go list, two
-  languages — takes several conversations. The earlier they start, the more relaxed they are.
-- **Clarity on the budget.** Anyone with an early quote knows early what music, equipment
-  and hosting cost, and can plan catering and venue realistically around it.
-- **A buffer for changes.** Guest numbers, running order and venue often change once more.
-  With lead time that can be absorbed without haste.
+The school holidays are taken from the state Ministry of Education. The religious dates come from
+the calendar of Diyanet, Turkey’s religious affairs authority. We checked both on 31 December 2026.
+If your guests live in another German state, look up its holidays too.
 
-## What an early date does not mean
+## Why so early?
 
-An early enquiry does not commit you to every detail. Running order, requests and songs are
-settled in the planning call, by video or in person. The booking only becomes binding with
-the written contract. What belongs in it is covered in the guide to the DJ checklist.
+A DJ plays only one wedding per evening. You could book a photographer for three hours if you had
+to, but you need a DJ for the whole night. Once the DJ is booked, a bigger budget will not help.
 
-## What to have ready for the enquiry
+Asking early also leaves time for the music: songs for the entrance and first dance, the halay line
+dances of both families and announcements in two languages. That is easier to sort out in winter
+than three weeks before the day.
 
-The more precise the first message, the faster and more reliable the quote. Helpful details:
+## In what order should you book?
 
-| Detail | Why it matters |
-|---|---|
-| Date | Without a date, availability cannot be checked. |
-| Venue and place | Travel, on-site equipment and curfews depend on it. |
-| Guest count and age mix | Determines the system, repertoire and dance-floor planning. |
-| Rough running order | Ceremony, dinner, party, after-party — and where music is needed. |
-| Languages | Hosting in German, Turkish, English or mixed? |
-| Special items | For example kına, gelin çıkarma, live music or a prayer. |
-| Budget range | Even a rough range helps recommend a suitable package. |
+1. Agree two or three possible dates with both families.
+2. View venues and fix the date.
+3. In the same week, contact DJ, photographer and caterer.
+4. Compare quotes and sign the contract.
+5. Settle music and running order in the planning call.
 
-Not everything has to be settled. Anyone who names a date and a place can already ask about
-availability.
+Still waiting for the venue to confirm? Send the DJ your two possible dates now. You will see at
+once which one works for both.
 
-## Specifics for Turkish and German-Turkish weddings
+## What should your first message include?
 
-Many Turkish and German-Turkish celebrations include occasions other weddings do not: a
-kına evening before the wedding, a nişan, several celebrations in one weekend. In that case:
+Copy this list and fill it in:
 
-- **One weekend, several evenings.** If kına gecesi and wedding fall on two days, it
-  should be clear from the start whether the same DJ accompanies both evenings — that makes
-  equipment, agreements and music planning considerably easier.
-- **Religious calendar dates.** Many families do not celebrate during Ramadan or around the
-  holidays. The dates move every year, so it is worth checking that year's calendar before
-  the date is fixed.
-- **Family agreement.** Anyone who sets the date only after consulting both families avoids
-  having to move it later.
+- Date (and a second choice):
+- Venue and town:
+- Rough number of guests:
+- Start and end of music:
+- Ceremony with sound at the same place, yes or no:
+- Language of the announcements:
+- Special wishes, such as a kına night (henna night), davul and zurna (drum and reed pipe), live
+  music:
 
-## And if it has to be quick?
+You do not need to know every line. Date and place are enough to check whether the date is free. DJ
+Veys answers that within 24 hours. The quote follows after a first conversation.
 
-It can still work at short notice, if the date is still free. Then a complete first message
-with date, place and guest count helps most, so it is immediately clear whether and in what
-framework an evening is possible. In that case plan fewer rounds of coordination and focus
-on the essentials: the opening, the running order and the two or three songs that must not
-be missing.
+## What applies to Turkish and German-Turkish weddings?
 
-## The order that has proven itself
+Often two evenings belong together. If the henna night is on Friday and the wedding on Saturday, ask
+about both dates at once. Otherwise you may find that only one is free.
 
-1. **Fix the date and venue.**
-2. **Ask the DJ and host**, at the same time as photography and catering, not after.
-3. **Review the quote and confirm it in writing.**
-4. **Planning call**, by video or in person — running order, requests, no-gos.
-5. **Final coordination** in the week before: times, contact person on the day.
+Talk the date over with your parents first. Some families do not marry during Ramadan, and some not
+between the two Eid festivals either. In 2027 that would be from mid-March to mid-May.
 
-## Conclusion
+## It is already late: what improves your chances?
 
-The best time to enquire is when date and venue are set — not when everything else is
-settled. Anyone who asks early gets more choice, more time for the music planning and a
-budget that can be relied on. DJ Veys replies to enquiries within 24 hours; in the booking
-form you can check availability for your own date directly.
+- A Friday or Sunday instead of a Saturday
+- A date between October and April
+- Offering two or three dates at once
+- Putting every detail into the first message, so nobody has to come back with questions
+
+Even in a hurry, times, services and price should be written into the contract. Our checklist of
+questions for a wedding DJ shows what else belongs there.
+
+## Frequently asked questions
+
+### How many months ahead do you book a wedding DJ?
+
+For a Saturday between May and September, 12 to 18 months. In winter and midweek, less is often
+enough.
+
+### Can you enquire before you have a venue?
+
+Yes. Name the town or region and send the venue later. End time and travel affect the quote.
+
+### Is an enquiry binding?
+
+No. It becomes binding with the written contract.
 `.trim();
 
 export const wannBuchenEs = `
-## La respuesta corta: en cuanto estén fijados la fecha y el lugar
+Contacten al DJ en cuanto tengan fecha y local. Para un sábado de mayo a septiembre conviene una
+antelación de 12 a 18 meses. Si se casan en 2027 y aún no tienen a nadie, pregunten igualmente.
+También en temporada alta vuelven a quedar fechas libres.
 
-No existe una fecha límite fija a partir de la cual contratar a un DJ de bodas sea «demasiado
-tarde». Una regla práctica útil: **pregunte en cuanto estén fijados la fecha y el lugar.** Las
-fechas populares (los sábados entre la primavera y principios de otoño, los puentes y las fechas
-especiales del calendario) suelen ocuparse pronto, y un DJ que encaja con su noche solo puede
-tocar en una celebración por fecha. Las consultas con poca antelación a menudo siguen siendo
-posibles, pero no son un plan en el que confiar.
+## ¿Qué fechas de 2027 se ocupan pronto?
 
-Como orientación para DJ Veys: los sábados de la temporada alta, de mayo a septiembre, suelen
-requerir de 12 a 18 meses de antelación. Los días laborables, las fechas fuera de temporada y las
-cancelaciones de última hora de otras reservas abren con regularidad huecos libres. La
-disponibilidad para una fecha concreta se comprueba en un plazo de 24 horas, también con poca
-antelación.
+Se buscan mucho los sábados de verano y los puentes. En el estado alemán de Baden-Württemberg varias
+de estas fechas caen muy juntas en 2027. Las vacaciones y festivos de la tabla son los de allí, no
+los
+de España.
 
-## Por qué compensa preguntar pronto
+| 2027 | Fecha | Qué significa para su plan |
+|---|---|---|
+| Ramadán | desde el 8 de febrero | muchas familias musulmanas no celebran bodas en esas fechas |
+| Ramazan Bayramı (fin del Ramadán) | 9 a 11 de marzo, de martes a jueves | visitas familiares entre semana |
+| Vacaciones de Semana Santa | 30 de marzo a 3 de abril | algunos invitados estarán de viaje |
+| Ascensión | jueves 6 de mayo | puente si se libra el viernes |
+| Pentecostés y Fiesta del Sacrificio | 15 a 19 de mayo | el 16 de mayo, domingo de Pentecostés, es también el primer día del Kurban Bayramı |
+| Vacaciones de Pentecostés | 18 a 29 de mayo | época de viajes, con el Corpus Christi el 27 de mayo |
+| Vacaciones de verano | 29 de julio a 11 de septiembre | muchas familias están en Turquía |
 
-- **Más donde elegir.** Quien pregunta pronto puede elegir al DJ que encaja con la noche, y no al
-  que todavía está libre.
-- **Más tiempo para coordinar.** Una buena planificación musical (primer baile, peticiones, lista
-  de vetos, dos idiomas) requiere varias conversaciones. Cuanto antes empiecen, más relajadas son.
-- **Claridad sobre el presupuesto.** Quien tiene pronto un presupuesto sabe pronto lo que cuestan
-  la música, el equipo y la presentación, y puede planificar de forma realista el catering y el
-  lugar en torno a ello.
-- **Margen para cambios.** El número de invitados, el programa y el lugar a menudo cambian una vez
-  más. Con antelación, esto puede asumirse sin prisas.
+Las vacaciones figuran en la web del Ministerio de Educación de Baden-Württemberg, y las fiestas
+religiosas en el calendario de Diyanet, la presidencia de Asuntos Religiosos de Turquía. Consultamos
+ambos el 31 de diciembre de 2026. Si sus invitados vienen de otro estado alemán, miren también sus
+vacaciones.
 
-## Lo que no significa una fecha temprana
+## ¿Por qué tan pronto?
 
-Una consulta temprana no le compromete con cada detalle. El programa, las peticiones y las
-canciones se acuerdan en la reunión de planificación, por vídeo o en persona. La reserva solo es
-vinculante con el contrato por escrito. Qué debe incluir se explica en la guía de la lista de
-comprobación del DJ.
+Un DJ solo hace una boda por noche. A un fotógrafo se le puede contratar, si no queda otra, por tres
+horas; al DJ lo necesitan toda la noche. Si ya está ocupado, un presupuesto mayor no sirve de nada.
 
-## Qué tener preparado para la consulta
+Quien pregunta pronto tiene además tiempo para la música: canciones de entrada y primer baile, los
+halays (bailes en fila) de las dos familias y anuncios en dos idiomas. Es más cómodo hablarlo en
+invierno que tres semanas antes.
 
-Cuanto más precisa sea la primera consulta, más rápido y fiable será el presupuesto. Datos útiles:
+## ¿En qué orden se contrata?
 
-| Dato | Por qué importa |
-|---|---|
-| Fecha | Sin fecha no se puede comprobar la disponibilidad. |
-| Lugar y localidad | De ello dependen el desplazamiento, el equipo del lugar y los horarios de cierre. |
-| Número de invitados y mezcla de edades | Determina el sistema, el repertorio y la planificación de la pista. |
-| Programa aproximado | Ceremonia, cena, fiesta, sobremesa, y dónde hace falta música. |
-| Idiomas | ¿Presentación en alemán, turco, inglés o mixta? |
-| Puntos especiales | Por ejemplo, kına, gelin çıkarma, música en directo o una oración. |
-| Rango de presupuesto | Incluso un rango aproximado ayuda a recomendar un paquete adecuado. |
+1. Acordar con las dos familias dos o tres fechas posibles.
+2. Visitar el local y fijar la fecha.
+3. Esa misma semana, consultar a DJ, fotógrafo y catering.
+4. Comparar presupuestos y firmar el contrato.
+5. Cerrar música y programa en la conversación de planificación.
 
-No hace falta tenerlo todo resuelto. Quien indica una fecha y un lugar ya puede preguntar por la
-disponibilidad.
+¿Todavía esperan la confirmación del local? Consulten ya al DJ con dos fechas posibles. Así verán
+enseguida cuál les encaja a ambos.
 
-## Particularidades de las bodas turcas y germano-turcas
+## ¿Qué poner en el primer mensaje?
 
-Muchas celebraciones turcas y germano-turcas incluyen ocasiones que otras bodas no tienen: una
-noche de kına antes de la boda, un nişan, varias celebraciones en un mismo fin de semana. En ese
-caso:
+Copien esta lista y complétenla:
 
-- **Un fin de semana, varias noches.** Si la kına gecesi y la boda caen en dos días, debería estar
-  claro desde el principio si el mismo DJ acompaña ambas noches: eso facilita considerablemente el
-  equipo, los acuerdos y la planificación musical.
-- **Fechas del calendario religioso.** Muchas familias no celebran durante el Ramadán ni en torno a
-  las festividades. Las fechas cambian cada año, por lo que conviene consultar el calendario de ese
-  año antes de fijar la fecha.
-- **Acuerdo familiar.** Quien fija la fecha solo después de consultarla con ambas familias evita
-  tener que cambiarla más tarde.
+- Fecha y una fecha alternativa:
+- Local y localidad:
+- Número aproximado de invitados:
+- Inicio y final de la música:
+- Ceremonia con sonido en el mismo lugar, sí o no:
+- Idioma de los anuncios:
+- Deseos especiales, como kına (noche de la henna), davul y zurna (tambor y oboe) o música en vivo:
 
-## ¿Y si tiene que ser rápido?
+No hace falta saberlo todo. Con la fecha y el lugar ya se puede ver si está libre. DJ Veys responde
+sobre ello en 24 horas. El presupuesto llega después de la primera conversación.
 
-Con poca antelación todavía puede funcionar, si la fecha sigue libre. Entonces lo que más ayuda es
-un primer mensaje completo con fecha, lugar y número de invitados, para que quede claro de
-inmediato si es posible una noche y en qué marco. En ese caso, prevea menos rondas de coordinación
-y céntrese en lo esencial: la apertura, el programa y las dos o tres canciones que no pueden
-faltar.
+## ¿Qué cambia en bodas turcas y germano-turcas?
 
-## El orden que ha demostrado funcionar
+A menudo van dos noches juntas. Si la kına es el viernes y la boda el sábado, pregunten por las dos
+a
+la vez. Si no, puede que solo quede libre una.
 
-1. **Fijar la fecha y el lugar.**
-2. **Preguntar al DJ y presentador**, al mismo tiempo que a la fotografía y al catering, no
-   después.
-3. **Revisar el presupuesto y confirmarlo por escrito.**
-4. **Reunión de planificación**, por vídeo o en persona: programa, peticiones, vetos.
-5. **Coordinación final** en la semana previa: horarios, persona de contacto el día de la boda.
+Hablen la fecha con los padres. Algunas familias no se casan en Ramadán, y otras tampoco entre las
+dos
+fiestas religiosas. En 2027 sería el periodo de mediados de marzo a mediados de mayo.
 
-## Conclusión
+## ¿Van con poco tiempo? Cómo tener más opciones
 
-El mejor momento para consultar es cuando la fecha y el lugar están fijados, no cuando todo lo
-demás está resuelto. Quien pregunta pronto consigue más donde elegir, más tiempo para la
-planificación musical y un presupuesto en el que se puede confiar. DJ Veys responde a las
-consultas en un plazo de 24 horas; en el formulario de solicitud puede comprobar directamente la
-disponibilidad para su propia fecha.
+- Viernes o domingo en lugar de sábado
+- Una fecha entre octubre y abril
+- Proponer dos o tres días a la vez
+- Dar todos los datos en el primer mensaje para evitar preguntas de vuelta
+
+Aunque haya prisa, el contrato debe recoger por escrito horarios, servicios y precio. Lo demás que
+debe figurar lo encontrarán en la guía con preguntas para el DJ de bodas.
+
+## Preguntas frecuentes
+
+### ¿Con cuántos meses de antelación se reserva?
+
+Para un sábado entre mayo y septiembre, de 12 a 18 meses. En invierno y entre semana suele bastar
+con
+menos.
+
+### ¿Puedo consultar sin tener local?
+
+Sí. Indiquen la localidad o la zona y envíen el local más tarde. La hora de cierre y el
+desplazamiento
+influyen en el presupuesto.
+
+### ¿Una consulta ya compromete?
+
+No. El compromiso llega con el contrato escrito.
 `.trim();
 
 export const wannBuchenFr = `
-## La réponse courte : dès que la date et le lieu sont fixés
+Contactez le DJ dès que la date et le lieu sont fixés. Pour un samedi entre mai et septembre, 12 à
+18 mois d’avance sont un bon délai. Vous vous mariez en 2027 et n’avez encore personne ? Demandez
+quand même. En pleine saison aussi, des dates se libèrent.
 
-Il n'existe pas de date limite fixe à partir de laquelle il serait « trop tard » pour réserver un DJ
-de mariage. Une règle empirique utile : **renseignez-vous dès que la date et le lieu sont fixés.** Les
-dates prisées (les samedis entre le printemps et le début de l'automne, les ponts, les dates
-particulières du calendrier) sont généralement prises tôt, et un DJ qui convient à votre soirée ne
-peut jouer qu'une seule fête par date. Les demandes de dernière minute restent souvent possibles, mais
-ce n'est pas un plan sur lequel compter.
+## Quelles dates de 2027 partent vite ?
 
-À titre indicatif pour DJ Veys : les samedis de la haute saison, de mai à septembre, demandent
-généralement 12 à 18 mois d'avance. Les jours de semaine, les dates hors saison et les annulations de
-dernière minute d'autres réservations libèrent régulièrement des créneaux. La disponibilité pour une
-date précise est vérifiée sous 24 heures, même à court terme.
+Les samedis d’été et les longs week-ends sont très demandés. Dans le Bade-Wurtemberg, en Allemagne,
+plusieurs se suivent de près en 2027. Les vacances et jours fériés ci-dessous ne valent pas pour la
+France, la Belgique ou la Suisse.
 
-## Pourquoi il vaut la peine de se renseigner tôt
+| 2027 | Date | Pour votre organisation |
+|---|---|---|
+| Ramadan | à partir du 8 février | beaucoup de familles musulmanes ne fêtent pas de mariage à cette période |
+| Ramazan Bayramı (Aïd el-Fitr) | 9 au 11 mars, du mardi au jeudi | visites familiales en semaine |
+| Vacances de Pâques | 30 mars au 3 avril | certains invités sont partis |
+| Ascension | jeudi 6 mai | long week-end si le vendredi est libre |
+| Pentecôte et fête du sacrifice | 15 au 19 mai | le dimanche 16 mai est aussi le premier jour du Kurban Bayramı (Aïd al-Adha) |
+| Vacances de Pentecôte | 18 au 29 mai | période de voyages, avec la Fête-Dieu le 27 mai |
+| Vacances d’été | 29 juillet au 11 septembre | congés, beaucoup de familles sont en Turquie |
 
-- **Plus de choix.** En se renseignant tôt, on peut choisir le DJ qui correspond à la soirée, plutôt
-  que celui qui est encore libre.
-- **Plus de temps pour se coordonner.** Une bonne préparation musicale (première danse, souhaits,
-  liste noire, deux langues) demande plusieurs échanges. Plus ils commencent tôt, plus ils sont
-  détendus.
-- **De la clarté sur le budget.** Avec un devis obtenu tôt, on sait tôt ce que coûtent la musique, le
-  matériel et l'animation, et on peut planifier de façon réaliste le traiteur et le lieu autour.
-- **Une marge pour les changements.** Le nombre d'invités, le déroulé et le lieu changent souvent
-  encore une fois. Avec de l'avance, cela s'absorbe sans précipitation.
+Les vacances figurent sur le site du ministère de l’Éducation du Land, les fêtes religieuses dans le
+calendrier de la Diyanet, l’autorité religieuse turque. Nous avons consulté les deux
+le 31 décembre 2026. Si vos invités viennent d’un autre Land, vérifiez aussi ses vacances.
 
-## Ce qu'une date précoce ne signifie pas
+## Pourquoi réserver si tôt ?
 
-Une demande précoce ne vous engage pas sur chaque détail. Le déroulé, les souhaits et les chansons
-sont réglés lors de l'entretien de préparation, en visioconférence ou en personne. La réservation ne
-devient ferme qu'avec le contrat écrit. Ce qu'il doit contenir est expliqué dans le guide de la
-check-list du DJ.
+Un DJ ne fait qu’un mariage par soir. On peut à la rigueur prendre un photographe pour trois heures,
+mais le DJ est nécessaire toute la soirée. S’il est pris, un budget plus élevé n’y change rien.
 
-## Ce qu'il faut préparer pour la demande
+Demander tôt laisse aussi du temps pour la musique : chansons d’entrée et d’ouverture de bal, halays
+(danses en ligne) des deux familles, annonces en deux langues. Ces points se règlent plus
+sereinement en hiver que trois semaines avant la fête.
 
-Plus le premier message est précis, plus le devis est rapide et fiable. Informations utiles :
+## Dans quel ordre réserver ?
 
-| Information | Pourquoi c'est important |
-|---|---|
-| Date | Sans date, impossible de vérifier la disponibilité. |
-| Lieu et localité | Le déplacement, le matériel sur place et les heures de fermeture en dépendent. |
-| Nombre d'invités et mélange d'âges | Détermine la sonorisation, le répertoire et la planification de la piste. |
-| Déroulé approximatif | Cérémonie, dîner, fête, after, et où la musique est nécessaire. |
-| Langues | Animation en allemand, en turc, en anglais ou mixte ? |
-| Moments particuliers | Par exemple kına, gelin çıkarma, musique live ou une prière. |
-| Fourchette de budget | Même une fourchette approximative aide à recommander une formule adaptée. |
+1. Choisir avec les deux familles deux ou trois dates possibles.
+2. Visiter le lieu et fixer la date.
+3. Dans la même semaine, contacter DJ, photographe et traiteur.
+4. Comparer les devis et signer le contrat.
+5. Régler musique et déroulé lors de l’entretien de préparation.
 
-Tout n'a pas besoin d'être réglé. Avec une date et un lieu, on peut déjà se renseigner sur la
-disponibilité.
+Vous attendez encore la réponse du lieu ? Contactez déjà le DJ avec deux dates possibles. Vous
+verrez tout de suite laquelle convient aux deux.
 
-## Les particularités des mariages turcs et germano-turcs
+## Que mettre dans le premier message ?
 
-De nombreuses fêtes turques et germano-turques comprennent des occasions que d'autres mariages n'ont
-pas : une soirée de kına avant le mariage, un nişan, plusieurs fêtes sur un même week-end. Dans ce
-cas :
+Vous pouvez copier et remplir cette liste :
 
-- **Un week-end, plusieurs soirées.** Si la kına gecesi et le mariage tombent sur deux jours, il doit
-  être clair dès le départ si le même DJ accompagne les deux soirées : cela simplifie
-  considérablement le matériel, les accords et la préparation musicale.
-- **Les dates du calendrier religieux.** De nombreuses familles ne font pas la fête pendant le
-  Ramadan ni autour des fêtes religieuses. Les dates changent chaque année ; il vaut donc la peine de
-  consulter le calendrier de l'année concernée avant de fixer la date.
-- **L'accord des familles.** En ne fixant la date qu'après concertation avec les deux familles, on
-  évite d'avoir à la déplacer plus tard.
+- Date (et une date de repli) :
+- Lieu et commune :
+- Nombre d’invités approximatif :
+- Début et fin de la musique :
+- Cérémonie sonorisée au même endroit, oui ou non :
+- Langue des annonces :
+- Souhaits particuliers, par exemple soirée du henné (kına), davul et zurna (tambour et hautbois),
+  musique en direct :
 
-## Et si cela doit aller vite ?
+Inutile de tout savoir. La date et le lieu suffisent pour vérifier la disponibilité. DJ Veys répond
+à ce sujet sous 24 heures. Le devis suit après le premier entretien.
 
-À court terme, cela peut encore fonctionner si la date est encore libre. Ce qui aide le plus, c'est
-alors un premier message complet avec la date, le lieu et le nombre d'invités, pour qu'il soit
-immédiatement clair si une soirée est possible et dans quel cadre. Prévoyez dans ce cas moins de
-tours de coordination et concentrez-vous sur l'essentiel : l'ouverture, le déroulé et les deux ou
-trois chansons qui ne doivent pas manquer.
+## Quoi de particulier pour un mariage turc ou germano-turc ?
 
-## L'ordre qui a fait ses preuves
+Deux soirées vont souvent ensemble. Si la kına a lieu le vendredi et le mariage le samedi, demandez
+les deux dates d’un coup. Sinon, vous risquez de n’en obtenir qu’une des deux.
 
-1. **Fixer la date et le lieu.**
-2. **Se renseigner auprès du DJ et animateur**, en même temps que pour la photographie et le
-   traiteur, pas après.
-3. **Examiner le devis et le confirmer par écrit.**
-4. **Entretien de préparation**, en visioconférence ou en personne : déroulé, souhaits, interdits.
-5. **Coordination finale** la semaine précédente : horaires, interlocuteur le jour J.
+Parlez de la date avec les parents avant. Certaines familles ne se marient pas pendant le ramadan,
+d’autres évitent aussi la période entre les deux Aïd. En 2027, cette période irait de la mi-mars à
+la mi-mai.
 
-## Conclusion
+## Il est déjà tard : comment garder des chances ?
 
-Le meilleur moment pour faire une demande est quand la date et le lieu sont fixés, et non quand tout
-le reste est réglé. En se renseignant tôt, on obtient plus de choix, plus de temps pour la préparation
-musicale et un budget fiable. DJ Veys répond aux demandes sous 24 heures ; dans le formulaire de
-demande, vous pouvez vérifier directement la disponibilité pour votre propre date.
+- un vendredi ou un dimanche au lieu d’un samedi
+- une date entre octobre et avril
+- deux ou trois dates proposées à la fois
+- toutes les informations dès le premier message, pour éviter les allers-retours
+
+Même dans l’urgence, les horaires, les prestations et le prix devraient figurer au contrat. Le reste
+se trouve dans la liste de questions à poser au DJ.
+
+## Questions fréquentes
+
+### Combien de mois à l’avance réserver le DJ ?
+
+Pour un samedi de mai à septembre, 12 à 18 mois. En hiver ou en semaine, un délai plus court suffit
+souvent.
+
+### Peut-on demander avant d’avoir le lieu ?
+
+Oui. Indiquez la ville ou la région et précisez le lieu ensuite. L’heure de fin et le trajet
+influencent le devis.
+
+### Une demande engage-t-elle ?
+
+Non. L’engagement vient avec le contrat écrit.
 `.trim();
 
 export const wannBuchenNl = `
-## Het korte antwoord: zodra datum en locatie vastliggen
+Neem contact op met de dj zodra datum en locatie vaststaan. Voor zaterdagen van mei tot september is
+12 tot 18 maanden vooruit goed. Trouwt u in 2027 en hebt u nog niemand, neem dan toch contact op.
+Ook in het hoogseizoen komen data weer vrij.
 
-Er is geen vaste deadline waarna een bruiloft-dj «te laat» wordt geboekt. Een bruikbare vuistregel:
-**vraag het aan zodra datum en locatie vastliggen.** Populaire data (zaterdagen tussen het voorjaar en
-de vroege herfst, brugdagen, bijzondere kalenderdata) zijn meestal vroeg vergeven, en een dj die bij uw
-avond past, kan maar één feest per datum doen. Aanvragen op korte termijn zijn vaak nog mogelijk, maar
-geen plan om op te vertrouwen.
+## Welke data zijn in 2027 snel weg?
 
-Als richtlijn voor DJ Veys: zaterdagen in het hoogseizoen van mei tot september vragen doorgaans 12 tot
-18 maanden aanlooptijd. Doordeweekse dagen, data buiten het seizoen en annuleringen op het laatste
-moment van andere boekingen leveren regelmatig vrije plekken op. De beschikbaarheid voor een specifieke
-datum wordt binnen 24 uur gecontroleerd, ook op korte termijn.
+Zaterdagen in de zomer en lange weekends zijn populair. In Baden-Württemberg, de deelstaat rond
+Stuttgart, liggen er in 2027 meerdere dicht bij elkaar. De vakanties hieronder gelden alleen daar,
+niet in Nederland of Vlaanderen.
 
-## Waarom vroeg aanvragen loont
+| 2027 | Datum | Wat het voor uw planning betekent |
+|---|---|---|
+| Ramadan | vanaf 8 februari | veel moslimfamilies vieren dan geen bruiloft |
+| Ramazan Bayramı (Suikerfeest) | 9 tot 11 maart, dinsdag tot donderdag | familiebezoek doordeweeks |
+| Paasvakantie | 30 maart tot 3 april | een deel van de gasten is op reis |
+| Hemelvaartsdag | donderdag 6 mei | lang weekend als de vrijdag vrij is |
+| Pinksteren en offerfeest | 15 tot 19 mei | Eerste Pinksterdag, 16 mei, is ook de eerste dag van Kurban Bayramı |
+| Pinkstervakantie | 18 tot 29 mei | reistijd, hierin valt Sacramentsdag op 27 mei |
+| Zomervakantie | 29 juli tot 11 september | vakantietijd, veel families zijn in Turkije |
 
-- **Meer keus.** Wie vroeg vraagt, kan de dj kiezen die bij de avond past, in plaats van degene die nog
-  vrij is.
-- **Meer tijd om af te stemmen.** Een goede muziekplanning (openingsdans, wensen, no-golijst, twee talen)
-  vraagt om meerdere gesprekken. Hoe eerder die beginnen, hoe ontspannener ze verlopen.
-- **Duidelijkheid over het budget.** Wie vroeg een offerte heeft, weet vroeg wat muziek, apparatuur en
-  presentatie kosten, en kan catering en locatie daar realistisch omheen plannen.
-- **Een buffer voor wijzigingen.** Aantal gasten, draaiboek en locatie veranderen vaak nog een keer. Met
-  aanlooptijd is dat zonder haast op te vangen.
+De vakanties staan op de site van het ministerie van Onderwijs van Baden-Württemberg, de religieuze
+dagen in de kalender van de Turkse godsdienstdienst Diyanet. Beide hebben wij op 31 december 2026
+nagekeken. Komen uw gasten uit een andere deelstaat of een ander land, controleer dan ook hun
+vakanties.
 
-## Wat een vroege datum niet betekent
+## Waarom zo vroeg? Een dj draait maar één bruiloft per avond
 
-Een vroege aanvraag legt u niet vast op elk detail. Draaiboek, wensen en nummers worden geregeld in het
-voorgesprek, per video of persoonlijk. De boeking wordt pas bindend met het schriftelijke contract. Wat
-daarin hoort, wordt behandeld in de gids over de dj-checklist.
+Een fotograaf kunt u desnoods voor drie uur boeken, een dj hebt u de hele avond nodig. Is hij bezet,
+dan helpt ook een hoger budget niet.
 
-## Wat u voor de aanvraag klaar moet hebben
+Wie vroeg vraagt, heeft bovendien tijd voor de muziek: nummers voor binnenkomst en eerste dans, de
+halays (rijdansen) van beide families, aankondigingen in twee talen. Dat regelt u rustiger in de
+winter dan drie weken voor het feest.
 
-Hoe preciezer het eerste bericht, hoe sneller en betrouwbaarder de offerte. Nuttige gegevens:
+## In welke volgorde boekt u?
 
-| Gegeven | Waarom het belangrijk is |
-|---|---|
-| Datum | Zonder datum kan de beschikbaarheid niet worden gecontroleerd. |
-| Locatie en plaats | Reis, apparatuur ter plaatse en sluitingstijden hangen ervan af. |
-| Aantal gasten en leeftijdsmix | Bepaalt de installatie, het repertoire en de planning van de dansvloer. |
-| Globaal draaiboek | Ceremonie, diner, feest, afterparty, en waar muziek nodig is. |
-| Talen | Presentatie in het Duits, Turks, Engels of gemengd? |
-| Bijzondere onderdelen | Bijvoorbeeld kına, gelin çıkarma, livemuziek of een gebed. |
-| Budgetindicatie | Zelfs een grove indicatie helpt om een passend pakket aan te bevelen. |
+1. Stem twee of drie mogelijke data af met beide families.
+2. Bezichtig de locatie en leg de datum vast.
+3. Benader in dezelfde week dj, fotograaf en cateraar.
+4. Vergelijk offertes en teken het contract.
+5. Bespreek muziek en programma in het planningsgesprek.
 
-Niet alles hoeft al vast te liggen. Wie een datum en een plaats noemt, kan al naar de beschikbaarheid
-vragen.
+Wacht u nog op de bevestiging van de locatie? Neem dan al contact op met de dj en noem twee
+mogelijke data. Zo ziet u meteen welke voor beide past.
 
-## Bijzonderheden bij Turkse en Duits-Turkse bruiloften
+## Wat zet u in het eerste bericht?
 
-Veel Turkse en Duits-Turkse feesten omvatten gelegenheden die andere bruiloften niet hebben: een
-kına-avond vóór de bruiloft, een nişan, meerdere feesten in één weekend. In dat geval:
+Deze lijst kunt u overnemen en invullen:
 
-- **Eén weekend, meerdere avonden.** Als kına gecesi en bruiloft op twee dagen vallen, moet vanaf het
-  begin duidelijk zijn of dezelfde dj beide avonden begeleidt: dat maakt apparatuur, afspraken en
-  muziekplanning aanzienlijk eenvoudiger.
-- **Data uit de religieuze kalender.** Veel families vieren niet tijdens de ramadan of rond de
-  feestdagen. De data verschuiven elk jaar, dus het loont om de kalender van dat jaar te raadplegen
-  voordat de datum wordt vastgelegd.
-- **Afstemming in de familie.** Wie de datum pas vastlegt na overleg met beide families, voorkomt dat
-  die later moet worden verschoven.
+- Datum (en een reservedatum):
+- Locatie en plaats:
+- Aantal gasten (ongeveer):
+- Begin en einde van de muziek:
+- Ceremonie met geluid op dezelfde plek, ja of nee:
+- Taal van de aankondigingen:
+- Bijzondere wensen, zoals kına-avond (hennaavond), davul en zurna (trom en blaasfluit), livemuziek:
 
-## En als het snel moet?
+U hoeft niet elke regel te weten. Met datum en plaats kan worden nagekeken of die vrij is. DJ Veys
+antwoordt daarop binnen 24 uur. De offerte volgt na het eerste gesprek.
 
-Op korte termijn kan het nog lukken, als de datum nog vrij is. Dan helpt een volledig eerste bericht met
-datum, plaats en aantal gasten het meest, zodat meteen duidelijk is of en in welk kader een avond
-mogelijk is. Plan in dat geval minder afstemmingsrondes in en concentreer u op de essentie: de opening,
-het draaiboek en de twee of drie nummers die niet mogen ontbreken.
+## Waar let u op bij Turkse en Duits-Turkse bruiloften?
 
-## De volgorde die zich heeft bewezen
+Vaak horen twee avonden bij elkaar. Is de kına op vrijdag en de bruiloft op zaterdag, geef dan beide
+data tegelijk door. Anders is er straks maar één vrij.
 
-1. **Datum en locatie vastleggen.**
-2. **Dj en presentator aanvragen**, tegelijk met fotografie en catering, niet erna.
-3. **De offerte bekijken en schriftelijk bevestigen.**
-4. **Voorgesprek**, per video of persoonlijk: draaiboek, wensen, no-go's.
-5. **Laatste afstemming** in de week ervoor: tijden, aanspreekpunt op de dag zelf.
+Bespreek de datum vooraf met de ouders. Sommige families trouwen niet in de ramadan, sommige ook
+niet tussen de twee feestdagen. In 2027 is dat de periode van half maart tot half mei.
 
-## Conclusie
+## Het is al laat: wat vergroot uw kansen?
 
-Het beste moment om aan te vragen is wanneer datum en locatie vastliggen, niet wanneer al het andere
-geregeld is. Wie vroeg vraagt, krijgt meer keus, meer tijd voor de muziekplanning en een budget waarop
-u kunt vertrouwen. DJ Veys beantwoordt aanvragen binnen 24 uur; in het aanvraagformulier kunt u direct
-de beschikbaarheid voor uw eigen datum controleren.
+- vrijdag of zondag in plaats van zaterdag
+- een datum tussen oktober en april
+- twee of drie data tegelijk noemen
+- alle gegevens in het eerste bericht, zodat er geen navraag nodig is
+
+Ook als er haast is, horen tijden, diensten en prijs schriftelijk in het contract. Wat er verder in
+hoort, leest u in de checklist met vragen aan de bruiloft-dj.
+
+## Veelgestelde vragen
+
+### Hoeveel maanden vooraf boekt u de dj?
+
+Voor een zaterdag tussen mei en september 12 tot 18 maanden. In de winter en doordeweeks is vaak
+minder genoeg.
+
+### Kunt u een aanvraag doen voordat de locatie vaststaat?
+
+Ja. Noem de plaats of streek en geef de locatie later door. Eindtijd en reisafstand werken door in
+de offerte.
+
+### Is een aanvraag al bindend?
+
+Nee. Bindend wordt het met het schriftelijke contract.
 `.trim();
 
 export const wannBuchenPost: BlogPost = {
@@ -541,81 +593,116 @@ export const wannBuchenPost: BlogPost = {
   publishedAt: '2026-10-15',
   updatedAt: '2026-10-15',
   tags: ['planung', 'buchung', 'vorlaufzeit', 'tuerkische-hochzeit'],
-  readingTimeMinutes: 4,
+  readingTimeMinutes: 3,
   links: ['/anfrage', '/pakete', '/ablauf'],
   relatedAnswers: ['short-notice', 'contract-content', 'planning-call', 'cancellation'],
   relatedPosts: ['hochzeits-dj-checkliste', 'was-kostet-ein-hochzeits-dj', 'hochzeits-timeline-musterablauf'],
   translations: {
     de: {
-      title: 'Wann sollte man einen Hochzeits-DJ buchen? Vorlauf, Angaben und Reihenfolge',
+      title: 'Wann sollte man den Hochzeits-DJ anfragen? Vorlauf und Termine 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Einen festen Stichtag gibt es nicht, aber eine gute Faustregel: anfragen, sobald Datum und Location stehen. Dieser Guide zeigt, warum früh fragen sich lohnt, welche Angaben die Anfrage braucht und was bei türkischen Hochzeiten dazukommt.',
+        'Fragen Sie an, sobald Datum und Location feststehen. Für Samstage von Mai bis September sind 12 bis 18 Monate Vorlauf gut. Der Kalender für 2027 zeigt Ferien, lange Wochenenden, Ramadan und das Opferfest.',
       body: wannBuchenDe,
       seo: {
-        metaTitle: 'Wann Hochzeits-DJ buchen? Vorlauf & Anfrage | DJ Veys',
+        metaTitle: 'Wann den DJ für die Hochzeit anfragen? | DJ Veys',
         metaDescription:
-          'Wie früh sollte man einen Hochzeits-DJ buchen? Faustregel, Vorteile früher Anfragen, nötige Angaben und Besonderheiten bei türkischen Hochzeiten.',
+          'DJ für die Hochzeit anfragen, sobald Datum und Location stehen. Mit Kalender 2027: Ferien in Baden-Württemberg, lange Wochenenden, Ramadan und Opferfest.',
       },
+      sources: [
+        { label: 'Kultusministerium Baden-Württemberg: Ferien', url: 'https://km.baden-wuerttemberg.de/de/service/ferien', checkedAt: '2026-12-31' },
+        { label: 'Innenministerium Baden-Württemberg: Feiertage', url: 'https://im.baden-wuerttemberg.de/de/service/feiertage/', checkedAt: '2026-12-31' },
+        { label: 'Diyanet: Kalender der religiösen Tage 2027 (türkisch)', url: 'https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154', checkedAt: '2026-12-31' },
+      ],
     },
     tr: {
       slug: 'dugun-dj-ne-zaman-ayirtilir',
-      title: 'Düğün DJ\'i ne zaman ayırtılmalı? Süre, bilgiler ve sıra',
+      title: '2027 düğün tarihleri: salon ve DJ ne zaman ayarlanmalı?',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Sabit bir son gün yoktur, ama iyi bir pratik kural vardır: tarih ve mekân belli olur olmaz sorun. Bu rehber erken sormanın neden değerli olduğunu, talebin hangi bilgilere ihtiyaç duyduğunu ve Türk düğünlerinde nelerin eklendiğini gösteriyor.',
+        'DJ’i tarih ve salon netleşir netleşmez sorun; Mayıs–Eylül cumartesileri için 12–18 ay önce sormak iyi olur. 2027’de Ramazan 8 Şubat’ta başlar, Kurban Bayramı 16 Mayıs’tadır.',
       body: wannBuchenTr,
       seo: {
-        metaTitle: 'Düğün DJ\'i Ne Zaman Ayırtılır? Süre & Talep | DJ Veys',
+        metaTitle: '2027 Düğün Tarihleri: DJ Ne Zaman Tutulur? | DJ Veys',
         metaDescription:
-          'Düğün DJ\'i ne kadar erken ayırtılmalı? Pratik kural, erken talebin avantajları, gerekli bilgiler ve Türk düğünlerindeki özellikler.',
+          '2027 düğün planı: Ramazan, bayramlar ve Baden-Württemberg yaz tatili ne zaman? DJ’i hangi aşamada ayarlamanız gerektiğini de okuyun.',
       },
+      sources: [
+        { label: 'Diyanet İşleri Başkanlığı: 2027 dinî günler takvimi', url: 'https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154', checkedAt: '2026-12-31' },
+        { label: 'Kultusministerium Baden-Württemberg: Ferien', url: 'https://km.baden-wuerttemberg.de/de/service/ferien', checkedAt: '2026-12-31' },
+      ],
     },
     en: {
       slug: 'when-to-book-a-wedding-dj',
-      title: 'When should you book a wedding DJ? Lead time, details and order',
+      title: 'When should you book a wedding DJ? Lead times and 2027 dates',
+      updatedAt: '2026-12-31',
       excerpt:
-        'There is no fixed deadline, but there is a good rule of thumb: ask as soon as date and venue are set. This guide shows why asking early pays off, which details the enquiry needs and what is added at Turkish weddings.',
+        'Get in touch once your date and venue are fixed. For Saturdays from May to September, 12 to 18 months ahead is good, and dates still open up in high season.',
       body: wannBuchenEn,
       seo: {
-        metaTitle: 'When to Book a Wedding DJ: Lead Time | DJ Veys',
+        metaTitle: 'When to Book a Wedding DJ: 2027 Dates | DJ Veys',
         metaDescription:
-          'How early should you book a wedding DJ? A rule of thumb, the benefits of asking early, the details an enquiry needs and specifics for Turkish weddings.',
+          'Contact a wedding DJ once date and venue are set. With 2027 calendar: school holidays in Baden-Württemberg, long weekends, Ramadan and Eid al-Adha.',
       },
+      sources: [
+        { label: 'Baden-Württemberg Ministry of Education: school holidays (German)', url: 'https://km.baden-wuerttemberg.de/de/service/ferien', checkedAt: '2026-12-31' },
+        { label: 'Baden-Württemberg Ministry of the Interior: public holidays (German)', url: 'https://im.baden-wuerttemberg.de/de/service/feiertage/', checkedAt: '2026-12-31' },
+        { label: 'Diyanet: calendar of religious days 2027 (Turkish)', url: 'https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154', checkedAt: '2026-12-31' },
+      ],
     },
     es: {
       slug: 'cuando-contratar-dj-de-bodas',
-      title: '¿Cuándo contratar a un DJ de bodas? Antelación, datos y orden',
+      title: '¿Cuándo contratar al DJ de la boda? Antelación y fechas de 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'No existe una fecha límite fija, pero sí una buena regla práctica: pregunte en cuanto estén fijados la fecha y el lugar. Esta guía muestra por qué compensa preguntar pronto, qué datos necesita la consulta y qué se añade en las bodas turcas.',
+        'Escriban al DJ en cuanto tengan fecha y local. Para los sábados de mayo a septiembre conviene hacerlo con 12 a 18 meses de antelación.',
       body: wannBuchenEs,
       seo: {
-        metaTitle: '¿Cuándo contratar a un DJ de bodas? | DJ Veys',
+        metaTitle: '¿Cuándo contratar al DJ de la boda? | DJ Veys',
         metaDescription:
-          'Con cuánta antelación contratar a un DJ de bodas, qué datos preparar y qué tener en cuenta en bodas turcas y germano-turcas.',
+          'Contacten al DJ en cuanto tengan fecha y local. Con calendario de 2027: vacaciones escolares en Baden-Württemberg, puentes y fiestas musulmanas.',
       },
+      sources: [
+        { label: 'Ministerio de Educación de Baden-Württemberg: vacaciones escolares (en alemán)', url: 'https://km.baden-wuerttemberg.de/de/service/ferien', checkedAt: '2026-12-31' },
+        { label: 'Ministerio del Interior de Baden-Württemberg: días festivos (en alemán)', url: 'https://im.baden-wuerttemberg.de/de/service/feiertage/', checkedAt: '2026-12-31' },
+        { label: 'Diyanet: calendario de días religiosos 2027 (en turco)', url: 'https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154', checkedAt: '2026-12-31' },
+      ],
     },
     fr: {
       slug: 'quand-reserver-un-dj-de-mariage',
-      title: 'Quand réserver un DJ de mariage ? Délai, informations et ordre',
+      title: 'Quand réserver un DJ de mariage ? Délais et dates 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Il n\'existe pas de date limite fixe, mais une bonne règle empirique : renseignez-vous dès que la date et le lieu sont fixés. Ce guide montre pourquoi il vaut la peine de s\'y prendre tôt, quelles informations la demande nécessite et ce qui s\'ajoute pour les mariages turcs.',
+        'Contactez un DJ dès que la date et le lieu sont fixés. Pour un samedi de mai à septembre, comptez 12 à 18 mois d’avance. Le calendrier 2027 montre vacances, longs week-ends, ramadan et fête du sacrifice.',
       body: wannBuchenFr,
       seo: {
-        metaTitle: 'Quand réserver un DJ de mariage ? | DJ Veys',
+        metaTitle: 'Quand réserver un DJ de mariage ? | DJ Veys',
         metaDescription:
-          'Combien de temps à l\'avance réserver un DJ de mariage, quelles informations préparer et que prévoir pour les mariages turcs et germano-turcs.',
+          'Réservez le DJ dès que date et lieu sont fixés. Avec le calendrier 2027 : vacances du Bade-Wurtemberg, longs week-ends, ramadan et Aïd.',
       },
+      sources: [
+        { label: 'Ministère de l’Éducation du Bade-Wurtemberg : vacances scolaires (en allemand)', url: 'https://km.baden-wuerttemberg.de/de/service/ferien', checkedAt: '2026-12-31' },
+        { label: 'Ministère de l’Intérieur du Bade-Wurtemberg : jours fériés (en allemand)', url: 'https://im.baden-wuerttemberg.de/de/service/feiertage/', checkedAt: '2026-12-31' },
+        { label: 'Diyanet : calendrier des jours religieux 2027 (en turc)', url: 'https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154', checkedAt: '2026-12-31' },
+      ],
     },
     nl: {
       slug: 'wanneer-bruiloft-dj-boeken',
-      title: 'Wanneer moet u een bruiloft-dj boeken? Aanlooptijd, gegevens en volgorde',
+      title: 'Wanneer moet u een bruiloft-dj boeken? Aanlooptijd en data 2027',
+      updatedAt: '2026-12-31',
       excerpt:
-        'Er is geen vaste deadline, maar wel een goede vuistregel: vraag het aan zodra datum en locatie vastliggen. Deze gids laat zien waarom vroeg aanvragen loont, welke gegevens de aanvraag nodig heeft en wat er bij Turkse bruiloften bijkomt.',
+        'Neem contact op met de dj zodra datum en locatie vaststaan. Voor zaterdagen van mei tot september is 12 tot 18 maanden vooruit goed. De kalender voor 2027 toont Duitse vakanties, ramadan en offerfeest.',
       body: wannBuchenNl,
       seo: {
         metaTitle: 'Wanneer een bruiloft-dj boeken? | DJ Veys',
         metaDescription:
-          'Hoe lang van tevoren u een bruiloft-dj boekt, welke gegevens u klaar heeft en waar u op let bij Turkse en Duits-Turkse bruiloften.',
+          'Benader de dj zodra datum en locatie vaststaan. Met kalender 2027: vakanties in Baden-Württemberg, lange weekends, ramadan en offerfeest.',
       },
+      sources: [
+        { label: 'Ministerie van Onderwijs Baden-Württemberg: schoolvakanties (Duits)', url: 'https://km.baden-wuerttemberg.de/de/service/ferien', checkedAt: '2026-12-31' },
+        { label: 'Ministerie van Binnenlandse Zaken Baden-Württemberg: feestdagen (Duits)', url: 'https://im.baden-wuerttemberg.de/de/service/feiertage/', checkedAt: '2026-12-31' },
+        { label: 'Diyanet: kalender van religieuze dagen 2027 (Turks)', url: 'https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154', checkedAt: '2026-12-31' },
+      ],
     },
   },
 };

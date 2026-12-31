@@ -206,15 +206,22 @@ export function getReadyLocalesForPost(post: BlogPost): BlogLocale[] {
  * headline and shipped `dateModified` < `datePublished` in the BlogPosting
  * schema and the sitemap — a contradiction Google answers by distrusting
  * both dates.
+ *
+ * Per locale, because the languages are edited separately: rewriting only the
+ * Turkish body must not announce a change on the French page.
  */
-export function postModifiedAt(post: Pick<BlogPost, 'publishedAt' | 'updatedAt'>): string {
-  return post.updatedAt > post.publishedAt ? post.updatedAt : post.publishedAt;
+export function postModifiedAt(
+  post: Pick<BlogPost, 'publishedAt' | 'updatedAt' | 'translations'>,
+  locale: Locale,
+): string {
+  const edited = post.translations[locale]?.updatedAt ?? post.updatedAt;
+  return edited > post.publishedAt ? edited : post.publishedAt;
 }
 
-/** Most recent modification across the whole corpus — ISO strings sort lexicographically. */
-export function latestBlogUpdate(): string {
+/** Most recent modification of any article in `locale` — ISO strings sort lexicographically. */
+export function latestBlogUpdate(locale: Locale): string {
   return blogPosts.reduce((latest, post) => {
-    const modified = postModifiedAt(post);
+    const modified = postModifiedAt(post, locale);
     return modified > latest ? modified : latest;
-  }, postModifiedAt(blogPosts[0]));
+  }, postModifiedAt(blogPosts[0], locale));
 }

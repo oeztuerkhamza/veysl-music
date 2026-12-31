@@ -1,6 +1,7 @@
 import 'server-only';
 
 import type { Locale } from '@/i18n/routing';
+import { photoAlt } from '@/content/photo-alts';
 import { toSameOriginMediaPath } from '@/lib/media-url';
 import { getPayloadClient, readFromCms } from '@/lib/payload';
 import { extractYouTubeVideoId, youTubeEmbedUrl, youTubeThumbnailUrl } from '@/lib/social/embed';
@@ -97,18 +98,22 @@ interface WeddingDoc {
   story?: string | null;
 }
 
-function toPhoto(value: MediaDoc | string | number | null | undefined): WeddingPhoto | null {
+function toPhoto(value: MediaDoc | string | number | null | undefined, locale: Locale): WeddingPhoto | null {
   // Bei `depth: 1` ist ein gesetztes Upload-Feld ein Objekt; eine blanke ID
   // bedeutet, dass das Medium gelöscht wurde. Dann lieber kein Bild als ein
   // kaputtes.
   if (!value || typeof value !== 'object' || !value.url) return null;
 
+  const src = toSameOriginMediaPath(value.url);
+
   return {
-    src: toSameOriginMediaPath(value.url),
+    src,
     // `alt` ist in `media` Pflichtfeld, aber pro Sprache gepflegt — in einer
-    // noch nicht übersetzten Sprache kann es leer ankommen. Leerer Alt-Text
-    // ist korrekt für ein rein illustrierendes Foto, erfundener wäre falsch.
-    alt: typeof value.alt === 'string' ? value.alt : '',
+    // noch nicht übersetzten Sprache kann es leer ankommen. Dann gilt die
+    // Beschreibung aus `photo-alts.ts`, sofern das Foto dort erfasst ist.
+    // Leerer Alt-Text ist korrekt für ein rein illustrierendes Foto,
+    // erfundener wäre falsch.
+    alt: value.alt?.trim() || (photoAlt(src, locale) ?? ''),
     width: typeof value.width === 'number' ? value.width : undefined,
     height: typeof value.height === 'number' ? value.height : undefined,
   };
@@ -139,14 +144,14 @@ function toVideo(entry: { url?: string | null; title?: string | null }): Wedding
   };
 }
 
-function toWedding(doc: WeddingDoc): WeddingReference | null {
+function toWedding(doc: WeddingDoc, locale: Locale): WeddingReference | null {
   const coupleLabel = doc.coupleLabel?.trim();
   // `required: true` in der Collection — ein Datensatz ohne Paar-Bezeichnung
   // wäre eine namenlose Referenz und wird verworfen statt leer gerendert.
   if (!coupleLabel) return null;
 
   const gallery = (doc.gallery ?? [])
-    .map((entry) => toPhoto(entry?.image))
+    .map((entry) => toPhoto(entry?.image, locale))
     .filter((photo): photo is WeddingPhoto => photo !== null);
 
   const videos = (doc.videos ?? [])
@@ -157,7 +162,7 @@ function toWedding(doc: WeddingDoc): WeddingReference | null {
     .map((entry) => toClip(entry?.clip))
     .filter((clip): clip is WeddingClip => clip !== null);
 
-  const cover = toPhoto(doc.coverImage) ?? gallery[0];
+  const cover = toPhoto(doc.coverImage, locale) ?? gallery[0];
 
   return {
     id: String(doc.id),
@@ -240,7 +245,7 @@ export async function getPublishedWeddings(locale: Locale, limit = 24): Promise<
         locale,
       });
       return (result.docs as unknown as WeddingDoc[])
-        .map(toWedding)
+        .map((doc) => toWedding(doc, locale))
         .filter((wedding): wedding is WeddingReference => wedding !== null);
     },
     [],

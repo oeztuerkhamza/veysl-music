@@ -1,12 +1,14 @@
 import Image from 'next/image';
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { SectionHeading } from '@/components/ui/section-heading';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/motion/reveal';
 import { Link } from '@/i18n/navigation';
+import type { Locale } from '@/i18n/routing';
 import { gallery } from '@/content/gallery';
+import { photoAlt } from '@/content/photo-alts';
 
 /** How many frames the strip shows before it starts repeating the gallery page. */
 const MAX = 6;
@@ -31,6 +33,7 @@ export async function GalleryStrip() {
   if (items.length === 0) return null;
 
   const t = await getTranslations('home.gallery');
+  const locale = (await getLocale()) as Locale;
 
   return (
     <Section id="eindruecke" className="bg-surface">
@@ -53,7 +56,7 @@ export async function GalleryStrip() {
               >
                 <Image
                   src={item.src}
-                  alt={item.alt}
+                  alt={photoAlt(item.src, locale) ?? item.alt}
                   width={item.width}
                   height={item.height}
                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"

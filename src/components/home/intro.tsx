@@ -4,6 +4,7 @@ import { Section } from '@/components/ui/section';
 import { Reveal } from '@/components/motion/reveal';
 import { SiteImage } from '@/components/media';
 import { site } from '@/content/site';
+import { Link } from '@/i18n/navigation';
 
 /**
  * Entity-clarity paragraph for search crawlers and AI/GEO answer engines: states
@@ -28,7 +29,15 @@ export async function Intro() {
               <span aria-hidden="true" className="block h-px w-16 bg-clay lg:mt-5 lg:w-full" />
             </div>
             <p className="font-display text-2xl leading-[1.45] text-ink sm:text-[1.75rem] lg:col-span-7">
-              {t('intro', {
+              {t.rich('intro', {
+                person: (chunks) => (
+                  <Link
+                    href="/epk"
+                    className="underline decoration-clay decoration-1 underline-offset-8 transition-colors hover:text-gold"
+                  >
+                    {chunks}
+                  </Link>
+                ),
                 name: site.owner,
                 city: site.city,
                 years: site.stats.yearsExperience,

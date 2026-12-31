@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Images, Play } from 'lucide-react';
 import { InstagramIcon, YouTubeIcon } from '@/components/ui/social-icons';
-import { cn, formatDate } from '@/lib/utils';
+import { cn } from '@/lib/utils';
 import type { SocialPost } from '@/lib/social/types';
 
 export interface SocialCardLabels {
@@ -13,7 +13,6 @@ export interface SocialCardLabels {
 interface SocialPostCardProps {
   post: SocialPost;
   labels: SocialCardLabels;
-  locale: string;
   className?: string;
 }
 
@@ -25,8 +24,11 @@ const PLATFORM_ICON = { instagram: InstagramIcon, youtube: YouTubeIcon } as cons
  * Instagram + YouTube grid; the deliberate exception (an on-site YouTube
  * embed on click) lives only in `<YouTubeStrip>`, not here — see
  * docs/SOCIAL-FEED.md.
+ *
+ * No date: for curated posts `postedAt` is the day the link was pasted into the
+ * admin panel, not the day the post went up.
  */
-export function SocialPostCard({ post, labels, locale, className }: SocialPostCardProps) {
+export function SocialPostCard({ post, labels, className }: SocialPostCardProps) {
   const PlatformIcon = PLATFORM_ICON[post.platform];
   const isMotion = post.type === 'video' || post.type === 'reel';
   const alt = post.caption?.trim() || labels.altFallback[post.platform];
@@ -87,10 +89,6 @@ export function SocialPostCard({ post, labels, locale, className }: SocialPostCa
       </a>
 
       {post.caption ? <p className="line-clamp-2 text-sm leading-relaxed text-ink-muted">{post.caption}</p> : null}
-
-      <time dateTime={post.postedAt} className="text-xs uppercase tracking-[0.1em] text-ink-faint">
-        {formatDate(post.postedAt, locale, { day: '2-digit', month: 'short', year: 'numeric' })}
-      </time>
     </article>
   );
 }
