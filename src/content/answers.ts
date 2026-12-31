@@ -148,6 +148,9 @@ const U_RESEARCH = '2026-08-23';
 /** Berichtigung vom 31.12.2026: falsche Entfernungen (Straßburg, Zürich), Angebotszeit, Rechnungsangabe und nicht belegte Zusagen (Vor-Ort-Gespräch, arabisches Repertoire). */
 const U_DEZ = '2026-12-31';
 
+/** Preisantwort vom 1.1.2027: Marktwert statt der Aussage, eine Zahl sei unseriös (sie widersprach dem Kosten-Ratgeber). */
+const U_PREIS = '2027-01-01';
+
 export const answers: Answer[] = [
   // ─── buchung ──────────────────────────────────────────────────────────
   {
@@ -1056,9 +1059,10 @@ export const answers: Answer[] = [
   },
   {
     /** Keyword-Recherche 2026-08-23: für türkische Hochzeiten mit mehreren
-     *  hundert Gästen liefert der Markt keine redaktionelle Preisantwort —
-     *  hier bewusst der MECHANISMUS, keine Zahl (Preise sind laut
-     *  BRAND-FACTS unbestätigt und bleiben es auch hier). */
+     *  hundert Gästen liefert der Markt keine redaktionelle Preisantwort.
+     *  Seit 2027-01-01 mit dem Marktwert aus dem Kosten-Ratgeber (Quelle
+     *  dort). Die Preise von DJ Veys sind laut BRAND-FACTS unbestätigt und
+     *  stehen deshalb weiterhin nicht hier. */
     id: 'turkish-wedding-size-cost',
     category: 'tuerkisch',
     q: {
@@ -1068,14 +1072,14 @@ export const answers: Answer[] = [
       ar: 'كم يكلّف الدي جي لعرس تركي كبير بعدة مئات من الضيوف؟',
     },
     a: {
-      de: 'Eine feste Zahl wäre unseriös — der Mechanismus dahinter ist aber transparent: Die Gästezahl bestimmt die zu beschallende Fläche, die nötige Anlage und die Aufbauzeit. Ein Saal mit mehreren hundert Gästen braucht mehr Technik als eine Feier im kleinen Kreis, keinen anderen DJ. Spielzeit, Technikumfang und Anfahrt stehen einzeln im individuellen Angebot; ob Ihr Datum frei ist, erfahren Sie innerhalb von 24 Stunden nach der Anfrage. Halay-Repertoire und Moderation auf Türkisch und Deutsch kommen aus einer Hand und stehen im selben Angebot.',
-      en: 'A fixed number would be dishonest — but the mechanism behind it is transparent: the guest count determines the area to cover with sound, the rig required and the setup time. A hall with several hundred guests needs more equipment than a small celebration, not a different DJ. Playing time, equipment scope and travel appear individually in the personal quote; whether your date is free, you will know within 24 hours of the enquiry. The halay repertoire and hosting in Turkish and German come from the same person and sit in the same quote.',
-      tr: 'Sabit bir rakam vermek dürüst olmazdı — ama arkasındaki mekanizma şeffaf: Davetli sayısı, seslendirilecek alanı, gereken sistemi ve kurulum süresini belirler. Birkaç yüz davetlili bir salon, küçük bir kutlamadan daha fazla ekipman ister; farklı bir DJ değil. Çalma süresi, teknik kapsam ve ulaşım, kişiye özel teklifte tek tek yer alır; tarihinizin boş olup olmadığını talepten sonra 24 saat içinde öğrenirsiniz. Halay repertuvarı ile Türkçe-Almanca sunuculuk aynı kişiden gelir ve aynı teklifte yer alır.',
-      ar: 'إعطاء رقم ثابت لن يكون نزيهًا — لكن الآلية وراءه شفافة: عدد الضيوف يحدد المساحة المراد تغطيتها بالصوت والنظام المطلوب ومدة التركيب. فقاعة بعدة مئات من الضيوف تحتاج تجهيزات أكثر من حفل صغير، لا دي جي مختلفًا. وتظهر مدة العزف ونطاق التجهيزات والتنقّل بنودًا مستقلة في عرض السعر الشخصي، أما توفّر موعدكم فتعرفونه خلال 24 ساعة من الطلب. ويأتي ريبرتوار الهالاي والتقديم بالتركية والألمانية من الشخص نفسه وفي عرض السعر نفسه.',
+      de: 'Eine DJ-Agentur nennt für türkische Hochzeiten rund 1.500 bis 2.000 Euro für fünf bis acht Stunden. Das ist ein Marktwert und nicht der Preis von DJ Veys. Mit mehreren hundert Gästen steigen Aufwand und Preis, denn ein großer Saal braucht mehr Lautsprecher und mehr Aufbauzeit. Spielzeit, Technik und Anfahrt stehen einzeln im Angebot von DJ Veys. Ob Ihr Datum frei ist, erfahren Sie innerhalb von 24 Stunden.',
+      en: 'One DJ agency gives around €1,500 to €2,000 for five to eight hours at a Turkish wedding. That is a market figure, not DJ Veys’s price. With several hundred guests, the workload and the price go up, because a large hall needs more speakers and a longer setup. Playing time, equipment and travel are listed separately in DJ Veys’s quote. You will know within 24 hours whether your date is free.',
+      tr: 'Bir DJ ajansı Türk düğünlerinde beş ile sekiz saat için yaklaşık 1.500–2.000 € fiyat veriyor. Bu bir piyasa değeri, DJ Veys’in fiyatı değil. Birkaç yüz davetlide iş yükü de fiyat da artar, çünkü büyük salon daha çok hoparlör ve daha uzun kurulum ister. Çalma süresi, ekipman ve yol DJ Veys’in teklifinde tek tek yazılır. Tarihinizin boş olup olmadığını 24 saat içinde öğrenirsiniz.',
+      ar: 'تذكر إحدى وكالات الدي جي للأعراس التركية نحو 1500 إلى 2000 يورو مقابل خمس إلى ثماني ساعات. هذا سعر من السوق وليس سعر DJ Veys. ومع عدة مئات من الضيوف يزداد حجم العمل ويرتفع السعر، لأن القاعة الكبيرة تحتاج إلى سماعات أكثر ووقت تركيب أطول. وتظهر مدة العزف والتجهيزات والتنقّل بنودًا مستقلة في عرض DJ Veys. وتعرفون خلال 24 ساعة إن كان موعدكم متاحًا.',
     },
     related: ['cost-drivers', 'halay-repertoire'],
     links: ['/tuerkischer-dj-baden-wuerttemberg', '/pakete'],
-    updated: U_DEZ,
+    updated: U_PREIS,
   },
 
   // ─── islamisch ────────────────────────────────────────────────────────
