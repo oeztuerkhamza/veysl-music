@@ -108,7 +108,7 @@ export function ConsentBanner() {
             </Link>
           </p>
         </div>
-        <div className="flex shrink-0 items-center gap-3">
+        <div className="flex shrink-0 flex-wrap items-center gap-3">
           <Button type="button" variant="secondary" size="md" onClick={() => decide('denied')}>
             {t('essentialOnly')}
           </Button>
