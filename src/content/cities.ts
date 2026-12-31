@@ -974,9 +974,9 @@ export const allCityEntries: City[] = [
           tr: 'Heilbronn’da bir düğün DJ’i ne kadar tutar?',
         },
         answer: {
-          de: 'Der Preis hängt von Spielzeit, Gästezahl und Technikbedarf ab – und davon, ob Moderation oder Live-Musik dazukommen. Die Anfahrt nach Heilbronn ist bereits inklusive. Nach einem kurzen Planungsgespräch erhalten Sie ein verbindliches schriftliches Angebot; die Anfrage dafür ist unverbindlich.',
-          en: 'The price depends on playing time, guest count and the equipment needed — and on whether hosting or live music is added. Travel to Heilbronn is already included. After a short planning call you receive a binding written quote; the enquiry itself is non-binding.',
-          tr: 'Fiyat; çalma süresine, davetli sayısına ve teknik ihtiyaca, ayrıca sunuculuk ya da canlı müzik eklenip eklenmediğine bağlıdır. Heilbronn’a ulaşım zaten dahildir. Kısa bir planlama görüşmesinden sonra bağlayıcı yazılı teklif alırsınız; talep göndermek sizi bağlamaz.',
+          de: 'In Deutschland liegen die meisten veröffentlichten Preise für acht Stunden mit Ton und Licht zwischen 1.000 und 2.000 Euro. Das sind Marktwerte und nicht die Preise von DJ Veys. Ihr Preis hängt von Spielzeit, Gästezahl und Technikbedarf ab – und davon, ob Moderation oder Live-Musik dazukommen. Die Anfahrt nach Heilbronn ist bereits inklusive. Nach einem kurzen Planungsgespräch erhalten Sie ein verbindliches schriftliches Angebot; die Anfrage dafür ist unverbindlich.',
+          en: 'In Germany, most published prices for eight hours with sound and lighting lie between €1,000 and €2,000. These are market figures, not DJ Veys’s prices. Your price depends on playing time, guest count and the equipment needed — and on whether hosting or live music is added. Travel to Heilbronn is already included. After a short planning call you receive a binding written quote; the enquiry itself is non-binding.',
+          tr: 'Almanya’da yayımlanan fiyatların çoğu, ses ve ışık dahil sekiz saat için 1.000 ile 2.000 € arasında. Bunlar piyasa değerleri, DJ Veys’in fiyatları değil. Sizin fiyatınız çalma süresine, davetli sayısına ve teknik ihtiyaca, ayrıca sunuculuk ya da canlı müzik eklenip eklenmediğine bağlıdır. Heilbronn’a ulaşım zaten dahildir. Kısa bir planlama görüşmesinden sonra bağlayıcı yazılı teklif alırsınız; talep göndermek sizi bağlamaz.',
         },
       },
       {
@@ -1056,7 +1056,7 @@ export const allCityEntries: City[] = [
       tr: 'Heilbronn düğün DJ’i: Alman, Türk ya da karma düğünler. Gece sessizliği yazın 23.00’te başlar, programı buna göre kurun.',
       en: 'DJ for your Heilbronn wedding, German, Turkish or mixed. Planned around night rest, which starts at 11 pm in summer. Check your date.',
     },
-    updatedAt: '2026-12-31',
+    updatedAt: '2027-01-01',
   },
   {
     slug: 'pforzheim',
