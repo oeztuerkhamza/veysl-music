@@ -34,8 +34,9 @@ Abend.
 4. Das Band wird durchgeschnitten, alle klatschen.
 5. Das Paar küsst den Älteren die Hand, danach gratulieren die Gäste.
 
-So beschreibt es auch die Kulturdirektion der Provinz Manisa. In manchen Familien gehört ein kleiner
-Spaß dazu: Die Schere ist angeblich stumpf, bis der Bräutigam einen Schein drauflegt.
+Das rote Band und den Älteren, der die Ringe ansteckt, beschreibt auch die Kulturdirektion der
+Provinz Manisa. In manchen Familien gehört ein kleiner Spaß dazu: Die Schere ist angeblich stumpf,
+bis der Bräutigam einen Schein drauflegt.
 
 Bis zur Hochzeit trägt man den Ring rechts, danach links. In Deutschland ist es meist umgekehrt.
 
@@ -65,9 +66,9 @@ wissen, was üblich ist.
 
 ## Wer richtet den Nişan aus?
 
-Traditionell die Familie der Frau, so ist es für Manisa und Sinop beschrieben. Heute teilen viele
-die Kosten, oder das Paar zahlt selbst. Klären Sie das vor der Gästeliste, sonst plant jede Seite
-für sich.
+Traditionell die Familie der Frau. Auch die Seiten aus Manisa und Sinop schreiben, dass bei ihr
+gefeiert wird. Heute teilen viele die Kosten, oder das Paar zahlt selbst. Klären Sie das vor der
+Gästeliste, sonst plant jede Seite für sich.
 
 ## Braucht ein Nişan einen DJ?
 
@@ -233,8 +234,8 @@ Not every family keeps the steps apart. Kız isteme and söz often happen on the
 4. The ribbon is cut and everyone claps.
 5. The couple kiss the elders’ hands, then the guests congratulate them.
 
-The cultural directorate in Manisa describes the custom in the same way. Some families add a joke:
-the scissors refuse to cut until the groom adds a banknote.
+The cultural directorate in Manisa also describes the red ribbon and the elder who puts the rings on.
+Some families add a joke: the scissors refuse to cut until the groom adds a banknote.
 
 The ring stays on the right hand until the wedding and then moves to the left.
 
@@ -266,8 +267,9 @@ baklava are welcome too. If you are unsure, ask a brother or sister of the coupl
 
 ## Who hosts and who pays?
 
-By tradition, her family. The pages from Manisa and Sinop both say so. Today many families share the
-cost, or the couple pay for it themselves. Talk about it before anyone writes a guest list.
+By tradition, her family. The pages from Manisa and Sinop also say that the celebration is held with
+the bride’s family. Today many families share the cost, or the couple pay for it themselves. Talk
+about it before anyone writes a guest list.
 
 ## Playlist or DJ?
 
@@ -338,8 +340,8 @@ söz en una misma tarde.
 4. Se corta la cinta y todos aplauden.
 5. La pareja besa la mano a los mayores y los invitados felicitan.
 
-La dirección de cultura de Manisa describe la costumbre de la misma forma. En algunas casas hay una
-broma: las tijeras no cortan hasta que el novio añade un billete.
+La dirección de cultura de Manisa también describe la cinta roja y a la persona mayor que pone los
+anillos. En algunas casas hay una broma: las tijeras no cortan hasta que el novio añade un billete.
 
 El anillo se lleva en la mano derecha hasta la boda y después pasa a la izquierda.
 
@@ -372,9 +374,9 @@ pareja.
 
 ## ¿Quién lo organiza y quién lo paga?
 
-Tradicionalmente, la familia de ella. Así consta en las páginas de Manisa y Sinop. Hoy muchas
-familias comparten los gastos o paga la propia pareja. Conviene hablarlo antes de hacer la lista de
-invitados.
+Tradicionalmente, la familia de ella. Según las páginas de Manisa y Sinop, también se celebra en casa
+de la novia o con su familia. Hoy muchas familias comparten los gastos o paga la propia pareja.
+Conviene hablarlo antes de hacer la lista de invitados.
 
 ## ¿Lista de canciones o DJ?
 
@@ -445,8 +447,9 @@ même soir.
 4. Le ruban est coupé, tout le monde applaudit.
 5. Le couple embrasse la main des aînés, puis les invités félicitent.
 
-La direction de la culture de Manisa décrit la coutume de la même façon. Certaines familles ajoutent
-une plaisanterie : les ciseaux ne coupent pas tant que le fiancé n’a pas posé un billet.
+La direction de la culture de Manisa décrit aussi le ruban rouge et l’aîné qui passe les bagues.
+Certaines familles ajoutent une plaisanterie : les ciseaux ne coupent pas tant que le fiancé n’a pas
+posé un billet.
 
 La bague se porte à droite jusqu’au mariage, puis elle passe à la main gauche.
 
@@ -479,9 +482,9 @@ des baklavas font aussi plaisir. En cas de doute, demandez à un frère ou à un
 
 ## Qui organise et qui paie ?
 
-Par tradition, la famille de la fiancée. Les pages de Manisa et de Sinop le disent toutes les deux.
-Aujourd’hui, beaucoup de familles partagent les frais, ou le couple paie lui-même. Parlez-en avant
-d’établir la liste des invités.
+Par tradition, la famille de la fiancée. Selon les pages de Manisa et de Sinop, la fête a aussi lieu
+chez elle. Aujourd’hui, beaucoup de familles partagent les frais, ou le couple paie lui-même.
+Parlez-en avant d’établir la liste des invités.
 
 ## Playlist ou DJ ?
 
@@ -551,8 +554,9 @@ Niet elke familie viert alle stappen apart. Söz en kız isteme vallen vaak op �
 4. Het lint wordt doorgeknipt en iedereen klapt.
 5. Het paar kust de ouderen de hand, daarna feliciteren de gasten.
 
-Zo beschrijft ook de cultuurdirectie van Manisa het gebruik. In sommige families hoort er een grapje
-bij: de schaar is zogenaamd bot, tot de bruidegom er een briefje bij legt.
+Ook de cultuurdirectie van Manisa beschrijft het rode lint en het oudere familielid dat de ringen
+omschuift. In sommige families hoort er een grapje bij: de schaar is zogenaamd bot, tot de bruidegom
+er een briefje bij legt.
 
 De ring zit tot de bruiloft rechts en verhuist daarna naar links.
 
@@ -584,8 +588,9 @@ bonbons of baklava ook goed. Twijfelt u, vraag het dan aan een broer of zus van 
 
 ## Wie organiseert en betaalt de nişan?
 
-Van oudsher de familie van de vrouw. Zo staat het ook beschreven voor Manisa en Sinop. Tegenwoordig
-delen veel families de kosten of betaalt het paar zelf. Bespreek dat voordat u de gastenlijst maakt.
+Van oudsher de familie van de vrouw. Volgens de pagina’s uit Manisa en Sinop wordt het feest ook bij
+haar gehouden. Tegenwoordig delen veel families de kosten of betaalt het paar zelf. Bespreek dat
+voordat u de gastenlijst maakt.
 
 ## Afspeellijst of dj?
 
