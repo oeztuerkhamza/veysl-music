@@ -1032,7 +1032,7 @@ export const answers: Answer[] = [
      * ~110 km, Zürich ~165 km, beides Luftlinie, oft ohne
      * Übernachtung; Technik-Grenzübertritt als Planungsnotiz; türkische
      * Communities im Raum Zürich/Basel und im Elsass). Formuliert als
-     * Buchbarkeit — belegt international ist bisher nur Wien.
+     * Buchbarkeit — belegt sind im Ausland bisher nur Wien und Hostivice bei Prag.
      */
     id: 'turkish-dj-border',
     category: 'tuerkisch',
