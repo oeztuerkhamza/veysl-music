@@ -286,8 +286,8 @@ This is the step that unblocks code, so do it deliberately.
    `site.reviews.count` / `site.reviews.rating`.
 
 Step 4 turns on the **visible** review section: the real rating, the real
-count, and the review text itself, fetched live through the Places API
-(`src/lib/reviews/google-places.ts`) and shown with Google attribution.
+count, and the review text itself, from a fixed snapshot
+(`src/lib/reviews/google-reviews.ts`) and shown with Google attribution.
 
 It does **not** turn on `AggregateRating` schema, and that is deliberate.
 Google's review-snippet guidelines require ratings to be sourced directly from
@@ -345,8 +345,7 @@ Data that only the GBP owner can supply, and what each item unblocks:
 
 | Data | Goes into | Unblocks |
 |---|---|---|
-| Place ID (`ChIJ…`) | `site.reviews.googlePlaceId` | the whole live review section, the "write a review" link, Maps embed by Place ID |
-| Places API key | `GOOGLE_PLACES_API_KEY` (server env) | live rating, count and review text — see `src/lib/reviews/google-places.ts` |
+| Place ID (`ChIJ…`) | `site.reviews.googlePlaceId` | Maps embed by Place ID |
 | Real review count | `site.reviews.count` | static fallback only, for when the API is unavailable. **Not** `AggregateRating` — see step 12 |
 | Street + postal code | `site.address` (or admin panel) | complete Impressum, `streetAddress` in `PostalAddress` schema |
 | Reachable hours | — | `openingHoursSpecification` in `localBusinessSchema()` (not yet modelled) |

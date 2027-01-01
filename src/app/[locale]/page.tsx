@@ -119,7 +119,6 @@ export default async function HomePage({ params }: HomePageProps) {
         seine Überschrift.
       */}
       <Testimonials testimonials={testimonials} />
-      {/* Renders nothing until GOOGLE_PLACES_API_KEY is set on the server. */}
       <GoogleReviews locale={locale} />
       {/*
         Beide Strips waren gebaut, übersetzt und nirgends eingebunden — sie

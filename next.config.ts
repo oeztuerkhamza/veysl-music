@@ -56,7 +56,7 @@ const CONTENT_SECURITY_POLICY = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} ${plausibleOrigin()} https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://i.scdn.co https://i1.sndcdn.com https://thumbnailer.mixcloud.com https://lh3.googleusercontent.com https://i.ytimg.com https://www.googletagmanager.com https://www.google-analytics.com https://*.clarity.ms https://c.bing.com",
+  "img-src 'self' data: blob: https://i.scdn.co https://i1.sndcdn.com https://thumbnailer.mixcloud.com https://i.ytimg.com https://www.googletagmanager.com https://www.google-analytics.com https://*.clarity.ms https://c.bing.com",
   "font-src 'self' data:",
   // Mixe liegen als lokale Dateien unter /audio (src/content/mixes.ts).
   "media-src 'self'",
@@ -91,7 +91,6 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'i.scdn.co' }, // Spotify Cover
       { protocol: 'https', hostname: 'i1.sndcdn.com' }, // SoundCloud
       { protocol: 'https', hostname: 'thumbnailer.mixcloud.com' },
-      { protocol: 'https', hostname: 'lh3.googleusercontent.com' }, // Google-Reviews-Avatare
     ],
   },
   // Required alongside `output: 'standalone'` — without these, the built-in

@@ -12,19 +12,15 @@
 export interface GoogleReview {
   /** Reviewer's display name as Google returns it. Shown verbatim — never abbreviated or edited. */
   authorName: string;
-  /** Reviewer's Google profile photo. Attribution is a Places API terms requirement, not decoration. */
-  authorPhotoUrl: string | null;
-  /** Link to the reviewer's Google profile, when Google supplies one. */
-  authorUrl: string | null;
+  /** Reviewer's Google profile photo, stored locally. */
+  authorPhotoUrl: string;
   rating: number;
   /** Review body. May be empty — a star-only rating is valid on Google. */
   text: string;
-  /** Google's own localised "vor 2 Monaten" string, in the requested language. */
+  /** Localised "vor 2 Monaten" string, computed from `publishedAt`. */
   relativeTime: string;
   /** ISO timestamp, for `<time dateTime>`. */
-  publishedAt: string | null;
-  /** Deep link to this review on Google. Required by the Places API terms. */
-  googleUrl: string | null;
+  publishedAt: string;
 }
 
 export interface GoogleReviewSummary {
@@ -32,9 +28,9 @@ export interface GoogleReviewSummary {
   rating: number;
   /** Total number of ratings — including star-only ones with no text. */
   totalCount: number;
-  /** Up to five reviews; the Places API does not return more. */
+  /** The reviews in the snapshot, not all of them. */
   reviews: GoogleReview[];
-  /** Link to the full profile, so visitors can read past the five. */
+  /** Link to the full profile, so visitors can read the rest. */
   profileUrl: string;
   /** Link that opens Google's own "write a review" dialog for this place. */
   writeReviewUrl: string;

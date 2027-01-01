@@ -5,34 +5,19 @@ import { Container } from '@/components/ui/container';
 import { Section } from '@/components/ui/section';
 import { Card } from '@/components/ui/card';
 import { SectionHeading } from '@/components/ui/section-heading';
-import { fetchGoogleReviews } from '@/lib/reviews/google-places';
+import { getGoogleReviews } from '@/lib/reviews/google-reviews';
 import type { Locale } from '@/i18n/routing';
 
 /**
- * Live Google reviews, shown with the attribution the Places API terms require.
+ * Google reviews from a fixed snapshot (`@/lib/reviews/google-reviews`).
  *
- * The provider (`@/lib/reviews/google-places`) has existed for a while with no
- * consumer — the data was fetched by nobody. This is that consumer.
- *
- * Two hard limits worth knowing before anyone asks for more:
- *
- * 1. **Five reviews, maximum.** The Places API returns at most five per place
- *    and offers no parameter for more; `GoogleReviewSummary.reviews` documents
- *    it too. Reading all of them needs the Business Profile API, which is a
- *    different product requiring OAuth as the profile owner. The "read all N
- *    on Google" link below is the honest way to cover the gap.
- * 2. **These never become `aggregateRating`.** Google's review-snippet rules
- *    forbid marking up another platform's ratings as your own, so this section
- *    displays and links, and the star rich snippet stays reserved for
- *    first-party testimonials. See docs/GOOGLE-BUSINESS-PROFILE.md §12.
- *
- * Renders nothing at all when the fetch returns `null` — no API key, no place
- * ID, network error, malformed payload. A review widget is not worth an empty
- * shell on the homepage, let alone a 500.
+ * **These never become `aggregateRating`.** Google's review-snippet rules
+ * forbid marking up another platform's ratings as your own, so this section
+ * displays and links, and the star rich snippet stays reserved for first-party
+ * testimonials. See docs/GOOGLE-BUSINESS-PROFILE.md §12.
  */
 export async function GoogleReviews({ locale }: { locale: Locale }) {
-  const summary = await fetchGoogleReviews(locale);
-  if (!summary || summary.reviews.length === 0) return null;
+  const summary = getGoogleReviews(locale);
 
   const t = await getTranslations('home.googleReviews');
   const ratingText = summary.rating.toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -69,11 +54,8 @@ export async function GoogleReviews({ locale }: { locale: Locale }) {
         brauchte die Liste zweimal für den nahtlosen Sprung, und damit lief
         dieselbe Bewertung immer wieder vorbei.
 
-        Wie viele Bewertungen hier ankommen, entscheidet nicht dieser Code:
-        Die Places API liefert höchstens fünf pro Ort und Sprache;
-        google-places.ts fragt deshalb mehrere Sprachen ab und führt sie
-        zusammen (ca. 15 verschiedene). Der Link „alle … auf Google lesen"
-        oben ist deshalb kein Zierrat, sondern der einzige Weg zum Rest.
+        Gezeigt wird ein fester Stand, nicht das ganze Profil. Der Link „alle …
+        auf Google lesen" oben führt zum Rest.
       */}
       <div
         className="reviews-marquee relative mt-10"
@@ -117,28 +99,18 @@ export async function GoogleReviews({ locale }: { locale: Locale }) {
               )}
 
               <footer className="flex items-center gap-3 border-t border-line pt-4">
-                {/* Attribution is a Places API terms requirement, not decoration:
-                    the reviewer's name and photo must be shown as Google returns
-                    them. `lh3.googleusercontent.com` is allowlisted in
-                    next.config.ts for exactly this. */}
-                {review.authorPhotoUrl ? (
-                  <Image
-                    src={review.authorPhotoUrl}
-                    alt=""
-                    width={36}
-                    height={36}
-                    className="size-9 shrink-0 rounded-full object-cover"
-                    unoptimized
-                  />
-                ) : null}
+                <Image
+                  src={review.authorPhotoUrl}
+                  alt=""
+                  width={36}
+                  height={36}
+                  className="size-9 shrink-0 rounded-full object-cover"
+                  unoptimized
+                />
                 <div className="min-w-0">
                   <p className="truncate text-sm text-ink">{review.authorName}</p>
                   <p className="text-xs text-ink-faint">
-                    {review.publishedAt ? (
-                      <time dateTime={review.publishedAt}>{review.relativeTime}</time>
-                    ) : (
-                      review.relativeTime
-                    )}
+                    <time dateTime={review.publishedAt}>{review.relativeTime}</time>
                     {' · '}
                     {t('sourceGoogle')}
                   </p>

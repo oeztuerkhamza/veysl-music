@@ -246,8 +246,6 @@ Her biri gerçek bir hesap kapatma veya sıralama kaybı riski — üslup tercih
 - [ ] **K · `openingHoursSpecification` + `geo` + `hasMap`** `localBusinessSchema()`'da
       hiç modellenmemiş. Çalışma saatleri ve koordinat gelince eklenebilir — **önce veri,
       sonra kod.**
-- [ ] **K · `GOOGLE_PLACES_API_KEY`** sunucuda tanımlı değil; tanımlanınca canlı yorum
-      bölümü açılıyor (`src/lib/reviews/google-places.ts`).
 
 ---
 

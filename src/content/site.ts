@@ -314,9 +314,9 @@ export const site = {
    * bewusst keine Einträge, solange keine freigegebenen Zitate vorliegen.
    *
    * Die Regel für die Zahlen selbst bleibt streng: **niemals eine Zahl
-   * eintragen, die nicht am Profil steht.** Sobald `GOOGLE_PLACES_API_KEY`
-   * auf dem Server gesetzt ist, liefert `src/lib/reviews/google-places.ts`
-   * beide täglich live und diese Werte sind nur noch der Fallback.
+   * eintragen, die nicht am Profil steht.** Der
+   * Rezensionsabschnitt zeigt den festen Stand aus
+   * `src/content/google-reviews.json`; live geholt wird nichts mehr.
    */
   reviews: {
     /**
@@ -327,11 +327,6 @@ export const site = {
      * die sowohl im alten Maps-Link als auch im aktuellen Profil steht — es
      * wurde also kein zweiter Eintrag angelegt, der bestehende wurde nur
      * umbenannt (die 5,0 und die 31 Rezensionen sind deshalb noch da).
-     *
-     * Endgültig bestätigt ist sie erst, wenn der Places-Aufruf mit gesetztem
-     * API-Key echte Rezensionen zurückgibt; bis dahin ist der einzige
-     * Fehlerfall „keine Live-Reviews", nicht „fremde Live-Reviews", weil
-     * jeder fehlschlagende Aufruf in `google-places.ts` zu `null` degradiert.
      */
     googlePlaceId: 'ChIJqW8NRI0tU6gROWl2dblWNbg',
     rating: 5.0,
