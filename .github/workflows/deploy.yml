@@ -156,9 +156,17 @@ jobs:
         # first request after `revalidate = 300` (src/app/[locale]/layout.tsx),
         # and that first request still gets the old version. Without this step
         # it is a visitor or Googlebot. Best effort: it never fails the deploy.
+        # The imprint and the privacy page are noindex and so not in the sitemap.
+        # They are listed by hand (paths from src/i18n/routing.ts), otherwise the
+        # first visitor reads the placeholders instead of the CMS values.
         continue-on-error: true
         timeout-minutes: 15
         run: |
           sleep 300
-          curl -fsS -m 60 https://dj-veys.de/sitemap.xml | grep -oE '<loc>[^<]+' | sed 's/<loc>//' | sort -u \
+          {
+            curl -fsS -m 60 https://dj-veys.de/sitemap.xml | grep -oE '<loc>[^<]+' | sed 's/<loc>//'
+            printf 'https://dj-veys.de%s\n' \
+              /impressum /tr/kunye /ku/impressum /ar/bayan-qanuni /en/imprint /nl/colofon /fr/mentions-legales /es/aviso-legal \
+              /datenschutz /tr/gizlilik /ku/parastina-daneyan /ar/siyasat-alkhususiya /en/privacy /nl/privacybeleid /fr/confidentialite /es/privacidad
+          } | sort -u \
             | xargs -P 4 -I{} curl -s -o /dev/null -m 30 -w '%{http_code}\n' {} | sort | uniq -c
