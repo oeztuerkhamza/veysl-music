@@ -93,6 +93,8 @@ RUN npm run build
 # Stage 3 — runtime
 # ---------------------------------------------------------------------------
 FROM node:${NODE_VERSION} AS runner
+# Wandelt Handy-Clips in abspielbares MP4 um — src/lib/clip-web-copy.ts.
+RUN apk add --no-cache ffmpeg
 WORKDIR /app
 
 ENV NODE_ENV=production \

@@ -2,6 +2,7 @@ import 'server-only';
 
 import type { Locale } from '@/i18n/routing';
 import { photoAlt } from '@/content/photo-alts';
+import { hasWebCopy, webCopyName } from '@/lib/clip-web-copy';
 import { toSameOriginMediaPath } from '@/lib/media-url';
 import { getPayloadClient, readFromCms } from '@/lib/payload';
 import { extractYouTubeVideoId, youTubeEmbedUrl, youTubeThumbnailUrl } from '@/lib/social/embed';
@@ -80,6 +81,7 @@ interface MediaDoc {
 
 interface ClipDoc {
   url?: string | null;
+  filename?: string | null;
   mimeType?: string | null;
   title?: string | null;
 }
@@ -121,13 +123,23 @@ function toPhoto(value: MediaDoc | string | number | null | undefined, locale: L
 
 function toClip(value: ClipDoc | string | number | null | undefined): WeddingClip | null {
   if (!value || typeof value !== 'object' || !value.url) return null;
+  const title = value.title?.trim() || undefined;
+
+  if (value.filename && hasWebCopy(value.filename)) {
+    return {
+      src: `/api/wedding-clips/file/${encodeURIComponent(webCopyName(value.filename))}`,
+      type: 'video/mp4',
+      title,
+    };
+  }
+
   return {
     src: toSameOriginMediaPath(value.url),
     // iPhone-Clips liegen als `video/quicktime` in der Datenbank. Chrome
     // überspringt ein <source> mit diesem Typ, ohne die Datei zu laden, obwohl
     // es den Inhalt (H.264 + AAC, derselbe Container wie MP4) abspielen kann.
     type: !value.mimeType || value.mimeType === 'video/quicktime' ? 'video/mp4' : value.mimeType,
-    title: value.title?.trim() || undefined,
+    title,
   };
 }
 

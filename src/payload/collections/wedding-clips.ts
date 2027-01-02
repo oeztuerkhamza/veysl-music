@@ -1,5 +1,6 @@
 import path from 'node:path';
 import type { CollectionConfig } from 'payload';
+import { createMissingWebCopies, deleteWebCopy } from '../../lib/clip-web-copy';
 import { isAdmin } from '../access/is-admin';
 import { revalidateAfterChange, revalidateAfterDelete } from '../revalidate';
 
@@ -55,8 +56,19 @@ export const WeddingClips: CollectionConfig = {
     delete: isAdmin,
   },
   hooks: {
-    afterChange: [revalidateAfterChange],
-    afterDelete: [revalidateAfterDelete],
+    afterChange: [
+      // Ohne `await`: Die Umwandlung dauert länger, als ein Upload warten soll.
+      () => {
+        void createMissingWebCopies();
+      },
+      revalidateAfterChange,
+    ],
+    afterDelete: [
+      async ({ doc }) => {
+        if (doc.filename) await deleteWebCopy(doc.filename);
+      },
+      revalidateAfterDelete,
+    ],
   },
   upload: {
     // Unterordner von `media/`, damit eine Videodatei nie mit einem Bild
