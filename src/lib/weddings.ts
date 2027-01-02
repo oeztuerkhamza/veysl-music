@@ -123,9 +123,10 @@ function toClip(value: ClipDoc | string | number | null | undefined): WeddingCli
   if (!value || typeof value !== 'object' || !value.url) return null;
   return {
     src: toSameOriginMediaPath(value.url),
-    // Ohne korrekten `type` am <source> rät der Browser anhand der Endung —
-    // bei einer iPhone-.mov geht das regelmäßig schief.
-    type: value.mimeType || 'video/mp4',
+    // iPhone-Clips liegen als `video/quicktime` in der Datenbank. Chrome
+    // überspringt ein <source> mit diesem Typ, ohne die Datei zu laden, obwohl
+    // es den Inhalt (H.264 + AAC, derselbe Container wie MP4) abspielen kann.
+    type: !value.mimeType || value.mimeType === 'video/quicktime' ? 'video/mp4' : value.mimeType,
     title: value.title?.trim() || undefined,
   };
 }
