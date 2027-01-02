@@ -2490,7 +2490,7 @@
           "title": "Hosting",
           "paragraphs": [
             "This website is hosted by an external service provider (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Germany). The personal data collected on this website is processed on the host's servers.",
-            "The host is used to provide our online offering securely, quickly and efficiently through a professional provider (Art. 6(1)(f) GDPR). A data processing agreement under Art. 28 GDPR is in place with the host (TODO(kunde): confirm)."
+            "The host is used to provide our online offering securely, quickly and efficiently through a professional provider (Art. 6(1)(f) GDPR). A data processing agreement under Art. 28 GDPR is in place with the host."
           ]
         },
         {
@@ -2498,7 +2498,7 @@
           "title": "Server log files",
           "paragraphs": [
             "The provider of these pages automatically collects and stores information in so-called server log files, which your browser automatically transmits. These are: browser type and version, operating system used, referrer URL, host name of the accessing computer, time of the server request, and IP address.",
-            "This data is not combined with other data sources. It is collected on the basis of Art. 6(1)(f) GDPR for the technically error-free presentation and optimisation of the website and to ensure system security. The data is deleted once it is no longer required for the purpose for which it was collected (TODO(kunde): add the exact retention period)."
+            "This data is not combined with other data sources. It is collected on the basis of Art. 6(1)(f) GDPR for the technically error-free presentation and optimisation of the website and to ensure system security. The data is deleted once it is no longer required for the purpose for which it was collected."
           ]
         },
         {
@@ -2507,7 +2507,7 @@
           "paragraphs": [
             "If you contact us via the enquiry form, we collect the data you provide there (including the date and type of celebration, location, number of guests, name, email address, phone number and your message) in order to process your enquiry and for any follow-up questions.",
             "This data is processed on the basis of Art. 6(1)(b) GDPR, insofar as the enquiry serves to initiate a contract, and on the basis of Art. 6(1)(f) GDPR due to our legitimate interest in handling enquiries effectively.",
-            "Data from the enquiry form is deleted once the enquiry has been fully processed and no contract results, at the latest after TODO(kunde): add retention period. If a contract is concluded, the statutory retention periods under German commercial and tax law apply (in particular §§ 147 AO, 257 HGB)."
+            "Data from the enquiry form is deleted once the enquiry has been fully processed and no contract results, at the latest after 12 months. If a contract is concluded, the statutory retention periods under German commercial and tax law apply (in particular §§ 147 AO, 257 HGB)."
           ]
         },
         {
@@ -2515,7 +2515,7 @@
           "title": "Contact via WhatsApp",
           "paragraphs": [
             "We offer WhatsApp as an optional channel of communication. When you use WhatsApp, your messages and the associated metadata are processed via the infrastructure of WhatsApp Ireland Limited and/or the Meta group of companies, and a transfer of data to third countries, in particular the United States, cannot be ruled out.",
-            "This use is based on your voluntary contact with us (Art. 6(1)(a) or (b) GDPR). TODO(kunde) / to be reviewed by a lawyer: add details on the WhatsApp variant used (personal or Business API) and any additional processors involved."
+            "This use is based on your voluntary contact with us (Art. 6(1)(a) or (b) GDPR). We use the regular WhatsApp app for this, not the WhatsApp Business API."
           ]
         },
         {
@@ -2524,7 +2524,7 @@
           "paragraphs": [
             "We use Plausible Analytics to measure reach. Plausible works without cookies and without collecting personal data; visitors are not recognised across pages or devices.",
             "In addition – solely with your explicit consent via the cookie banner – we use Google Tag Manager and, through it, Google Analytics 4 (provider: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). This may set cookies and process usage data (e.g. pages viewed, clicks on contact options, submission of an enquiry) and your IP address; a transfer to third countries, in particular the United States, cannot be ruled out. The legal basis is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). Google's advertising features are disabled. Without your consent, neither Google Tag Manager nor Google Analytics is loaded.",
-            "You can withdraw your consent at any time with effect for the future via the cookie settings. Details on retention periods and data processing agreements will be added after legal review (TODO(kunde))."
+            "You can withdraw your consent at any time with effect for the future via the cookie settings. Usage data is stored in Google Analytics for 14 months."
           ]
         },
         {

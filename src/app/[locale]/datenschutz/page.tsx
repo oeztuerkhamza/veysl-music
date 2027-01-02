@@ -1,9 +1,9 @@
 /**
  * ⚠️ This is a DRAFT privacy policy. It must be reviewed by a lawyer before
- * launch — several sections still contain explicit TODO(kunde) placeholders
- * (hosting provider, exact retention periods, WhatsApp variant used). Do not
- * ship this page as final legal text without that review. The same warning
- * is shown to visitors via the "legal.draftNotice" banner on the page.
+ * launch. The facts in it (hosting provider, retention periods, WhatsApp
+ * variant) come from the operator, not from that review. Do not ship this
+ * page as final legal text without it. The same warning is shown to visitors
+ * via the "legal.draftNotice" banner on the page.
  */
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';

@@ -2492,7 +2492,7 @@
           "title": "Hosting",
           "paragraphs": [
             "Bu internet sitesi harici bir hizmet sağlayıcıda barındırılmaktadır (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Almanya). Bu sitede toplanan kişisel veriler, hosting sağlayıcısının sunucularında işlenir.",
-            "Hosting sağlayıcısının kullanılması, çevrimiçi hizmetimizin profesyonel bir sağlayıcı tarafından güvenli, hızlı ve verimli biçimde sunulması amacıyla gerçekleşir (Art. 6 Abs. 1 lit. f DSGVO). Hosting sağlayıcısıyla Art. 28 DSGVO uyarınca bir veri işleme sözleşmesi bulunmaktadır (TODO(kunde) teyit edilecek)."
+            "Hosting sağlayıcısının kullanılması, çevrimiçi hizmetimizin profesyonel bir sağlayıcı tarafından güvenli, hızlı ve verimli biçimde sunulması amacıyla gerçekleşir (Art. 6 Abs. 1 lit. f DSGVO). Hosting sağlayıcısıyla Art. 28 DSGVO uyarınca bir veri işleme sözleşmesi bulunmaktadır."
           ]
         },
         {
@@ -2500,7 +2500,7 @@
           "title": "Sunucu günlük dosyaları",
           "paragraphs": [
             "Sayfaların sağlayıcısı, tarayıcınızın otomatik olarak ilettiği bilgileri sunucu günlük dosyalarında otomatik olarak toplar ve saklar. Bunlar şunlardır: tarayıcı türü ve sürümü, kullanılan işletim sistemi, referrer URL'si, erişen bilgisayarın ana bilgisayar adı, sunucu talebinin saati ve IP adresi.",
-            "Bu veriler başka veri kaynaklarıyla birleştirilmez. Verilerin toplanması, sitenin teknik açıdan hatasız sunulması ve iyileştirilmesi ile sistem güvenliğinin sağlanması amacıyla Art. 6 Abs. 1 lit. f DSGVO uyarınca gerçekleşir. Veriler, toplanma amaçları için artık gerekli olmadıkları anda silinir (TODO(kunde): somut saklama süresi eklenecek)."
+            "Bu veriler başka veri kaynaklarıyla birleştirilmez. Verilerin toplanması, sitenin teknik açıdan hatasız sunulması ve iyileştirilmesi ile sistem güvenliğinin sağlanması amacıyla Art. 6 Abs. 1 lit. f DSGVO uyarınca gerçekleşir. Veriler, toplanma amaçları için artık gerekli olmadıkları anda silinir."
           ]
         },
         {
@@ -2509,7 +2509,7 @@
           "paragraphs": [
             "Bize talep formu üzerinden ulaştığınızda, orada belirttiğiniz verileri (kutlamanın tarihi ve türü, yer, davetli sayısı, adınız, e-posta adresiniz, telefon numaranız ve mesajınız dâhil) talebinizin işlenmesi ve olası sonraki sorular için topluyoruz.",
             "Bu verilerin işlenmesi, talebin bir sözleşmenin hazırlanmasına hizmet etmesi hâlinde Art. 6 Abs. 1 lit. b DSGVO uyarınca, ayrıca taleplerin etkin biçimde işlenmesindeki meşru menfaatimiz nedeniyle Art. 6 Abs. 1 lit. f DSGVO uyarınca gerçekleşir.",
-            "Talep formundaki veriler, talep tamamen işlendiğinde ve bir sözleşme kurulmadığında, en geç TODO(kunde): süre eklenecek sonrasında silinir. Bir sözleşme kurulması hâlinde ticaret ve vergi hukukundan doğan yasal saklama süreleri geçerlidir (özellikle §§ 147 AO, 257 HGB)."
+            "Talep formundaki veriler, talep tamamen işlendiğinde ve bir sözleşme kurulmadığında, en geç 12 ay sonrasında silinir. Bir sözleşme kurulması hâlinde ticaret ve vergi hukukundan doğan yasal saklama süreleri geçerlidir (özellikle §§ 147 AO, 257 HGB)."
           ]
         },
         {
@@ -2517,7 +2517,7 @@
           "title": "WhatsApp üzerinden iletişim",
           "paragraphs": [
             "İletişim için WhatsApp'ı isteğe bağlı bir iletişim kanalı olarak sunuyoruz. WhatsApp kullanıldığında mesajlarınız ve bu sırada oluşan meta veriler WhatsApp Ireland Limited'in ya da Meta şirketler grubunun altyapısı üzerinden işlenir; bu kapsamda üçüncü ülkelere, özellikle ABD'ye veri aktarımı olasılığı dışlanamaz.",
-            "Kullanım, gönüllü olarak kurduğunuz iletişime dayanır (Art. 6 Abs. 1 lit. a veya lit. b DSGVO). TODO(kunde) / avukat kontrolü: kullanılan WhatsApp sürümüne (bireysel veya Business API) ve olası ek veri işleyenlere ilişkin ayrıntılar eklenecek."
+            "Kullanım, gönüllü olarak kurduğunuz iletişime dayanır (Art. 6 Abs. 1 lit. a veya lit. b DSGVO). Bunun için normal WhatsApp uygulamasını kullanıyoruz, WhatsApp Business API kullanmıyoruz."
           ]
         },
         {
@@ -2526,7 +2526,7 @@
           "paragraphs": [
             "Erişimi ölçmek için Plausible Analytics kullanıyoruz. Plausible çerezsiz çalışır ve kişisel veri toplamaz; ziyaretçiler sayfalar veya cihazlar arasında tanınmaz.",
             "Buna ek olarak – yalnızca çerez bannerı üzerinden vereceğiniz açık onay ile – Google Tag Manager'ı ve onun aracılığıyla Google Analytics 4'ü kullanıyoruz (sağlayıcı: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, İrlanda). Bu sırada çerezler yerleştirilebilir, kullanım verileri (ör. görüntülenen sayfalar, iletişim seçeneklerine tıklamalar, talep gönderimi) ve IP adresiniz işlenebilir; üçüncü ülkelere, özellikle ABD'ye aktarım hariç tutulamaz. Hukuki dayanak onayınızdır (GDPR m. 6/1-a, TDDDG § 25/1). Google'ın reklam işlevleri kapalıdır. Onayınız olmadan ne Google Tag Manager ne de Google Analytics yüklenir.",
-            "Onayınızı çerez ayarlarından dilediğiniz zaman, ileriye dönük olarak geri çekebilirsiniz. Saklama süreleri ve veri işleme sözleşmelerine ilişkin ayrıntılar hukuki inceleme sonrası eklenecektir (TODO(kunde))."
+            "Onayınızı çerez ayarlarından dilediğiniz zaman, ileriye dönük olarak geri çekebilirsiniz. Kullanım verileri Google Analytics'te 14 ay saklanır."
           ]
         },
         {

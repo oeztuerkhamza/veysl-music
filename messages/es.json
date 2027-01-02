@@ -1433,7 +1433,7 @@
           "title": "Alojamiento web",
           "paragraphs": [
             "Este sitio web está alojado en un proveedor externo (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Alemania). Los datos personales que se recogen en este sitio web se tratan en los servidores de dicho proveedor.",
-            "El proveedor de alojamiento se utiliza con el fin de prestar nuestra oferta en línea de forma segura, rápida y eficiente a través de un proveedor profesional (art. 6, apdo. 1, letra f, RGPD). Con el proveedor de alojamiento existe un contrato de encargo del tratamiento conforme al art. 28 del RGPD (TODO(kunde) confirmar)."
+            "El proveedor de alojamiento se utiliza con el fin de prestar nuestra oferta en línea de forma segura, rápida y eficiente a través de un proveedor profesional (art. 6, apdo. 1, letra f, RGPD). Con el proveedor de alojamiento existe un contrato de encargo del tratamiento conforme al art. 28 del RGPD."
           ]
         },
         {
@@ -1441,7 +1441,7 @@
           "title": "Archivos de registro del servidor",
           "paragraphs": [
             "El proveedor de estas páginas recoge y almacena automáticamente información en los denominados archivos de registro del servidor, que su navegador transmite de forma automática. Son los siguientes: tipo y versión del navegador, sistema operativo utilizado, URL de referencia, nombre de host del equipo que accede, hora de la petición al servidor y dirección IP.",
-            "Estos datos no se combinan con otras fuentes de datos. Su recogida se basa en el art. 6, apdo. 1, letra f, del RGPD, con el fin de presentar y optimizar el sitio web sin errores técnicos y de garantizar la seguridad de los sistemas. Los datos se suprimen en cuanto dejan de ser necesarios para la finalidad con la que se recogieron (TODO(kunde): añadir el plazo de conservación concreto)."
+            "Estos datos no se combinan con otras fuentes de datos. Su recogida se basa en el art. 6, apdo. 1, letra f, del RGPD, con el fin de presentar y optimizar el sitio web sin errores técnicos y de garantizar la seguridad de los sistemas. Los datos se suprimen en cuanto dejan de ser necesarios para la finalidad con la que se recogieron."
           ]
         },
         {
@@ -1450,7 +1450,7 @@
           "paragraphs": [
             "Cuando nos escribe a través del formulario de solicitud, recogemos los datos que indica en él (entre otros, la fecha y el tipo de celebración, el lugar, el número de invitados, su nombre, su dirección de correo electrónico, su teléfono y su mensaje) para tramitar su solicitud y para el caso de que surjan preguntas posteriores.",
             "El tratamiento de estos datos se basa en el art. 6, apdo. 1, letra b, del RGPD, siempre que la solicitud sirva para preparar un contrato, así como en el art. 6, apdo. 1, letra f, del RGPD, por nuestro interés legítimo en tramitar las solicitudes de forma eficaz.",
-            "Los datos del formulario de solicitud se suprimen en cuanto la solicitud queda tramitada definitivamente y no se llega a un contrato, y como muy tarde después de TODO(kunde): añadir plazo. Si se celebra un contrato, se aplican los plazos legales de conservación del derecho mercantil y fiscal alemán (en particular, los §§ 147 AO y 257 HGB)."
+            "Los datos del formulario de solicitud se suprimen en cuanto la solicitud queda tramitada definitivamente y no se llega a un contrato, y como muy tarde después de 12 meses. Si se celebra un contrato, se aplican los plazos legales de conservación del derecho mercantil y fiscal alemán (en particular, los §§ 147 AO y 257 HGB)."
           ]
         },
         {
@@ -1458,7 +1458,7 @@
           "title": "Contacto a través de WhatsApp",
           "paragraphs": [
             "Ofrecemos WhatsApp como canal de comunicación opcional. Al utilizar WhatsApp, sus mensajes y los metadatos que se generan se tratan a través de la infraestructura de WhatsApp Ireland Limited o del grupo de empresas Meta, sin que pueda descartarse una transferencia de datos a terceros países, en particular a Estados Unidos.",
-            "Su uso se basa en el contacto voluntario por su parte (art. 6, apdo. 1, letras a o b, del RGPD). TODO(kunde) / pendiente de revisión legal: añadir los detalles sobre la variante de WhatsApp utilizada (personal o Business API) y sobre posibles encargados del tratamiento adicionales."
+            "Su uso se basa en el contacto voluntario por su parte (art. 6, apdo. 1, letras a o b, del RGPD). Para ello utilizamos la aplicación normal de WhatsApp, no la API de WhatsApp Business."
           ]
         },
         {
@@ -1467,7 +1467,7 @@
           "paragraphs": [
             "Para medir el alcance utilizamos Plausible Analytics. Plausible funciona sin cookies y sin recopilar datos personales; no se reconoce a los visitantes entre páginas ni dispositivos.",
             "Además – únicamente con su consentimiento expreso a través del banner de cookies – utilizamos Google Tag Manager y, mediante este, Google Analytics 4 (proveedor: Google Ireland Limited, Gordon House, Barrow Street, Dublín 4, Irlanda). Con ello pueden colocarse cookies y tratarse datos de uso (p. ej. páginas visitadas, clics en opciones de contacto, envío de una solicitud) y su dirección IP; no puede excluirse una transferencia a terceros países, en particular a EE. UU. La base jurídica es su consentimiento (art. 6, apdo. 1, letra a) RGPD, § 25, apdo. 1 TDDDG). Las funciones publicitarias de Google están desactivadas. Sin su consentimiento no se cargan ni Google Tag Manager ni Google Analytics.",
-            "Puede retirar su consentimiento en cualquier momento, con efecto futuro, a través de los ajustes de cookies. Los datos sobre plazos de conservación y contratos de encargo del tratamiento se completarán tras la revisión jurídica (TODO(kunde))."
+            "Puede retirar su consentimiento en cualquier momento, con efecto futuro, a través de los ajustes de cookies. Los datos de uso se conservan en Google Analytics durante 14 meses."
           ]
         },
         {

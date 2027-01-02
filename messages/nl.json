@@ -1433,7 +1433,7 @@
           "title": "Hosting",
           "paragraphs": [
             "Deze website wordt gehost bij een externe dienstverlener (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Duitsland). De persoonsgegevens die op deze website worden verzameld, worden verwerkt op de servers van de hoster.",
-            "De hoster wordt ingezet met het oog op een veilige, snelle en efficiënte levering van ons onlineaanbod door een professionele aanbieder (art. 6 lid 1 sub f AVG). Met de hoster is een verwerkersovereenkomst volgens art. 28 AVG gesloten (TODO(kunde) bevestigen)."
+            "De hoster wordt ingezet met het oog op een veilige, snelle en efficiënte levering van ons onlineaanbod door een professionele aanbieder (art. 6 lid 1 sub f AVG). Met de hoster is een verwerkersovereenkomst volgens art. 28 AVG gesloten."
           ]
         },
         {
@@ -1441,7 +1441,7 @@
           "title": "Serverlogbestanden",
           "paragraphs": [
             "De aanbieder van deze pagina's verzamelt en bewaart automatisch informatie in zogenoemde serverlogbestanden, die uw browser automatisch doorgeeft. Dit zijn: browsertype en -versie, gebruikt besturingssysteem, referrer-URL, hostnaam van de computer die toegang zoekt, tijdstip van de serveraanvraag en IP-adres.",
-            "Deze gegevens worden niet samengevoegd met andere gegevensbronnen. De verzameling gebeurt op grond van art. 6 lid 1 sub f AVG met het oog op een technisch foutloze weergave en optimalisatie van de website en op de beveiliging van het systeem. De gegevens worden verwijderd zodra ze voor het doel van de verzameling niet meer nodig zijn (TODO(kunde): concrete bewaartermijn aanvullen)."
+            "Deze gegevens worden niet samengevoegd met andere gegevensbronnen. De verzameling gebeurt op grond van art. 6 lid 1 sub f AVG met het oog op een technisch foutloze weergave en optimalisatie van de website en op de beveiliging van het systeem. De gegevens worden verwijderd zodra ze voor het doel van de verzameling niet meer nodig zijn."
           ]
         },
         {
@@ -1450,7 +1450,7 @@
           "paragraphs": [
             "Wanneer u via het aanvraagformulier contact met ons opneemt, verzamelen wij de door u ingevulde gegevens (onder meer datum en soort feest, plaats, aantal gasten, naam, e-mailadres, telefoonnummer en uw bericht) om uw aanvraag te behandelen en voor eventuele vervolgvragen.",
             "De verwerking van deze gegevens gebeurt op grond van art. 6 lid 1 sub b AVG, voor zover de aanvraag dient ter voorbereiding van een overeenkomst, en op grond van art. 6 lid 1 sub f AVG vanwege ons gerechtvaardigde belang bij een effectieve behandeling van aanvragen.",
-            "De gegevens uit het aanvraagformulier worden verwijderd zodra de aanvraag volledig is afgehandeld en er geen overeenkomst tot stand komt, uiterlijk echter na TODO(kunde): termijn aanvullen. Komt er wel een overeenkomst tot stand, dan gelden de wettelijke bewaartermijnen uit het Duitse handels- en belastingrecht (met name §§ 147 AO, 257 HGB)."
+            "De gegevens uit het aanvraagformulier worden verwijderd zodra de aanvraag volledig is afgehandeld en er geen overeenkomst tot stand komt, uiterlijk echter na 12 maanden. Komt er wel een overeenkomst tot stand, dan gelden de wettelijke bewaartermijnen uit het Duitse handels- en belastingrecht (met name §§ 147 AO, 257 HGB)."
           ]
         },
         {
@@ -1458,7 +1458,7 @@
           "title": "Contact via WhatsApp",
           "paragraphs": [
             "Voor contact bieden wij WhatsApp aan als optioneel communicatiekanaal. Bij gebruik van WhatsApp worden uw berichten en de daarbij ontstane metagegevens verwerkt via de infrastructuur van WhatsApp Ireland Limited respectievelijk de Meta-bedrijvengroep, waarbij doorgifte van gegevens naar derde landen, in het bijzonder de Verenigde Staten, niet kan worden uitgesloten.",
-            "Het gebruik berust op uw vrijwillige contactopname (art. 6 lid 1 sub a respectievelijk sub b AVG). TODO(kunde) / juridisch laten toetsen: details over de gebruikte WhatsApp-variant (privé of Business-API) en over eventuele aanvullende verwerkers aanvullen."
+            "Het gebruik berust op uw vrijwillige contactopname (art. 6 lid 1 sub a respectievelijk sub b AVG). We gebruiken daarvoor de gewone WhatsApp-app, niet de WhatsApp Business API."
           ]
         },
         {
@@ -1467,7 +1467,7 @@
           "paragraphs": [
             "Voor het meten van het bereik gebruiken wij Plausible Analytics. Plausible werkt zonder cookies en zonder persoonsgegevens te verzamelen; bezoekers worden niet over pagina's of apparaten heen herkend.",
             "Daarnaast gebruiken wij – uitsluitend met uw uitdrukkelijke toestemming via de cookiebanner – Google Tag Manager en daarmee Google Analytics 4 (aanbieder: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ierland). Daarbij kunnen cookies worden geplaatst en gebruiksgegevens (bijv. bekeken pagina's, klikken op contactopties, verzenden van een aanvraag) en uw IP-adres worden verwerkt; doorgifte aan derde landen, met name de VS, kan niet worden uitgesloten. Rechtsgrondslag is uw toestemming (art. 6 lid 1 sub a AVG, § 25 lid 1 TDDDG). De advertentiefuncties van Google zijn uitgeschakeld. Zonder toestemming worden Google Tag Manager en Google Analytics niet geladen.",
-            "U kunt uw toestemming op elk moment met werking voor de toekomst intrekken via de cookie-instellingen. Gegevens over bewaartermijnen en verwerkersovereenkomsten vullen wij aan na juridische toetsing (TODO(kunde))."
+            "U kunt uw toestemming op elk moment met werking voor de toekomst intrekken via de cookie-instellingen. Gebruiksgegevens worden in Google Analytics 14 maanden bewaard."
           ]
         },
         {

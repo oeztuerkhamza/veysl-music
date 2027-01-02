@@ -1433,7 +1433,7 @@
           "title": "Hosting",
           "paragraphs": [
             "Ev malper li ba pêşkêşvanekî xizmetê yê derve tê hosting kirin (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Almanya). Daneyên kesane yên ku li ser vê malperê tên berhevkirin li ser serverên hosterê tên pêvajokirin.",
-            "Bikaranîna hosterê ji bo pêşkêşkirina ewle, zû û bikêrhatî ya pêşkêşiya me ya serhêl ji aliyê pêşkêşvanekî profesyonel ve pêk tê (Xala 6 Abs. 1 lit. f DSGVO). Bi hosterê re peymaneke pêvajokirina daneyan li gorî Xala 28 DSGVO heye (TODO(kunde) were pejirandin)."
+            "Bikaranîna hosterê ji bo pêşkêşkirina ewle, zû û bikêrhatî ya pêşkêşiya me ya serhêl ji aliyê pêşkêşvanekî profesyonel ve pêk tê (Xala 6 Abs. 1 lit. f DSGVO). Bi hosterê re peymaneke pêvajokirina daneyan li gorî Xala 28 DSGVO heye."
           ]
         },
         {
@@ -1441,7 +1441,7 @@
           "title": "Dosyayên server-log",
           "paragraphs": [
             "Pêşkêşvanê rûpelan bixweber agahiyan di dosyayên bi navê server-log de berhev dike û tomar dike, ku browserê we bixweber dişîne. Ev in: cure û guhertoya browserê, pergala xebitandinê ya hatiye bikaranîn, URL'a referrer, navê hostê yê komputera ku digihîje, dema daxwaza serverê û navnîşana IP.",
-            "Van daneyan bi çavkaniyên din ên daneyan re nayên girêdan. Berhevkirina van daneyan li ser bingeha Xala 6 Abs. 1 lit. f DSGVO ji bo pêşkêşkirina bêçewt a teknîkî û baştirkirina malperê û ji bo misogerkirina ewlehiya pergalê pêk tê. Dane tên jêbirin gava ku êdî ji bo armanca berhevkirina wan ne pêwîst bin (TODO(kunde): dema tomarkirinê ya diyar were zêdekirin)."
+            "Van daneyan bi çavkaniyên din ên daneyan re nayên girêdan. Berhevkirina van daneyan li ser bingeha Xala 6 Abs. 1 lit. f DSGVO ji bo pêşkêşkirina bêçewt a teknîkî û baştirkirina malperê û ji bo misogerkirina ewlehiya pergalê pêk tê. Dane tên jêbirin gava ku êdî ji bo armanca berhevkirina wan ne pêwîst bin."
           ]
         },
         {
@@ -1450,7 +1450,7 @@
           "paragraphs": [
             "Heke hûn bi forma daxwazê bi me re têkilî daynin, em daneyên ku we li wir dane (di nav wan de dîrok û cureyê şahiyê, cih, hejmara mêvanan, nav, navnîşana E-mailê, hejmara telefonê û peyama we) ji bo pêvajokirina daxwaza we û ji bo pirsên paşerojê berhev dikin.",
             "Pêvajokirina van daneyan li ser bingeha Xala 6 Abs. 1 lit. b DSGVO pêk tê, heke daxwaz ji bo destpêkirina peymanekê be, û herwiha li ser bingeha Xala 6 Abs. 1 lit. f DSGVO ji ber berjewendiya me ya rewa ya pêvajokirina bikêrhatî ya daxwazan.",
-            "Daneyên ji forma daxwazê tên jêbirin gava ku daxwaz bi temamî hatibe pêvajokirin û peymanek pêk neyê, lê herî dereng piştî TODO(kunde): dem were zêdekirin. Heke peymanek pêk were, demên tomarkirinê yên qanûnî yên li gorî hiqûqa bazirganî û bacê derbas dibin (bi taybetî §§ 147 AO, 257 HGB)."
+            "Daneyên ji forma daxwazê tên jêbirin gava ku daxwaz bi temamî hatibe pêvajokirin û peymanek pêk neyê, lê herî dereng piştî 12 mehan. Heke peymanek pêk were, demên tomarkirinê yên qanûnî yên li gorî hiqûqa bazirganî û bacê derbas dibin (bi taybetî §§ 147 AO, 257 HGB)."
           ]
         },
         {
@@ -1458,7 +1458,7 @@
           "title": "Têkilîdanîn bi WhatsAppê",
           "paragraphs": [
             "Ji bo têkiliyê em WhatsAppê wek kanaleke ragihandinê ya bijarte pêşkêş dikin. Di bikaranîna WhatsAppê de peyamên we û meta-daneyên ku çêdibin bi binesaziya WhatsApp Ireland Limited an koma şîrketan a Meta tên pêvajokirin, ku veguhastina daneyan bo welatên sêyem, bi taybetî DYA, nayê red kirin.",
-            "Bikaranîn li ser bingeha têkiliya we ya bi dilxwazî pêk tê (Xala 6 Abs. 1 lit. a an lit. b DSGVO). TODO(kunde) / ji aliyê parêzer ve were kontrolkirin: hûrgulî derbarê guhertoya WhatsAppê ya hatiye bikaranîn (kesane an Business-API) û derbarê pêvajokerên din ên mimkun de werin zêdekirin."
+            "Bikaranîn li ser bingeha têkiliya we ya bi dilxwazî pêk tê (Xala 6 Abs. 1 lit. a an lit. b DSGVO). Ji bo vê em sepana WhatsAppê ya asayî bi kar tînin, ne WhatsApp Business API."
           ]
         },
         {
@@ -1467,7 +1467,7 @@
           "paragraphs": [
             "Ji bo pîvandina gihîştinê em Plausible Analytics bi kar tînin. Plausible bêyî çerez û bêyî berhevkirina daneyên kesane dixebite; mêvan di nav rûpel an amûran de nayên nasîn.",
             "Her wiha – tenê bi razîbûna weya eşkere bi rêya banera çerezan – em Google Tag Manager û bi wê re Google Analytics 4 bi kar tînin (pêşkêşkar: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Îrlanda). Di vê rewşê de dibe ku çerez werin danîn û daneyên bikaranînê (mînak rûpelên hatine dîtin, klîkên li ser vebijêrkên têkiliyê, şandina daxwazekê) û navnîşana IP ya we werin pêvajokirin; veguhastina bo welatên sêyem, bi taybetî DYA, nayê derxistin. Bingeha hiqûqî razîbûna we ye (xala 6(1)(a) GDPR, § 25(1) TDDDG). Fonksiyonên reklamê yên Google neçalak in. Bêyî razîbûna we ne Google Tag Manager û ne jî Google Analytics tê barkirin.",
-            "Hûn dikarin razîbûna xwe her dem bi bandor ji bo pêşerojê bi rêya mîhengên çerezan vekişînin. Agahiyên li ser dema tomarkirinê û peymanên pêvajoker piştî vekolîna hiqûqî têne zêdekirin (TODO(kunde))."
+            "Hûn dikarin razîbûna xwe her dem bi bandor ji bo pêşerojê bi rêya mîhengên çerezan vekişînin. Daneyên bikaranînê di Google Analytics de 14 mehan tên tomarkirin."
           ]
         },
         {
