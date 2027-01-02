@@ -88,6 +88,22 @@ export default async function EchteHochzeitenPage({ params }: PageProps) {
             <EmptyState message={t('empty')} icon={HeartHandshake} ctaLabel={tCta('short')} ctaHref="/anfrage" />
           ) : (
             <div className="space-y-16">
+              {weddings.length > 1 ? (
+                // Sprungleiste: alle Paare auf einen Blick, ohne zu scrollen.
+                <ul className="flex flex-wrap gap-2">
+                  {weddings.map((wedding) => (
+                    <li key={wedding.id}>
+                      <a
+                        href={`#hochzeit-${wedding.id}`}
+                        className="inline-flex items-baseline gap-2 rounded-full border border-line bg-surface px-4 py-2 text-sm text-ink transition-colors hover:border-gold"
+                      >
+                        {wedding.coupleLabel}
+                        {wedding.city ? <span className="text-ink-muted">{wedding.city}</span> : null}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
               {weddings.map((wedding) => (
                 <WeddingEntry
                   key={wedding.id}
