@@ -95,6 +95,8 @@ export async function PackagesPreview() {
                       variant={isSignature ? 'clay' : 'secondary'}
                       size="md"
                       className="mt-6 w-full"
+                      data-cta={`packages-preview-${tier}`}
+                      data-package={tier}
                     >
                       {t('details', { name: tItems(`${tier}.name`) })}
                     </Button>

@@ -88,7 +88,7 @@ export async function Hero() {
 
             <Reveal delay={0.24} y={20}>
               <div className="mt-10 flex flex-wrap items-center gap-4">
-                <Button href="/anfrage" variant="clay" size="lg">
+                <Button href="/anfrage" variant="clay" size="lg" data-cta="hero-primary">
                   {tCta('primary')}
                 </Button>
                 {/* Zweite Handlung neben der Anfrage: die Galerie, nicht mehr
@@ -96,7 +96,7 @@ export async function Hero() {
                     ein Abend aussieht — und seit der Bildlieferung gibt es dort
                     auch etwas zu sehen, während die Sets-Seite die schwächere
                     zweite Frage beantwortet. */}
-                <Button href="/galerie" variant="secondary" size="lg">
+                <Button href="/galerie" variant="secondary" size="lg" data-cta="hero-gallery">
                   {tCta('gallery')}
                 </Button>
               </div>

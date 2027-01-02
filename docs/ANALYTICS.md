@@ -122,7 +122,7 @@ call site needs to pass it explicitly.
 |---|---|---|---|
 | `enquiry_started` | — | First form-control focus while on `/anfrage` | **Automatic** — `<AutoTrack>`, pathname-gated |
 | `enquiry_step_completed` | `step: number`, `stepKey: string` | A step's fields validated and the visitor moved forward (never on "back") | **Manual** — `enquiry-form.tsx` `handleNext`, see §6.1 |
-| `enquiry_submitted` | `eventType?`, `package?`, `budget?`, `hasServices?: boolean`, `source?` | `POST /api/anfrage` returned `ok: true` | **Manual** — `enquiry-form.tsx` `onValidSubmit`, see §6.1 |
+| `enquiry_submitted` | `eventType?`, `package?`, `budget?`, `hasServices?: boolean`, `source?` (reaches GTM/GA4 as `referral_source`) | `POST /api/anfrage` returned `ok: true` | **Manual** — `enquiry-form.tsx` `onValidSubmit`, see §6.1 |
 | `enquiry_failed` | `reason: 'validation'\|'network'\|'rate_limited'\|'delivery_failed'\|'server_error'\|'unknown'` | Submission rejected or the request itself failed | **Manual** — same call site, see §6.1 |
 | `availability_checked` | `status: 'free'\|'taken'\|'unknown'\|'past'` | The live per-date check on step 1 resolves | **Manual** — `availability-indicator.tsx`, see §6.2 |
 | `whatsapp_click` | `page: string` | Any `a[href^="https://wa.me/"]` clicked, anywhere | **Automatic** — `<AutoTrack>`, href-pattern delegation |
@@ -339,7 +339,7 @@ CRO reasoning behind measuring these specific locations):
 | File (owner) | Element | `data-cta` | `data-package` |
 |---|---|---|---|
 | `src/components/hero/hero.tsx` (home) | primary `<Button href="/anfrage">` | `hero-primary` | — |
-| `src/components/hero/hero.tsx` (home) | secondary `<Button href="/musik">` | `hero-listen` | — |
+| `src/components/hero/hero.tsx` (home) | secondary `<Button href="/galerie">` | `hero-gallery` | — |
 | `src/components/layout/header.tsx` (layout) | desktop nav booking `<Button>` | `header-desktop` | — |
 | `src/components/layout/header.tsx` (layout) | mobile overlay booking `<Button>` | `header-mobile` | — |
 | `src/components/layout/sticky-cta-bar.tsx` (layout) | primary `<Button>` | `sticky-bar` | — |

@@ -67,7 +67,7 @@ export async function PackageCard({ pkg }: PackageCardProps) {
         </div>
 
         <div className="mt-auto pt-2">
-          <Button href="/anfrage" variant={pkg.highlighted ? 'gold' : 'secondary'} size="md" className="w-full">
+          <Button href="/anfrage" variant={pkg.highlighted ? 'gold' : 'secondary'} size="md" className="w-full" data-cta="pakete-card" data-package={pkg.id}>
             {t('cta')}
           </Button>
         </div>

@@ -1,4 +1,5 @@
 import type { AnalyticsProvider } from '../types';
+import { deleteGaCookies } from './ga-cookies';
 
 declare global {
   interface Window {
@@ -22,6 +23,8 @@ declare global {
  */
 export function createGtmProvider(containerId: string): AnalyticsProvider {
   let loaded = false;
+  // gtm.js stays on the page after a revoke, so it must not be injected twice.
+  let injected = false;
 
   function push(entry: Record<string, unknown>) {
     window.dataLayer = window.dataLayer || [];
@@ -35,6 +38,17 @@ export function createGtmProvider(containerId: string): AnalyticsProvider {
       loaded = true;
 
       window.dataLayer = window.dataLayer || [];
+      if (injected) {
+        // Accepted again after a revoke: a second `default` would not lift the
+        // earlier `denied`, only an `update` does.
+        function consent(..._args: unknown[]) {
+          // eslint-disable-next-line prefer-rest-params
+          window.dataLayer!.push(arguments);
+        }
+        consent('consent', 'update', { analytics_storage: 'granted' });
+        return;
+      }
+      injected = true;
       // Consent Mode v2 — analytics only, never ads. Must precede gtm.js.
       // GTM reads `consent` commands pushed as `arguments` objects, so a plain
       // array would be ignored.
@@ -58,7 +72,10 @@ export function createGtmProvider(containerId: string): AnalyticsProvider {
     },
     track(event, props) {
       if (!loaded) return;
-      push({ event, ...props });
+      // GA4 reads a `source` parameter as the visit's traffic source, so the
+      // form's "how did you hear about us" answer travels under its own name.
+      const { source, ...rest } = props ?? {};
+      push({ event, ...rest, ...(source === undefined ? {} : { referral_source: source }) });
     },
     pageview(path, locale) {
       if (!loaded) return;
@@ -74,12 +91,7 @@ export function createGtmProvider(containerId: string): AnalyticsProvider {
       }
       if (window.dataLayer) gtag('consent', 'update', { analytics_storage: 'denied' });
       loaded = false;
-      document.cookie.split(';').forEach((entry) => {
-        const name = entry.split('=')[0]?.trim();
-        if (name && /^_ga/.test(name)) {
-          document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/`;
-        }
-      });
+      deleteGaCookies();
     },
   };
 }

@@ -38,7 +38,7 @@ export async function FinalCta() {
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">{t('subtitle')}</p>
 
             <div className="mt-10 flex flex-wrap items-center gap-6">
-              <Button href="/anfrage" variant="gold" size="lg">
+              <Button href="/anfrage" variant="gold" size="lg" data-cta="home-final-cta">
                 {tCta('primary')}
               </Button>
               <a

@@ -1,4 +1,5 @@
 import type { AnalyticsProvider } from '../types';
+import { deleteGaCookies } from './ga-cookies';
 
 declare global {
   interface Window {
@@ -21,12 +22,19 @@ declare global {
  */
 export function createGa4Provider(measurementId: string): AnalyticsProvider {
   let loaded = false;
+  let injected = false;
 
   return {
     name: 'ga4',
     init() {
       if (typeof document === 'undefined' || loaded) return;
       loaded = true;
+
+      if (injected) {
+        window.gtag?.('consent', 'update', { analytics_storage: 'granted' });
+        return;
+      }
+      injected = true;
 
       window.dataLayer = window.dataLayer || [];
       window.gtag =
@@ -72,12 +80,7 @@ export function createGa4Provider(measurementId: string): AnalyticsProvider {
       window.gtag?.('consent', 'update', { analytics_storage: 'denied' });
       loaded = false;
       if (typeof document === 'undefined') return;
-      document.cookie.split(';').forEach((entry) => {
-        const name = entry.split('=')[0]?.trim();
-        if (name && /^_ga/.test(name)) {
-          document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/`;
-        }
-      });
+      deleteGaCookies();
     },
   };
 }

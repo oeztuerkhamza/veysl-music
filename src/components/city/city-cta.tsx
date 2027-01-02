@@ -21,7 +21,7 @@ export function CityCta({ city }: { city: City }) {
               lead={t('cta.subtitle', { city: city.name })}
             />
             <div className="mt-8 flex justify-center">
-              <Button href="/anfrage" variant="gold" size="lg">
+              <Button href="/anfrage" variant="gold" size="lg" data-cta="city-cta">
                 {t('cta.button', { city: city.name })}
               </Button>
             </div>

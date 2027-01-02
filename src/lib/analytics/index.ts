@@ -22,6 +22,7 @@ import type { AnalyticsProvider, EventProps } from './types';
 let coreProviders: AnalyticsProvider[] = [];
 let gatedProviders: AnalyticsProvider[] = [];
 let bootstrapped = false;
+let gatedActive = false;
 /**
  * Kein Gegenstück zum Abonnement unten, und das ist Absicht: `initAnalytics()`
  * läuft durch das `bootstrapped`-Flag genau einmal pro Seitenladen, und die
@@ -61,18 +62,23 @@ export function initAnalytics(): void {
   coreProviders.forEach((provider) => provider.init());
 
   if (getStoredConsent() === 'granted') {
+    gatedActive = true;
     gatedProviders = buildGatedProviders();
     gatedProviders.forEach((provider) => provider.init());
   }
 
   onConsentChange((value) => {
     if (value === 'granted') {
+      // Confirming an existing consent must not count the page a second time.
+      if (gatedActive) return;
+      gatedActive = true;
       if (gatedProviders.length === 0) gatedProviders = buildGatedProviders();
       gatedProviders.forEach((provider) => {
         provider.init();
         provider.pageview(currentPath, currentLocale);
       });
     } else {
+      gatedActive = false;
       gatedProviders.forEach((provider) => provider.teardown?.());
     }
   });

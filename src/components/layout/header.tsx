@@ -212,7 +212,7 @@ export function Header() {
           <LanguageSwitcher />
           <ThemeToggle />
 
-          <Button href="/anfrage" variant="clay" size="md" className="hidden sm:inline-flex">
+          <Button href="/anfrage" variant="clay" size="md" className="hidden sm:inline-flex" data-cta="header-desktop">
             {t('booking')}
           </Button>
 
@@ -319,7 +319,7 @@ export function Header() {
         </nav>
 
         <div className="mx-auto flex w-full max-w-[90rem] flex-col gap-4 px-6 pb-10 sm:px-8 lg:px-12">
-          <Button href="/anfrage" variant="clay" size="lg" className="w-full sm:w-auto sm:self-start">
+          <Button href="/anfrage" variant="clay" size="lg" className="w-full sm:w-auto sm:self-start" data-cta="header-mobile">
             {t('booking')}
           </Button>
         </div>

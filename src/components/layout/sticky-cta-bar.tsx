@@ -49,7 +49,7 @@ export function StickyCtaBar() {
         {/* Clay, not gold: the primary conversion has exactly one colour across
             the site (hero, header, sticky bar), so it is recognisable as "the
             booking button" rather than as another accent. */}
-        <Button href="/anfrage" variant="clay" size="md" className="flex-[2]">
+        <Button href="/anfrage" variant="clay" size="md" className="flex-[2]" data-cta="sticky-bar">
           {t('cta.short')}
         </Button>
         {/* WhatsApp-Grün (#25D366), nicht die neutrale Outline-Variante.

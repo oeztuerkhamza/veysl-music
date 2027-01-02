@@ -78,7 +78,7 @@ export default async function PaketePage({ params }: PageProps) {
             <div className="flex flex-col items-start gap-4 rounded-lg border border-line bg-surface-2 p-8 sm:p-10">
               <h2 className="font-display text-3xl text-ink">{t('customTitle')}</h2>
               <p className="max-w-xl leading-relaxed text-ink-muted">{t('customText')}</p>
-              <Button href="/anfrage" variant="gold" size="lg">
+              <Button href="/anfrage" variant="gold" size="lg" data-cta="pakete-custom" data-package="custom">
                 {t('customCta')}
               </Button>
               <p className="text-xs text-ink-faint">{t('note')}</p>
