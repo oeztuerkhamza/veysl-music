@@ -2467,7 +2467,7 @@
     },
     "privacy": {
       "heading": "Privacy Policy",
-      "updated": "Last updated: TODO(kunde) — add the date of the last update",
+      "updated": "Last updated: 1 January 2027",
       "intro": "Protecting your personal data matters to us. This policy explains what data is processed on this website, for what purpose, and on what legal basis.",
       "sections": [
         {
@@ -2489,7 +2489,7 @@
           "id": "hosting",
           "title": "Hosting",
           "paragraphs": [
-            "This website is hosted by an external service provider (TODO(kunde): add the hosting provider's name, address and registered office). The personal data collected on this website is processed on the host's servers.",
+            "This website is hosted by an external service provider (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Germany). The personal data collected on this website is processed on the host's servers.",
             "The host is used to provide our online offering securely, quickly and efficiently through a professional provider (Art. 6(1)(f) GDPR). A data processing agreement under Art. 28 GDPR is in place with the host (TODO(kunde): confirm)."
           ]
         },

@@ -1410,7 +1410,7 @@
     },
     "privacy": {
       "heading": "Politique de confidentialité",
-      "updated": "Dernière mise à jour : TODO(kunde) — indiquer la date de la dernière actualisation",
+      "updated": "Dernière mise à jour : 01/01/2027",
       "intro": "La protection de vos données personnelles nous tient à cœur. Cette déclaration explique quelles données sont traitées sur ce site, à quelles fins et sur quelle base juridique.",
       "sections": [
         {
@@ -1432,7 +1432,7 @@
           "id": "hosting",
           "title": "Hébergement",
           "paragraphs": [
-            "Ce site est hébergé par un prestataire externe (TODO(kunde) : compléter le nom, l’adresse et le siège de l’hébergeur). Les données personnelles collectées sur ce site sont traitées sur les serveurs de l’hébergeur.",
+            "Ce site est hébergé par un prestataire externe (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Allemagne). Les données personnelles collectées sur ce site sont traitées sur les serveurs de l’hébergeur.",
             "Le recours à cet hébergeur vise à assurer une mise à disposition sûre, rapide et efficace de notre offre en ligne par un prestataire professionnel (art. 6, § 1, point f du RGPD). Un contrat de sous-traitance au sens de l’art. 28 du RGPD a été conclu avec l’hébergeur (TODO(kunde) : à confirmer)."
           ]
         },

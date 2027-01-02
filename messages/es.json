@@ -1410,7 +1410,7 @@
     },
     "privacy": {
       "heading": "Política de privacidad",
-      "updated": "Última actualización: TODO(kunde) — añadir la fecha de la última actualización",
+      "updated": "Última actualización: 01/01/2027",
       "intro": "La protección de sus datos personales nos importa. Esta declaración informa sobre qué datos se tratan en este sitio web, con qué finalidad y sobre qué base jurídica.",
       "sections": [
         {
@@ -1432,7 +1432,7 @@
           "id": "hosting",
           "title": "Alojamiento web",
           "paragraphs": [
-            "Este sitio web está alojado en un proveedor externo (TODO(kunde): añadir el nombre, la dirección y el domicilio social del proveedor de alojamiento). Los datos personales que se recogen en este sitio web se tratan en los servidores de dicho proveedor.",
+            "Este sitio web está alojado en un proveedor externo (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Alemania). Los datos personales que se recogen en este sitio web se tratan en los servidores de dicho proveedor.",
             "El proveedor de alojamiento se utiliza con el fin de prestar nuestra oferta en línea de forma segura, rápida y eficiente a través de un proveedor profesional (art. 6, apdo. 1, letra f, RGPD). Con el proveedor de alojamiento existe un contrato de encargo del tratamiento conforme al art. 28 del RGPD (TODO(kunde) confirmar)."
           ]
         },

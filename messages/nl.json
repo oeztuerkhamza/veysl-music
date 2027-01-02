@@ -1410,7 +1410,7 @@
     },
     "privacy": {
       "heading": "Privacyverklaring",
-      "updated": "Stand: TODO(kunde) — datum van de laatste actualisering aanvullen",
+      "updated": "Laatst bijgewerkt: 01-01-2027",
       "intro": "De bescherming van uw persoonsgegevens is belangrijk voor ons. Deze verklaring informeert u over welke gegevens op deze website worden verwerkt, met welk doel en op welke rechtsgrondslag.",
       "sections": [
         {
@@ -1432,7 +1432,7 @@
           "id": "hosting",
           "title": "Hosting",
           "paragraphs": [
-            "Deze website wordt gehost bij een externe dienstverlener (TODO(kunde): naam, adres en vestigingsplaats van de hostingaanbieder aanvullen). De persoonsgegevens die op deze website worden verzameld, worden verwerkt op de servers van de hoster.",
+            "Deze website wordt gehost bij een externe dienstverlener (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Duitsland). De persoonsgegevens die op deze website worden verzameld, worden verwerkt op de servers van de hoster.",
             "De hoster wordt ingezet met het oog op een veilige, snelle en efficiënte levering van ons onlineaanbod door een professionele aanbieder (art. 6 lid 1 sub f AVG). Met de hoster is een verwerkersovereenkomst volgens art. 28 AVG gesloten (TODO(kunde) bevestigen)."
           ]
         },

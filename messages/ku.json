@@ -1410,7 +1410,7 @@
     },
     "privacy": {
       "heading": "Beyannameya Parastina Daneyan",
-      "updated": "Rewş: TODO(kunde) — dîroka nûkirina dawî were zêdekirin",
+      "updated": "Nûkirina dawî: 01.01.2027",
       "intro": "Parastina daneyên we yên kesane ji bo me girîng e. Ev beyanname agahî dide ka kîjan dane li ser vê malperê tên pêvajokirin, ji bo çi armancê û li ser kîjan bingeha hiqûqî.",
       "sections": [
         {
@@ -1432,7 +1432,7 @@
           "id": "hosting",
           "title": "Hosting",
           "paragraphs": [
-            "Ev malper li ba pêşkêşvanekî xizmetê yê derve tê hosting kirin (TODO(kunde): nav, navnîşan û navenda pêşkêşvanê hostingê were zêdekirin). Daneyên kesane yên ku li ser vê malperê tên berhevkirin li ser serverên hosterê tên pêvajokirin.",
+            "Ev malper li ba pêşkêşvanekî xizmetê yê derve tê hosting kirin (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Almanya). Daneyên kesane yên ku li ser vê malperê tên berhevkirin li ser serverên hosterê tên pêvajokirin.",
             "Bikaranîna hosterê ji bo pêşkêşkirina ewle, zû û bikêrhatî ya pêşkêşiya me ya serhêl ji aliyê pêşkêşvanekî profesyonel ve pêk tê (Xala 6 Abs. 1 lit. f DSGVO). Bi hosterê re peymaneke pêvajokirina daneyan li gorî Xala 28 DSGVO heye (TODO(kunde) were pejirandin)."
           ]
         },

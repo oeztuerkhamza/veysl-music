@@ -2469,7 +2469,7 @@
     },
     "privacy": {
       "heading": "Gizlilik Politikası",
-      "updated": "Son durum: TODO(kunde) — son güncelleme tarihi eklenecek",
+      "updated": "Son güncelleme: 01.01.2027",
       "intro": "Kişisel verilerinizin korunması bizim için önemlidir. Bu metin, bu internet sitesinde hangi verilerin, hangi amaçla ve hangi hukuki dayanakla işlendiği konusunda bilgi verir.",
       "sections": [
         {
@@ -2491,7 +2491,7 @@
           "id": "hosting",
           "title": "Hosting",
           "paragraphs": [
-            "Bu internet sitesi harici bir hizmet sağlayıcıda barındırılmaktadır (TODO(kunde): hosting sağlayıcısının adı, adresi ve merkezi eklenecek). Bu sitede toplanan kişisel veriler, hosting sağlayıcısının sunucularında işlenir.",
+            "Bu internet sitesi harici bir hizmet sağlayıcıda barındırılmaktadır (netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Almanya). Bu sitede toplanan kişisel veriler, hosting sağlayıcısının sunucularında işlenir.",
             "Hosting sağlayıcısının kullanılması, çevrimiçi hizmetimizin profesyonel bir sağlayıcı tarafından güvenli, hızlı ve verimli biçimde sunulması amacıyla gerçekleşir (Art. 6 Abs. 1 lit. f DSGVO). Hosting sağlayıcısıyla Art. 28 DSGVO uyarınca bir veri işleme sözleşmesi bulunmaktadır (TODO(kunde) teyit edilecek)."
           ]
         },
